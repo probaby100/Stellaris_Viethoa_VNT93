@@ -317,13 +317,13 @@
  concept_knights_quest: "$situation_toxic_knights$"
  concept_knights_quest_desc: "Mở khóa các hiệu số mạnh mẽ cho việc làm [knight.GetIcon] §I[knight.GetName]§! và §I$concept_toxic_features$§!.\n\n§L$situation_toxic_knights_desc$§!"
 
- concept_order_jobs: "Việc Làm Hội Kỵ Sĩ"
+ concept_order_jobs: "Việc Làm Hiệp Sĩ Đoàn"
  concept_order_jobs_desc: "$NEW_LINE$- ['concept_knight_commander', £job_knight_commander£ $job_knight_commander$] $NEW_LINE$- ['concept_knight', [knight.GetIcon] [knight.GetName]]"
 
  concept_toxic_features: "Đặc Trưng Hành Tinh Độc Hại"
  concept_toxic_features_desc: "$NEW_LINE$- ['concept_pools_most_venemous'] $NEW_LINE$- ['concept_pestilential_wasteland'] $NEW_LINE$- ['concept_deitys_swarms'] $NEW_LINE$- ['concept_blight_upon_the_land'] $NEW_LINE$- ['concept_envenomed_seas']"
 
- toxic_feature_improvement: "$NEW_LINE$- Khi hoàn thành §YNhiệm Vụ Kỵ Sĩ§!: Phần thưởng trên Đặc Trưng Hành Tinh này"
+ toxic_feature_improvement: "$NEW_LINE$- Khi hoàn thành §YThí Luyện Hiệp Sĩ§!: Phần thưởng trên Đặc Trưng Hành Tinh này"
 
  concept_pools_most_venemous: "£blocker£ $d_toxic_god_pools_most_venemous$"
  concept_pools_most_venemous_desc: "- Khu Vực Tối Đa: §R-1§!\n\n§L$d_toxic_god_pools_most_venemous_desc$§!"

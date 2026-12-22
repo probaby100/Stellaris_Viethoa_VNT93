@@ -148,8 +148,8 @@
  asteroid_fossils_desc_short: "Phương pháp định tuổi bằng carbon cho thấy những hóa thạch thủy sinh này đã có niên đại vài triệu năm"
  asteroid_fossils_desc_details: "Chúng là di tích khoáng hóa của các loài động vật không xương sống thủy sinh có vỏ, với một ống rỗng độc đáo mà chúng ta suy đoán từng được dùng để neo bám vào các miệng phun thủy nhiệt dưới đáy nước."
 
- ballad_of_the_sable_knight: "Bản Hùng Ca Kỵ Sĩ Đen"
- ballad_of_the_sable_knight_desc_short: "§dKỵ Sĩ Áo Đen tìm đến trước đêm hội đấu thương§!"
+ ballad_of_the_sable_knight: "Bản Hùng Ca Hiệp Sĩ Áo Đen"
+ ballad_of_the_sable_knight_desc_short: "§dHiệp Sĩ Áo Đen tìm đến trước đêm hội đấu thương§!"
  ballad_of_the_sable_knight_desc_details: "§d\nKhoác bộ giáp kỳ lạ, họ vượt chặng đường xa.\nHọ thách đấu quán quân ta trận quyết đấu công bằng, thẳng ngay,\nCuộc chiến bắt đầu, tia lửa rợp trời bay.\nĐúng như dự đoán, thế thủ quán quân ta vững chãi chẳng hề rung,\nNhưng giáp kẻ thách đấu khiến từng đòn bật tung.\nKẻ thách đấu nhận thua, thất bại chẳng hổ danh,\nRồi quay về lỗ sâu, nơi họ từng khởi hành...§!"
 
  beauty_of_planet: "Vẻ Đẹp Của [EVENT_TARGET_0.GetName]"

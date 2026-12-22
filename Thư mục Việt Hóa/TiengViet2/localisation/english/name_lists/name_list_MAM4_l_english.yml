@@ -368,7 +368,7 @@
  MAM4_CHR_scionofUrug:1 "$1$, dòng dõi Urug"
 
 # Sequential name formats
- MAM4_STARORDER:0 "Hội Kỵ Sĩ Tinh Tú đệ $ORD$"
+ MAM4_STARORDER:0 "Hội Hiệp Sĩ Tinh Tú $ORD$"
  MAM4_DEFENSIVECOLUMN:0 "Đội Hình Phòng Thủ đệ $ORD$"
  MAM4_INVADERCOLUMN:0 "Đội Hình Xâm Lược đệ $ORD$"
  MAM4_CORRECTIONALCOLUMN:0 "Đội Hình Cải Tạo đệ $ORD$"
@@ -386,7 +386,7 @@
  MAM4_POSTATOMICARMY:0 "Quân Hậu Nguyên Tử $C$"
 
 # Obsolete sequentials (for backwards compatibility)
- MAM4_xxSTARORDER_ORD:1 "Hội Kỵ Sĩ Tinh Tú đệ $O$"
+ MAM4_xxSTARORDER_ORD:1 "Hội Hiệp Sĩ Tinh Tú $O$"
  MAM4_xxDEFENSIVECOLUMN_ORD:1 "Đội Hình Phòng Thủ đệ $O$"
  MAM4_xxINVADERCOLUMN_ORD:1 "Đội Hình Xâm Lược đệ $O$"
  MAM4_xxCORRECTIONALCOLUMN_ORD:1 "Đội Hình Cải Tạo đệ $O$"

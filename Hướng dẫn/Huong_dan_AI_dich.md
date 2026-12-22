@@ -348,18 +348,27 @@ Hãy dịch các dòng localization game Stellaris dưới đây sang tiếng Vi
 
 ---
 
-## 9. QUY TRÌNH CẬP NHẬT MOD, ĐÓNG GÓI FILE `.ZIP` & FILE EXCEL TRA CỨU
+## 9. THUẬT NGỮ CHUẨN HÓA BỔ SUNG (v4.6.1) & QUY TRÌNH CẬP NHẬT
 
-Khi có bản dịch mới, bản vá hoặc cập nhật phiên bản Stellaris tiếp theo, luôn tuân thủ phân tách rạch ròi 2 thư mục sau:
+### 9.1. Quy chuẩn thuật ngữ cốt lõi đã khóa (v4.6.1)
+| Tiếng Anh (EN) | Bản dịch Tiếng Việt chuẩn | Ghi chú ngữ cảnh |
+| :--- | :--- | :--- |
+| `Knights of the Toxic God` | `Hiệp Sĩ Của Thần Độc` | Khởi nguyên theo mô típ Hiệp sĩ Bàn Tròn; dùng **`Hiệp Sĩ`** / **`Hiệp Sĩ Đoàn`** cho toàn bộ nghề/công trình/sự kiện của Origin (giữ **`Kỵ Sĩ`** cho các cụm cưỡi thú/cưỡi bão như `Storm Rider` → `Kỵ Sĩ Cưỡi Bão`). |
+| `Toxic God` | `Thần Độc` | Dùng trật tự thuần Việt `Thần Độc` (tránh `Độc Thần` dễ nhầm sang *độc thần giáo / monotheism* và tuyệt đối không dịch thành `Đấng Độc Tôn`). |
+| `Ambition` / `Crisis Perk` (tab dùng chung) | `Tham Vọng` / `Đặc Quyền Tham Vọng` | Áp dụng cho thẻ & đặc quyền dùng chung của cả 6 hướng Tham Vọng (kể cả *Defender of the Galaxy* & *Sứ Mệnh Thiên Hà*); giữ `Thảm họa` / `Khủng hoảng` cho các chuỗi phản diện thuần túy (`Become the Crisis`, `End Game Crisis`). |
+| `Haruspex` | `Tư Tế Chiêm Bốc` | Nghề đặc thù của Khởi nguyên *Cybernetic Creed* (`Tư tế chiêm bốc` khi viết thường). |
+| `The Shroud` | `Tấm Màn` / `Tấm Màn Tâm Linh` | Thuật ngữ chuẩn xuyên suốt toàn bộ game & DLC *Shadows of the Shroud*. |
+| `Ascension` | `Thăng Hoa` | Tuyệt đối không dùng từ tiên hiệp (`phi thăng`, `thăng thiên`). |
+| `Arkship` | `Tàu Ark` | Phiên bản du mục (*Nomads* / 4.6). |
 
-1. **Thư mục chạy Mod trực tiếp trong Game (`C:\Users\tuyen\OneDrive\Documents\Paradox Interactive\Stellaris\mod`)**:
-   - Luôn cập nhật trực tiếp bộ 3 thành phần chạy mod tại đây để vào game kiểm tra/chơi ngay:
-     - Thư mục `TiengViet2\` (toàn bộ `localisation\english\*.yml`, `descriptor.mod`, font & giao diện)
-     - Tệp `TiengViet2.mod`
-     - Tệp `Hướng dẫn.txt`
-   - **TUYỆT ĐỐI KHÔNG đặt các file `.zip` đóng gói ở thư mục `Documents\Paradox Interactive\Stellaris\mod`.**
-
-2. **Thư mục Dự án & Lưu trữ Bản phát hành (`C:\Users\tuyen\OneDrive\Desktop\1 Stellaris`)**:
-   - **File `.zip` phát hành** (`v<phiên_bản>_<DD-MM-YYYY>.zip`, đóng gói từ `Hướng dẫn.txt`, `TiengViet2.mod` và `TiengViet2\`): Lưu trực tiếp tại `C:\Users\tuyen\OneDrive\Desktop\1 Stellaris\`.
-   - **File Excel tra cứu (`Tra cứu thuật ngữ Stellaris.xlsx`)**: Lưu tại `C:\Users\tuyen\OneDrive\Desktop\1 Stellaris\Tra cứu thuật ngữ Stellaris.xlsx` và tái xuất đồng bộ mỗi khi cập nhật bản dịch mới.
-   - **Thư mục ngôn ngữ gốc (`4.6.0\`, v.v.)**: Giữ nguyên **chỉ đọc (read-only)** để đối chiếu nghĩa và cấu trúc biến số gốc.
+### 9.2. Quy trình phân tách 2 thư mục phát hành & kiểm thử
+1. **Thư mục chạy Mod trực tiếp trong Game (`Documents\Paradox Interactive\Stellaris\mod\`)**:
+   - Chứa `TiengViet2\` (chỉ gồm `fonts\`, `gfx\`, `interface\`, `localisation\`, `descriptor.mod`), `TiengViet2.mod` và `Hướng dẫn.txt` để vào game kiểm tra trực tiếp.
+   - Không đặt tệp `.zip` hay tệp dữ liệu làm việc vào đây.
+2. **Thư mục Phát hành chuẩn GitHub (`E:\Việt hóa\1 Stellaris\`) — đúng 4 mục cấp gốc**:
+   - `README.md`: Hướng dẫn cài đặt, tính năng, tra cứu & gỡ cài đặt.
+   - `.gitignore`: Loại trừ tệp log/tạm/dữ liệu làm việc.
+   - `Thư mục Việt Hóa\`: Gồm `TiengViet2\` (đồng bộ 100% SHA-256 với bản chạy mod) và `TiengViet2.mod` (dùng `path="mod/TiengViet2"`).
+   - `Hướng dẫn\`: Gồm `Tra cứu thuật ngữ Stellaris.xlsx`, `Thu_vien_thuat_ngu_AI.json`, `Huong_dan_AI_dich.md` và `Media\Stellaris_4.6.1_VietHoa_Banner.png`.
+3. **Thư mục Làm việc & Tham chiếu nội bộ (`C:\Users\tuyen\.gemini\antigravity\scratch\stellaris_viethoa\`)**:
+   - Lưu toàn bộ bản gốc EN các phiên bản cũ (`4.5.x`, `4.6.x`) và script kiểm định/đóng gói — tách biệt hoàn toàn khỏi thư mục phát hành.
