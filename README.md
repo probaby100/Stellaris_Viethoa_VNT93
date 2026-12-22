@@ -5,11 +5,11 @@
 </p>
 
 <p align="center">
-  ![Phiên bản: v4.6.1.2](https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v4.6.1.2-2ea44f?style=flat-square)
-  ![Tương thích: Stellaris 4.6.*](https://img.shields.io/badge/T%C6%B0%C6%A1ng%20th%C3%ADch-Stellaris%204.6.*-0969da?style=flat-square)
-  ![Độ phủ: 100% Full DLC](https://img.shields.io/badge/%C4%90%E1%BB%99%20ph%E1%BB%A7-100%25%20Full%20DLC-8250df?style=flat-square)
-  ![An toàn: 100% Mod YML + Font](https://img.shields.io/badge/An%20to%C3%A0n-100%25%20Mod%20YML%20%2B%20Font-1f883d?style=flat-square)
-  ![Phát hành: Miễn phí • VNT93](https://img.shields.io/badge/Ph%C3%A1t%20h%C3%A0nh-Mi%E1%BB%85n%20ph%C3%AD%20%E2%80%A2%20VNT93-d97706?style=flat-square)
+  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v4.6.1.2-2ea44f?style=flat-square" alt="Phiên bản: v4.6.1.2">
+  <img src="https://img.shields.io/badge/T%C6%B0%C6%A1ng%20th%C3%ADch-Stellaris%204.6.*-0969da?style=flat-square" alt="Tương thích: Stellaris 4.6.*">
+  <img src="https://img.shields.io/badge/%C4%90%E1%BB%99%20ph%E1%BB%A7-100%25%20Full%20DLC-8250df?style=flat-square" alt="Độ phủ: 100% Full DLC">
+  <img src="https://img.shields.io/badge/An%20to%C3%A0n-100%25%20Mod%20YML%20%2B%20Font-1f883d?style=flat-square" alt="An toàn: 100% Mod YML + Font">
+  <img src="https://img.shields.io/badge/Ph%C3%A1t%20h%C3%A0nh-Mi%E1%BB%85n%20ph%C3%AD%20%E2%80%A2%20VNT93-d97706?style=flat-square" alt="Phát hành: Miễn phí • VNT93">
 </p>
 
 > [!IMPORTANT]
