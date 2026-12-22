@@ -20,7 +20,7 @@
  tech_orbital_ring_tier_1:0 "Vành đai Quỹ đạo"
  tech_orbital_ring_tier_1_desc:0 "Có thể xây dựng một căn cứ sao khổng lồ hình vành đai xung quanh quỹ đạo ổn định của một hành tinh đã được thuộc địa hóa."
 
- requires_technology_orbital_ring_tier_1:0 "$TRIGGER_FAIL$Cần công nghệ £engineering£§Y$tech_orbital_ring_tier_1$§!."
+ requires_technology_orbital_ring_tier_1:0 "$TRIGGER_FAIL$Cần công nghệ £engineering£ §Y$tech_orbital_ring_tier_1$§!."
  CAN_CREATE_ORBITAL_STATION_ALREADY_EXISTS_ORBITAL_DEFENCE:1 "Một trạm không gian phòng thủ quỹ đạo đã bay quanh $CLASS$ này rồi"
  CANNOT_BOMBARD_ORBITAL_DEFENCE_PROTECTED:0 "Không thể oanh tạc một hành tinh được trạm không gian phòng thủ quỹ đạo bảo vệ."
  requires_not_hostile_or_primitive:1 "$TRIGGER_FAIL$Không thể xây dựng quanh hành tinh thù địch hoặc của nền văn minh tiền siêu quang tốc."
@@ -55,16 +55,16 @@
  EXIT_BYPASS_QUANTUM_CATAPULT: "Rời khỏi $BYPASS_TYPE$"
  FLEETORDER_QUANTUM_CATAPULT_HEADER:0 "Phóng hạm đội"
  FLEETORDER_QUANTUM_CATAPULT_DESC:0 "Phóng hạm đội từ một hệ sao có xây dựng §YMáy Phóng Lượng Tử§!."
- QUANTUM_CATAPULT_PENALTY:1 "Độ chính xác của §YMáy Phóng Lượng Tử§! sẽ giảm ở khoảng cách xa, hạm đội sẽ xuất hiện tại một hệ sao ngẫu nhiên trong bán kính phân tán được chỉ định.\n\nHạm đội được phóng theo cách này sẽ nhận lợi ích tăng [GetQuanticAmbushBonus] §YTốc độ bắn§!, kéo dài trong £time£§Y120 ngày§!."
+ QUANTUM_CATAPULT_PENALTY:1 "Độ chính xác của §YMáy Phóng Lượng Tử§! sẽ giảm ở khoảng cách xa, hạm đội sẽ xuất hiện tại một hệ sao ngẫu nhiên trong bán kính phân tán được chỉ định.\n\nHạm đội được phóng theo cách này sẽ nhận lợi ích tăng [GetQuanticAmbushBonus] §YTốc độ bắn§!, kéo dài trong £time£ §Y120 ngày§!."
  QUANTUM_CATAPULT_MAP_TOOLTIP_LEFT_CLICK:0 "§GNhấp chuột trái vào một hệ sao trên bản đồ để chọn làm mục tiêu.§!"
  QUANTUM_CATAPULT_MAP_TOOLTIP_RIGHT_CLICK:0 "§GNhấp chuột phải vào bất kỳ đâu trên bản đồ để thoát khỏi chế độ chọn mục tiêu.§!"
  FLEET_ORDER_NO_QUANTUM_CATAPULT:0 "§RHạm đội chỉ có thể được phóng từ một hệ sao có Máy Phóng Lượng Tử§!"
  SM_NOT_POSSIBLE:0 "§RKhông thể chế tạo $COMPONENT$§!"
- SM_BLOCKS_DESTRUCTION:0 "§YTrong một số trường hợp nhất định, $COMPONENT$ sẽ không thể bị phá hủy hoặc thay thế:§!"
+ SM_BLOCKS_DESTRUCTION:0 "§RHạn chế tháo dỡ:§!"
  FLEET_ORDER_NO_QUANTUM_CATAPULT_IN:0 "§RKhông có Máy Phóng Lượng Tử nào đang hoạt động trong $SYSTEM|H$§!"
  FLEET_ORDER_QUANTUM_CATAPULT_NOT_SAME_SYSTEM:0 "§RHạm đội được chọn không nằm trong cùng một hệ sao§!"
  FLEET_ORDER_NEEDS_GALAXY_MODE:0 "§RChỉ có thể thực hiện trên bản đồ thiên hà!§!"
- requires_technology_hyper_relays:0 "$TRIGGER_FAIL$Cần công nghệ £physics£§Y$tech_hyper_relays$§!."
+ requires_technology_hyper_relays:0 "$TRIGGER_FAIL$Cần công nghệ £physics£ §Y$tech_hyper_relays$§!."
  requires_hyperlane:0 "$TRIGGER_FAIL$§RKhông có tuyến siêu không gian nào trong hệ sao này.§!"
  QUANTUM_CATAPULT_COUNTRY_CANNOT_USE: "$TRIGGER_FAIL$§Y[From.GetName]§! từ chối cho chúng ta sử dụng Máy Phóng Lượng Tử của họ."
  # Slingshot to the Stars Origin version
@@ -108,7 +108,7 @@
  orbital_ring_DESC:0 "$orbital_ring_tier_1_DESC$"
  orbital_ring_MEGASTRUCTURE_DETAILS:0 "$orbital_ring_tier_1_MEGASTRUCTURE_DETAILS$"
  orbital_ring_ruined:0 "Vành đai Quỹ đạo bị bỏ hoang"
- orbital_ring_ruined_DESC:0 "Trạm không gian hình vành đai từng quay quanh hành tinh này đã cung cấp nhiều loại lợi ích hạ tầng và phòng thủ. Sự mục nát và lão hóa đã phá hủy tính toàn vẹn cấu trúc của nó, có giữ lại được chút gì hay không cũng là niềm hy vọng mong manh."
+ orbital_ring_ruined_DESC:0 "Vành đai này từng bao quanh hành tinh, mang lại nhiều lợi ích về phòng thủ lẫn hạ tầng. Hư hại và thời gian đã khiến kết cấu của nó không còn vững chắc, và việc vẫn còn chút gì sót lại đã là một phép màu."
  orbital_ring_ruined_MEGASTRUCTURE_DETAILS:0 "$orbital_ring_tier_1_MEGASTRUCTURE_DETAILS$"
  orbital_ring_restored:0 "$orbital_ring$"
  orbital_ring_restored_DESC:0 "$orbital_ring_tier_1_MEGASTRUCTURE_DETAILS$"
@@ -172,22 +172,22 @@
  sm_ring_alloys_hub_desc:1 "Hợp kim sản xuất trên mặt đất được xử lý thêm trên quỹ đạo, tạo ra nhiều vật liệu sử dụng được hơn từ các sản phẩm phụ vốn có thể bị lãng phí."
  sm_ring_trade_hub:0 "Trung tâm thương mại siêu khổng lồ"
  sm_ring_trade_hub_desc:1 "Bằng cách chuyển tất cả các cơ sở mua sắm và thương mại lên Vành đai Quỹ đạo, chúng ta có thể thực hiện các hoạt động kinh doanh tốt hơn với hiệu suất cao chưa từng có."
- sm_ring_trade_hub_effect:0 "£amenities£Tiện nghi tạo ra từ mỗi $pop_group_unit$ [trader.GetIcon][trader.GetNamePlural]: §G+100§!"
+ sm_ring_trade_hub_effect:0 "£amenities£ Tiện nghi tạo ra từ mỗi $pop_group_unit$ [trader.GetIcon] [trader.GetNamePlural]: §G+100§!"
  sm_ring_bureaucracy_hub:0 "Hệ thống lưu trữ quỹ đạo"
  sm_ring_bureaucracy_hub_desc:1 "Sự hiệu quả và tiến bộ sẽ lại nằm trong tầm tay, các quan chức của chúng ta giờ đây có thể lấy được bất kỳ loại tài liệu văn thư nào cần thiết cho công việc gần như ngay lập tức."
  sm_ring_synapse_hub:0 "Trung Tâm Khớp Thần Kinh"
  sm_ring_synapse_hub_desc:0 "Một số khu vực trên vành đai quỹ đạo đã được cải tạo để tăng cường tín hiệu khớp thần kinh, cải thiện khả năng kiểm soát của chúng ta đối với các drone trên mặt đất."
- sm_ring_synapse_hub_effect:1 "£unity£Đoàn kết tạo ra từ mỗi $pop_group_unit$ £job_synapse_drone£$job_synapse_drone_plural$: §G+1§!"
+ sm_ring_synapse_hub_effect:1 "£unity£ Đoàn kết tạo ra từ mỗi $pop_group_unit$ £job_synapse_drone£ $job_synapse_drone_plural$: §G+1§!"
  sm_ring_maintenance_hub:0 "Hệ thống thả vật tư bảo trì quỹ đạo"
  sm_ring_maintenance_hub_desc:0 "Vật liệu bảo trì được đóng gói sẵn vào các kén thả, mang theo các drone phân phát tương ứng, có thể được thả từ quỹ đạo đến bất cứ nơi nào cần thiết, luôn sẵn sàng khi được gọi."
- sm_ring_maintenance_hub_effect:0 "£amenities£Tiện nghi tạo ra từ mỗi $pop_group_unit$ [maintenance_drone.GetIcon][maintenance_drone.GetNamePlural]: §G+100§!"
+ sm_ring_maintenance_hub_effect:0 "£amenities£ Tiện nghi tạo ra từ mỗi $pop_group_unit$ [maintenance_drone.GetIcon] [maintenance_drone.GetNamePlural]: §G+100§!"
 
  sm_ring_psi_corps:0 "Quân đoàn Ngoại cảm quỹ đạo"
- sm_ring_psi_corps_desc:0 "Một khu vực trên $orbital_ring$ chuyên dùng để rèn luyện $individuals_key$ có năng lực ngoại cảm, giúp Quân đoàn Ngoại cảm luôn giữ cảnh giác đối với hành tinh bên dưới.\n\n§YQuân đoàn Ngoại cảm là $FRIEND_DEFAULT$ đáng tin cậy nhất của bạn, hãy tin tưởng họ.§!\n\n£job_telepath£$job_telepath_plural$ tạo ra £unity£§Y$unity$§!, giảm £crime£§Y$PLANET_CRIME_TITLE$§!, và cung cấp lợi ích năng suất cho toàn bộ hành tinh.\n\n$mod_psionic_pop_bonus_workforce_mult$ được quyết định bởi số lượng công việc £job_telepath£$job_telepath$\n"
+ sm_ring_psi_corps_desc:0 "Một phân khu trên $orbital_ring$ chuyên dùng để đào tạo $individuals_key$ có năng lực ngoại cảm, giúp Quân Đoàn Ngoại Cảm luôn canh chừng hành tinh bên dưới.\n\n§YQuân Đoàn Ngoại Cảm là $FRIEND_DEFAULT$ của bạn. Hãy tin tưởng Quân Đoàn.§!\n\n£job_telepath£ $job_telepath_plural$ tạo ra £unity£ §Y$unity$§!, giảm £crime£ §Y$PLANET_CRIME_TITLE$§!, và tăng $mod_psionic_pop_bonus_workforce_mult$.\n"
  sm_ring_psi_corps_machine_intelligence:0 "$sm_ring_psi_corps$"
- sm_ring_psi_corps_desc_machine_intelligence:0 "Một khu vực trên $orbital_ring$ chuyên dùng để rèn luyện $units_key$ có năng lực ngoại cảm, giúp Quân đoàn Ngoại cảm luôn giữ cảnh giác đối với hành tinh bên dưới.\n\n§YQuân đoàn Ngoại cảm là $FRIEND_GESTALT$ đáng tin cậy nhất của bạn, hãy tin tưởng họ.§!\n\n$job_telepath_drone_effect_desc$\n\n$mod_psionic_pop_bonus_workforce_mult$ được quyết định bởi số lượng công việc £job_telepath£$job_telepath$\n"
+ sm_ring_psi_corps_desc_machine_intelligence:0 "Một phân khu trên $orbital_ring$ chuyên dùng để đào tạo $units_key$ có năng lực ngoại cảm, giúp Quân Đoàn Ngoại Cảm luôn canh chừng hành tinh bên dưới.\n\n§YQuân Đoàn Ngoại Cảm là $FRIEND_GESTALT$ của bạn. Hãy tin tưởng Quân Đoàn.§!\n\n$job_telepath_drone_effect_desc$\n"
  sm_ring_psi_corps_hive_mind:0 "$sm_ring_psi_corps$"
- sm_ring_psi_corps_desc_hive_mind:0 "Một khu vực trên $orbital_ring$ chuyên dùng để rèn luyện $drones_key$ có năng lực ngoại cảm, giúp Quân đoàn Ngoại cảm luôn giữ cảnh giác đối với hành tinh bên dưới.\n\n§YQuân đoàn Ngoại cảm là $FRIEND_GESTALT$ đáng tin cậy nhất của bạn, hãy tin tưởng họ.§!\n\n$job_telepath_drone_effect_desc$\n\n$mod_psionic_pop_bonus_workforce_mult$ được quyết định bởi số lượng công việc £job_telepath£$job_telepath$\n"
+ sm_ring_psi_corps_desc_hive_mind:0 "Một phân khu trên $orbital_ring$ chuyên dùng để đào tạo $drones_key$ có năng lực ngoại cảm, giúp Quân Đoàn Ngoại Cảm luôn canh chừng hành tinh bên dưới.\n\n§YQuân Đoàn Ngoại Cảm là $FRIEND_GESTALT$ của bạn. Hãy tin tưởng Quân Đoàn.§!\n\n$job_telepath_drone_effect_desc$\n"
  sm_ring_orbital_shield_generator:0 "Máy tạo lá chắn quỹ đạo"
  sm_ring_orbital_shield_generator_desc:0 "Lá chắn tăng cường phòng thủ quỹ đạo cũng sẽ ảnh hưởng đến lá chắn của hành tinh, giúp chúng có khả năng chống chọi với những vũ khí mạnh mẽ hơn."
  sm_ring_galactic_stock_exchange:0 "Sở Giao dịch Chứng khoán quỹ đạo"
@@ -200,7 +200,7 @@
  sm_ring_slave_processing_facility_desc:0 "Một cơ sở quỹ đạo dùng để xử lý lao động nô lệ trên hành tinh bên dưới, triệt tiêu mọi mầm mống của ý chí tự do.\n\n$building_slave_processing_slave_army_effect_desc$"
 
  over.1.name:0 "$quantum_catapult_1$"
- over.1.desc:1 "Giai đoạn một của $quantum_catapult_3$ của chúng ta đã hoàn tất. Các thiết bị thấu kính xoắn chính xác đang nạp năng lượng từ ngôi sao, nguồn năng lượng này có thể được giải phóng một cách mãnh liệt để dịch chuyển tàu đến những khoảng cách cực xa."
+ over.1.desc:1 "Giai đoạn đầu tiên của $quantum_catapult_3$ do chúng ta xây dựng đã hoàn tất. Hệ thống thấu kính xoắn chuẩn xác tích tụ năng lượng từ ngôi sao và có thể giải phóng luồng năng lượng này theo cách bất định để phóng phi thuyền đi qua những khoảng cách cực xa."
  over.5.name:0 "$quantum_catapult_2$"
  over.5.desc:1 "Thiết bị thấu kính xoắn thứ hai của $quantum_catapult_3$ đã được lắp đặt vào vị trí, và được cân bằng với thiết bị thứ nhất. Tầm bắn và độ chính xác đều đã được cải thiện."
  over.10.name:0 "$quantum_catapult_3$ trực tuyến"
@@ -209,13 +209,13 @@
 
  # Encountering Ruined Quantum Catapult
  over.20.name:0 "$quantum_catapult_ruined$"
- over.20.a.desc:0 "Tại hệ sao [quantum_catapult_system.GetName], có một bãi mảnh vỡ khổng lồ bao quanh một pulsar. Phân tích của các nhà khoa học chúng ta cho thấy, phần cấu trúc nguyên vẹn còn sót lại ở khu vực dày đặc nhất bên trong bãi mảnh vỡ dường như đã sử dụng sức mạnh của ngôi sao theo một cách nào đó, có khả năng dịch chuyển vật thể đến một khoảng cách cực xa.\n\nNếu chúng ta nắm được kiến thức về cách sửa chữa cấu trúc khổng lồ, chúng ta sẽ có thể khôi phục lại §Y$quantum_catapult_3$§! này."
+ over.20.a.desc:0 "Một bãi mảnh vỡ khổng lồ quay quanh sao xung trong hệ sao [quantum_catapult_system.GetName]. Các nhà khoa học suy đoán phần cấu trúc còn tương đối nguyên vẹn ở nơi dày đặc nhất bằng cách nào đó đã khai thác sức mạnh của ngôi sao để phóng vật thể đi những khoảng cách không tưởng.\n\nNếu phát triển được công nghệ xử lý siêu cấu trúc, ta có thể sửa chữa §Y$quantum_catapult_3$§! này."
  over.20.b.desc:0 "Tại hệ sao [quantum_catapult_system.GetName], có một bãi mảnh vỡ khổng lồ bao quanh một pulsar, với cấu trúc cốt lõi tương tự như thiết kế §Y$quantum_catapult_3$§! của chúng ta. Sau khi sửa chữa triệt để, chúng ta có thể làm cho nó hoạt động trở lại."
  over.20.a:0 "Hãy tưởng tượng viễn cảnh chúng ta sở hữu hai Máy Phóng Lượng Tử!"
 
  # Quantum Catapult Restored
  over.25.name:0 "Đã sửa chữa $quantum_catapult_3$"
- over.25.a.desc:0 "$over.25.desc$ Chúng ta đã có những hiểu biết hoàn toàn mới về công nghệ của nó, sau vài vòng thử nghiệm, chúng ta tin tưởng rằng có thể sử dụng nó một cách an toàn."
+ over.25.a.desc:0 "$over.25.desc$ Chúng ta đã có hiểu biết mới về công nghệ của nó, và sau vài lần chạy thử, ta tự tin có thể sử dụng nó an toàn."
  over.25.desc:0 "$quantum_catapult_ruined$ trong hệ sao [quantum_catapult_system.GetName] đã được sửa chữa đến trạng thái có thể hoạt động, hiện đã có thể dịch chuyển hạm đội của chúng ta vượt qua biển sao."
  #over.25.a:0 "$over.15.a$" #Pointed at an inexistant string. Replaced with EXCELLENT
 
@@ -227,7 +227,7 @@
  YUHT_JABBARDEENI_CACHE_DESC:0 "Một đặc điểm năng lượng yếu ớt nhưng lặp đi lặp lại được phát ra từ tiểu hành tinh này mỗi khi có tàu bay qua hệ sao."
 
  over.60.name:0 "Kho lưu trữ dữ liệu Jabbardeeni"
- over.60.desc:0 "Một trạm gác nhỏ có lịch sử bắt nguồn từ thời kỳ đại chiến Yuht-Jabbardeeni, được người Jabbardeeni xây dựng ngay sau khi chiến tranh bùng nổ để giám sát §Y[yuhtaan.GetName]§!, phòng ngừa người Yuht quay trở lại hệ sao quê hương của họ, và ẩn sâu bên trong tiểu hành tinh này là một kho dữ liệu khổng lồ.\n\nTrong những thế kỷ sau đó, người Jabbardeeni đã cải tạo trạm gác này thành nơi thử nghiệm cho các thí nghiệm mới nhất của họ về du hành siêu quang tốc. Mặc dù hầu hết những dữ liệu này chỉ mang tính lý thuyết, nhưng vẫn có một số có thể mang ra sử dụng."
+ over.60.desc:0 "Một trạm nghe lén nhỏ có từ thời chiến tranh cổ đại Yuht-Jabbardeeni cùng kho dữ liệu lớn được giấu sâu trong tiểu hành tinh này — do người Jabbardeeni xây dựng sau chiến tranh để giám sát §Y[yuhtaan.GetName]§! đề phòng người Yuht quay lại hệ sao quê hương.\n\nNhiều thế kỷ sau đó, người Jabbardeeni cải tạo trạm này thành nơi thử nghiệm vài ý tưởng mới lạ về du hành nhanh hơn ánh sáng. Dù phần lớn dữ liệu chỉ mang tính lý thuyết, một số vẫn có thể dùng được."
 
  sorbital_ring:0 "$orbital_ring$"
  sorbital_shipyard:0 "Xưởng đóng tàu Vành đai"
@@ -252,7 +252,7 @@
  edict_relay_network_dummy_tooltip:0 "Bổ sung phí bảo trì tài nguyên chiến lược cho Trạm Tiếp Sóng Siêu Không Gian, đổi lại cung cấp các hiệu ứng bổ sung cho các thuộc địa trong cùng một hệ sao."
 
  edict_relay_network_stability:0 "Kiểm soát Mạng lưới"
- edict_relay_network_stability_desc:0 "mạng lưới tiếp sóng siêu không gian cho phép ý chí của chúng ta được áp đặt lên các thuộc địa một cách hiệu quả hơn."
+ edict_relay_network_stability_desc:0 "Mạng Lưới Tiếp Sóng có thể được dùng để áp đặt ý chí của chúng ta lên các thuộc địa hiệu quả hơn."
  relay_network_stability_edict_modifier:0 "$edict_relay_network_stability$"
 
  edict_relay_network_movement:0 "Di cư qua Mạng lưới"
@@ -269,8 +269,8 @@
  RELAY_NETWORK_EFFECTS:0 "§YHiệu ứng mạng lưới Trạm Tiếp Sóng Siêu Không Gian:§!"
 
  megastructures_hyper_relay:0 "$hyper_relay_plural$"
- mod_megastructures_hyper_relay_volatile_motes_upkeep_add:1 "Phí bảo trì £volatile_motes£$volatile_motes$ của $hyper_relay_plural$"
- mod_megastructures_hyper_relay_exotic_gases_upkeep_add:0 "Phí bảo trì £exotic_gases£$exotic_gases$ của $hyper_relay_plural$"
- mod_megastructures_hyper_relay_rare_crystals_upkeep_add:0 "Phí bảo trì £rare_crystals£$rare_crystals$ của $hyper_relay_plural$"
- mod_megastructures_hyper_relay_unity_produces_add:0 "£unity£Đoàn kết tạo ra hàng tháng bởi §Y$hyper_relay_plural$§!"
+ mod_megastructures_hyper_relay_volatile_motes_upkeep_add:1 "Phí bảo trì £volatile_motes£ $volatile_motes$ của $hyper_relay_plural$"
+ mod_megastructures_hyper_relay_exotic_gases_upkeep_add:0 "Phí bảo trì £exotic_gases£ $exotic_gases$ của $hyper_relay_plural$"
+ mod_megastructures_hyper_relay_rare_crystals_upkeep_add:0 "Phí bảo trì £rare_crystals£ $rare_crystals$ của $hyper_relay_plural$"
+ mod_megastructures_hyper_relay_unity_produces_add:0 "£unity£ Đoàn kết tạo ra hàng tháng bởi §Y$hyper_relay_plural$§!"
 

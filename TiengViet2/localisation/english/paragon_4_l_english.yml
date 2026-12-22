@@ -27,7 +27,7 @@
  leader_trait_righteous_hive:0 "Bất Hoại"
  leader_trait_righteous_hive_desc:0 "[owner.GetIndividualName] này có khả năng kháng cự sự tha hóa, hạn chế các hành vi lệch lạc trong [owner.GetGestaltEntityName]."
  leader_trait_righteous_machine:0 "Quy Trình Vá Lỗi"
- leader_trait_righteous_machine_desc:0 "Đơn vị này thường xuyên tiến hành vá lỗi cập nhật cho các đơn vị khác."
+ leader_trait_righteous_machine_desc:0 "Đơn vị này thường xuyên triển khai các bản vá cập nhật cho những đơn vị khác."
 
  leader_trait_embezzler_hive:0 "Hao Tổn Năng Lượng"
  leader_trait_embezzler_hive_desc:1 "[owner.GetIndividualName] này có bất thường về mặt sinh lý khiến nó tiêu hao một lượng năng lượng lãng phí."
@@ -552,7 +552,7 @@
  trait_ruler_recruiter_machine:0 "Giao Thức Lắp Ráp Chiến Tranh"
  trait_ruler_recruiter_machine_desc:1 "Đơn vị này áp dụng các giao thức lắp ráp giúp tạo ra các đội quân với tốc độ cao và chi phí thấp."
 
- leader_trait_science_communicator_hive:0 "Đầu Mối Khoa Học"
+ leader_trait_science_communicator_hive:0 "Kênh Dẫn Khoa Học"
  leader_trait_science_communicator_hive_desc:1 "Với dòng tri thức mới liên tục tuôn trào, nút ý thức này cải thiện sản lượng khoa học của các [owner.GetIndividualNamePlural] lãnh tụ khác."
  leader_trait_science_communicator_machine:0 "Nâng Cấp Đơn Vị Khoa Học"
  leader_trait_science_communicator_machine_desc:1 "Với dòng tri thức mới liên tục tuôn trào, đơn vị này cải thiện sản lượng khoa học của các đơn vị lãnh đạo khác."

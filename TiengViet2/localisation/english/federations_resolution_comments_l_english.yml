@@ -46,13 +46,13 @@
  ### Request - Authoritarian
  ethic_authoritarian_request_friendly:0 "Các bạn cũng tán thành những giá trị không thể phủ nhận trong nghị quyết của chúng tôi, đúng không?"
  ethic_authoritarian_request_friendly_0:0 "Các triều đại của chúng ta hợp tác với nhau rất ăn ý, phải không nào?"
- ethic_authoritarian_request_friendly_1:0 "$COUNTRY$ đã giành được lòng tin của chúng tôi. Chúng tôi tin chắc quý quốc sẽ đưa ra lựa chọn đúng đắn trong cuộc bỏ phiếu sắp tới."
+ ethic_authoritarian_request_friendly_1:0 "$COUNTRY$ đã giành được lòng tin của chúng tôi. Chúng tôi tin chắc các vị sẽ đưa ra lựa chọn đúng đắn trong cuộc bỏ phiếu sắp tới."
  ethic_authoritarian_request_friendly_2:0 "Thiên hà này cần sự dẫn dắt kiên định của $GREETER$ và $COUNTRY$. Chúng ta hãy cùng nhau biến nghị quyết này thành hiện thực."
  ethic_authoritarian_request_friendly_3:0 "Mục tiêu của chúng tôi hoàn toàn đồng điệu với $COUNTRY$. Chúng ta hãy mang trật tự trở lại để dẹp tan hỗn loạn đang bao trùm thiên hà."
- ethic_authoritarian_request_friendly_4:0 "Chúng tôi luôn ngưỡng mộ sự lãnh đạo của $COUNTRY$. Chắc chắn quý quốc sẽ nhận ra những lợi ích từ nghị quyết của chúng tôi."
+ ethic_authoritarian_request_friendly_4:0 "Chúng tôi luôn ngưỡng mộ sự lãnh đạo của $COUNTRY$. Chắc chắn họ sẽ nhận ra những lợi ích từ nghị quyết của chúng tôi."
  ethic_authoritarian_request_neutral:0 "Hãy ủng hộ chúng tôi trong việc này. Ngay bây giờ."
  ethic_authoritarian_request_neutral_0:0 "Chúng tôi dẫn dắt. Các người noi theo. Trong chuyện này, cũng như trong mọi việc khác."
- ethic_authoritarian_request_neutral_1:0 "Chống lại trật tự tự nhiên của vạn vật chỉ là một nỗ lực vô ích."
+ ethic_authoritarian_request_neutral_1:0 "Chống lại quy luật tự nhiên của vạn vật chỉ là nỗ lực vô ích."
  ethic_authoritarian_request_neutral_2:0 "Vì mục tiêu duy trì trật tự thiên hà, nghị quyết này bắt buộc phải được thông qua."
  ethic_authoritarian_request_neutral_3:0 "Ý nguyện của chúng tôi là ngăn chặn bước trượt chậm chạp của thiên hà vào tình trạng vô chính phủ và hỗn loạn. Nghị quyết này chỉ là một bước trên lộ trình đó."
  ethic_authoritarian_request_neutral_4:0 "Hòa bình và trật tự sẽ sớm được tái lập trên khắp thiên hà. Hãy làm tròn phận sự của mình bằng cách ủng hộ Nghị Quyết 34-X."
@@ -126,7 +126,7 @@
  ### Request - Materialist
  ethic_materialist_request_friendly:0 "$GREETER$ hoàn toàn tin tưởng vào năng lực của $COUNTRY$ trong việc đưa ra các quyết định thấu đáo và hợp lý."
  ethic_materialist_request_friendly_0:0 "Chúng ta đủ hiểu biết để không cãi vã vì những khái niệm tùy tiện như hệ tư tưởng hay sự mê tín dị đoan. Hãy tham gia cùng chúng tôi trong cuộc bỏ phiếu sắp tới."
- ethic_materialist_request_friendly_1:0 "$COUNTRY$ là một quốc gia của lý trí, và đó là lý do chúng tôi kỳ vọng quý quốc sẽ bỏ phiếu đồng thuận với chúng tôi."
+ ethic_materialist_request_friendly_1:0 "$COUNTRY$ là một quốc gia của lý trí, và đó là lý do chúng tôi kỳ vọng các vị sẽ bỏ phiếu đồng thuận cùng chúng tôi."
  ethic_materialist_request_friendly_2:1 "Chúng ta nên hợp tác để quét sạch sự ngu muội và mê tín dị đoan ra khỏi [global_event_country.GetGalCommunityOrGalImperium]."
  ethic_materialist_request_friendly_3:0 "Với sự ủng hộ của những người bạn tại $COUNTRY$, xác suất thành công của nghị quyết này là lớn hơn rất nhiều."
  ethic_materialist_request_friendly_4:1 "Bổn phận của hai đế chế vĩ đại chúng ta là ngăn chặn [global_event_country.GetGalCommunityOrGalImperium] trượt dài vào sự ngu muội và mê tín dị đoan."
@@ -144,7 +144,7 @@
  ethic_materialist_request_hostile_4:0 "Giá như tâm trí yếu ớt của các người có thể lĩnh hội được toàn bộ ý nghĩa của nghị quyết mà chúng tôi đang đề xuất..."
 
  ### Request - Spiritualist
- ethic_spiritualist_request_friendly:0 "$COUNTRY$ đã từng chứng minh sự thông tuệ của mình trước đây, và chúng tôi tin chắc quý quốc sẽ làm lại điều đó."
+ ethic_spiritualist_request_friendly:0 "$COUNTRY$ đã từng chứng minh sự thông tuệ của mình trước đây, và chúng tôi tin chắc họ sẽ tiếp tục làm như vậy."
  ethic_spiritualist_request_friendly_0:0 "Xin hãy ủng hộ chúng tôi trong cuộc bỏ phiếu sắp tới — chúng ta hiểu biết hơn là bị che mắt bởi những chuyện phàm tục."
  ethic_spiritualist_request_friendly_1:0 "Chúng ta sẽ vượt qua tất cả."
  ethic_spiritualist_request_friendly_2:0 "Nguyện cầu các đấng linh thiêng mỉm cười với $COUNTRY$. Liệu các bạn có dành cho chúng tôi sự ủng hộ không?"
@@ -193,7 +193,7 @@
  ethic_machine_intelligence_request_neutral:0 "Xác suất thống kê về việc $COUNTRY$ ủng hộ chúng tôi trong cuộc bỏ phiếu sắp tới là 231 trên 197. Đơn vị này có thể cải thiện con số này không?"
  ethic_machine_intelligence_request_neutral_0:0 "Đơn vị này đang gặp khó khăn trong việc xác định lập trường của $COUNTRY$ trong cuộc bỏ phiếu sắp tới."
  ethic_machine_intelligence_request_neutral_1:0 "if ( VOTE(\"$COUNTRY$\") == VOTE(\"$GREETER$\") )\n     { SimulatedGratitude = TRUE; }"
- ethic_machine_intelligence_request_neutral_2:0 "TRUY VẤN: Quý quốc có ủng hộ nghị quyết của chúng tôi không?"
+ ethic_machine_intelligence_request_neutral_2:0 "TRUY VẤN: Các vị có ủng hộ nghị quyết của chúng tôi không?"
  ethic_machine_intelligence_request_neutral_3:1 "Các điều chỉnh được đề xuất sẽ tối ưu hóa hiến chương của [global_event_country.GetGalCommunityOrGalImperium]."
  ethic_machine_intelligence_request_neutral_4:1 "Vui lòng xem lại các thay đổi được đề xuất của chúng tôi đối với cơ sở mã nguồn của [global_event_country.GetGalCommunityOrGalImperium]."
  ethic_machine_intelligence_request_hostile:0 "Bất chấp số lượng lỗi đáng báo động được ghi nhận tại $COUNTRY$, $GREETER$ đã tính toán ra một cơ hội mong manh về sự ủng hộ trong cuộc bỏ phiếu sắp tới."
@@ -281,7 +281,7 @@
 
  ### Appreciation - Authoritarian
  ethic_authoritarian_appreciation_friendly:0 "Phải thế chứ! Kiên định và mạnh mẽ. Đúng là như vậy!"
- ethic_authoritarian_appreciation_friendly_0:0 "$GREETER$ ghi nhận uy quyền của quý quốc."
+ ethic_authoritarian_appreciation_friendly_0:0 "$GREETER$ ghi nhận sức mạnh của các vị."
  ethic_authoritarian_appreciation_friendly_1:0 "Lũ chống đối chúng ta thật là ngu xuẩn."
  ethic_authoritarian_appreciation_neutral:0 "Giờ thì các bạn đã thấy uy quyền của chúng tôi là chính đáng."
  ethic_authoritarian_appreciation_neutral_0:0 "Quyền uy của chúng tôi là điều không thể nghi ngờ."
@@ -336,7 +336,7 @@
 
  ### Appreciation - Spiritualist
  ethic_spiritualist_appreciation_friendly:0 "Các bạn cảm nhận được tính chính nghĩa của kết quả này, phải không nào?"
- ethic_spiritualist_appreciation_friendly_0:0 "Chúng tôi ngợi ca $COUNTRY$ vì sự thông tuệ của quý quốc."
+ ethic_spiritualist_appreciation_friendly_0:0 "Chúng tôi ngợi ca $COUNTRY$ vì sự thông tuệ của họ."
  ethic_spiritualist_appreciation_friendly_1:0 "Và như thế, chúng ta đã tiến thêm một bước gần hơn tới cõi không tưởng."
  ethic_spiritualist_appreciation_neutral:0 "Giờ thì các bạn đã cảm nhận được chưa? Cảm giác được hòa làm một phần của chỉnh thể vĩ đại?"
  ethic_spiritualist_appreciation_neutral_0:0 "$GREETER$ trân trọng sự đóng góp của các bạn."

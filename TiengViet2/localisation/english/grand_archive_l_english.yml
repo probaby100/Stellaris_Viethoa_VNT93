@@ -140,7 +140,7 @@
  tech_metabolic_gases: "Khí Trao Đổi Chất"
  tech_metabolic_gases_beastmasters: "$tech_metabolic_gases$"
  tech_metabolic_gases_desc: "Những cải tiến đối với các loại khí trao đổi chất trong các lò gieo ấp của chúng ta sẽ giúp từng mẫu vật trưởng thành hơn nữa trước khi chúng được đưa ra thế giới này."
- tech_metabolic_gases_tt: "§HMở Khóa Tính Năng:§! Nhân Giống Động Vật Không Gian Quy Mô Thiết Giáp Hạm"
+ tech_metabolic_gases_tt: "§HMở Khóa Tính Năng:§! Nhân Giống Động Vật Không Gian Quy Mô Tàu Thiết Giáp"
  tech_metabolic_gases_tt_desc: "Lò gieo ấp giờ đây có thể nhân giống Tàu Động Vật Không Gian ở bất kỳ kích thước hay giai đoạn trưởng thành nào."
 
  BOARDING_CABLES: "Cáp Đổ Bộ Lên Tàu"
@@ -224,8 +224,8 @@
  TRIGGER_IS_SPACE_FAUNA: "Là Động Vật Không Gian"
  TRIGGER_IS_NOT_REANIMATED: "KHÔNG PHẢI sinh vật tái sinh"
  TRIGGER_IS_REANIMATED: "Là sinh vật tái sinh"
- NOT_SHIP_SIZE_MULTIPLIER_VALUE_TRIGGER: "Kích cỡ tàu KHÔNG $COMPARE$ $VALUE|Y$"
- SHIP_SIZE_MULTIPLIER_VALUE_TRIGGER: "Kích cỡ tàu $COMPARE$ $VALUE|Y$"
+ NOT_SHIP_SIZE_MULTIPLIER_VALUE_TRIGGER: "Hệ số nhân kích cỡ tàu KHÔNG $COMPARE$ $VALUE|Y$"
+ SHIP_SIZE_MULTIPLIER_VALUE_TRIGGER: "Giá trị hệ số nhân kích cỡ tàu là $COMPARE$ $VALUE|Y$"
  TRIGGER_IS_SHIP_CATEGORY: "Thuộc chủng loại $CATEGORY$"
  TRIGGER_IS_NOT_SHIP_CATEGORY: "KHÔNG thuộc chủng loại $CATEGORY$"
  TRIGGER_HAS_DNA: "Có vật liệu di truyền $SHIP_CATEGORY$"
@@ -282,16 +282,16 @@
  MOD_STARBASE_SHIPYARD_SPACE_FAUNA_BUILD_TIME_MULT: "Thời Gian Nhân Giống Động Vật Không Gian Tại Căn Cứ Sao"
  MOD_STARBASE_SHIPYARD_SPACE_FAUNA_BUILD_COST_MULT: "$SPACE_FAUNA_SHIP_COST$"
 
- VIVARIUM_MAX_CAPACITY: "Dung Lượng Tối Đa Của Viện Động Vật Sống: §Y$VALUE$§!"
+ VIVARIUM_MAX_CAPACITY: "Sức Chứa Tối Đa Của Khu Nuôi Sinh Vật"
  VIVARIUM_MAX_CAPACITY_FULL: "$VIVARIUM_MAX_CAPACITY$: $VALUE|Y$"
- VIVARIUM_MAX_CAPACITY_REACHED: "§RĐã đạt dung lượng tối đa của Viện Động Vật Sống ($VALUE$)§!"
+ VIVARIUM_MAX_CAPACITY_REACHED: " §R(đã đạt mức tối đa)§!"
  MOD_COUNTRY_VIVARIUM_MAX_CAPACITY_ADD: "$VIVARIUM_MAX_CAPACITY$"
  MOD_COUNTRY_VIVARIUM_MAX_CAPACITY_MULT: "$VIVARIUM_MAX_CAPACITY$"
 
  MOD_SHIP_DAMAGE_AGAINST_BOSS_MULT: "Sát Thương Gây Ra Cho Hộ Vệ Thiên Hà"
  MOD_SPACE_FAUNA_GROWTH_RATE_MULT: "Tốc Độ Sinh Trưởng Của Động Vật Không Gian"
 
- mod_vivarium_produces_mult: "Sản Lượng Của Viện Động Vật Sống"
+ mod_vivarium_produces_mult: "Tài Nguyên từ Thanh Lọc, Săn Bắn và Bắt Giữ Động Vật Không Gian"
  mod_specimens_produces_mult: "Sản Lượng Của Mẫu Vật"
 
  MOD_ARTIFICIAL_SHIP_NAVAL_CAP_USAGE_MULT: "Tàu Nhân Tạo $MOD_SHIP_NAVAL_CAP_USAGE_MULT$"
@@ -314,10 +314,10 @@
 
  ### Primal Calling
  origin_primal_calling: "Tiếng Gọi Hoang Dã"
- origin_primal_calling_desc: "Một liên kết cổ xưa ràng buộc đế chế này với các loài dã thú của họ. Những sinh vật không gian cũng chỉ đơn thuần là những loài thú hoang dã mới đang chờ đợi được hiểu rõ và thuần phục."
+ origin_primal_calling_desc: "Tiếng xào xạc của những ngọn cỏ sắc như lưỡi dao. Sự tĩnh lặng vang dội của màn đêm. Ý chí của người thợ săn, sắc bén và lạnh lẽo tựa ánh sao...\n\nNền văn minh này sở hữu một sợi dây liên kết nguyên thủy với thiên nhiên hoang dã. Tự coi mình là những người trông nom hệ sinh vật hoang dã bản địa đa dạng (và thường rất chết chóc) trên thế giới của mình, giờ đây họ hướng ánh nhìn lên bầu trời. Là những bậc thầy trong việc thuần dưỡng và chăn nuôi động vật, mối quan hệ giữa họ với muông thú đã phát triển theo đúng tư tưởng của họ. Sợi dây gắn kết này sẽ tiến hóa ra sao trên quy mô thiên hà vẫn còn là điều phải chờ xem."
  origin_tooltip_primal_calling_effects: "- $HOMEWORLD$$TABBED_NEW_LINE$- $PLANETARY_MODIFIERS$ ['concept_untamed_wilds_mod']\n- $AVAILABLE_BUILDINGS$ ['concept_wildlife_ranch', £building£ $wildlife_ranch$]\n- Có thể chọn ['concept_primal_calling_stance'] đặc biệt liên quan đến §YĐộng Vật Không Gian§! khi Tiếp Xúc Đầu Tiên\n- $ADDITIONAL_TECHNOLOGIES_STRING$ ['technology:tech_genome_mapping', £society_research£$tech_genome_mapping$]\n- $GUARANTEED_RESEARCH_OPTION_STRING$ ['technology:tech_alien_life_studies', £society£$tech_alien_life_studies$]\n- Nhận hiểu biết sâu về ['technology:tech_gravity_wells', £physics_research£$tech_gravity_wells$] sau khi Tiếp Xúc Đầu Tiên với Động Vật Không Gian\n- Nhận hiểu biết sâu về ['technology:tech_alien_cloning', £society_research£$tech_alien_cloning$] sau khi bắt giữ Động Vật Không Gian\n- Nhận hiểu biết sâu về ['technology:tech_controlled_mutations', £society_research£$tech_controlled_mutations$] sau khi nhân giống Động Vật Không Gian"
  START_SCREEN_PRIMAL_CALLING: "Bất chấp những tiến bộ công nghệ vượt bậc, chúng ta vẫn gắn bó mật thiết với các loài sinh vật hoang dã trên thế giới của mình. Là những người bạn đồng hành kiên định trong suốt quá trình tiến hóa, chúng vừa là người thầy, vừa là những sinh linh mà chúng ta có trách nhiệm chở che. Chúng ta không bao giờ tước đoạt từ chúng nhiều hơn những gì chúng có thể cho đi, và sự hy sinh của chúng luôn được tôn kính.\n\nTrong khoảng không vô tận chưa được thuần hóa của vũ trụ, rất có thể chúng ta sẽ phát hiện ra những loài hoang dã khác. Nếu vậy, chúng ta sẽ đối xử với chúng bằng sự tôn trọng tương tự như với các sinh vật trên hành tinh của mình. Chúng sẽ học cách hòa nhập khi chúng ta thấu hiểu vị thế của mình, để cùng nhau trở nên hùng mạnh hơn.\n\nĐược các vì sao vẫy gọi, một khát vọng nguyên thủy đang rực cháy bên trong chúng ta. Dù ngoài kia có là bất cứ điều gì, chúng ta sẽ nghênh đón bằng niềm tin kiên định."
- START_SCREEN_PRIMAL_CALLING_NOMADS: "Chúng ta mang thế giới của mình theo cùng. Bên trong các khoang chứa khổng lồ của chiến hạm phương chu, các sinh vật từng nhào nặn nên tiến trình tiến hóa của chúng ta vẫn luôn hiện diện; họ là bạn đồng hành, là thầy dạy, là những lời nhắc nhở sống động về nguồn cội và bản sắc của chúng ta. Chúng ta không tước đoạt từ chúng nhiều hơn những gì chúng có thể trao đi, và sự hy sinh của chúng luôn được tôn kính.\n\nTrong khoảng không vô tận chưa được thuần hóa của vũ trụ, rất có thể chúng ta sẽ phát hiện ra những tạo vật hoang dã khác. Nếu đúng như vậy, chúng ta sẽ đối xử với chúng bằng sự tôn kính tương tự như các sinh linh đang cùng chia sẻ con tàu này. Chúng sẽ học cách hòa nhập khi chúng ta thấu hiểu vị thế của mình, để cùng nhau trở nên hùng mạnh hơn.\n\nĐược các vì sao vẫy gọi, một khát vọng nguyên thủy đang rực cháy bên trong chúng ta. Bất kể điều gì đang chờ đón ngoài kia, chúng ta sẽ đối mặt bằng niềm tin vững vàng."
+ START_SCREEN_PRIMAL_CALLING_NOMADS: "Chúng ta mang theo cả thế giới của mình. Trong các khoang chứa khổng lồ trên Tàu Ark, những sinh vật từng định hình quá trình tiến hóa của ta vẫn hiện diện: bạn đồng hành, người thầy, lời nhắc nhở sống động về bản sắc và nguồn cội chúng ta. Ta không lấy từ chúng nhiều hơn những gì chúng có thể trao, và sự hy sinh của chúng luôn được tôn kính.\n\nGiữa khoảng không hoang dã vô tận của vũ trụ, rất có thể ta sẽ gặp những tạo vật hoang dã khác. Nếu vậy, ta sẽ đối xử với chúng bằng sự tôn trọng tương tự như các sinh vật cùng chung con tàu này. Chúng sẽ học vị thế của mình cũng như ta hiểu vị thế của ta, để cả hai cùng lớn mạnh.\n\nTrước tiếng gọi của các vì sao, khát vọng nguyên thủy bùng cháy trong lòng chúng ta. Dù điều gì chờ đón ngoài kia, ta sẽ đối diện bằng niềm tin vững vàng."
 
  leader_trait_trophy_hunter: "Thợ Săn Chiến Tích"
  leader_trait_trophy_hunter_desc: "Được tôi luyện qua gian khổ và vũ trang bằng kinh nghiệm cả đời, chỉ huy này có một sự thấu hiểu kỳ lạ về Động Vật Không Gian. Chìa khóa của một chuyến đi săn thành công là suy nghĩ như con mồi, nhưng dĩ nhiên, chỉ phát bắn hoàn hảo mới có thể tạo ra chiến tích hoàn hảo."
@@ -546,7 +546,7 @@
  NAME_Lured_Fauna: "Động Vật Tạm Thời Bị Dụ Đến"
 
  sm_arkship_voidlure: "Mảng Mồi Nhử Hư Không"
- sm_arkship_voidlure_desc: "Một tổ hợp các bộ phát mồi nhử hư không gắn trên Tàu Phương Chu. Bằng cách nhắm mục tiêu vào các hệ sao phù hợp với sở thích môi trường sống của Động Vật Không Gian, chúng có thể bị dẫn dụ đến hệ sao đó."
+ sm_arkship_voidlure_desc: "Một tổ hợp các bộ phát mồi nhử hư không gắn trên Tàu Ark. Bằng cách nhắm vào các hệ sao hợp môi trường sống của Động Vật Không Gian, ta có thể dẫn dụ chúng tới đó."
  sm_arkship_voidlure_tt: "$ARKSHIP_ACTION_HEADER$ $TABBED_NEW_LINE$['scripted_action:arkship_voidlure_generic']"
  voidlure_action_cooldown_desc: "Tái Nạp Mồi Nhử Hư Không"
  arkship_voidlure_generic: "Dụ Động Vật Không Gian"
@@ -765,11 +765,11 @@
  grand_archive.7010.name: "Đã Phát Triển Mồi Nhử Hư Không"
  grand_archive.7010.desc.common: "Khả năng làm chủ các sinh vật không gian của chúng ta đã dẫn đến sự phát triển của thiết bị mà chúng ta gọi là §YMồi Nhử Hư Không§!."
  grand_archive.7010.desc: "$grand_archive.7010.desc.common$\n\nNhững công trình căn cứ sao này phải được xây dựng trong các hệ sao bản địa của từng loại Động Vật Không Gian cụ thể. Sau khi hoàn thành, chúng sẽ định kỳ thu hút các hạm đội sinh vật đến căn cứ sao.\n\nChúng ta nên thận trọng, vì một số loài sinh vật nhất định có thể trở nên hung hăng."
- grand_archive.7010.desc.nomadic: "$grand_archive.7010.desc.common$\n\nCác mô-đun này phải được lắp đặt trên các Trạm Trung Chuyển trong các hệ sao bản địa của từng loại Động Vật Không Gian cụ thể. Sau khi hoàn thành, chúng sẽ định kỳ thu hút các hạm đội sinh vật đến Trạm Trung Chuyển. Tàu Phương Chu được trang bị Mảng Mồi Nhử Hư Không thay vào đó có thể gọi đến những loài dã thú mà chúng ta từng chạm trán, lôi kéo chúng đến bất kỳ hệ sao nào là quê hương của loài chúng.\n\nChúng ta nên thận trọng, vì một số loài sinh vật nhất định có thể trở nên hung dữ."
+ grand_archive.7010.desc.nomadic: "$grand_archive.7010.desc.common$\n\nCác mô-đun này phải lắp đặt trên Trạm Trung Chuyển trong các hệ sao bản địa của từng loại Động Vật Không Gian. Sau khi thiết lập, chúng sẽ định kỳ thu hút bầy sinh vật tới Trạm Trung Chuyển. Thay vào đó, một Tàu Ark lắp Mảng Mồi Nhử Hư Không có thể gọi các loài dã thú ta từng gặp, dẫn dụ chúng tới bất kỳ hệ sao nào là quê hương của loài chúng.\n\nTa cần thận trọng, vì một số loài có thể trở nên hung hãn."
  grand_archive.7010.desc.primal_calling: "$grand_archive.7010.desc.common$\n\nNhững thiết bị này được thiết kế để phát tín hiệu vào các vùng hoang dã của không gian và thu hút các sinh vật tìm nơi ẩn náu trong hư không. Chúng ta không chắc mình có thể thu hút những gì, nhưng các tần số hiện tại mà chúng ta đang phát sóng đang nhận lại các phản hồi có quy luật và đối xứng.\n\nCó thứ gì đó đang tiến về phía chúng ta."
 
  grand_archive.7020.name: "Khúc Ca Cá Voi"
- grand_archive.7020.desc: "§YMồi Nhử Hư Không§! mà chúng ta đã phát triển trước đó đã thu hút một nhóm cá voi không gian bản địa của các hệ sao có §HKhổng Lồ Khí§! tương tự như [This.Capital.System.GetName].\n\nCó vẻ như các thiết bị của chúng ta phải được xây dựng trong những môi trường đó mới có thể hoạt động bình thường. Nếu chúng ta phát hiện ra những loài động vật hoang dã khác, chúng ta cũng có thể xây dựng Mồi Nhử Hư Không gần môi trường sống tự nhiên của chúng."
+ grand_archive.7020.desc: "§YMồi Nhử Hư Không§! mà chúng ta đã phát triển trước đó đã thu hút một nhóm cá voi không gian bản địa của các hệ sao có §YHành Tinh Khí Khổng Lồ§! tương tự như [This.Capital.System.GetName].\n\nCó vẻ như các thiết bị của chúng ta phải được xây dựng trong những môi trường đó mới có thể hoạt động bình thường. Nếu chúng ta phát hiện ra những loài động vật hoang dã khác, chúng ta cũng có thể xây dựng Mồi Nhử Hư Không gần môi trường sống tự nhiên của chúng."
 
  ### Treasure Hunters
  origin_treasure_hunters: "Thợ Săn Kho Báu"
@@ -1040,7 +1040,7 @@
 
  grand_archive.2445.name: "Thử Nghiệm Giai Đoạn Đầu"
  grand_archive.2445.desc.common: "Hiểu biết của chúng ta về Đại Dịch Trùng Hư Không đang dần được cải thiện và nền tảng cho một phương thuốc đã được phát triển."
- grand_archive.2445.desc.default: "$grand_archive.2445.desc.common$ Tuy nhiên, nghiên cứu của chúng ta có thể tiến triển với tốc độ nhanh hơn nhiều nếu tiến hành thử nghiệm sống giai đoạn đầu trên các đối tượng tham gia là người [Root.GetSpeciesAdj].\n\nBỏ qua các cân nhắc về đạo đức, việc đi tắt qua một số biện pháp an toàn vì đại cuộc có thể là một lựa chọn khôn ngoan hơn."
+ grand_archive.2445.desc.default: "$grand_archive.2445.desc.common$ Tuy nhiên, nghiên cứu của ta có thể tiến nhanh hơn nhiều nếu thử nghiệm sống giai đoạn đầu trên các tình nguyện viên [Root.GetSpeciesAdj].\n\nGạt các cân nhắc đạo đức sang một bên, bỏ qua vài biện pháp an toàn vì đại cuộc có thể là lựa chọn khôn ngoan hơn."
  grand_archive.2445.desc.gestalt: "$grand_archive.2445.desc.common$ Tuy nhiên, quy trình thử nghiệm rất tốn thời gian, chủ yếu là do nhu cầu liên tục về các cá thể [root.GetIndividualNamePlural] nhàn rỗi làm đối tượng nghiên cứu. Nếu các cá thể [root.GetIndividualNamePlural] có thể được tái phân bổ làm đối tượng thử nghiệm, phương thuốc sẽ được phát triển với tốc độ nhanh hơn nhiều.\n\nHậu quả sẽ được cảm nhận ở các khu vực khác trong toàn thể tập thể, khi các cá thể [root.GetIndividualNamePlural] được tái phân bổ để lại vai trò trước đây của chúng trong tình trạng hỗn loạn."
  grand_archive.2445.a.default: "Thử nghiệm trên các [Root.GetSpeciesNamePlural] không hề hay biết."
  grand_archive.2445.a.gestalt: "Ưu tiên thử nghiệm."
@@ -1168,7 +1168,7 @@
  grand_archive.2900.b.homicidal: "Kẻ đi săn trở thành con mồi."
 
  grand_archive.2905.name: "Vỏ Bọc Cutholoid"
- grand_archive.2905.desc: "Lớp vỏ ngoài của một con Cutholoid không chỉ gồm khoáng chất đơn thuần mà còn được gia cố bằng các sợi sinh học bền chắc. Những sợi này không bao giờ ngừng phát triển, và thành phần của một số vỏ được ước tính chứa hơn năm mươi phần trăm là sinh khối.\n\nKhi một con Cutholoid phát triển quá lớn so với tiểu hành tinh của nó, nó sẽ tìm kiếm một ngôi nhà khác và bắt đầu lại quá trình tích hợp. Mặc dù chúng thường có tính lãnh thổ rất cao, nhưng nhiều con Cutholoid đã được quan sát thấy trên quỹ đạo của một ứng viên vỏ bọc hoàn hảo. Con lớn nhất trong số các sinh vật sẽ chiếm giữ tiểu hành tinh mới, trong khi những con khác sẽ sắp xếp theo kích cỡ và đổi vỏ trong hòa bình với con tiếp theo theo thứ tự. Bằng cách này, các tiểu hành tinh mà chúng cư ngụ thường đã từng được hàng chục sinh vật trước đó chiếm đóng.\n\nKết quả cuối cùng là các tiểu hành tinh nhỏ nhất lại có mức độ gia cố sinh học cao nhất, vì chúng được trao đổi thường xuyên nhất. Những mẫu này chứa giá trị khoa học đáng kể."
+ grand_archive.2905.desc: "Lớp vỏ ngoài của một con Cutholoid không chỉ gồm khoáng chất đơn thuần mà còn được gia cố bằng các sợi sinh học bền chắc. Những sợi này không bao giờ ngừng phát triển, và thành phần của một số vỏ được ước tính chứa hơn năm mươi phần trăm là sinh khối.\n\nKhi một con Cutholoid phát triển quá lớn so với tiểu hành tinh của nó, nó sẽ tìm kiếm một ngôi nhà khác và bắt đầu lại quá trình tích hợp. Mặc dù chúng thường có tính lãnh thổ rất cao, nhưng nhiều con Cutholoid đã được quan sát thấy trên quỹ đạo của một ứng viên vỏ bọc hoàn hảo. Con lớn nhất trong số các sinh vật sẽ chiếm giữ tiểu hành tinh mới, trong khi những con khác sẽ sắp xếp theo kích cỡ và đổi vỏ trong hòa bình với con kế tiếp theo thứ tự. Bằng cách này, các tiểu hành tinh mà chúng cư ngụ thường đã từng được hàng chục sinh vật trước đó chiếm đóng.\n\nKết quả cuối cùng là các tiểu hành tinh nhỏ nhất lại có mức độ gia cố sinh học cao nhất, vì chúng được trao đổi thường xuyên nhất. Những mẫu này chứa giá trị khoa học đáng kể."
  grand_archive.2905.a: "Tăng cường cho động vật không gian của chúng ta."
  grand_archive.2905.b: "Nâng cấp các chiến hạm của chúng ta."
 
@@ -1250,7 +1250,7 @@
  epic: "Sử Thi"
  exceptional: "Kiệt Xuất"
  space_critter_rarity_common: "Độ Hiếm Phổ Thông"
- space_critter_rarity_rare: "Độ Hiếm Hiếm Có"
+ space_critter_rarity_rare: "Độ Hiếm Cao"
  space_critter_rarity_epic: "Độ Hiếm Sử Thi"
  space_critter_rarity_exceptional: "Độ Hiếm Kiệt Xuất"
 
@@ -1292,7 +1292,7 @@
 ######################
 
  RADIOACTIVE_PLANET_CAT: "Hành Tinh Nhiễm Phóng Xạ"
- RADIOACTIVE_PLANET_DESC: "Chúng ta đã phát hiện một hành tinh chứa một lượng lớn đồng vị phóng xạ bị phân rã nặng nề. Cần tiến hành điều tra thêm."
+ RADIOACTIVE_PLANET_DESC: "Chúng ta đã phát hiện một hành tinh chứa lượng lớn đồng vị phóng xạ phân rã nặng. Cần điều tra thêm."
 
  d_radioactive_ruins: "£blocker£ Phế Tích Nhiễm Phóng Xạ"
  d_radioactive_ruins_desc: "Một nền văn minh cổ đại đã bị xóa sổ tại đây bởi một vụ bùng phát tia gamma cực mạnh từ thuở xa xưa. Những tàn tích này là tất cả những gì còn sót lại."
@@ -1409,7 +1409,7 @@
  artifact_analysis_desc: "Không phải tất cả các cổ vật chúng ta thu thập đều tầm thường như nghi vấn ban đầu. Với một vài phân tích phản biện, chúng ta có thể chắt lọc ra những hiện vật thú vị hơn."
  artifact_analysis_max_usages_reached: "$TRIGGER_FAIL$§RBạn đã đạt số lần sử dụng tối đa cho hành động này.§!"
  artifact_analysis_cannot_give_artifact: "$TRIGGER_FAIL$§RKhông có Phòng Trưng Bày nào khả dụng cho một Mẫu vật mới.§!"
- artifact_analysis_effect_tt: "Tìm kiếm một ['concept_specimen', Mẫu vật] xứng đáng để trưng bày từ trong kho £minor_artifacts£Cổ Vật Nhỏ của bạn."
+ artifact_analysis_effect_tt: "Tìm kiếm một ['concept_specimen', Mẫu vật] xứng đáng để trưng bày từ trong kho £minor_artifacts£ Cổ Vật Nhỏ của bạn."
 
 ###################
 # Ship Categories #
@@ -1434,7 +1434,7 @@
  r_the_modularium_desc: "Một hệ thống tinh chế dạng module có thể tự vận hành sản xuất các tài nguyên quý giá với tốc độ tăng theo cấp số nhân, nhưng đòi hỏi nguồn năng lượng khổng lồ để duy trì."
  the_modularium_active_effect_tt: "Gấp đôi lượng tài nguyên được sản xuất bởi Cỗ Máy Tinh Chế Module, và tăng gấp đôi chi phí cho Triển Lãm Vang Danh tiếp theo của nó."
 
- r_flowmetal_alloy: "Hợp Kim Kim Loại Lỏng"
+ r_flowmetal_alloy: "Hợp Kim Lưu Kim"
  r_flowmetal_alloy_desc: "Vật liệu tự sao chép này củng cố các liên kết hóa học của bất kỳ kim loại nào mà nó tiếp xúc. Việc tích hợp kim loại lỏng vào quy trình lắp ráp của chúng ta có thể cải thiện đáng kể năng lực sản xuất máy móc quy mô lớn."
  flowmetal_alloy_active_effect_tt: "Tạo ra §G300§! §YDân Số Robot £pop£§! tại thủ đô của bạn."
 
@@ -1497,7 +1497,7 @@
  r_vaporous_mega_orchid_effect_tt: "§G+$@vaporous_mega_orchid_opinion|0$§! £opinion£ Ý kiến với mọi Đế Chế không cuồng sát, không sa ngã, không phải máy móc trong §Y$@vaporous_mega_orchid_opinion_duration_years|0$§! năm."
  opinion_vaporous_mega_orchid: "$r_vaporous_mega_orchid$"
 
- r_tiyanki_matriarch_nerve_core: "Lõi Thần Kinh Tiyanki Mẫu Hệ"
+ r_tiyanki_matriarch_nerve_core: "Lõi Thần Kinh Thái Mẫu Tiyanki"
  r_tiyanki_matriarch_nerve_core_desc: "Vật chất não bộ của loài cá voi không gian cổ đại này chứa hàng thế kỷ dữ liệu tiến hóa được mã hóa bên trong các tế bào thần kinh của nó. Bằng cách giải mã mạng lưới này, chúng ta có thể tìm ra những điểm yếu ở các loài siêu săn mồi khác, cũng như mở khóa các bí mật sinh tồn của chúng."
  tiyanki_matriarch_nerve_core: "$r_tiyanki_matriarch_nerve_core$"
 
@@ -1866,7 +1866,7 @@
  grand_archive.6015.desc: "$grand_archive.6015.common.1$, chúng ta đã phát hiện ra một kho chứa các tài nguyên quý giá.\n\nChúng ta sẽ sử dụng thật tốt món quà bất ngờ này."
  grand_archive.6015.desc.specimen: "$grand_archive.6015.common.1$, chúng ta đã phát hiện một cổ vật hải tặc cổ xưa được bảo quản trong một thùng chứa kín. Mảnh ghép lịch sử cướp biển này sẽ được bổ sung vào bộ sưu tập của chúng ta."
  grand_archive.6015.desc.specimen_extra: "Ngoài ra, chúng ta đã phát hiện một cổ vật hải tặc cổ đại ẩn giấu bên trong §Y$TREASURE_TROVE$§! rộng lớn. Với sự phục chế cẩn thận, mảnh ghép lịch sử hải tặc này sẽ là sự bổ sung tuyệt vời cho bộ sưu tập của chúng ta."
- grand_archive.6015.desc.pirate_ship: "Sau khi cẩn thận gỡ bỏ hệ thống phòng thủ của §Y$TREASURE_TROVE$§! thất lạc, chúng ta phát hiện ra những chỉ dẫn cơ học dẫn đến một điểm trên hành tinh bên dưới. Tại đó, chúng ta tìm thấy một thiết giáp hạm hải tặc đáng kinh ngạc được bảo vệ bởi một mảng chống phát hiện.\n\nCon tàu này, mang tên [treasure_trove_pirate_ship.GetName], đã được sáp nhập vào lực lượng quân sự của chúng ta."
+ grand_archive.6015.desc.pirate_ship: "Sau khi cẩn thận vô hiệu hóa hệ thống phòng thủ của §Y$TREASURE_TROVE$§! thất lạc, ta phát hiện chỉ dẫn cơ học dẫn xuống một điểm trên hành tinh bên dưới. Tại đó, ta tìm thấy một tàu thiết giáp hải tặc đáng kinh ngạc được che giấu bởi mảng chống phát hiện.\n\nCon tàu mang tên [treasure_trove_pirate_ship.GetName] này đã được biên chế vào lực lượng quân sự của chúng ta."
  grand_archive.6015.desc.tech: "$grand_archive.6015.common.1$, chúng ta đã phát hiện một ngân hàng dữ liệu chứa các bài báo nghiên cứu quý hiếm và giá trị.\n\nLàm thế nào những thứ này có được thì vẫn chưa rõ, nhưng chúng ta có thể sử dụng chúng một cách hiệu quả."
  grand_archive.6015.a: "$GOOD$"
  treasure_trove_specimen_tt: "$t$Thu hồi một ['concept_specimen', Mẫu vật]."
@@ -1952,7 +1952,7 @@
  councilor_corporate_galactic_curators: "Chuyên Viên Giám Tuyển"
  councilor_corporate_galactic_curators_desc: "$TITLE$ chịu trách nhiệm quản lý việc triển lãm và buôn bán Tiêu Bản."
 
- civic_beastmasters: "Chúa Tể Dã Thú"
+ civic_beastmasters: "Bậc Thầy Thuần Thú"
  civic_beastmasters_desc: "Đạt tới độ chín muồi hoàn toàn về công nghệ trong một hệ sao vốn là bãi kiếm ăn của Trùng Biến Hình Không Gian, xã hội này đã có được hiểu biết sâu sắc về vòng đời của chúng. Giờ đây họ nỗ lực nuôi dưỡng, chăm sóc và cuối cùng là nhân bản những sinh vật này vì lợi ích chung."
  civic_machine_beastmasters: "Drone Sinh Học"
  civic_machine_beastmasters_desc: "Từng kết nối trực tiếp với các sinh vật sinh học cư ngụ trong hư không tại hệ sao quê nhà, Trí tuệ Nhân tạo này đã tích hợp những sinh vật hùng mạnh đó vào chức năng cốt lõi của mình. Kết quả là một mối quan hệ đôi bên cùng có lợi."
@@ -1970,7 +1970,7 @@
  civic_corporate_beastmasters_effects: "$civic_beastmasters_common_effects_1$\n$civic_beastmasters_ships$\n$civic_beastmasters_common_effects_2$\n$t$- Tòa nhà £building£ §Y$building_food_conglomerate$§! $megacorp_civic_branch_office_building_effect$"
  civic_cordyceptic_beastmasters_effects: "$civic_beastmasters_common_effects_1$$TABBED_NEW_LINE$- Sẽ khởi đầu với §YTrùng Biến Hình Không Gian Nhân Bản§! thay vì §YTrùng Biến Hình Không Gian Bất Tử§!\n$civic_beastmasters_common_effects_2$"
 
- councilor_beastmasters: "Chúa Tể Dã Thú"
+ councilor_beastmasters: "Thủ Lĩnh Thuần Thú"
  councilor_beastmasters_desc: "$TITLE$ là một vị trí chuyên biệt và đầy uy quyền, chủ yếu tập trung vào việc quản lý và triển khai chiến lược các Tàu Dã Thú Không Gian."
  councilor_corporate_beastmasters: "Trang Trại Trưởng"
  councilor_corporate_beastmasters_desc: "$TITLE$ đảm bảo sức khỏe và sự bổ sung liên tục cho các Tàu Dã Thú Không Gian. Vai trò đầy năng động này đòi hỏi sự kết hợp độc đáo giữa chuyên môn về hậu cần, sinh thái học và chăn nuôi."
@@ -2025,7 +2025,9 @@
 
  MOD_SPACE_FAUNA_EXPERIENCE_GAIN_MULT: "Kinh Nghiệm Tàu Dã Thú Không Gian Nhận Được"
  MOD_SPACE_FAUNA_SHIP_SIZE_SHIELD_ADD: "$space_fauna_shield$"
- MOD_SPACE_FAUNA_SHIP_SIZE_SHIELD_REGEN_ADD: "Hồi Phục Lá Chắn Tàu Dã Thú Không Gian"
+ MOD_SPACE_FAUNA_SHIP_SIZE_SHIELD_REGEN_ADD: "Hồi Phục Lá Chắn Dã Thú Không Gian"
+ MOD_SPACE_FAUNA_SHIP_SIZE_HULL_REGEN_ADD: "Hồi Phục Thân Tàu Dã Thú Không Gian"
+ MOD_SPACE_FAUNA_SHIP_SIZE_ARMOR_REGEN_ADD: "Hồi Phục Giáp Tàu Dã Thú Không Gian"
 
  mod_planet_zoo_keepers_produces_mult: "Tài nguyên từ £job_xeno_zoo_keeper£ $job_xeno_zoo_keeper_plural$"
  planet_zoo_keepers: "Nghề $job_xeno_zoo_keeper$"
@@ -2074,7 +2076,7 @@
  no_metabolic_regulation: "Không Điều Hòa"
  no_metabolic_regulation_desc: "Chúng ta sẽ không thao túng quá trình trao đổi chất tự nhiên của Dã Thú Không Gian của mình."
  nutrient_rationing: "Khẩu Phần Dinh Dưỡng"
- nutrient_rationing_desc: "Việc hạn chế chế độ ăn của Dã Thú Không Gian dưới quyền kiểm soát của chúng ta sẽ kìm hãm tốc độ phát triển của chúng và cho phép chúng ta dành những tài nguyên đó cho nơi khác.\n\nDã Thú Không Gian nhân bản không còn phát triển về kích thước."
+ nutrient_rationing_desc: "Kiểm soát khẩu phần ăn của Động Vật Không Gian dưới quyền ta sẽ hạn chế tốc độ sinh trưởng của chúng, giúp dành nguồn lực đó cho mục tiêu khác.\n\nĐộng Vật Không Gian nhân bản sẽ không còn lớn thêm về kích thước."
  nutrient_rationing_name: "$nutrient_rationing$"
 
  policy_space_fauna_growth: "Tăng Trưởng Dã Thú Không Gian"
@@ -2362,7 +2364,7 @@
 
  COLONIZATION_IMPOSSIBLE_SMEEGIBB_PLANET: "§RHành tinh này thuộc về $NAME_Smeegibb$.§!"
  grand_archive.8200.name: "Khu Định Cư Ẩn Giấu"
- grand_archive.8200.desc.common_1: "Chúng ta đã tìm thấy một khu định cư nhỏ trên [FROM.GetName] với dân số chưa đầy một nghìn cá thể thân mềm có tri giác. Phân tích sinh học sơ bộ về loài này cho thấy khả năng liên lạc qua khớp nối điện á không gian, báo hiệu sự tồn tại của một tâm trí bầy đàn. Ngoại trừ khu trại cô lập này, hành tinh hoàn toàn không có sự sống có tri giác nào khác cư ngụ."
+ grand_archive.8200.desc.common_1: "Chúng ta tìm thấy một khu định cư nhỏ trên [FROM.GetName] với dân số chưa tới một ngàn cá thể thân mềm có tri giác. Phân tích sinh học sơ bộ cho thấy khả năng giao tiếp qua khớp nối điện không gian con, dấu hiệu của một tâm trí bầy đàn. Ngoài khu trại cô lập này, hành tinh không có sự sống có tri giác nào khác."
  grand_archive.8200.desc.common_2: "Lý do tại sao §Y$celestial_chart$§! lại dẫn chúng ta tới đây vẫn chưa rõ ràng và đòi hỏi phải điều tra thêm."
  grand_archive.8200.desc: "$grand_archive.8200.desc.common_1$\n\n$grand_archive.8200.desc.common_2$"
  grand_archive.8200.desc.alt: "$grand_archive.8200.desc.common_1$\n\nCó lẽ loài này nắm giữ nhiều thông tin hơn về \"§Y$NAME_CaptainNess$§!\" này mà chúng ta từng nghe nói.\n\n$grand_archive.8200.desc.common_2$"
@@ -2554,7 +2556,7 @@
  grand_archive.8410.a.reply: "Bất chấp những bực bội mà các ngươi đã gây ra, ta sẵn lòng trao một món tiền thưởng đáng kể để đổi lấy di vật hoàn chỉnh của §Y$NAME_CaptainNess$§!.\n\nNếu chấp nhận đề nghị hào phóng này, ta sẵn sàng bỏ qua mọi lỗi lầm trong quá khứ. Chẳng có lý do gì để cuộc xung đột giữa chúng ta tiếp tục kéo dài. Hoặc leo thang..."
  grand_archive.8410.b: "Ngươi đang đe dọa chúng ta..."
  grand_archive.8410.b.reply.common_1: "Ta biết tất cả những gì cần biết về [this.GetName]. Chuỗi cung ứng của các ngươi, vị trí các silo tài nguyên, sự phân bố các trạm không gian: mọi thứ đều được tính toán tỉ mỉ từng li từng tí."
- grand_archive.8410.b.reply.common_2: "Người của ta đã tiến hành nghiên cứu kỹ lưỡng, và ta biết chính xác cách để tháo rời đế chế của các ngươi ra từng mảnh. Ta sẽ bỏ đói dân chúng các ngươi, cướp sạch đồ tiếp tế và phá hủy bất cứ thứ gì còn sót lại. Điều đó dĩ nhiên sẽ xảy ra, trừ khi các ngươi giao cho ta thứ ta muốn..."
+ grand_archive.8410.b.reply.common_2: "Người của ta đã nghiên cứu kỹ lưỡng, và ta biết chính xác cách xé nát đế chế các ngươi ra từng mảnh. Ta sẽ bỏ đói dân chúng các ngươi, cướp sạch đồ tiếp tế và phá hủy mọi thứ còn lại — tất nhiên, trừ khi các ngươi giao ra thứ ta muốn..."
  grand_archive.8410.b.reply.default: "$grand_archive.8410.b.reply.common_1$\n\nTa có tai mắt bám theo từng cá nhân đáng tin cậy trong bộ máy lãnh đạo của các ngươi, cũng như những người thân yêu của họ...\n\n$grand_archive.8410.b.reply.common_2$"
  grand_archive.8410.b.reply.hive_mind: "$grand_archive.8410.b.reply.common_1$\n\nTa đang theo dõi mọi điểm nút trọng yếu bên trong tập thể của các ngươi và được cảnh báo bất cứ khi nào một điểm nút mới xuất hiện.\n\n$grand_archive.8410.b.reply.common_2$"
  grand_archive.8410.b.reply.machine: "$grand_archive.8410.b.reply.common_1$\n\nTa có một cửa sau xâm nhập vào ma trận vị trí của các ngươi, theo dõi vị trí của từng điểm nút chính yếu trong mạng lưới của các ngươi.\n\n$grand_archive.8410.b.reply.common_2$"
@@ -2747,7 +2749,7 @@
  grand_archive.9005.c: "Chúng ta sẽ không trả một xu nào."
 
  grand_archive.9010.name: "Bước Lên Ván Gỗ"
- grand_archive.9010.desc: "Trước việc [from.GetName] không sẵn lòng trả tiền chuộc để [fromfrom.GetHisHer] được trở về, Chỉ Huy [fromfrom.GetName] của địch vẫn nằm trong sự giam giữ của chúng ta. Số phận của [fromfrom.GetHisHer] sẽ ra sao?"
+ grand_archive.9010.desc: "Trước việc [from.GetName] từ chối trả tiền chuộc cho sự trở về của [fromfrom.GetHisHer], Chỉ Huy địch [fromfrom.GetName] vẫn đang nằm trong tay chúng ta. Số phận của [fromfrom.GetHisHer] sẽ ra sao?"
  grand_archive.9010.a: "Xử tử công khai."
  grand_archive.9010.b: "Thả tù nhân trên [this.GetHomeWorldName]."
  grand_archive.9010.c: "Duy trì sự giam cầm họ."
@@ -2858,7 +2860,7 @@
  crystalline_entity_UNIQUE_MUTATION_PROJECT_DESC: "Trong các cuộc thử nghiệm chiến đấu, một số Thực Thể Tinh Thể của chúng ta đã tách đôi hoàn hảo sau khi bị phá hủy. Những nửa bị phân mảnh này vẫn duy trì các dấu hiệu sinh tồn quan trọng và tiếp tục sống sót trong một thời gian ngắn."
  tiyanki_matriarch_UNIQUE_MUTATION_PROJECT: "Dự Án Đột Biến $NAME_Elderly_Tiyanki$"
  tiyanki_matriarch_UNIQUE_MUTATION_PROJECT_DESC: "Vật liệu di truyền chúng ta thu hồi được từ $NAME_Elderly_Tiyanki$ đã đem lại những hiểu biết độc đáo cho phép chúng ta tiến hành một dự án đột biến thử nghiệm có thể áp dụng cho bất kỳ loài Dã Thú Không Gian nào."
- voidspawn_UNIQUE_MUTATION_PROJECT: "Dự Án Đột Biến $NAME_Voidspawn$"
+ voidspawn_UNIQUE_MUTATION_PROJECT: "Dự Án Đột Biến Mầm Mống Hư Vô"
  voidspawn_UNIQUE_MUTATION_PROJECT_DESC: "Vật liệu di truyền chúng ta thu hồi được từ $NAME_Voidspawn$ đã đem lại những hiểu biết độc đáo cho phép chúng ta tiến hành một dự án đột biến thử nghiệm có thể áp dụng cho bất kỳ loài Dã Thú Không Gian nào."
 
  unique_mutation_project_unlock_desc: "Các nỗ lực nhân bản [From.GetShipCategoryName] của chúng ta đã tạo ra một bước đột phá di truyền. Có thể kết hợp giải phẫu độc đáo của những sinh vật này với chuyên môn thao tác gen của chúng ta để tạo ra một dạng Đột Biến độc nhất vô nhị."
@@ -2889,8 +2891,8 @@
  leviathan_unique_mutation_project_unlock_desc: "Chúng ta đã thu hồi được vật liệu di truyền của [FromFromFrom.GetShipSizeName] mà chúng ta chạm trán tại [FromFrom.solar_system.GetName].\n\nMặc dù chúng ta thiếu hiểu biết để nhân bản một sinh vật như vậy, chúng ta vẫn có thể trích xuất những hiểu biết giá trị từ sinh học độc đáo của nó."
  grand_archive.10055.name: "$leviathan_unique_mutation_project_unlock_name$"
  grand_archive.10055.desc: "$leviathan_unique_mutation_project_unlock_desc$"
- grand_archive.10060.name: "Dự Án Đột Biến Tiyanki Mẹ Hoàn Thành"
- grand_archive.10060.desc: "Dự án đột biến thử nghiệm của chúng ta sử dụng vật liệu di truyền của $NAME_Elderly_Tiyanki$ đã hoàn tất, và mang lại một số kết quả thú vị: §H$restorative_enzymes$§!\n\nCác enzyme phục hồi hiện diện trong vật liệu di truyền của Tiyanki Mẹ có thể được tái tạo trong các tuyến tương tự trên những sinh vật khác. Điều này biến đổi mô cấu trúc của chúng thành vật liệu tái sinh, vốn sẽ tỏ ra rất hữu ích trong các đội hình dày đặc khi phát nổ."
+ grand_archive.10060.name: "Hoàn Tất Dự Án Đột Biến Thái Mẫu"
+ grand_archive.10060.desc: "Dự án đột biến thử nghiệm sử dụng vật liệu di truyền của $NAME_Elderly_Tiyanki$ đã hoàn tất và đem lại kết quả đáng chú ý: §H$restorative_enzymes$§!\n\nCác enzyme phục hồi trong gen Thái Mẫu Tiyanki có thể được tái tạo ở những tuyến tương tự trên sinh vật khác, biến đổi mô cấu trúc thành vật liệu tái tạo — rất hữu ích cho đội hình dày đặc khi phát nổ."
  grand_archive.10075.name: "$leviathan_unique_mutation_project_unlock_name$"
  grand_archive.10075.desc: "$leviathan_unique_mutation_project_unlock_desc$"
  grand_archive.10080.name: "Dự Án Đột Biến Hư Không Sinh Hoàn Thành"
@@ -2917,11 +2919,14 @@
  BIO_DRIVE_5: "Động Cơ Sinh Học Tăng Cường Tâm Linh"
 
  BIO_SENSORS_2: "Cơ Quan Cảm Giác Điều Hài Trọng Lực"
- BIO_SENSORS_3: "Cơ Quan Cảm Giác Giám Sát Á Không Gian"
+ BIO_SENSORS_3: "Cơ Quan Cảm Biến Không Gian Con"
  BIO_SENSORS_4: "Cơ Quan Cảm Giác Thu Nhận Tachyon"
 
  thruster_components_bio: "$thruster_components$"
  thruster_components_bio_DESC: "$thruster_components_DESC$"
+ ftl_components_bio: "$ftl_components$"
+ ftl_components_bio_DESC: "$ftl_components_DESC$"
+ sensor_components_bio: "$sensor_components$"
 
  BIO_PROPULSION_1_CORVETTE: "Động Cơ Đẩy Sinh Học"
  BIO_PROPULSION_1_DESTROYER: "$BIO_PROPULSION_1_CORVETTE$"

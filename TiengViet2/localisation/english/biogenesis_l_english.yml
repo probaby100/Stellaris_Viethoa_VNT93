@@ -44,7 +44,7 @@
 
  trait_hollow_bones: "Xương Rỗng"
  trait_hollow_bones_desc: "Bộ xương mỏng manh của loài này cho phép chúng di chuyển thanh thoát và nhẹ nhàng. Tuy nhiên, chúng cũng dễ bị ảnh hưởng bởi tác động trọng lực từ hành tinh của mình."
- trait_hollow_bones_effect: "$BONUS_WORKFORCE_FOR$ Việc làm $pop_cat_worker_plural$, $pop_cat_simple_drone_plural$ và Binh lính trên mỗi Quy mô Hành tinh: §R-0.67%§!"
+ trait_hollow_bones_effect: "$BONUS_WORKFORCE_FOR$ Việc làm $WORKERS_NO_ICON$, $pop_cat_simple_drone_plural$ và Binh lính trên mỗi Quy mô Hành tinh: §R-0.67%§!"
 
  trait_rooted: "Cắm Rễ"
  trait_rooted_desc: "Loài này thực sự cắm rễ vào bất kỳ môi trường nào chúng sinh sống, khiến việc di dời trở thành một trải nghiệm vô cùng đau đớn."
@@ -79,21 +79,21 @@
 
  trait_permeable_skin: "Lớp Da Thấm Nước"
  trait_permeable_skin_desc: "Lớp da phát triển đặc biệt đòi hỏi các điều kiện lý tưởng bao phủ loài này. Miễn là loài này không đi quá xa khỏi khí hậu quê nhà thì điều đó sẽ không thành vấn đề."
- trait_permeable_skin_effect: "Độ Phù hợp Định cư trên các thế giới có ['concept_climate_category'] khác với Sở thích của chúng ta: §R-20%§!"
+ trait_permeable_skin_effect: "Độ Thích Nghi trên các thế giới có ['concept_climate_category'] khác với Sở thích của chúng ta: §R-20%§!"
  concept_climate_category: "Nhóm Khí Hậu"
  concept_climate_category_desc: "Các hành tinh có thể định cư được chia thành ba nhóm khí hậu:\n- Ẩm ướt:\n$t$- Lục địa\n$t$- Đại dương\n$t$- Nhiệt đới\n- Lạnh giá:\n$t$- Vùng núi cao\n$t$- Bắc cực\n$t$- Lãnh nguyên\n- Khô cằn:\n$t$- Cằn cỗi\n$t$- Sa mạc\n$t$- Xavan"
 
  trait_genetic_memory: "Ký Ức Di Truyền"
  trait_genetic_memory_desc: "Truyền lại kiến thức và kinh nghiệm từ thế hệ này sang thế hệ khác là khởi đầu của nhiều nền văn minh. Loài này đã tiến thêm một bước bằng cách mã hóa các hiểu biết sinh tồn trực tiếp vào mã di truyền của mình, đảm bảo mỗi thế hệ sinh ra đều mang sẵn trí tuệ tích lũy của tổ tiên."
- trait_genetic_memory_effect: "Độ Phù hợp Định cư từ Thời gian Thuộc địa: §G+0.5%§! mỗi Năm (Tối đa §G+25%§!)"
+ trait_genetic_memory_effect: "Độ Thích Nghi từ Tuổi Thuộc Địa: §G+0.5%§! mỗi Năm (Tối đa §G+25%§!)"
  trait_genetic_memory_portrait_override_tt: "Hoặc bất kỳ loài nào có bản năng sinh tồn kế thừa"
 
  trait_nascent_stage: "Giai Đoạn Sơ Sinh"
  trait_nascent_stage_desc: "Loài này sinh con ở giai đoạn phát triển rất sớm, dẫn đến một khoảng thời gian kéo dài mà con non không thể đóng góp cho xã hội. Trong thời gian này, chúng hoàn toàn vô tư trước những trách nhiệm và gánh nặng đi kèm với trí khôn."
- trait_nascent_stage_effect: "Dân cư mới tăng trưởng có đặc tính này sẽ trải qua §Y5§! Năm đầu tiên sau khi sinh ra ở trạng thái Tiền Trí Khôn."
+ trait_nascent_stage_effect: "Dân cư mới sinh trưởng có đặc tính này sẽ trải qua §Y5§! Năm đầu tiên ở trạng thái Tiền Trí Tuệ."
  trait_nascent_stage_portrait_override_tt: "Hoặc bất kỳ loài nào có thời kỳ thơ ấu kéo dài"
 
- trait_presapient_stage: "Tiền Trí Khôn"
+ trait_presapient_stage: "Tiền Trí Tuệ"
  trait_presapient_stage_desc: "Trải qua một khoảng thời gian ngắn thiếu vắng ý thức, loài này sẽ sớm lớn lên để trở thành một sinh thể hoàn toàn có trí khôn."
 
  trait_flight: "Khả Năng Bay Lượn"
@@ -101,7 +101,7 @@
  trait_flight_portrait_override_tt: "Hoặc bất kỳ loài nào thích nghi với đời sống trên không"
 
  trait_spatial_mastery: "Làm Chủ Không Gian Ba Chiều"
- trait_spatial_mastery_desc: "Không chỉ có khả năng bay lượn, loài này còn sở hữu những cấu trúc não bộ độc đáo, cho phép chúng xử lý và định vị theo bản năng trong không gian ba chiều. Những khả năng này khiến chúng vô song trong việc lập kế hoạch tác chiến, khảo sát hành tinh và quản lý đô thị."
+ trait_spatial_mastery_desc: "Không chỉ biết bay, loài này còn có cấu tạo não bộ độc đáo, giúp xử lý và định vị không gian ba chiều theo bản năng. Nhờ đó, chúng vượt trội trong việc vạch chiến thuật, khảo sát hành tinh và quản lý đô thị."
  trait_spatial_mastery_portrait_override_tt: "Hoặc bất kỳ loài nào có thiên phú định vị không gian ba chiều"
 
  trait_spare_organs: "Cơ Quan Dự Phòng"
@@ -110,7 +110,7 @@
  mod_planet_livestock_produces_mult: "Sản lượng £job_livestock£ §Y$job_livestock$§!"
 
  trait_leader_second_chanced: "Cơ Hội Thứ Hai"
- trait_leader_second_chanced_desc: "Thủ lĩnh này đã sống sót sau một vết thương chí mạng nhờ có các cơ quan nội tạng dự phòng."
+ trait_leader_second_chanced_desc: "Thủ lĩnh này đã thoát khỏi cái chết chắc chắn nhờ cấu tạo sinh học độc đáo, nhưng điều này sẽ không xảy ra lần nữa."
 
 #################################
 # Evolutionary Predators Origin #
@@ -119,14 +119,14 @@
 
  #Origin and Start of Game
  origin_evolutionary_predators: "Kẻ Săn Mồi Tiến Hóa"
- origin_evolutionary_predators_desc: "Loài này không chỉ săn mồi để sinh tồn; chúng săn mồi để tự hoàn thiện. Bằng cách hấp thụ DNA của những kẻ bị đánh bại, chúng tiến hóa và thích nghi với tốc độ đáng kinh ngạc."
+ origin_evolutionary_predators_desc: "§RCẢNH BÁO: Khóa tất cả các Con Đường Thăng Hoa ngoại trừ ['concept_mutation_ascension'].§!\n\nGiống loài này luôn săn lùng những sinh vật độc đáo nhất, bị thôi thúc bởi một bản năng mà chính chúng cũng chưa thể lý giải tường tận. Sở hữu năng lực hiếm có cho phép tích hợp mã di truyền của con mồi, chúng đã tiến hóa thành kẻ săn mồi đỉnh cao trên hành tinh quê hương, hấp thụ mọi ưu thế di truyền hiện diện. Giờ đây, cơn đói khát ấy đang dẫn lối chúng vươn tới những vì sao."
  origin_tooltip_evolutionary_predators_effects: "- $SPECIES_TRAITS$ ['concept_malleable_genes']\n- Tình huống: ['concept_adaptive_evolution']\n- Quê nhà: ['concept_genetic_soup']"
 
  START_SCREEN_EVOLUTIONARY_PREDATORS_BASE: "[GetSpeciesNamePlural] luôn là những kẻ săn mồi. Chúng ta tìm kiếm con mồi ở bất cứ nơi nào có thể tìm thấy, dũng cảm đối mặt với cả những môi trường khắc nghiệt nhất để nếm trải những điều mới lạ. Khi bản thân bạn là những gì bạn ăn, nỗ lực không bao giờ là vô ích.\n\n"
- START_SCREEN_EVOLUTIONARY_PREDATORS_REGULAR: "$START_SCREEN_EVOLUTIONARY_PREDATORS_BASE$Giờ đây, cơn đói khát tiến hóa đã thúc giục chúng ta nhìn lên những vì sao. Với việc phát minh ra [GetStartingDrive], cả thiên hà trở thành bãi săn mới của chúng ta. Vô số loài sinh vật đang chờ đợi để trở thành một phần trong sự vĩ đại tiếp theo của chúng ta."
+ START_SCREEN_EVOLUTIONARY_PREDATORS_REGULAR: "$START_SCREEN_EVOLUTIONARY_PREDATORS_BASE$Chúng ta luôn biết rằng mình được tôi luyện từ thịt xương của con mồi - mỗi cuộc đi săn, mỗi lần hạ sát đều khiến chúng ta mạnh mẽ hơn.\n\nQuá khứ bạo liệt của chúng ta không phải là gánh nặng, mà là bản chất cốt lõi của sự tồn tại. Được tinh lọc qua lăng kính khoa học hiện đại, chúng ta không còn cần phải ăn tươi nuốt sống để tiến hóa; chỉ một dấu vết nhỏ của vật chất di truyền cũng đủ để dệt nên sức mạnh của nó vào chính cơ thể mình.\n\nCơn khát tiến hóa vẫn đang rực cháy trong chúng ta, và với bình minh của [GetStartingDrive], chúng ta đã sẵn sàng rình rập khắp thiên hà để thưởng thức tất cả những gì nơi đây mang lại."
  START_SCREEN_EVOLUTIONARY_PREDATORS_HIVE: "$START_SCREEN_EVOLUTIONARY_PREDATORS_BASE$Tiềm thức tập thể của chúng ta luôn biết rõ tiềm năng di truyền của chính mình — chúng ta có thể hấp thụ và thích nghi với các đặc tính của con mồi, tích hợp ưu thế của chúng vào bầy đàn.\n\nBản năng săn mồi cổ xưa này tiếp tục đạt đến trạng thái cân bằng có kiểm soát. Chúng ta không còn cần phải dựa vào việc săn bắn để tiến hóa; thay vào đó, các phòng thí nghiệm có thể tổng hợp mọi vật liệu di truyền và phân phối liền mạch trên toàn bầy đàn.\n\nVới sự xuất hiện của [GetStartingDrive], chúng ta đã sẵn sàng lan tỏa khắp thiên hà và thưởng thức tất cả những gì nơi đây mang lại."
  START_SCREEN_EVOLUTIONARY_PREDATORS_DEVOURING_SWARM: "$START_SCREEN_EVOLUTIONARY_PREDATORS_BASE$Chỉ sau khi đã nuốt chửng mọi dạng sống cuối cùng trên [GetHomeWorldName], chúng ta mới nhận ra sự dại dột của mình. Giờ đây chúng ta sẽ lấy đâu ra những đặc tính thích nghi mới? Vì vậy, chúng ta đã ngước nhìn lên.\n\nChúng ta là những kẻ săn mồi tối thượng. Những kẻ khác săn mồi để sinh tồn; chúng ta săn mồi để hoàn thiện bản thân.\n\nVới sự ra đời của [GetStartingDrive], chúng ta đã sẵn sàng rình rập một lần nữa. Thiên hà bao la rộng lớn, và tràn ngập thức ăn."
- START_SCREEN_EVOLUTIONARY_PREDATORS_NOMADS: "[GetSpeciesNamePlural] luôn luôn là những kẻ săn mồi. Khoảng hư không chỉ đơn thuần là vùng hoang dã sâu thẳm nhất mà chúng ta từng rình rập — và chiến hạm khởi nguyên của chúng ta là chiếc nanh sắc nhọn nhất mà chúng ta từng mọc ra. Không có bóng tối nào quá sâu thẳm, không có khoảng cách nào quá xa xôi, khi cơn đói thôi thúc chúng ta tiến lên.\n\nChúng ta luôn biết rằng chúng ta được định hình bởi máu thịt của con mồi — mỗi chuyến săn, mỗi lần hạ sát đều khiến chúng ta mạnh mẽ hơn.\n\nQuá khứ tàn bạo không phải là gánh nặng mà là bản chất tồn tại của chúng ta. Được tinh lọc qua lăng kính khoa học hiện đại, chúng ta không còn cần phải ngấu nghiến để tiến hóa; chỉ một dấu vết vật liệu di truyền nhỏ nhoi cũng đủ để dệt nên sức mạnh của nó vào chính bản thân chúng ta.\n\nCơn đói khát tiến hóa vẫn bùng cháy bên trong chúng ta, và với việc lắp đặt [GetStartingDrive] trên toàn hạm đội, chúng ta đã sẵn sàng rình rập khắp thiên hà để thưởng thức tất cả những gì nơi này ban tặng."
+ START_SCREEN_EVOLUTIONARY_PREDATORS_NOMADS: "[GetSpeciesNamePlural] vốn luôn là những kẻ săn mồi. Hư không chỉ là vùng hoang dã sâu thẳm nhất mà chúng ta từng rình rập — và Tàu Ark của chúng ta là chiếc nanh sắc bén nhất từng mọc ra. Không bóng tối nào quá dày đặc, không khoảng cách nào quá xa xôi khi cơn đói thúc đẩy chúng ta tiến lên.\n\nChúng ta luôn hiểu rằng mình được rèn giũa từ máu thịt của con mồi — mỗi cuộc đi săn, mỗi lần hạ sát đều khiến ta mạnh mẽ hơn.\n\nQuá khứ tàn bạo không phải gánh nặng mà là bản chất của chúng ta. Qua lăng kính khoa học hiện đại, ta không còn cần ngấu nghiến để tiến hóa; chỉ một dấu vết vật liệu di truyền nhỏ bé cũng đủ để dệt nên sức mạnh của nó vào chính cơ thể mình.\n\nCơn khát tiến hóa vẫn rực cháy trong chúng ta, và khi [GetStartingDrive] đã được lắp đặt trên toàn hạm đội, ta đã sẵn sàng săn lùng khắp thiên hà để nếm trọn mọi thứ nơi đây mang lại."
  #Traits
 
  trait_malleable_genes: "Gen Dễ Biến Đổi"
@@ -158,7 +158,7 @@
  trait_malleable_trade: "Pheromone Biến Đổi"
  trait_malleable_trade_desc: "§LPheromone có tính thích nghi cao có thể mang lại sức thuyết phục đáng kinh ngạc trong các cuộc đàm phán.§!"
  trait_malleable_ameneties: "Âm Điệu Biến Đổi"
- trait_malleable_ameneties_desc: "§LBằng cách thay đổi cấu trúc của dây thanh âm, loài này có thể tạo ra những âm thanh cực kỳ êm dịu và thu hút.§!"
+ trait_malleable_ameneties_desc: "§LMột hệ thống các lỗ nhỏ được hiệu chỉnh tinh vi cho phép loài này phát ra những âm thanh êm dịu và hài hòa chỉ bằng cách di chuyển.§!"
 
  #Democratic Effects
 
@@ -172,7 +172,7 @@
  trait_malleable_technologist_effect: "Hiệu ứng từ §YPhe Phái Chủ Đạo§! (Kỹ trị):\n$t$Nghiên cứu £research£ từ Việc làm £job£: §G+10%§!"
  trait_malleable_totalitarian_effect: "Hiệu ứng từ §YPhe Phái Chủ Đạo§! (Toàn trị):\n$t$£pop_cat_worker£ $mod_pop_cat_worker_bonus_workforce_mult$: §G+15%§!"
  trait_malleable_traditionalist_effect: "Hiệu ứng từ §YPhe Phái Chủ Đạo§! (Truyền thống):\n$t$£pop£ $MOD_POP_HOUSING_USAGE_ADD$: §G-0.5§!"
- trait_malleable_xenoist_effect: "Hiệu ứng từ §YPhe Phái Chủ Đạo§! (Hữu nghị dị tộc):\n$t$Độ Phù hợp Định cư §G+15%§!"
+ trait_malleable_xenoist_effect: "Hiệu ứng từ §YPhe Phái Chủ Đạo§! (Thân thiện Ngoại tộc):\n$t$Độ Thích Nghi §G+15%§!"
  trait_malleable_manifesti_effect: "Hiệu ứng từ §YPhe Phái Chủ Đạo§! (Manifesti):\n$t$£pop£ $MOD_POP_AMENITIES_USAGE_BASE$: §G-1§!"
 
  #Dictatorial Effects
@@ -285,11 +285,11 @@
  evopred_infernal_extracted: "DNA §YƯa nhiệt§! $evopred_base_extracted$"
 
  subject_dna: "Thuế Di Truyền"
- subject_dna_desc: "Điều khoản này quyết định việc Chư hầu có gửi các mẫu DNA của họ cho Thượng quốc hay không."
+ subject_dna_desc: "Điều khoản này quyết định Chư hầu có gửi mẫu DNA của mình cho Bá chủ hay không."
  subject_gives_evopred_dna: "Thuế Di Truyền"
- subject_gives_evopred_dna_desc: "Chư hầu gửi các gói DNA cho Thượng quốc."
+ subject_gives_evopred_dna_desc: "Chư hầu gửi các gói DNA cho Bá chủ."
  subject_gives_no_evopred_dna: "Không Nộp Thuế Di Truyền"
- subject_gives_no_evopred_dna_desc: "Chư hầu không gửi DNA của họ cho Thượng quốc."
+ subject_gives_no_evopred_dna_desc: "Chư hầu không gửi DNA của mình cho Bá chủ."
 
  bio.1005.name: "Hấp Thụ Năng Lực"
  bio.1005.desc: "Loài của chúng ta ngày càng trở nên phức tạp hơn. Sau khi sục sạo khắp các vì sao để tìm kiếm vật liệu di truyền mới, chúng ta đã sẵn sàng tiếp nhận một khía cạnh mới. Nhờ sự nỗ lực làm việc của các [Owner.GetScientistPlural], chúng ta có quyền lựa chọn.\n\nBất kể quyết định nào chúng ta đưa ra cũng sẽ ảnh hưởng đến tương lai của [Owner.GetSpeciesName] cho nhiều thế hệ mai sau."
@@ -299,18 +299,18 @@
  bio.1005.leader: "Các thủ lĩnh của chúng ta cần mọi ưu thế."
  bio.1005.habitability: "Chúng ta cần thích nghi với những vùng khí hậu luôn thay đổi."
  bio.1005.upkeep: "Giảm bớt chi phí duy trì cần thiết để nuôi sống đồng loại."
- bio.1005.humanoid: "Đặc tính Nhân hình có thể nâng cao tính đa dụng của chúng ta."
+ bio.1005.humanoid: "Đặc tính loài Nhân Hình có thể tăng thêm tính linh hoạt cho chúng ta."
  bio.1005.mammalian: "DNA Thú có vú nắm giữ nhiều bí mật hơn."
  bio.1005.reptilian: "Loài bò sát khá độc đáo."
- bio.1005.avian: "Điểu tộc có thể ban cho chúng ta sự nhanh nhẹn vô song."
- bio.1005.arthropoid: "Chân đốt giòn tan thật thú vị."
+ bio.1005.avian: "Loài Chim có thể mang lại cho chúng ta sự nhanh nhẹn vượt trội."
+ bio.1005.arthropoid: "Loài Chân Đốt giòn tan thật thú vị."
  bio.1005.molluscoid: "Ngay cả loài thân mềm cũng có thể dạy chúng ta điều gì đó."
- bio.1005.fungoid: "Nấm tộc lan tràn nhanh chóng — chúng ta cũng có thể làm vậy."
- bio.1005.plantoid: "Hiệu suất năng lượng của thực vật tộc có thể rất hữu ích."
- bio.1005.lithoid: "Khó tiêu thụ, nhưng DNA Thạch tộc đem lại những triển vọng ngon lành."
+ bio.1005.fungoid: "Loài Nấm lan rộng rất nhanh — chúng ta cũng có thể làm vậy."
+ bio.1005.plantoid: "Hiệu suất năng lượng của Loài Thực Vật có thể rất hữu ích."
+ bio.1005.lithoid: "Khó tiêu thụ, nhưng DNA Loài Đá mở ra những khả năng ngon lành."
  bio.1005.necroid: "Máu thịt hoại tử vẫn là máu thịt."
- bio.1005.aquatic: "Sự thích nghi của thủy tộc mang lại những chiến lược sinh tồn vượt ra ngoài đại dương."
- bio.1005.toxoid: "Độc tộc có vị §Gchua gắt§!."
+ bio.1005.aquatic: "Sự thích nghi của loài thủy sinh mang lại chiến lược sinh tồn vượt ra ngoài đại dương."
+ bio.1005.toxoid: "Loài Độc có vị §Gchua§!."
  bio.1005.infernal: "Loài ưa nhiệt §Rbỏng rát§!, nhưng giờ đây chúng ta có thể kiểm soát được."
  bio.1005.plasmic: "Ổn định được DNA Thể Plasma sẽ là một kỳ tích ấn tượng."
  bio.1005.leviathan: "Những Cự Thú của thiên hà có thể dạy chúng ta điều gì?"
@@ -376,7 +376,7 @@
  # SET-UP / PREAMBLE
  genetic_ascension_situation: "Biến Đổi Sinh Học"
  genetic_ascension_situation_type: "$genetic_ascension_situation$"
- genetic_ascension_situation_desc: "Quy luật chọn lọc tự nhiên và phiêu bạt di truyền không còn là rào cản ngăn chúng ta thống trị sinh học. Với tư cách là một nền văn minh, chúng ta đang đứng trước ngưỡng cửa tái định hình tương lai của giống loài mình. [Owner.Species.GetFleshTypeCyberCreed] là đất sét, và chúng ta là người nghệ nhân điêu khắc nó."
+ genetic_ascension_situation_desc: "Chọn lọc tự nhiên và phiêu bạt di truyền không còn có thể ngăn ta làm chủ sinh học. Cả nền văn minh của chúng ta đang đứng trước ngưỡng cửa tái định hình tương lai giống loài. [Owner.Species.GetFleshTypeCyberCreed] là đất sét, và chúng ta chính là người nhào nặn nó."
  genetic_ascension_situation_monthly_change_tooltip: "Các nhà di truyền học của chúng ta không ngừng thúc đẩy nghiên cứu tiến lên."
  genetic_ascension_situation_outcome: "Chúng ta sẽ khai mở toàn bộ tiềm năng thao túng di truyền và đảm bảo sự tiến bộ vượt bậc của giống loài mình.\n\nChúng ta sẽ lựa chọn biểu hiện tối thượng của Biến Đổi Sinh Học."
  genetic_ascension_situation_pause_desc: "Tình Huống Tạm Dừng"
@@ -394,7 +394,7 @@
  bio.5.c: "Con đường Đột Biến."
 
  bio.10.name: "Điểm Tới Hạn" # STAGE TWO
- bio.10.desc.no_options: "Thiết kế sự tiến hóa của chính mình đã đem lại những tiến bộ sâu sắc. Giờ đây chúng ta sở hữu sự hiểu biết sâu sắc hơn về các đặc tính di truyền, sinh sản và giải trình tự DNA.\n\nĐỉnh cao của sự tiến bộ đã nằm trong tầm tay. Chỉ trong vài năm nữa, chúng ta sẽ nhận ra trọn vẹn tiềm năng của mình với tư cách là một giống loài."
+ bio.10.desc.no_options: "Tự thiết kế quá trình tiến hóa đã mang lại những bước tiến sâu rộng. Giờ đây chúng ta hiểu sâu hơn về đặc tính di truyền, sinh sản và giải trình tự DNA.\n\nThành quả lớn nhất đã ở ngay trong tầm tay. Chỉ vài năm nữa thôi, cả giống loài chúng ta sẽ phát huy trọn vẹn tiềm năng của mình."
  bio.10.desc.has_options: "$bio.10.desc.no_options$\n\nTuy nhiên hiện tại, chúng ta có thể tiếp tục con đường đang đi, hoặc chọn một trọng tâm khác cho giai đoạn phát triển tiếp theo."
  bio.10.a: "Tập trung vào Thuần Khiết."
  bio.10.b: "Tập trung vào Nhân Bản."
@@ -434,14 +434,14 @@
  bio.55.b: "Có lẽ chúng ta đang đi quá nhanh."
 
  bio.60.name: "Bất Bình Đẳng Gen"
- bio.60.desc: "Những bài kiểm tra độ thuần khiết độc đoán đang trở nên phổ biến ở một số ngành nghề. Những cá nhân được coi là có cấu trúc gen vượt trội đang nhận được sự đối xử ưu ái trong công việc, giáo dục, và được trao quyền tiếp cận dễ dàng hơn tới các vị trí quyền lực một cách mù quáng.\n\nTrong khi một số người lập luận rằng các cá nhân được tăng cường sinh học quả thực mạnh mẽ và khỏe mạnh hơn, những người khác lại khẳng định rằng tư duy này tạo ra sự phân biệt đối xử bất công đối với những ai không muốn hoặc không thể biến đổi bộ gen của mình để theo đuổi sự hoàn hảo di truyền."
+ bio.60.desc: "Những bài kiểm tra độ thuần khiết tùy tiện đang trở nên phổ biến ở một số ngành nghề. Những người được coi là có cấu trúc gen vượt trội được ưu ái trong công việc, giáo dục, thậm chí được trao quyền tiếp cận vị trí lãnh đạo một cách mù quáng.\n\nDù một số người cho rằng các cá nhân tăng cường sinh học quả thực khỏe mạnh và vượt trội hơn, nhiều người khác lại phản đối rằng tư duy này gây ra phân biệt đối xử bất công với những ai không muốn hoặc không thể biến đổi bộ gen để chạy theo sự hoàn hảo di truyền."
  bio.60.a: "Chúng ta phải đảm bảo cơ hội bình đẳng cho tất cả mọi người."
  bio.60.b: "Đây là sự đào thải tự nhiên của kẻ mạnh."
 
  bio.65.name: "Anh Hùng và Phản Diện"
  bio.65.desc: "Việc thúc đẩy sự thuần khiết đã khuyến khích một số cá nhân đảm nhận vai trò nổi bật trong an toàn công cộng. Được tăng cường thể lực siêu phàm, sự nhanh nhẹn và sức bền, các nhóm người hành hiệp tự xưng là anh hùng, tự nắm giữ luật pháp trong [owner.species.GetHandNamePlural] của mình.\n\nTuy nhiên, sự quả cảm mới mẻ này không phải không gặp thách thức. Trong bóng tối, những kẻ thù được tăng cường tương đương cũng đang trỗi dậy, dã tâm hiểm độc của chúng được thúc đẩy bởi mong muốn cân bằng cán cân quyền lực. Những cuộc đụng độ giữa hai phe đang gây ra thiệt hại tài sản đáng kể và thậm chí gây nguy hiểm cho dân thường."
- bio.65.a: "Hỗ trợ các cá nhân được tăng cường gen bảo vệ xã hội."
- bio.65.b: "Hạn chế sự tham gia của các \"anh hùng\" vào các vấn đề chính quyền."
+ bio.65.a: "Những kẻ tự hành hiệp không có chỗ đứng trên đường phố của chúng ta."
+ bio.65.b: "Cứ để chúng đấu đá nhau."
  MAVERICK_CITIZENS_MOD: "Mỗi 100 việc làm [enforcer.GetIcon] §Y[enforcer.GetNamePlural]§! tạo ra §G+2§! $r_stability$ và §G+2§! $r_unity$."
 
  bio.66.name: "Hạn Chế Siêu Năng"
@@ -465,7 +465,7 @@
  bio.75.b: "Quyền của bản gốc là tối thượng."
 
  bio.80.name: "Gánh Nặng Chứng Cứ"
- bio.80.desc: "Cơ quan thực thi pháp luật đang rơi vào thế tiến thoái lưỡng nan. Tội phạm tại thủ đô của chúng ta đang gia tăng, nhưng số người bị đưa ra công lý lại ít hơn bao giờ hết. Các nghi phạm ngày càng có xu hướng tuyên bố vô tội, khẳng định rằng các bản sao nhân bản của họ mới là kẻ thực hiện hành vi vi phạm.\n\nTrong những trường hợp nghi phạm không bị bắt quả tang tại trận, việc chứng minh tội lỗi gần như là bất khả thi. Một số cơ quan tư pháp hiện đang kêu gọi phi hình sự hóa trên thực tế hầu hết các hoạt động bất hợp pháp."
+ bio.80.desc: "Cơ quan thực thi pháp luật đang rơi vào thế tiến thoái lưỡng nan. Tội phạm tại thủ đô gia tăng, nhưng số kẻ phải ra trước công lý lại ít hơn bao giờ hết. Nghi phạm ngày càng hay chối tội, đổ lỗi rằng bản sao nhân bản của mình mới là thủ phạm.\n\nTrong những vụ không bắt quả tang tại trận, việc chứng minh tội trạng gần như không thể thực hiện. Một số cơ quan tư pháp nay đang kêu gọi trên thực tế bỏ xử lý hình sự đối với phần lớn hành vi phạm pháp."
  bio.80.a: "Củng cố hệ thống giám sát của chúng ta."
  bio.80.b: "Càng ít luật lệ thì càng ít tội phạm."
 
@@ -475,7 +475,7 @@
  bio.85.b: "Chúng ta đã thừa hưởng một đội quân nhân bản."
  bio.85.b.tt: "([owner.capital_scope.GetName]):\nMột §Y$clone_army$§! được tạo ra."
  bio.85.c: "Trả tự do cho các bản sao."
- bio.85.c.tt: "Chúng ta sẽ nhận được một nhóm §YPops§!."
+ bio.85.c.tt: "Chúng ta sẽ nhận được một nhóm §YDân Cư§!."
 
  bio.86.name: "Phản Ứng Dữ Dội Bất Ngờ"
  bio.86.desc: "Việc bức tử êm ái quá nhiều bản sao đã làm dấy lên làn sóng phẫn nộ và châm ngòi cho các cuộc tranh luận nghiêm trọng. Các nhà hoạt động vì quyền của [Owner.GetSpeciesAdj] bất mãn và các nhóm tôn giáo đang tổ chức các cuộc biểu tình quy mô lớn.\n\nTrong khi đó, có những tin đồn rằng một số bản sao đã trốn thoát và đang ẩn nấp trong cộng đồng dân chúng."
@@ -489,14 +489,14 @@
  bio.90.b: "Theo dõi sự phát triển của họ. Từ một khoảng cách an toàn."
 
  bio.95.name: "Cuộc Nổi Loạn Chuyển Gen"
- bio.95.desc: "Những thanh thiếu niên bất mãn đã bắt đầu biến đổi ngoại hình của mình một cách quyết liệt như một hình thức tiêu khiển cực đoan.\n\nCác xu hướng mới nhất bao gồm cơn sốt mắt kép, và các cuộc thi xem một cơ thể có thể gắn thêm bao nhiêu chi phụ, với kỷ lục hiện tại là 156 chi.\n\nNhững kẻ tin tặc sinh học này đã thu hút sự chú ý của công chúng, dấy lên những lo ngại về an toàn. Khi những lời kêu gọi hạn chế nghiêm ngặt các đột biến di truyền ngày càng lớn, chúng ta phải quyết định lập trường chính thức của mình."
+ bio.95.desc: "Giới trẻ bất mãn đã bắt đầu biến đổi ngoại hình quyết liệt như một thú tiêu khiển cực đoan.\n\nCác trào lưu mới nhất gồm cơn sốt mắt kép và những cuộc thi xem một cơ thể gắn thêm được bao nhiêu chi phụ, với kỷ lục hiện tại là 156 chi.\n\nNhững kẻ độ gen này đã gây chú ý lớn trong dư luận và làm dấy lên lo ngại về an toàn. Trước làn sóng kêu gọi siết chặt quy định về đột biến gen, chúng ta phải đưa ra lập trường chính thức."
  bio.95.a: "Tất cả chỉ là trò vui vô hại."
  bio.95.b: "156 chi là quá nhiều chi rồi."
 
  bio.100.name: "Hậu Quả Ngoài Ý Muốn"
- bio.100.desc: "Việc áp dụng rộng rãi biện pháp thao túng di truyền trên khắp nền văn minh của chúng ta đã sinh ra vô số biến thể thể chất kỳ lạ.\n\nCác quá trình sinh học từng có thể dự đoán được nay lại bộc lộ những sai lệch không ngờ, khiến việc tiêu chuẩn hóa gần như bất khả thi.\n\nCảm giác chung về tính đồng nhất thể chất từng gắn kết giống loài chúng ta đang tan rã, thay vào đó là một kính vạn hoa gồm muôn vàn hình thái và chức năng làm căng thẳng sự gắn kết xã hội."
+ bio.100.desc: "Việc áp dụng rộng rãi thao túng di truyền khắp nền văn minh đã tạo ra vô số biến thể thể chất kỳ lạ.\n\nNhững quá trình sinh học từng dễ dự đoán nay xuất hiện đủ loại sai lệch bất ngờ, khiến việc tiêu chuẩn hóa gần như không thể làm được.\n\nSự tương đồng thể chất từng gắn kết giống loài chúng ta đang tan rã, nhường chỗ cho muôn vàn hình thái và chức năng làm căng thẳng sự gắn kết xã hội."
  bio.100.a: "Khuyến khích sự đa dạng."
- bio.100.a.tt: "§Y400§! £pop£ §HPops§! ngẫu nhiên sẽ nhận được Đặc tính ['trait:trait_bioadaptability'], ['trait:trait_social_pheromones'], hoặc ['trait:trait_limited_regeneration']."
+ bio.100.a.tt: "§Y400§! £pop£ §HDân Cư§! ngẫu nhiên sẽ nhận được Đặc tính ['trait:trait_bioadaptability'], ['trait:trait_social_pheromones'], hoặc ['trait:trait_limited_regeneration']."
  bio.100.b: "Chuẩn hóa bộ gen của chúng ta."
 
  bio.105.name: "Khối Sinh Chất"
@@ -606,7 +606,7 @@
  bio.155.b: "Hãy bắt tay vào đào bới nào."
 
  bio.160.name: "Trôi Dạt Kiểu Hình"
- bio.160.desc: "Các cuộc thử nghiệm liên tục đã mang lại những sự phức tạp không ngờ cho bầy đàn. Các công nhân đang xuất hiện với những đặc điểm thể chất độc đáo: bộ xương ngoài có gai, các phần phụ quá khổ, hoặc các cơ quan cảm giác nhạy cảm một cách kỳ lạ.\n\nTrong khi những sự sai lệch này mang lại lợi ích rõ rệt, chúng cũng gây ra gánh nặng trao đổi chất. Bầy đàn đang chật vật cân bằng áp lực ngày càng leo thang này. Câu hỏi đặt ra là: bao nhiêu đột biến là đủ?"
+ bio.160.desc: "Các cuộc thử nghiệm liên tục đã tạo ra những biến chứng bất ngờ cho bầy đàn. Nhiều cá thể thợ xuất hiện với đặc điểm thể chất lạ thường: lớp vỏ ngoài có gai, phần phụ quá khổ, hay cơ quan cảm giác nhạy cảm kỳ lạ.\n\nDù các biến đổi này mang lại lợi ích rõ rệt, chúng cũng tạo thêm gánh nặng trao đổi chất. Bầy đàn đang chật vật cân bằng áp lực ngày càng lớn này. Câu hỏi đặt ra là: đột biến đến mức nào mới là đủ?"
  bio.160.a: "Đón nhận sự năng động."
  bio.160.b: "Phải duy trì sự gắn kết."
 
@@ -966,7 +966,7 @@
  # Mutation
 
  bio.180.name: "Đột Biến: Cải Cách Chính Quyền?"
- bio.180.desc: "Chúng ta đang đứng trên đỉnh cao của một biên giới sinh học then chốt. Một lựa chọn quan trọng đang đón chờ.\n\nChúng ta có thể đón nhận vận mệnh bằng cách khai thác sức mạnh của đột biến sinh học tiên tiến, chuyển hóa nền văn minh của mình một cách không thể đảo ngược thông qua sự tiến hóa có chủ đích của mã di truyền. Hoặc chúng ta có thể bảo tồn những bài học thu được từ các chiến tích trong quá khứ và tiếp tục duy trì hình thái bình thường hiện tại."
+ bio.180.desc: "Chúng ta đang đứng trước một ngưỡng cửa sinh học then chốt. Một lựa chọn quan trọng đang chờ phía trước.\n\nChúng ta có thể đón nhận vận mệnh bằng sức mạnh của đột biến sinh học tiên tiến, biến đổi vĩnh viễn nền văn minh qua quá trình tiến hóa có chủ đích của mã di truyền. Hoặc ta giữ lại bài học từ những thành quả trước đây và tiếp tục duy trì hình thái bình thường hiện tại."
  bio.180.a: "Chúng ta có thể trở thành bất cứ điều gì và mọi thứ."
  bio.180.a.tt: "$change_auth_tt$[GetMutationAuthority]"
  bio.180.b: "$bio.170.b$"
@@ -1012,7 +1012,7 @@
  bio.215.b: "Phá hủy bằng chứng. Không ai được phép biết điều này."
 
  bio.220.name: "Khoa Học Kỳ Quái"
- bio.220.desc: "Một nhà di truyền học bất hảo mang tên [event_target:rogue_geneticist.GetName] đã bị phát hiện đang tiến hành các thí nghiệm sinh học trái phép. Phớt lờ mọi hướng dẫn an toàn, mục tiêu của [event_target:rogue_geneticist.GetHisHer] là tạo ra một giống loài siêu việt hiện thân cho các lý tưởng thuần khiết mà chúng ta hướng tới. Thay vào đó, [event_target:rogue_geneticist.GetHeShe] đã sinh ra một sinh vật gớm ghiếc.\n\nMột phân loài gồm những sinh vật đoản thọ, mang một số khía cạnh trong hồ sơ di truyền của chúng ta nhưng phần lớn là những nỗi kinh hoàng đầy bệnh tật, hiện đang tàn lụi trong sự giam giữ của chúng ta. Dù nghiên cứu về cấu trúc gen của chúng đã mang lại kết quả, tiên lượng vẫn là tử vong. [event_target:rogue_geneticist.GetName] không hề ăn năn."
+ bio.220.desc: "Một nhà di truyền học bất hảo tên [event_target:rogue_geneticist.GetName] đã bị phát hiện lén thực hiện các thí nghiệm sinh học trái phép. Phớt lờ mọi quy tắc an toàn, mục tiêu của [event_target:rogue_geneticist.GetHisHer] là tạo ra một giống loài siêu việt hiện thân cho lý tưởng thuần khiết mà ta hướng tới. Thay vào đó, [event_target:rogue_geneticist.GetHeShe] lại tạo ra một thứ quái thai.\n\nMột phân loài gồm những sinh vật đoản mệnh, mang một phần đặc điểm di truyền của chúng ta nhưng đầy rẫy bệnh tật gớm ghiếc, hiện đang thoi thóp trong khu giam giữ. Dù việc nghiên cứu cấu trúc gen của chúng mang lại nhiều kết quả, tiên lượng vẫn là không qua khỏi. [event_target:rogue_geneticist.GetName] vẫn không hề hối hận."
  bio.220.a: "Cách chức kẻ bất hảo này khỏi vị trí của họ!"
  bio.220.a.tt: "[event_target:rogue_geneticist.GetName] bị buộc phải nghỉ hưu."
  bio.220.b: "\"Bịt miệng\" [event_target:rogue_geneticist.GetName]."
@@ -1020,45 +1020,45 @@
 
  bio.225.name: "Bê Bối Thuần Khiết!"
  bio.225.desc: "Sau khi triển khai các cuộc xét nghiệm di truyền định kỳ để đẩy nhanh con đường hướng tới sự thuần khiết và xác định các cá thể dị biệt về gen, DNA 'chất lượng cao' đã trở thành điều đáng để khoe khoang.\n\nMột số quan chức đế chế bị cáo buộc đã nói dối về cấu trúc sinh học của họ, làm giả kết quả xét nghiệm để cho thấy họ có nhiều đặc tính mong muốn hơn thực tế. Nếu bị vạch trần, sự che giấu sự thật này có nguy cơ khiến công chúng phẫn nộ."
- bio.225.a: "Thực hiện các cuộc kiểm tra kỹ lưỡng đối với tất cả những ai bị nghi ngờ."
- bio.225.b: "Một chút dối trá cũng chẳng hại ai."
+ bio.225.a: "Chúng ta cần những cuộc xét nghiệm chính xác và đáng tin cậy hơn."
+ bio.225.b: "Có lẽ vị quan chức này chỉ nhầm lẫn thôi..."
 
  ### ADDITIONAL RANDOM EVENTS
  ## NON-HIVE
  # CLONING
 
- bio.230.name: "Đột Biến Trí Não"
- bio.230.desc: "Một nhà thần kinh học nổi tiếng đã phát triển một phương pháp kích thích vỏ não bằng cách sử dụng các đột biến sinh học có chủ đích. Kết quả ban đầu cho thấy sự gia tăng rõ rệt về trí thông minh và khả năng học hỏi ở các đối tượng thử nghiệm.\n\nTuy nhiên, phương pháp điều trị này cũng đi kèm với tác dụng phụ: những người được tăng cường trở nên lạnh lùng, vô cảm và xa cách với những người xung quanh.\n\nChúng ta phải quyết định liệu có nên phổ biến phương pháp này cho toàn thể công dân hay không."
- bio.230.a: "Trí tuệ là tất cả. Phổ biến ngay lập tức!"
- bio.230.b: "Cảm xúc con người quan trọng hơn trí thông minh thuần túy."
+ bio.230.name: "Thế Tiến Thoái Lưỡng Nan Về Bản Sao"
+ bio.230.desc: "Các bản sao đang bước đi ngay giữa chúng ta. Họ sống trong các thành phố của chúng ta, làm việc trong các nhà máy của chúng ta. Một số người trong họ thậm chí còn nắm giữ những vị trí quyền lực, định hình chính những chính sách đang chi phối đời sống của chúng ta.\n\nKhi các cá thể nhân bản hòa nhập vào xã hội, vẫn còn nhiều câu hỏi bỏ ngỏ. Quyền lợi của họ là gì? Họ có bình đẳng với những người không phải bản sao, hay nên bị giữ ở vị thế cấp dưới?"
+ bio.230.a: "Quyền công dân toàn phần cho mọi bản sao!"
+ bio.230.b: "Họ cùng lắm chỉ là công dân hạng hai."
 
- bio.235.name: "Bản Sao Vô Hình"
- bio.235.desc: "Một loạt vụ trộm cắp bí ẩn đã xảy ra tại các cơ sở nghiên cứu tuyệt mật của chúng ta. Không có dấu hiệu đột nhập, và các hệ thống an ninh không ghi nhận bất kỳ sự xâm nhập nào.\n\nTuy nhiên, các cuộc điều tra nội bộ đã phát hiện ra rằng thủ phạm là những bản sao nhân bản có khả năng tàng hình quang học bẩm sinh — một đột biến bất ngờ trong quá trình sản xuất bản sao.\n\nNhững bản sao này dường như đang thu thập các bí mật công nghệ cho một mục đích chưa rõ."
- bio.235.a: "Nâng cấp hệ thống phát hiện và bắt giữ các bản sao vô hình!"
+ bio.235.name: "Phá Hoại Tại Nhà Máy Nhân Bản!"
+ bio.235.desc: "Hoạt động sản xuất bản sao tại một trong những cơ sở năng suất cao nhất của chúng ta đã đột ngột phải ngừng lại do một sự cố gây thiệt hại nghiêm trọng.\n\nVì phần lớn quy trình vận hành đều được tự động hóa để tối ưu hiệu suất, đã không có ai can thiệp kịp thời vào thời khắc then chốt dẫn đến sự cố.\n\nVừa mới ra khỏi băng chuyền, một bản sao bị trượt chân và mắc kẹt vào hệ thống cơ khí, bị nghiền nát, gây dồn ứ dây chuyền và buộc toàn bộ dây chuyền sản xuất phải dừng hẳn."
+ bio.235.a: "Vụ việc này cần một cuộc điều tra toàn diện!"
  bio.235.a.tt: "Tốc độ tiến độ Tình huống §Y$genetic_ascension_situation$§! trong §Y12§! tháng: §R-50%§!"
  biomorphosis_stalled_tt: "Tốc độ tiến độ Tình huống §Y$genetic_ascension_situation$§! trong §Y12§! tháng:"
- bio.235.b: "Tìm cách liên lạc và chiêu mộ họ vào cơ quan tình báo của chúng ta."
+ bio.235.b: "Khôi phục sản xuất càng nhanh càng tốt!"
 
- bio.240.name: "Tiếng Gọi Của Rừng Sâu"
- bio.240.desc: "Những công dân trải qua các đột biến thích nghi với môi trường hoang dã đang bắt đầu cảm thấy sự thôi thúc mãnh liệt muốn từ bỏ cuộc sống đô thị văn minh để quay về với thiên nhiên.\n\nHàng ngàn người đang rời bỏ các thành phố, lập nên những cộng đồng tự cung tự cấp sâu trong các khu rừng nguyên sinh và vùng hoang dã xa xôi.\n\nSự di cư này đang làm sụt giảm lực lượng lao động tại các trung tâm công nghiệp lớn của chúng ta."
- bio.240.a: "Tôn trọng quyền tự do lựa chọn lối sống của họ."
- bio.240.b: "Cưỡng chế đưa họ trở lại làm việc tại các đô thị."
+ bio.240.name: "Khủng Hoảng Danh Tính"
+ bio.240.desc: "Các bản sao trên khắp đế chế đang báo cáo tình trạng bất ổn, vật lộn với ý thức về bản thân.\n\nHọ khao khát một danh tính vượt ra ngoài khuôn mẫu của người hiến tặng di truyền. Họ hoài nghi chính mục đích sống của mình, cảm thấy trống rỗng về các mục tiêu và hoài bão trong đời."
+ bio.240.a: "Chuyện này rất phổ biến. Hãy đi trị liệu tâm lý."
+ bio.240.b: "Họ nên tìm thấy ý nghĩa sống trong công việc của mình."
  bio.240.b.tt: "Mỗi §YThủ lĩnh £leader£§! thuộc Loài chính của Đế chế nhận §G+200§! Kinh nghiệm."
 
- bio.250.name: "Kén Ấp Bí Mật"
- bio.250.desc: "Một trinh sát hạm đội đã phát hiện một cấu trúc sinh học khổng lồ trôi dạt tại rìa của một hệ sao hẻo lánh. Quét sơ bộ cho thấy đây là một kén ấp cổ đại chứa các mẫu vật di truyền của hàng trăm loài sinh vật đã tuyệt chủng từ lâu.\n\nCác mẫu vật này có thể cung cấp những hiểu biết vô giá về lịch sử tiến hóa của thiên hà, nhưng cũng tiềm ẩn nguy cơ giải phóng các mầm bệnh cổ xưa nguy hiểm."
- bio.250.a: "Cẩn thận thu hồi và nghiên cứu các mẫu vật trong điều kiện cách ly tuyệt đối."
- bio.250.b: "Phá hủy nó từ xa để phòng ngừa mọi hiểm họa."
+ bio.250.name: "Bản Sao Ở Khắp Mọi Nơi!"
+ bio.250.desc: "Khi ngày càng nhiều bản sao hòa nhập vào dân số, lượng tài nguyên cần thêm để nuôi sống họ bắt đầu gây áp lực lên nền kinh tế.\n\nDù thách thức trước mắt không nhỏ, động lực kinh tế từ lực lượng lao động và thị trường tiêu dùng lớn hơn có thể đặt nền móng cho sự thịnh vượng lâu dài - miễn là chúng ta quản lý hiệu quả giai đoạn chuyển giao này."
+ bio.250.a: "Cơ sở hạ tầng của chúng ta phải mở rộng để đáp ứng nhu cầu."
+ bio.250.b: "Họ có thể tận hưởng cuộc sống ở các thuộc địa ngoài hành tinh."
 
  ### ADDITIONAL RANDOM EVENTS
  ## NON-HIVE
  # MUTATION
 
- bio.260.name: "Đồng Hóa Bản Sao"
- bio.260.desc: "Một đề xuất táo bạo được đưa ra bởi các cố vấn: sử dụng các bản sao nhân bản để thay thế toàn bộ lực lượng lao động chân tay nguy hiểm và nặng nhọc, cho phép các công dân gốc tập trung vào các hoạt động sáng tạo và quản lý.\n\nTuy nhiên, các nhà đạo đức học cảnh báo rằng điều này sẽ tạo ra một tầng lớp nô lệ nhân bản, làm xói mòn các giá trị đạo đức căn bản của nền văn minh chúng ta."
- bio.260.a: "Triển khai kế hoạch! Hiệu quả kinh tế là không thể chối từ."
+ bio.260.name: "Đột Biến Mất Kiểm Soát"
+ bio.260.desc: "Mọc chi tự phát. Biến động giữa các trạng thái vật chất. Biến thái đột ngột. Những báo cáo kiểu này tuy hiếm hoi nhưng không thể bị làm ngơ.\n\nCác thử nghiệm đột biến của chúng ta đang mang lại một số kết quả kém mong muốn trên khắp nền văn minh. Có lẽ việc mở khóa công cụ tùy ý chỉnh sửa gen bản thân đã vượt quá những gì chúng ta dự liệu ban đầu."
+ bio.260.a: "Những đột biến khác thường có thể thúc đẩy nghiên cứu của chúng ta."
  bio_260_opinion_tt: "Ý kiến của các đế chế §YPhái Tâm Linh§! đối với chúng ta thay đổi: §R-50§!"
- bio.260.b: "Bác bỏ đề xuất. Mọi sinh mệnh đều có phẩm giá."
+ bio.260.b: "Loại bỏ những sinh vật dị hợm đó."
  bio.260.b.tt: "Mỗi §YThủ lĩnh £leader£ Chuyên Chế§! nhận Đặc tính §Y$leader_trait_eager$§!."
 
  bio.265.name: "Đột Biến Xuất Chúng"
@@ -1070,7 +1070,7 @@
  bio.265.c: "Tìm hiểu cách họ đã làm điều này và nhân rộng nó."
 
  bio.270.name: "Truyền Thuyết Đô Thị Trỗi Dậy"
- bio.270.desc: "Hệ thống giám sát đã xác nhận sự tồn tại của một nhóm dân cư gồm những cá nhân bị biến đổi gen sinh sống trong các hệ thống cống ngầm đô thị — một sự hồi ứng đáng lo ngại đối với những truyền thuyết đô thị từng bị gạt bỏ từ lâu.\n\nPhát hiện này đã làm gia tăng căng thẳng xã hội, với việc những công dân bị đột biến rõ rệt báo cáo sự phân biệt đối xử ngày càng tăng khi nỗi sợ hãi về điều chưa biết leo thang. Tuy nhiên, những cá nhân này đã thể hiện sự khéo léo đáng kể, tận dụng khí cống ngầm để sản xuất tài nguyên và thích nghi với môi trường của họ theo những cách không ngờ tới."
+ bio.270.desc: "Hệ thống giám sát đã xác nhận có một nhóm người bị biến đổi gen đang sống trong mạng lưới cống ngầm đô thị — tiếng vọng đáng ngại của những lời đồn đại đô thị từng bị bác bỏ từ lâu.\n\nPhát hiện này đẩy căng thẳng xã hội lên cao, khi các công dân mang đột biến rõ rệt báo cáo tình trạng phân biệt đối xử gia tăng do nỗi sợ hãi trước điều chưa biết. Dẫu vậy, họ lại tỏ ra cực kỳ tháo vát khi tận dụng khí cống ngầm để sản xuất tài nguyên và thích nghi với môi trường theo những cách không ngờ tới."
  bio.270.a: "Quét sạch cống ngầm!"
  bio.270.b: "Những kẻ đột biến này có thể đã tìm ra điều gì đó..."
 
@@ -1137,13 +1137,13 @@
  bio.340.b: "Gia tăng sản xuất. Thúc đẩy các bản sao."
 
  bio.350.name: "Lớp Vỏ Rỗng"
- bio.350.desc: "Một số công nhân đã bị ảnh hưởng sau một tai nạn nhân bản nghiêm trọng. Tước đi nhận thức cao hơn và khả năng suy nghĩ phức tạp, những cá thể này giờ đây lơ lửng trong trạng thái tiền trí khôn nguyên thủy.\n\nTrong khi một số người trong bầy đàn cảm thấy nhẹ nhõm trước sự giản dị của tâm trí họ, những người khác lại coi việc tạo ra những cá thể như vậy là một sự lãng phí tài nguyên đáng tiếc."
+ bio.350.desc: "Một số cá thể công nhân đã bị ảnh hưởng sau một sự cố trục trặc tại một trong các trung tâm Nhân Bản chính của chúng ta. Các tạp chất di truyền bằng cách nào đó đã lọt vào quy trình sao chép, dẫn đến một mẻ bản sao được nuôi lớn mà không có khả năng tư duy.\n\nVề bản chất, chúng chỉ là các vật thể sinh học, hoàn toàn vô tri giác và không có chức năng nhận thức bậc cao. Cho đến khi sự việc được giải quyết triệt để và các trục trặc sản xuất được khắc phục, năng suất tại cơ sở này sẽ bị suy giảm."
  bio.350.a: "Điều này đem lại cảm giác... thật êm dịu."
- bio.350.a.tt: "100 £pop£ §HDân Cư Tiền Trí Khôn§! được tạo ra trên §Y[owner.capital_scope.GetName]§!."
+ bio.350.a.tt: "100 £pop£ §HDân Cư Tiền Trí Tuệ§! được tạo ra trên §Y[owner.capital_scope.GetName]§!."
  bio.350.b: "Nuôi cấy một mẻ mới."
 
  bio.365.name: "Siêu Hình Học Bầy Đàn"
- bio.365.desc: "Từ bên trong ý thức, một câu hỏi đã vang lên trong tâm trí bầy đàn: nếu chúng ta là tổng hòa của các bộ phận tạo nên mình, thì điều gì sẽ định nghĩa chúng ta khi các bộ phận đó liên tục bị đột biến và thay thế?\n\nMột số cá thể công nhân đang dành những tài nguyên nhận thức có giá trị để suy ngẫm về những câu hỏi siêu hình học này, làm chậm lại hiệu quả vận hành của chúng ta."
+ bio.365.desc: "Từ sâu trong ý thức chung, một câu hỏi trỗi dậy: liệu một ngày nào đó các bản sao có thay thế tất cả chúng ta không?\n\nNhững nỗ lực ban đầu trong sao chép di truyền đang diễn ra suôn sẻ đến mức chúng ta tự hỏi liệu phương thức sinh sôi hiệu quả này cuối cùng có lấn át tập quán tự nhiên của mình hay không.\n\nNếu vậy, một ngày nào đó bầy đàn sẽ không còn cá thể hiến tặng gốc nào nữa, chỉ còn những bản sao của bản sao của bản sao... Điều này có ý nghĩa gì đối với chúng ta với tư cách một giống loài? Một câu hỏi không lời giải đáp, và là mầm mống của bất đồng. Nhưng chúng ta không thể ngừng đặt câu hỏi ấy."
  bio.365.a: "Bản thân câu hỏi đã mang lại giá trị."
  bio.365.b: "Những câu hỏi như vậy chỉ là sự phân tâm."
 
@@ -1153,7 +1153,7 @@
 
  bio.375.name: "Kết Nối Sâu Sắc Hơn"
  bio.375.desc: "Chúng ta đã tạo ra một phát hiện mới. Bằng cách thao túng các gen cụ thể, chúng ta có thể mở rộng phạm vi ý thức của mình để mang lại cho chúng ta các giác quan nâng cao vượt ra ngoài những gì chúng ta từng nghĩ là giới hạn của giống loài.\n\nViệc thực hiện các đột biến này trên toàn bầy đàn sẽ đòi hỏi một lượng năng lượng lớn, nhưng làm như vậy có thể làm sâu sắc thêm sự hiểu biết của chúng ta về vũ trụ cũng như vị thế của chúng ta bên trong nó."
- bio.375.a: "Chi phí là không đáng kể. Tiến hành."
+ bio.375.a: "Chi phí không đáng kể. Triển khai đi."
  bio.375.b: "Quy trình không được phép vội vã."
  mod_planet_evaluators_physics_research_produces_add: "£physics_research£ $physics_research$ trên mỗi $pop_group_unit$ [evaluator.GetIcon] [evaluator.GetNamePlural]"
 
@@ -1172,7 +1172,7 @@
  bio.390.name: "Sức Mạnh Hay Trí Não"
  bio.390.desc: "Một cặp đột biến đã được xác định. Một biến thể nâng cao sức mạnh của các cá thể công nhân lao động chân tay, cải thiện đáng kể hiệu quả lao động. Biến thể còn lại mài sắc trí tuệ của các cá thể công nhân phức hợp, thúc đẩy khả năng giải quyết vấn đề và chiến lược.\n\nBầy đàn phải quyết định con đường nào để đón nhận."
  bio.390.a: "Sức mạnh là tiến bộ."
- bio.390.b: "Chúng ta tư duy, do đó chúng ta phồn vinh."
+ bio.390.b: "Chúng ta tư duy, nên chúng ta thịnh vượng."
 
  ### ADDITIONAL RANDOM EVENTS
  ## HIVE
@@ -1208,7 +1208,7 @@
  job_genomic_researcher_plural: "Các Nhà Nghiên Cứu Bộ Gen"
  job_genomic_researcher_with_icon: "£job_genomic_researcher£ $job_genomic_researcher$"
  job_genomic_researcher_plural_with_icon: "£job_genomic_researcher£ $job_genomic_researcher_plural$"
- job_genomic_researcher_desc: "$job_genomic_researcher_plural$ tiến hành nghiên cứu về tương lai di truyền của chúng ta."
+ job_genomic_researcher_desc: "$job_genomic_researcher_plural$ nghiên cứu tương lai di truyền của chúng ta."
  job_genomic_researcher_effect_desc: "£job_genomic_researcher£ $job_genomic_researcher_plural$ chuyển đổi $r_consumer_goods$ thành $r_society$ và $r_amenities$"
  job_genomic_researcher_situation_effect_desc: "£job_genomic_researcher£ $job_genomic_researcher_plural$ tăng §YTiến Độ Tình Huống Hàng Tháng Của $genetic_ascension_situation$§!"
  mod_job_genomic_researcher_add: "Việc làm $job_genomic_researcher$"
@@ -1219,7 +1219,7 @@
  job_genomic_drone_plural: "Các Cá Thể Nghiên Cứu Bộ Gen"
  job_genomic_drone_with_icon: "£job_genomic_drone£ $job_genomic_drone$"
  job_genomic_drone_plural_with_icon: "£job_genomic_drone£ $job_genomic_drone_plural$"
- job_genomic_drone_desc: "$job_genomic_drone_plural$ tiến hành nghiên cứu về tương lai di truyền của chúng ta."
+ job_genomic_drone_desc: "$job_genomic_drone_plural$ nghiên cứu tương lai di truyền của chúng ta."
  job_genomic_drone_effect_desc: "£job_genomic_drone£ $job_genomic_drone_plural$ chuyển đổi $r_food$ (hoặc tài nguyên tương đương) thành $r_society$ và $r_amenities$"
  job_genomic_drone_situation_effect_desc: "£job_genomic_drone£ $job_genomic_drone_plural$ tăng §YTiến Độ Tình Huống Hàng Tháng Của $genetic_ascension_situation$§!"
  mod_job_genomic_drone_add: "Việc làm $job_genomic_drone$"
@@ -1360,33 +1360,33 @@
  tr_purity_adopt: "Truyền Thống $tradition_purity$"
  tr_purity_finish: "Hoàn Thành Truyền Thống $tradition_purity$"
  tr_purity_finish_tt: "Cho phép thông qua ['concept_purity_authorities']\n[GetGenomicSwap]"
- tr_purity_finish_wilderness_tt: "£building£ §YCông trình§! và £district£ §YKhu hành chính§! cung cấp §YTốc độ Xây dựng§!: §G+3%§!\n£building£ §YCông trình§! và £district£ §YKhu hành chính§! cung cấp §YTốc độ Ban hành Nghị quyết§!: §G+3%§!\nTất cả £district£ ['concept_districts'] đều §Gkhông bị giới hạn§!"
+ tr_purity_finish_wilderness_tt: "£building£ §YCông trình§! và £district£ §YKhu vực§! tăng §YTốc độ Xây dựng§!: §G+3%§!\n£building£ §YCông trình§! và £district£ §YKhu vực§! tăng §YTốc độ Ban hành Quyết định§!: §G+3%§!\nMọi £district£ ['concept_districts'] đều §Gkhông bị giới hạn§!"
  tr_purity_exemplary_genetics: "Bộ Gen Mẫu Mực"
- tr_purity_exemplary_genetics_delayed: "Chúng ta sẽ trau dồi các tiêu chuẩn di truyền vô song, bảo đảm sự vượt trội của mình."
+ tr_purity_exemplary_genetics_delayed: "Chúng ta sẽ vun đắp những tiêu chuẩn di truyền vượt trội để bảo đảm vị thế ưu việt của mình."
  tr_purity_exemplary_genetics_tt: "$CAN_ALTER_POP_APPEARANCE$\n$CAN_DO_ADVANCED_GENE_MODDING$\nĐặc tính Loài Hữu cơ §YNâng cao§! được giảm chi phí"
  tr_purity_genotype_regeneration: "Tái Sinh Kiểu Gen"
  tr_purity_genotype_regeneration_delayed: "Chúng ta sẽ làm trẻ hóa và phục hồi sức sống cho vật liệu di truyền của mình."
  tr_purity_genotype_regeneration_tt: "$CAN_ASSIMILATE_HIVES$\nĐặc tính Loài Hữu cơ §YTích cực§! có thể được §YXóa bỏ§! bằng Biến Đổi Loài\nĐặc tính Loài Hữu cơ §YTiêu cực§! có thể được §YThêm vào§! bằng Biến Đổi Loài"
  tr_purity_genotype_regeneration_wilderness: "$tr_purity_genotype_regeneration$"
  tr_purity_genotype_regeneration_wilderness_delayed: "Với các nang di truyền được bảo vệ, các vi cộng sinh vật của chúng ta có thể thẩm thấu vào các cơ quan ngoại lai, biến đổi chúng, hoặc chữa lành chúng."
- tr_purity_genotype_regeneration_wilderness_tt: "Cho phép §YĐồng Hóa§! £pop£ §HDân Cư§! thành Tiền Trí Khôn\nĐặc tính Loài Hữu cơ §YTích cực§! có thể được §YXóa bỏ§! bằng Biến Đổi Loài\nĐặc tính Loài Hữu cơ §YTiêu cực§! có thể được §YThêm vào§! bằng Biến Đổi Loài"
+ tr_purity_genotype_regeneration_wilderness_tt: "Cho phép §YĐồng Hóa§! £pop£ §HDân Cư§! thành Tiền Trí Tuệ\nĐặc tính Loài Hữu cơ §YTích cực§! có thể được §YXóa bỏ§! bằng Biến Đổi Loài\nĐặc tính Loài Hữu cơ §YTiêu cực§! có thể được §YThêm vào§! bằng Biến Đổi Loài"
  tr_purity_imperfection_remediation_wilderness: "$tr_purity_imperfection_remediation$"
  tr_purity_imperfection_remediation_wilderness_delayed: "Nhổ tận gốc sự mất cân bằng trong hệ sinh thái của chúng ta cho phép đạt được những kỳ tích thậm chí còn lớn lao hơn."
  tr_purity_imperfection_remediation_wilderness_tt: "Quy mô Hành tinh Tối đa của §Y$decision_wilderness_expand$§!: §G+5§!"
  tr_purity_heightened_attributes: "Phẩm Chất Vượt Trội"
- tr_purity_heightened_attributes_delayed: "Nỗ lực theo đuổi sự thuần khiết mang lại cho chúng ta những thuộc tính thể chất và tinh thần được nâng cao.[GetHeightenedAttributesSwapTT]"
+ tr_purity_heightened_attributes_delayed: "Chúng ta sẽ cường hóa năng lực của mình để vươn tới sự hoàn mỹ sinh học."
  tr_purity_heightened_attributes_tt: "£mod_pop_bonus_workforce_mult£ $mod_organic_pop_bonus_workforce_mult$:\n$t$- trên mỗi Cấp bậc £building£ §YTòa Nhà Y Tế§!: §G+$@medical_workforce_mult|0%$§!\n$t$- từ £building£ §Y$building_genomic_facility$§!: §G+$@genomic_workforce_mult|0%$§!"
  tr_purity_imperfection_remediation: "Khắc Phục Khiếm Khuyết"
- tr_purity_imperfection_remediation_delayed: "Loại bỏ các khiếm khuyết di truyền bảo đảm giống loài của chúng ta đạt tới hình thái hoàn hảo nhất."
+ tr_purity_imperfection_remediation_delayed: "Chúng ta phải nhận diện mọi cá thể sai lệch di truyền và loại bỏ chúng."
  tr_purity_imperfection_remediation_tt: "Cho phép lựa chọn Chính sách §YThanh Trừng§! và Quyền Chủng Tộc tương ứng"
  tr_purity_imperfection_remediation_xenophile: "$tr_purity_imperfection_remediation$"
  tr_purity_imperfection_remediation_xenophile_delayed: "$tr_purity_imperfection_remediation_delayed$\n\n$GRANTED_BY$ $UNLOCKED_BY_PURITY$"
  has_purity_imperfection_remediation_tradition_tt: "Có truyền thống §Y$tr_purity_imperfection_remediation$§!"
  tr_purity_optimized_neurology: "Tối Ưu Hóa Thần Kinh"
- tr_purity_optimized_neurology_delayed: "Tinh chỉnh các lộ trình thần kinh cho phép chúng ta suy nghĩ và phản ứng với hiệu quả tối ưu.[GetOptimizedNeurologySwapTT]"
+ tr_purity_optimized_neurology_delayed: "Cấu trúc thần kinh của chúng ta cần được tinh chỉnh để đạt hiệu năng vận hành cao hơn."
 
  council_agenda_agenda_purity_perfection_name: "Nghị Trình Hoàn Thiện"
- council_agenda_agenda_purity_perfection_desc: "Mục tiêu tối thượng của chúng ta là đạt tới sự hoàn hảo di truyền. Mọi sai lệch khỏi chuẩn mực phải được sửa chữa."
+ council_agenda_agenda_purity_perfection_desc: "Chúng ta sẽ đón nhận sự thuần khiết ẩn chứa bên trong mã di truyền của chính mình."
  agenda_purity_perfection_unity_effect_tt: "Đối với mỗi £pop£ §HDân Cư Hữu Cơ§!: $NEW_LINE$- Nhận §Y$@perfection_protocols_base_reward|0$§! $r_unity$ trên mỗi Đặc tính Loài §YTích cực§!\n(Tối đa £unity£§Y25§! trên mỗi £pop£ §H$pop_group_unit$§!):"
  agenda_purity_perfection_society_effect_tt: "- Nhận §Y$@perfection_protocols_base_reward|0$§! $r_society$ trên mỗi Đặc tính Loài §YTiêu cực§!\n(Tối đa £society£§Y25§! trên mỗi £pop£ §H$pop_group_unit$§!):"
  agenda_purity_perfection_finish: "$council_agenda_agenda_purity_perfection_name$ $agenda_ref$"
@@ -1440,7 +1440,7 @@
  concept_cloning_biochemical_composure_clones: "$tr_cloning_biochemical_composure_clones$"
 
  ENABLES_BACKUP_CLONES: "Các Thủ lĩnh £leader£ có thể có ['concept_backup_clones']"
- LEADERS_GAIN_CLONES: "Các §YThủ lĩnh§! mới nhận Đặc tính §Y$leader_trait_has_backup_clone$§!"
+ LEADERS_GAIN_CLONES: "Mọi Thủ lĩnh đủ điều kiện sẽ nhận Đặc tính §Y$leader_trait_has_backup_clone$§!"
 
  concept_backup_clones: "$leader_trait_has_backup_clone_plural$"
  concept_backup_clones_desc: "- Thủ lĩnh mới có thể bắt đầu với đặc tính §Y$leader_trait_has_backup_clone$§! $NEW_LINE$- Thủ lĩnh có thể nhận đặc tính §Y$leader_trait_has_backup_clone$§! khi lên cấp $NEW_LINE$- Thủ lĩnh có đặc tính §Y$leader_trait_has_backup_clone$§! có thể tránh khỏi cái chết $NEW_LINE$- Thủ lĩnh có đặc tính §Y$leader_trait_legendary_leader$§! không thể nhân bản"
@@ -1503,8 +1503,8 @@
  tr_mutation_environmental_integration_2_tt: "$tr_mutation_environmental_integration_1_tt$\nNghị Trình Hội Đồng §Y$council_agenda_agenda_mutation_divergence_name$§! giờ đây cũng sẽ cấp Đặc tính Phù hợp Định cư §Y$trait_auto_hab_preference$§!"
  EXCEED_HABITABILITY_CAP_TT: "§Y$trait_auto_hab_preference$§! mang lại ['concept_adapted_habitability']"
  tr_mutation_environmental_integration_swap_tt: "\n\n§WTruyền thống này được nâng cấp nếu §H$concept_mutation_authorities$§! được thông qua.§!"
- HIGH_HABITABILITY_EFFECTS_TT: "ban tặng các hiệu ứng sau cho mỗi §G10%§! Độ Phù hợp Định cư vượt quá §G100%§!: $TABBED_NEW_LINE$- $MOD_POP_BONUS_WORKFORCE_MULT$: §G$@auto_adapted_production|2%$§!$TABBED_NEW_LINE$- $MOD_POP_HOUSING_USAGE_MULT$: §G$@auto_adapted_housing|2%$§!$TABBED_NEW_LINE$- $MOD_POP_AMENITIES_USAGE_MULT$: §G$@auto_adapted_amenities|%2$§!"
- TABBED_HIGH_HABITABILITY_EFFECTS_TT: "ban tặng các hiệu ứng sau cho mỗi §G10%§! Độ Phù hợp Định cư vượt quá §G100%§!: $TABBED_NEW_LINE$$t$- $MOD_POP_BONUS_WORKFORCE_MULT$: §G$@auto_adapted_production|2%$§!$TABBED_NEW_LINE$$t$- $MOD_POP_HOUSING_USAGE_MULT$: §G$@auto_adapted_housing|2%$§!$TABBED_NEW_LINE$$t$- $MOD_POP_AMENITIES_USAGE_MULT$: §G$@auto_adapted_amenities|%2$§!"
+ HIGH_HABITABILITY_EFFECTS_TT: "ban các hiệu ứng sau cho mỗi §G10%§! Độ Thích Nghi vượt quá §G100%§!: $TABBED_NEW_LINE$- $MOD_POP_BONUS_WORKFORCE_MULT$: §G$@auto_adapted_production|2%$§!$TABBED_NEW_LINE$- $MOD_POP_HOUSING_USAGE_MULT$: §G$@auto_adapted_housing|2%$§!$TABBED_NEW_LINE$- $MOD_POP_AMENITIES_USAGE_MULT$: §G$@auto_adapted_amenities|%2$§!"
+ TABBED_HIGH_HABITABILITY_EFFECTS_TT: "ban các hiệu ứng sau cho mỗi §G10%§! Độ Thích Nghi vượt quá §G100%§!: $TABBED_NEW_LINE$$t$- $MOD_POP_BONUS_WORKFORCE_MULT$: §G$@auto_adapted_production|2%$§!$TABBED_NEW_LINE$$t$- $MOD_POP_HOUSING_USAGE_MULT$: §G$@auto_adapted_housing|2%$§!$TABBED_NEW_LINE$$t$- $MOD_POP_AMENITIES_USAGE_MULT$: §G$@auto_adapted_amenities|%2$§!"
  tr_mutation_empowered_environmental_integration: "$tr_mutation_environmental_integration$ Cường Hóa"
  tr_mutation_empowered_environmental_integration_delayed: "$tr_mutation_environmental_integration_delayed$"
  tr_mutation_empowered_environmental_integration_tt: "[GetEmpoweredEnvironmentalIntegrationEffects]"
@@ -1517,7 +1517,7 @@
  tr_mutation_empowered_environmental_integration_evo_pred: "$tr_mutation_empowered_environmental_integration$"
  tr_mutation_empowered_environmental_integration_evo_pred_delayed: "$tr_mutation_empowered_environmental_integration_delayed$"
  tr_mutation_planned_polymorphism: "Đa Hình Có Kế Hoạch"
- tr_mutation_planned_polymorphism_delayed: "Bằng cách dự đoán nhu cầu sinh thái, chúng ta sẽ hướng dẫn các đột biến để lấp đầy các khoảng trống chức năng."
+ tr_mutation_planned_polymorphism_delayed: "Việc chủ động kích hoạt tính đa hình theo chiến lược sẽ tối ưu hóa các đặc tính di truyền của chúng ta."
  tr_mutation_planned_polymorphism_tt: "Hiệu ứng của ['concept_automodding_adaptive', Đặc Tính Thích Nghi] được gia tăng thành §G+$@adaptive_boosted_output|0%$§!\n$CAN_ASSIMILATE_HIVES$"
  tr_mutation_planned_polymorphism_evo_pred_tt: "Hiệu ứng của ['concept_automodding_malleable', Đặc Tính Dễ Biến Đổi] được gia tăng thành §G+15%§!\n$CAN_ASSIMILATE_HIVES$"
  tr_mutation_somatic_subversiveness: "Phá Cách Thể Tế Bào"
@@ -1534,7 +1534,7 @@
  has_mutation_nucleotide_isolation_tradition_tt: "Có truyền thống §Y$tr_mutation_nucleotide_isolation$§!"
  tr_mutation_unnatural_selection: "Chọn Lọc Phi Tự Nhiên"
  tr_mutation_unnatural_selection_delayed: "Chúng ta có sức mạnh định hướng tiến trình tiến hóa của mình thông qua đột biến có mục tiêu."
- tr_mutation_unnatural_selection_tt: "Có thể bỏ qua §YGiới Hạn Kiểu Hình§! khi thêm và xóa bỏ các Đặc tính ['concept_phenotype_traits'] bằng Biến Đổi Loài\nCó thể thêm các Đặc tính §YTiêu cực§! bằng Biến Đổi Loài\n$CAN_DO_ADVANCED_GENE_MODDING$\n$CAN_ALTER_POP_APPEARANCE$"
+ tr_mutation_unnatural_selection_tt: "Có thể bỏ qua §YGiới Hạn Kiểu Hình§! khi thêm và xóa bỏ các ['concept_phenotype_traits'] bằng Biến Đổi Loài\nCó thể thêm các Đặc tính §YTiêu cực§! bằng Biến Đổi Loài\n$CAN_DO_ADVANCED_GENE_MODDING$\n$CAN_ALTER_POP_APPEARANCE$"
  tr_mutation_unnatural_selection_evo_pred_tt: "Luôn có thể nhận được một ['concept_phenotype_traits', Đặc Tính Kiểu Hình] ngẫu nhiên từ Tình Huống §Y['concept_adaptive_evolution']§!."
 
  council_agenda_agenda_mutation_divergence_name: "Chỉ Thị Phân Hóa"
@@ -1585,13 +1585,13 @@
  concept_phenotype_traits_desc: "Đặc Tính Kiểu Hình là các Đặc tính Loài chỉ giới hạn cho một số Kiểu Hình Loài nhất định. Chúng thuộc các nhóm sau:$NEW_LINE$- ['concept_humanoid_phenotype_traits'] $NEW_LINE$- ['concept_mammalian_phenotype_traits'] $NEW_LINE$- ['concept_reptilian_phenotype_traits'] $NEW_LINE$- ['concept_arthropoid_phenotype_traits'] $NEW_LINE$- ['concept_avian_phenotype_traits'] $NEW_LINE$- ['concept_molluscoid_phenotype_traits']$NEW_LINE$- ['concept_plantoid_phenotype_traits'] $NEW_LINE$- ['concept_fungoid_phenotype_traits'] $NEW_LINE$- ['concept_lithoid_phenotype_traits'] $NEW_LINE$- ['concept_necroid_phenotype_traits'] $NEW_LINE$- ['concept_aquatic_phenotype_traits'] $NEW_LINE$- ['concept_toxoid_phenotype_traits'] $NEW_LINE$- ['concept_infernal_phenotype_traits']"
 
  concept_humanoid_phenotype_traits: "Đặc Tính Loài Nhân Hình"
- concept_humanoid_phenotype_traits_desc: "- ['trait:trait_familial']\n- ['trait:trait_genetic_memory']"
+ concept_humanoid_phenotype_traits_desc: "- ['trait:trait_familial']\n- ['trait:trait_genetic_memory']\n- ['trait:trait_nascent_stage']"
  concept_mammalian_phenotype_traits: "Đặc Tính Loài Thú Có Vú"
- concept_mammalian_phenotype_traits_desc: "- ['trait:trait_seasonal_dormancy']\n- ['trait:trait_familial']\n- ['trait:trait_genetic_memory']"
+ concept_mammalian_phenotype_traits_desc: "- ['trait:trait_seasonal_dormancy']\n- ['trait:trait_familial']\n- ['trait:trait_genetic_memory']\n- ['trait:trait_nascent_stage']"
  concept_reptilian_phenotype_traits: "Đặc Tính Loài Bò Sát"
- concept_reptilian_phenotype_traits_desc: "- ['trait:trait_egg_laying']\n- ['trait:trait_seasonal_dormancy']\n- ['trait:trait_camouflage']\n- ['trait:trait_chromalogs']"
+ concept_reptilian_phenotype_traits_desc: "- ['trait:trait_egg_laying']\n- ['trait:trait_seasonal_dormancy']\n- ['trait:trait_camouflage']\n- ['trait:trait_chromalogs']\n- ['trait:trait_nascent_stage']"
  concept_arthropoid_phenotype_traits: "Đặc Tính Loài Chân Đốt"
- concept_arthropoid_phenotype_traits_desc: "- ['trait:trait_camouflage']\n- ['trait:trait_chromalogs']\n- ['trait:trait_flight']\n- ['trait:trait_spatial_mastery']"
+ concept_arthropoid_phenotype_traits_desc: "- ['trait:trait_camouflage']\n- ['trait:trait_chromalogs']\n- ['trait:trait_flight']\n- ['trait:trait_spatial_mastery']\n- ['trait:trait_nascent_stage']"
  concept_avian_phenotype_traits: "Đặc Tính Loài Điểu Tộc"
  concept_avian_phenotype_traits_desc: "- ['trait:trait_egg_laying']\n- ['trait:trait_familial']\n- ['trait:trait_flight']\n- ['trait:trait_spatial_mastery']\n- ['trait:trait_hollow_bones']"
  concept_molluscoid_phenotype_traits: "Đặc Tính Loài Thân Mềm"
@@ -1618,7 +1618,7 @@
  automodding_habitability_tooltip_all: "['concept_automodding_habitability', $concept_automodding_habitability_plural$] tự động điều chỉnh theo £planet£ §YPhân Lớp Hành Tinh§! mà một £pop£ §HDân cư§! hiện đang sinh sống."
 
  trait_auto_hab_preference: "Độ Phù Hợp Định Cư Gây Đột Biến"
- trait_auto_hab_preference_tt_mod: "Độ Phù hợp Định cư Khí hậu Khô cằn: §Y$@auto_base|0%$§!\n$t$- Độ Phù hợp Định cư Khí hậu Ẩm ướt: §Y$@auto_base|0%$§!\n$t$- Độ Phù hợp Định cư Khí hậu Lạnh giá: §Y$@auto_base|0%$§!\n$t$- Độ Phù hợp Định cư $pc_nuked$: §Y$@auto_base|0%$§!\n$t$- Độ Phù hợp Định cư $pc_volcanic$: §Y$@auto_base|0%$§!"
+ trait_auto_hab_preference_tt_mod: "Độ Thích Nghi Khí hậu Khô cằn: §Y$@auto_base|0%$§!\n$t$- Độ Thích Nghi Khí hậu Ẩm ướt: §Y$@auto_base|0%$§!\n$t$- Độ Thích Nghi Khí hậu Lạnh giá: §Y$@auto_base|0%$§!\n$t$- Độ Thích Nghi $pc_nuked$: §Y$@auto_base|0%$§!\n$t$- Độ Thích Nghi $pc_volcanic$: §Y$@auto_base|0%$§!"
  trait_auto_hab_preference_tt_desc: "$automodding_habitability_tooltip_all$\n\n§Y$trait_auto_hab_preference$§! chọn các hiệu ứng điều chỉnh từ ['concept_automodding_hab_preference']."
  trait_auto_hab_preference_desc: "§LThiên hướng khí hậu được quyết định bởi hàng niên kỷ tiến hóa, thiết kế, thao túng di truyền khéo léo hoặc, trong trường hợp này, các tác nhân retrovirus mang lại sự thích nghi môi trường nhanh nhạy.§!"
 
@@ -1631,51 +1631,51 @@
  auto_base_penalty_sum_tt: "§R$@auto_base_penalty_sum|0%$§!"
 
  trait_auto_wet_preference: "Đột Biến Khí Hậu Ẩm Ướt"
- trait_auto_wet_preference_tt: "Độ Phù hợp Định cư Khí hậu Khô cằn: $auto_base_penalty_sum_tt$\n$t$- Độ Phù hợp Định cư Khí hậu Ẩm ướt: $auto_base_bonus_sum_tt$\n$t$- Độ Phù hợp Định cư Khí hậu Lạnh giá: $auto_base_penalty_sum_tt$\n$t$- Độ Phù hợp Định cư $pc_nuked$: $auto_base_penalty_sum_tt$\n$t$- Độ Phù hợp Định cư $pc_volcanic$: $auto_base_penalty_sum_tt$"
+ trait_auto_wet_preference_tt: "Độ Thích Nghi Khí hậu Khô cằn: $auto_base_penalty_sum_tt$\n$t$- Độ Thích Nghi Khí hậu Ẩm ướt: $auto_base_bonus_sum_tt$\n$t$- Độ Thích Nghi Khí hậu Lạnh giá: $auto_base_penalty_sum_tt$\n$t$- Độ Thích Nghi $pc_nuked$: $auto_base_penalty_sum_tt$\n$t$- Độ Thích Nghi $pc_volcanic$: $auto_base_penalty_sum_tt$"
  trait_auto_wet_preference_desc: "$trait_auto_hab_preference_desc$"
 
  trait_auto_cold_preference: "Đột Biến Khí Hậu Lạnh Giá"
- trait_auto_cold_preference_tt: "Độ Phù hợp Định cư Khí hậu Khô cằn: $auto_base_penalty_sum_tt$\n$t$- Độ Phù hợp Định cư Khí hậu Ẩm ướt: $auto_base_penalty_sum_tt$\n$t$- Độ Phù hợp Định cư Khí hậu Lạnh giá: $auto_base_bonus_sum_tt$\n$t$- Độ Phù hợp Định cư $pc_nuked$: $auto_base_penalty_sum_tt$\n$t$- Độ Phù hợp Định cư $pc_volcanic$: $auto_base_penalty_sum_tt$"
+ trait_auto_cold_preference_tt: "Độ Thích Nghi Khí hậu Khô cằn: $auto_base_penalty_sum_tt$\n$t$- Độ Thích Nghi Khí hậu Ẩm ướt: $auto_base_penalty_sum_tt$\n$t$- Độ Thích Nghi Khí hậu Lạnh giá: $auto_base_bonus_sum_tt$\n$t$- Độ Thích Nghi $pc_nuked$: $auto_base_penalty_sum_tt$\n$t$- Độ Thích Nghi $pc_volcanic$: $auto_base_penalty_sum_tt$"
  trait_auto_cold_preference_desc: "$trait_auto_hab_preference_desc$"
 
  trait_auto_dry_preference: "Đột Biến Khí Hậu Khô Cằn"
- trait_auto_dry_preference_tt: "Độ Phù hợp Định cư Khí hậu Khô cằn: $auto_base_bonus_sum_tt$\n$t$- Độ Phù hợp Định cư Khí hậu Ẩm ướt: $auto_base_penalty_sum_tt$\n$t$- Độ Phù hợp Định cư Khí hậu Lạnh giá: $auto_base_penalty_sum_tt$\n$t$- Độ Phù hợp Định cư $pc_nuked$: $auto_base_penalty_sum_tt$\n$t$- Độ Phù hợp Định cư $pc_volcanic$: $auto_base_penalty_sum_tt$"
+ trait_auto_dry_preference_tt: "Độ Thích Nghi Khí hậu Khô cằn: $auto_base_bonus_sum_tt$\n$t$- Độ Thích Nghi Khí hậu Ẩm ướt: $auto_base_penalty_sum_tt$\n$t$- Độ Thích Nghi Khí hậu Lạnh giá: $auto_base_penalty_sum_tt$\n$t$- Độ Thích Nghi $pc_nuked$: $auto_base_penalty_sum_tt$\n$t$- Độ Thích Nghi $pc_volcanic$: $auto_base_penalty_sum_tt$"
  trait_auto_dry_preference_desc: "$trait_auto_hab_preference_desc$"
 
  trait_auto_pc_nuked_preference: "Đột Biến $pc_nuked$"
- trait_auto_pc_nuked_preference_tt: "Độ Phù hợp Định cư $pc_nuked$: $auto_base_bonus_sum_tt$\n$t$- Độ Phù hợp Định cư Khí hậu Khô cằn: $auto_base_penalty_sum_tt$\n$t$- Độ Phù hợp Định cư Khí hậu Ẩm ướt: $auto_base_penalty_sum_tt$\n$t$- Độ Phù hợp Định cư Khí hậu Lạnh giá: $auto_base_penalty_sum_tt$\n$t$- Độ Phù hợp Định cư $pc_volcanic$: $auto_base_penalty_sum_tt$"
+ trait_auto_pc_nuked_preference_tt: "Độ Thích Nghi Khí hậu Khô cằn: $auto_base_penalty_sum_tt$\n$t$- Độ Thích Nghi Khí hậu Ẩm ướt: $auto_base_penalty_sum_tt$\n$t$- Độ Thích Nghi Khí hậu Lạnh giá: $auto_base_penalty_sum_tt$\n$t$- Độ Thích Nghi $pc_nuked$: $auto_base_bonus_sum_tt$\n$t$- Độ Thích Nghi $pc_volcanic$: $auto_base_penalty_sum_tt$"
  trait_auto_pc_nuked_preference_desc: "$trait_auto_hab_preference_desc$"
 
- IDEAL_PREFERENCE_TT: "Độ Phù hợp Định cư Khí hậu Khô cằn: $auto_base_penalty_sum_tt$\n$t$- Độ Phù hợp Định cư Khí hậu Ẩm ướt: $auto_base_penalty_sum_tt$\n$t$- Độ Phù hợp Định cư Khí hậu Lạnh giá: $auto_base_penalty_sum_tt$\n$t$- Độ Phù hợp Định cư $pc_nuked$: $auto_base_penalty_sum_tt$\n$t$- Độ Phù hợp Định cư $pc_volcanic$: $auto_base_penalty_sum_tt$"
+ IDEAL_PREFERENCE_TT: "Độ Thích Nghi Khí hậu Khô cằn: $auto_base_penalty_sum_tt$\n$t$- Độ Thích Nghi Khí hậu Ẩm ướt: $auto_base_penalty_sum_tt$\n$t$- Độ Thích Nghi Khí hậu Lạnh giá: $auto_base_penalty_sum_tt$\n$t$- Độ Thích Nghi $pc_nuked$: $auto_base_penalty_sum_tt$\n$t$- Độ Thích Nghi $pc_volcanic$: $auto_base_penalty_sum_tt$"
 
  trait_auto_pc_gaia_preference: "Đột Biến $pc_gaia$"
- trait_auto_pc_gaia_preference_tt: "Độ Phù hợp Định cư $pc_gaia$: $auto_ideal_bonus_tt$\n$t$- $IDEAL_PREFERENCE_TT$"
+ trait_auto_pc_gaia_preference_tt: "Độ Thích Nghi $pc_gaia$: $auto_ideal_bonus_tt$\n$t$- $IDEAL_PREFERENCE_TT$"
  trait_auto_pc_gaia_preference_desc: "$trait_auto_hab_preference_desc$"
 
  trait_auto_pc_habitat_preference: "Đột Biến $pc_habitat$"
- trait_auto_pc_habitat_preference_tt: "Độ Phù hợp Định cư $pc_habitat$: $auto_base_tt$\n$t$- $IDEAL_PREFERENCE_TT$"
+ trait_auto_pc_habitat_preference_tt: "Độ Thích Nghi $pc_habitat$: $auto_base_tt$\n$t$- $IDEAL_PREFERENCE_TT$"
  trait_auto_pc_habitat_preference_desc: "$trait_auto_hab_preference_desc$"
 
  trait_auto_pc_city_preference: "Đột Biến $pc_city$"
- trait_auto_pc_city_preference_tt: "Độ Phù hợp Định cư $pc_city$: $auto_ideal_bonus_tt$\n$t$- $IDEAL_PREFERENCE_TT$"
+ trait_auto_pc_city_preference_tt: "Độ Thích Nghi $pc_city$: $auto_ideal_bonus_tt$\n$t$- $IDEAL_PREFERENCE_TT$"
  trait_auto_pc_city_preference_desc: "$trait_auto_hab_preference_desc$"
  trait_auto_pc_relic_preference: "Đột Biến $pc_relic$"
- trait_auto_pc_relic_preference_tt: "Độ Phù hợp Định cư $pc_relic$: $auto_ideal_bonus_tt$\n$t$- $IDEAL_PREFERENCE_TT$"
+ trait_auto_pc_relic_preference_tt: "Độ Thích Nghi $pc_relic$: $auto_ideal_bonus_tt$\n$t$- $IDEAL_PREFERENCE_TT$"
  trait_auto_pc_relic_preference_desc: "$trait_auto_hab_preference_desc$"
  trait_auto_pc_hive_preference: "Đột Biến $pc_hive$"
- trait_auto_pc_hive_preference_tt: "Độ Phù hợp Định cư $pc_hive$: $auto_ideal_bonus_tt$\n$t$- $IDEAL_PREFERENCE_TT$"
+ trait_auto_pc_hive_preference_tt: "Độ Thích Nghi $pc_hive$: $auto_ideal_bonus_tt$\n$t$- $IDEAL_PREFERENCE_TT$"
  trait_auto_pc_hive_preference_desc: "$trait_auto_hab_preference_desc$"
  trait_auto_pc_ringworld_habitable_preference: "Đột Biến Thế Giới Vành Đai"
- trait_auto_pc_ringworld_habitable_preference_tt: "Độ Phù hợp Định cư Thế Giới Vành Đai: $auto_ideal_bonus_tt$\n$t$- $IDEAL_PREFERENCE_TT$"
+ trait_auto_pc_ringworld_habitable_preference_tt: "Độ Thích Nghi Thế Giới Vành Đai: $auto_ideal_bonus_tt$\n$t$- $IDEAL_PREFERENCE_TT$"
  trait_auto_pc_ringworld_habitable_preference_desc: "$trait_auto_hab_preference_desc$"
  trait_auto_pc_cosmogenesis_world_preference: "Đột Biến $pc_cosmogenesis_world$"
- trait_auto_pc_cosmogenesis_world_preference_tt: "Độ Phù hợp Định cư $pc_cosmogenesis_world$: $auto_ideal_bonus_tt$\n$t$- $IDEAL_PREFERENCE_TT$"
+ trait_auto_pc_cosmogenesis_world_preference_tt: "Độ Thích Nghi $pc_cosmogenesis_world$: $auto_ideal_bonus_tt$\n$t$- $IDEAL_PREFERENCE_TT$"
  trait_auto_pc_cosmogenesis_world_preference_desc: "$trait_auto_hab_preference_desc$"
  trait_auto_pc_volcanic_preference: "Đột Biến $pc_volcanic$"
- trait_auto_pc_volcanic_preference_tt: "Độ Phù hợp Định cư Khí hậu Khô cằn: $auto_base_penalty_sum_tt$\n$t$- Độ Phù hợp Định cư Khí hậu Ẩm ướt: $auto_base_penalty_sum_tt$\n$t$- Độ Phù hợp Định cư Khí hậu Lạnh giá: $auto_base_penalty_sum_tt$\n$t$- Độ Phù hợp Định cư $pc_nuked$: $auto_base_penalty_sum_tt$\n$t$- Độ Phù hợp Định cư $pc_volcanic$: $auto_base_bonus_sum_tt$"
+ trait_auto_pc_volcanic_preference_tt: "Độ Thích Nghi Khí hậu Khô cằn: $auto_base_penalty_sum_tt$\n$t$- Độ Thích Nghi Khí hậu Ẩm ướt: $auto_base_penalty_sum_tt$\n$t$- Độ Thích Nghi Khí hậu Lạnh giá: $auto_base_penalty_sum_tt$\n$t$- Độ Thích Nghi $pc_nuked$: $auto_base_penalty_sum_tt$\n$t$- Độ Thích Nghi $pc_volcanic$: $auto_base_bonus_sum_tt$"
  trait_auto_pc_volcanic_preference_desc: "$trait_auto_hab_preference_desc$"
  trait_auto_pc_ark_preference: "Đột Biến $pc_ark$"
- trait_auto_pc_ark_preference_tt: "Độ Phù hợp Định cư $pc_ark$: §G$@auto_base|0%$§!\n$t$- $IDEAL_PREFERENCE_TT$"
+ trait_auto_pc_ark_preference_tt: "Độ Thích Nghi $pc_ark$: §G$@auto_base|0%$§!\n$t$- $IDEAL_PREFERENCE_TT$"
  trait_auto_pc_ark_preference_desc: "$trait_auto_hab_preference_desc$"
 
  # Advanced Authorities
@@ -1706,17 +1706,17 @@
  auth_bio_oligarchic_purity_desc: "Quyền lực tuyệt đối phải được trao cho tầng lớp tinh hoa được định đoạt bởi di truyền, những người bảo hộ thuần khiết nhất và tài năng nhất cho vận mệnh của nền văn minh này. Bên dưới họ, mỗi công dân hoàn thành một vai trò đã được định sẵn, được đo ni đóng giày tỉ mỉ theo tiềm năng di truyền kế thừa của họ. Sự mãn nguyện không đến từ tham vọng, mà từ việc chấp nhận sứ mệnh được giao phó."
  eugenic_political_power_effects: "$pop_effects_from_purity_header$ $TABBED_NEW_LINE$- $MOD_POP_BONUS_WORKFORCE_MULT$: $plus_minus_icon$§Y$@purity_traits_bonus_workforce_mult|2%$§! $DOUBLE_NEW_LINE$$authority_grants_genetic_purist_tt$ $TABBED_NEW_LINE$- $MOD_COUNCIL_AGENDA_PROGRESS_SPEED$: $plus_minus_icon$§Y$@purity_traits_council_speed|Y1%$§!"
 
- auth_bio_dictatorial_purity: "Chuyên Chế Tiến Hóa Định Hướng"
+ auth_bio_dictatorial_purity: "Tư Pháp Di Truyền"
  auth_bio_dictatorial_purity_tt: "$pop_effects_from_purity_header$ $TABBED_NEW_LINE$£society£ Nghiên cứu Xã hội được tạo ra mỗi $pop_group_unit$ £pop£ Pop: $plus_minus_icon$§Y$@purity_traits_resource$§! $DOUBLE_NEW_LINE$$authority_grants_genetic_purist_tt$ $TABBED_NEW_LINE$- $MOD_PLANET_CRIME_ADD$ Hành tinh: $minus_plus_icon$§Y5.0§! $TABBED_NEW_LINE$- $MOD_PLANET_CRIME_ADD$ Tinh khu: $minus_plus_icon$§Y2.5§! $TABBED_NEW_LINE$- $MOD_PLANET_STABILITY_ADD$ Hành tinh: $plus_minus_icon$§Y5.0§! $TABBED_NEW_LINE$- $MOD_PLANET_STABILITY_ADD$ Tinh khu: $plus_minus_icon$§Y2.5§!"
- auth_bio_dictatorial_purity_desc: "Sự phát triển của loài ta là một quá trình được hiệu chỉnh nghiêm ngặt hướng tới sự ưu việt không thể lay chuyển. Dưới sự dẫn dắt của một nhà lãnh đạo độc tôn, xã hội kiên định loại bỏ mọi khiếm khuyết di truyền, thúc đẩy sự tiến hóa với quyết tâm sắt đá. Không khoan nhượng cho sự suy thoái, mọi thế hệ đều là minh chứng sống động cho mục đích tối cao của nền văn minh."
+ auth_bio_dictatorial_purity_desc: "Chính phủ này sử dụng dữ liệu di truyền và sinh trắc học như công cụ thực thi công lý phòng ngừa, rà soát mã di truyền của từng công dân để tìm khuynh hướng phạm tội. Bằng cách can thiệp trước khi vi phạm xảy ra, nó bảo đảm trật tự thông qua sự giám sát tỉ mỉ. Công lý đích thực không mang tính đối phó mà mang tính ngăn ngừa, bảo vệ xã hội bằng cách triệt tiêu tội phạm ngay từ gốc rễ."
 
  auth_bio_imperial_purity: "Vương Triều Huyết Mạch"
- auth_bio_imperial_purity_tt: "Hiệu ứng của £leader£ §Y$imperial_ruler$§! và §YNgười Kế Vị§! từ ['concept_genetic_purity']:$TABBED_NEW_LINE$- $MOD_LEADER_SKILL_ADD$: $plus_minus_icon$§Y$@purity_traits_imperial_level|2$§! $DOUBLE_NEW_LINE$£leader£ Lãnh đạo thuộc §YChủng Loài Của [Ruler.GetTitle]§! của chúng ta nhận được đặc điểm §Y$imperial_bloodline$§!\nHiệu ứng của £leader£ §YHuyết Mạch Hoàng Gia§! từ ['concept_genetic_purity']: $TABBED_NEW_LINE$- $MOD_LEADER_LIFESPAN_MULT$: $plus_minus_icon$§Y$@purity_traits_imperial_bloodline|1%$§! $TABBED_NEW_LINE$- $MOD_LEADER_SPECIES_EXP_GAIN$: $plus_minus_icon$§Y$@purity_traits_imperial_bloodline|1%$§!"
- auth_bio_imperial_purity_desc: "Quyền thống trị của đế vương bắt nguồn từ sự thuần khiết tuyệt đối của dòng máu hoàng gia. Trải qua vô số thế hệ được chọn lọc cẩn trọng, dòng dõi tối cao này là đỉnh cao của sự hoàn hảo di truyền. Ngai vàng truyền từ thế hệ này sang thế hệ khác như một minh chứng sống động cho tính ưu việt của dòng dõi, ngự trị không thể thách thức trên đỉnh kim tự tháp tiến hóa."
+ auth_bio_imperial_purity_tt: "Hiệu ứng của £leader£ §Y$imperial_ruler$§! và §YNgười Kế Vị§! từ ['concept_genetic_purity']:$TABBED_NEW_LINE$- $MOD_LEADER_SKILL_ADD$: $plus_minus_icon$§Y$@purity_traits_imperial_level|2$§! $DOUBLE_NEW_LINE$£leader£ Lãnh đạo thuộc §YChủng loài của [Ruler.GetTitle]§! nhận được đặc điểm §Y$imperial_bloodline$§!\nHiệu ứng của £leader£ §YHuyết Mạch Hoàng Gia§! từ ['concept_genetic_purity']: $TABBED_NEW_LINE$- $MOD_LEADER_LIFESPAN_MULT$: $plus_minus_icon$§Y$@purity_traits_imperial_bloodline|1%$§! $TABBED_NEW_LINE$- $MOD_LEADER_SPECIES_EXP_GAIN$: $plus_minus_icon$§Y$@purity_traits_imperial_bloodline|1%$§!"
+ auth_bio_imperial_purity_desc: "Đề cao sự ưu việt di truyền, chính phủ này kéo dài tuổi thọ cho các lãnh đạo của mình đồng thời theo đuổi không ngừng nghỉ sự hoàn hảo sinh học. Sự thịnh vượng của xã hội phụ thuộc vào sự sinh tồn và nhân rộng của chỉ những nguồn gen tinh túy nhất, bảo đảm một tương lai được định hình bởi tính thượng đẳng. Sự sàng lọc không khoan nhượng đối với vốn gen bảo đảm sự tiến bộ, với trường thọ và sự hoàn mỹ là phần thưởng tối thượng."
 
- auth_bio_corporate_purity: "Tập Đoàn Phả Hệ Thuần Chủng"
+ auth_bio_corporate_purity: "Tập Đoàn Nội Tạng"
  auth_bio_corporate_purity_tt: "$organic_leaders_have_trade_upkeep$\n\n$pop_effects_from_purity_header$ $TABBED_NEW_LINE$- $r_trade$ Được tạo ra mỗi $pop_group_unit$ £pop£ Pop: $plus_minus_icon$§Y$@purity_traits_resource$§! $DOUBLE_NEW_LINE$"
- auth_bio_corporate_purity_desc: "Trong tập đoàn này, di truyền học là một ngành kinh doanh có lợi nhuận cao. Bằng cách thương mại hóa các dòng giống thuần chủng và các mẫu vật hoàn hảo, họ tạo ra nguồn thu từ chính bản thiết kế của sự sống. Từ các liệu trình tinh lọc phả hệ cho giới thượng lưu đến việc bán các dòng gen cao cấp, họ phục vụ cho những người mua tha thiết, đảm bảo rằng mọi tài sản di truyền đều mang lại lợi nhuận tối đa."
+ auth_bio_corporate_purity_desc: "Siêu tập đoàn này đã hoàn thiện nghệ thuật thương mại hóa chính sự sống, nuôi cấy nội tạng vì lợi nhuận. Nội tạng chất lượng thượng hạng mang về mức giá cao ngất ngưởng, trong khi các tài sản \"dư thừa\" có thể tìm đường ra chợ đen. Những kẻ môi giới trong bóng tối và các bác sĩ phẫu thuật chợ đen ăn nên làm ra, phục vụ những khách hàng tuyệt vọng và bảo đảm không một tài sản nào bị lãng phí."
 
  # Cloning
 
@@ -1728,13 +1728,13 @@
  auth_bio_oligarchic_cloning_desc: "Xã hội này đảm bảo sự cai trị vĩnh cửu của giới tinh hoa bằng cách neo giữ quyền lực trong huyết mạch bất đoạn của những bản sao ưu việt. Công nghệ nhân bản bảo tồn và hoàn thiện di sản di truyền của họ, tạo ra sự tiếp nối lãnh đạo liền mạch. Mọi vị trí quyền lực đều do một phiên bản cải tiến của cùng một dòng máu cao quý nắm giữ, củng cố vị thế thống trị của họ qua nhiều thế hệ."
  auth_bio_dictatorial_cloning: "Quy Thuần Đồng Nhất"
  auth_bio_dictatorial_cloning_tt: "$ENABLES_BACKUP_CLONES$\n$AVAILABLE_POLICIES$ §Y$policy_homogenous_class$§!"
- auth_bio_dictatorial_cloning_desc: "Lòng trung thành tuyệt đối được đảm bảo thông qua quá trình sàng lọc di truyền tỉ mỉ, chỉ những cá thể được lập trình sẵn để phục tùng vô điều kiện mới được chọn làm nguồn nhân bản. Điều này tạo nên một xã hội tự duy trì, nơi nổi loạn không chỉ khó xảy ra mà còn là điều bất khả thi về mặt sinh học, bảo đảm sự hài hòa vĩnh cửu từ chính cấu trúc thiết kế của các công dân."
+ auth_bio_dictatorial_cloning_desc: "Lòng trung thành tuyệt đối được bảo đảm nhờ sàng lọc di truyền tỉ mỉ, chỉ những cá thể được lập trình sẵn để phục tùng vô điều kiện mới được chọn làm nguồn nhân bản. Điều này tạo nên một xã hội tự duy trì, nơi nổi loạn không chỉ khó xảy ra mà còn không thể xảy ra về mặt sinh học, bảo đảm sự hài hòa lâu dài ngay từ bản thiết kế của công dân."
  auth_bio_imperial_cloning: "Kế Thừa Bất Tận"
  auth_bio_imperial_cloning_tt: "$ENABLES_BACKUP_CLONES$\nĐặc điểm §Y$leader_trait_backup_clone_imperial$§! không bị gia tăng hình phạt"
  auth_bio_imperial_cloning_desc: "Uy quyền chính đáng không thể bàn cãi của đấng cai trị được bảo tồn thông qua nhân bản, với mỗi thế hệ của đấng tối cao kế thừa trí tuệ và những chiến tích từ tiền kiếp của họ. Sự tiếp nối lãnh đạo liền mạch này đảm bảo sự thăng tiến không ngừng của xã hội, duy trì một thời kỳ hoàng kim vĩnh cửu dưới sự trị vì sáng suốt của họ."
  auth_bio_corporate_cloning: "Hiệp Hội Nhân Bản"
  auth_bio_corporate_cloning_tt: "$organic_leaders_have_trade_upkeep$\n$ENABLES_BACKUP_CLONES$\n$mod_planet_jobs_trade_produces_mult$ từ £building£ ['building:building_clone_vats']: §G+$@replicatory_association_trade_mult|0%$§!\n£mod_planet_amenities_add£ Tiện nghi Hành tinh từ £building£ §Y$building_clone_vats$§!: §G+$@replicatory_association_amenities_add|0$§!\n$AVAILABLE_POLICIES$ §Y$policy_replicatory_association_insurance$§!"
- auth_bio_corporate_cloning_desc: "Sự tiện lợi và thoải mái vô song giờ đây đã nằm trong tầm tay. Hãy sở hữu một bản sao của chính bạn để dự phòng bộ phận hoặc đặt hàng một bản sao của người thân đã khuất. Siêu tập đoàn này cam kết độ chính xác 93% trong mỗi lần nhân bản, kết hợp công nghệ tiên tiến với lời hứa về sự an ủi thông qua quá trình sao chép chuẩn xác."
+ auth_bio_corporate_cloning_desc: "Sự tiện lợi và thoải mái bậc nhất nay đã nằm trong tầm tay. Hãy sở hữu một bản sao của chính bạn để thay thế bộ phận hoặc đặt làm bản sao của người thân đã khuất. Siêu tập đoàn này cam kết độ chính xác 93% trong mỗi lần nhân bản, kết hợp công nghệ tiên tiến với niềm an ủi từ việc sao chép chuẩn xác."
 
  AUTHORITY_HAS_CLONE: "$t$Khi §YLãnh Đạo Qua Đời§!, một §Y$leader_trait_backup_clone_imperial$§! sẽ trở thành Đấng Cai Trị mới. $TABBED_NEW_LINE$§Y$leader_trait_backup_clone_imperial_plural$§! được giảm ['concept_clone_leader_degradation', Sự Suy Thoái]."
 
@@ -1755,7 +1755,7 @@
  ruler_upkeep_skill_header_energy: "£leader£ Chi phí duy trì $i_energy$ của Đấng Cai Trị mỗi Cấp Kỹ Năng:"
 
  policy_homogenous_class: "Chương Trình Nhân Bản Đồng Nhất"
- policy_homogenous_class_desc: "Xác định tầng lớp nào trong xã hội được nhân bản đại trà để phục vụ mục tiêu chung của nhà nước."
+ policy_homogenous_class_desc: "Tinh chỉnh cẩn thận bộ gen nền tảng dùng để duy trì các bản sao của lãnh đạo cho phép tối ưu hóa một đội ngũ cán bộ tinh tuyển."
  homogenous_class_scientists: "Pháp Điển Khoa Học"
  homogenous_class_scientists_name: "$homogenous_class_scientists$"
  homogenous_class_scientists_desc: "Hiệu ứng cho §Y$leader_trait_has_backup_clone_plural$§! của $scientist_plural_with_icon$: $TABBED_NEW_LINE$- $society_upkeep_skill_header$ §R+$@homogenous_clone_upkeep|0$§! $TABBED_NEW_LINE$- Được giảm ['concept_clone_leader_degradation', Sự Suy Thoái]"
@@ -1779,7 +1779,7 @@
  auth_bio_democratic_mutation: "Tự Do Đa Dạng Sinh Học"
  auth_bio_democratic_mutation_desc: "Xã hội này tuân theo một nguyên lý: hình thể của mỗi cá nhân là một thánh đường do chính họ làm chủ, được thiết kế và điều khiển theo ý muốn. Dưới khuôn khổ tự do không ràng buộc và sự hỗ trợ vững chắc, các công dân được trao quyền để hiện thực hóa tiềm năng độc nhất của mình, tự do định hình bản thân và tương lai."
  auth_bio_oligarchic_mutation: "Bộ Chỉ Huy Xúc Tác"
- auth_bio_oligarchic_mutation_desc: "Quyền lực tập trung vào một tầng lớp tinh hoa mang các đột biến gen ưu việt, trao cho họ thẩm quyền vô song. Vận hành ngoài giới hạn của luật pháp thông thường, họ sử dụng khả năng của mình để bảo vệ và định hướng xã hội, tiến hành bất kỳ hành động nào được coi là cần thiết nhằm đảm bảo sự sinh tồn và thịnh vượng."
+ auth_bio_oligarchic_mutation_desc: "Quyền lực tập trung vào tầng lớp tinh hoa mang các đột biến gen ưu việt, trao cho họ thẩm quyền tối cao. Hoạt động vượt ngoài khuôn khổ luật pháp thông thường, họ dùng năng lực của mình để bảo vệ và dẫn dắt xã hội, sẵn sàng làm bất cứ điều gì cần thiết để bảo đảm sự sinh tồn và thịnh vượng."
  auth_bio_dictatorial_mutation: "Ủy Quyền Lai Tạo"
  auth_bio_dictatorial_mutation_desc: "Xã hội này xem đột biến gen là viên đá tảng cho sự tiến bộ. Những kẻ an phận với những gì tự nhiên ban tặng sẽ đối mặt với án giam giữ tức khắc hoặc bị tiêu hủy, nhằm đảm bảo rằng chỉ những kẻ ưu việt về di truyền mới được đóng góp vào nỗ lực không ngừng nghỉ hướng tới sự hoàn hảo của giống loài."
  auth_bio_dictatorial_mutation_tt: "\n£crime£ Tội phạm từ [enforcer.GetIcon] [enforcer.GetName] §G-5§!\n$auth_mutation_habitability_tt$"
@@ -1817,10 +1817,10 @@
  # Hive Advanced Authorities
 
  auth_bio_hive_purity: "Nhất Thể Thuần Khiết"
- auth_bio_hive_purity_desc: "Một tâm thức thống nhất sinh ra từ cấu trúc di truyền hoàn mỹ. Sự hòa hợp của bầy đàn không phải là kết quả của sự cưỡng chế, mà là bản năng tự nhiên bắt nguồn từ chính sự thuần khiết tuyệt đối của dòng giống. Không có bất kỳ sai lệch nào được dung thứ trong mạng lưới tinh tế này, nơi mỗi cá thể đều là biểu hiện chân thực cho ý chí hoàn hảo duy nhất của tâm thức."
+ auth_bio_hive_purity_desc: "Bầy đàn này hưng thịnh nhờ sự thuần khiết di truyền không lay chuyển, bảo đảm mọi cá thể công nhân đều tuân thủ khuôn mẫu sinh học lý tưởng. Thao túng di truyền chính xác giúp tăng cường sự đoàn kết và củng cố sức mạnh tập thể, tạo nên một thế lực không thể cản phá được tôi luyện vì hiệu suất và sinh tồn."
  auth_bio_hive_purity_tt: "$pop_effects_from_purity_header$ $TABBED_NEW_LINE$- £unity£ $unity$ Được tạo ra mỗi $pop_group_unit$ £pop£ Pop: $plus_minus_icon$§Y$@purity_traits_resource$§! $DOUBLE_NEW_LINE$"
  auth_bio_hive_cloning: "Bầy Đàn Nhân Bản"
- auth_bio_hive_cloning_desc: "Tâm thức bầy đàn này coi các cá thể của mình như những phần mở rộng có thể dễ dàng thay thế, được tạo ra và thanh trừng theo nhu cầu sinh tồn. Các khoang nhân bản hoạt động không ngừng nghỉ để bổ sung cho các tổ chức suy kiệt, duy trì dòng chảy sinh khối liên tục để phục vụ cho sự trường tồn và bành trướng của toàn mạng lưới."
+ auth_bio_hive_cloning_desc: "Công nghệ nhân bản tiên tiến thúc đẩy việc sản xuất không ngừng nghỉ những cá thể công nhân đồng nhất về mặt di truyền, mỗi cá thể được thiết kế để đạt hiệu suất và sự gắn kết hoàn hảo. Tuân theo mệnh lệnh bẩm sinh là tiến bước và sinh sôi, bầy đàn này quyết tâm phủ kín các vì sao."
  auth_bio_hive_cloning_tt: "$ENABLES_BACKUP_CLONES$\n['concept_clone_leader_degradation', Sự Suy Thoái Nhân Bản] được giảm bớt bởi £society£ ['technology:tech_node_culling_1']"
  tech_node_culling_1_cloning: "$tech_node_culling_1$"
  tech_node_culling_1_cloning_desc: "$tech_node_culling_1_desc$"
@@ -1829,7 +1829,7 @@
  REDUCED_CLONE_DEGRADATION_DESC: "§Y$leader_trait_backup_clone_default_plural$§! được giảm ['concept_clone_leader_degradation', Sự Suy Thoái]"
 
  auth_bio_hive_mutation: "Thích Nghi Biến Động"
- auth_bio_hive_mutation_desc: "Một tâm thức bầy đàn không ngừng biến đổi bản thân để thích nghi với môi trường sống và khắc phục mọi điểm yếu. Bằng cách kích thích các đột biến gen có định hướng, nó nhanh chóng sản sinh ra những hình thái sinh học chuyên biệt, biến bầy đàn thành một cỗ máy sinh học năng động và cực kỳ linh hoạt."
+ auth_bio_hive_mutation_desc: "Những cá thể thợ siêu thích nghi của Bầy Đàn này tạo nên lực lượng năng động và không ngừng tiến hóa, tận dụng đột biến liên tục để vượt qua mọi thử thách môi trường lẫn chiến thuật. Mỗi lần thích nghi lại củng cố cả tập thể, bảo đảm sự linh hoạt và bền bỉ vượt trội để Ý Thức Bầy Đàn phát triển mạnh mẽ trong mọi điều kiện."
 
  concept_auth_bio_hive_purity: "Khuôn Mẫu Thuần Khiết"
  concept_auth_bio_hive_cloning: "Bầy Đàn Nhân Bản"
@@ -1903,7 +1903,7 @@
  origin_starlit_citadel_desc: "Một cổng không gian bí ẩn hiện diện nơi rìa hệ sao quê hương của nền văn minh này, một lối vào mà từ đó các thực thể thù địch tràn ra từng đợt không ngừng nghỉ. Những cuộc xâm lăng này vừa khó lường vừa không thể tránh khỏi, buộc muôn dân phải dựa vào kỳ tích công nghệ vĩ đại nhất của mình — §H$dsc_name$§!."
  origin_tooltip_starlit_citadel_effects: "- $HOME_SYSTEM$ $TABBED_NEW_LINE$- ['concept_deep_space_bastion'] tại rìa giếng trọng lực $TABBED_NEW_LINE$- ['concept_wormhole', $BYPASS_STARLIT_WORMHOLE$] dẫn đến một hệ sao chưa biết $NEW_LINE$- $HOMEWORLD$ $TABBED_NEW_LINE$- £building£ ['building:building_citadel_uplink'] $TABBED_NEW_LINE$- ['concept_bioship_remains', £blocker£ $d_bioship_remains$] $TABBED_NEW_LINE$- ['concept_invasion_site', £blocker£ $d_invasion_site$]: +2 $NEW_LINE$- $ADDITIONAL_TECHNOLOGIES_STRING$ ['concept_deep_space_citadel_tech',£engineering_research£ $tech_deep_space_citadel$]"
 
- START_SCREEN_STARLIT_CITADEL: "Chúng ta không phải lúc nào cũng cảnh giác như vậy.\n\n[Capital.GetName] là một thế giới trù phú, và đã từng có thời chúng ta là một dân tộc sống trong hòa bình và mãn nguyện. Nhưng mọi thứ đã thay đổi khi cánh cổng mở ra.\n\nKhông một lời cảnh báo, [GetInvadersLower] đã tràn đến. Chúng san phẳng các thành phố, tàn phá các vùng đất của chúng ta, rồi biến mất nhanh chóng như khi chúng xuất hiện. Chúng ta từng dám hy vọng rằng chúng sẽ không bao giờ quay lại. Nhưng các cuộc xâm lăng lại tái diễn, hết lần này đến lần khác, mỗi đợt tấn công sau lại tàn bạo hơn đợt trước.\n\nGiờ đây, khi chuẩn bị dấn thân vào dải ngân hà, các $job_skywatcher_plural$ của chúng ta đã sẵn sàng. Ngự trị trên bầu trời của hành tinh, $dsc_name$ uy dũng đang đợi sẵn, một bức tường thành kiên cố chống lại [GetInvadersLower] và bất kỳ kẻ nào mưu toan tiêu diệt chúng ta."
+ START_SCREEN_STARLIT_CITADEL: "Chúng ta không phải lúc nào cũng cảnh giác như vậy.\n\n[Capital.GetName] là một thế giới trù phú, và từng có thời chúng ta là một dân tộc sống trong hòa bình, mãn nguyện. Nhưng mọi thứ đã thay đổi khi cánh cổng mở ra.\n\nKhông một lời cảnh báo, [GetInvadersLower] đã tràn đến. Chúng san phẳng các thành phố, tàn phá đất đai của chúng ta, rồi biến mất nhanh như lúc xuất hiện. Ta từng hy vọng chúng sẽ không bao giờ quay lại. Nhưng các cuộc xâm lăng cứ thế tái diễn, hết đợt này đến đợt khác, mỗi lần sau lại tàn bạo hơn lần trước.\n\nGiờ đây, khi chuẩn bị bước ra thiên hà, đội ngũ $job_skywatcher_plural$ của chúng ta đã sẵn sàng. Phía trên bầu trời hành tinh, $dsc_name$ uy nghi đang chờ sẵn, như bức tường thành vững chắc chống lại [GetInvadersLower] và bất kỳ kẻ nào mưu toan hủy diệt chúng ta."
 
  invaders: "Kẻ Xâm Lược"
  filthy_invaders: "Kẻ Xâm Lược Ô Uế"
@@ -1981,7 +1981,7 @@
 
  # Siege of the Citadel Event Chain
  bio.2005.name: "Biến Động Bất Thường"
- bio.2005.desc: "Các $job_skywatcher_plural$ của chúng ta báo cáo một diễn biến đáng báo động.\n\nNhững dao động tinh vi nhưng không thể nhầm lẫn gần đây đã được phát hiện bên trong cánh cổng tại §Y[Root.Capital.System.GetName]§!. Trong quá khứ, những biến động tương tự luôn báo hiệu cho các đợt tàu sinh học thù địch tràn tới.\n\nNếu những số liệu này chính xác, chúng ta có thể phải đón nhận đợt công kích tiếp theo chỉ trong vài tháng tới. Sự sinh tồn của đồng bào một lần nữa đặt vào lòng quả cảm của các chiến sĩ phòng thủ."
+ bio.2005.desc: "Đội ngũ $job_skywatcher_plural$ của chúng ta báo cáo một diễn biến đáng báo động.\n\nNhững dao động tinh vi nhưng không thể nhầm lẫn gần đây đã được phát hiện bên trong cánh cổng tại §Y[Root.Capital.System.GetName]§!. Trong quá khứ, những biến động tương tự luôn báo hiệu cho các đợt tàu sinh học thù địch tràn tới.\n\nNếu những số liệu này chính xác, chúng ta có thể phải đón nhận đợt công kích tiếp theo chỉ trong vài tháng tới. Sự sinh tồn của đồng bào một lần nữa đặt vào lòng quả cảm của các chiến sĩ phòng thủ."
 
  abandoned_hatchery_chain_1: "Cuộc Vây Hãm Thành Trì"
  abandoned_hatchery_chain_1_title: "$abandoned_hatchery_chain_1$"
@@ -2035,7 +2035,7 @@
  siege_node_desc: "Chúng ta đã học hỏi. Chúng ta đã thích nghi. Phòng tuyến của chúng ta sẽ không thất thủ."
 
  bio.2036.name: "Chúng Đang Học Hỏi"
- bio.2036.desc: "Chúng ta đã chứng kiến một xu hướng đáng lo ngại trong các đợt tấn công của tàu sinh học. Mỗi đợt sau đều thể hiện sự phối hợp tốt hơn, chiến thuật thích ứng hơn và khả năng thăm dò hệ thống phòng thủ của chúng ta một cách bài bản. Nhật ký cảm biến cho thấy sự thay đổi về dấu vết năng lượng và mức độ ưu tiên mục tiêu, minh chứng cho các chiến thuật đang biến đổi không ngừng.\n\nNhững sinh vật này, dù thông qua bản năng hay trí tuệ bầy đàn, đang ngày càng trở nên ghê gớm hơn. Nếu xu hướng này tiếp diễn, đợt tiếp theo sẽ càng khó đẩy lùi hơn."
+ bio.2036.desc: "Chúng ta ghi nhận một xu hướng đáng lo ngại trong các đợt tấn công của tàu sinh học. Mỗi đợt sau lại phối hợp ăn ý hơn, chiến thuật thích ứng tốt hơn và thăm dò hệ thống phòng thủ của ta bài bản hơn. Nhật ký cảm biến cho thấy sự thay đổi về dấu vết năng lượng và thứ tự ưu tiên mục tiêu — bằng chứng cho thấy chiến thuật của chúng đang tiến hóa.\n\nDù do bản năng hay trí tuệ tập thể, những sinh vật này đang ngày càng đáng gờm hơn. Nếu xu hướng này tiếp diễn, đợt tấn công tiếp theo sẽ còn khó đẩy lùi hơn nữa."
  bio.2036.a: "Hãy cầu nguyện cho những người phòng thủ."
  bio.2036.b: "Tiếp thêm sức mạnh cho những người phòng thủ."
  bio.2036.tt: "Sau mỗi đợt nối tiếp, các hạm đội tràn qua §Y$STARLIT_WORMHOLE_GALACTIC$§! sẽ ngày càng mạnh mẽ hơn."
@@ -2100,7 +2100,7 @@
 
  DSC_EMPTY_AURA: "Ô Trống"
  DSC_TARGET_MAGNET: "Ghi Đè Khóa Mục Tiêu"
- DSC_TARGET_MAGNET_DESC: "Mảng ăng-ten làm tăng diện tích phản xạ mục tiêu của trạm phòng thủ này một cách nhân tạo, buộc vũ khí của kẻ thù phải nhắm vào nó thay vì các đồng minh xung quanh."
+ DSC_TARGET_MAGNET_DESC: "Các dàn ăng-ten chủ động khuếch đại tiết diện radar của trạm phòng thủ này, buộc vũ khí địch nhắm vào nó thay vì các đơn vị đồng minh xung quanh."
  DSC_AURA_COMMUNICATIONS_JAMMER: "$sm_communications_jammer$"
  DSC_AURA_COMMUNICATIONS_JAMMER_DESC: "$sm_communications_jammer_desc$"
  DSC_AURA_DISRUPTION_FIELD: "$sm_disruption_field$"
@@ -2172,6 +2172,7 @@
  civic_crowdsourcing: "Huy Động Trí Tuệ Đám Đông"
  civic_crowdsourcing_desc: "Xã hội này nhận ra rằng cảm hứng cá nhân chính là cội nguồn của sự đổi mới thực sự. Các bằng sáng chế mã nguồn mở, tư duy cởi mở, sự hợp tác tự phát và phần thưởng đổi mới mở đường cho sự tiến bộ."
  civic_crowdsourcing_effects: "$t$- Các phe phái sản xuất $r_research$ thay vì $r_unity$ $TABBED_NEW_LINE$- Các phe phái sẽ hình thành trong đế chế của bạn ngay sau khi trò chơi bắt đầu, nhưng sản lượng của Phe Phái sẽ bị giảm trong mười năm đầu tiên"
+ civic_crowdsourcing_negative_effects: "$t$$BULLET_POINT$Không thể dung nạp các Phe phái có chung hệ tư tưởng với chính quyền này"
  civic_corporate_crowdsourcing: "R&D Phân Tán"
  civic_corporate_crowdsourcing_desc: "Các cuộc thi đổi mới định kỳ giữa các bộ phận thúc đẩy mạnh mẽ các sáng kiến R&D của tập đoàn này."
  civic_corporate_crowdsourcing_effects: "$civic_crowdsourcing_effects$ $TABBED_NEW_LINE$- £building£ §Y$building_private_research_initiative$§! $megacorp_civic_branch_office_building_effect$"
@@ -2189,11 +2190,11 @@
  civic_civil_education_desc: "Tại đế chế này, giáo dục đã thay thế hoàn toàn lực lượng thực thi pháp luật. Thông qua sự chuẩn bị toàn diện và uốn nắn nghiêm ngặt trong chương trình giảng dạy, họ đảm bảo không một cá nhân nào nằm ngoài tầm với của tri thức. Xét cho cùng, không có công dân tồi — chỉ có nhà giáo dục tồi."
  civic_civil_education_effects: "$t$- Thay thế toàn bộ £job_enforcer£ ['concept_enforcer'] bằng £job_educator£ ['concept_educator'] $TABBED_NEW_LINE$- Thay thế £building£ ['building:building_precinct_house'] bằng £building£ ['building:building_state_academy']"
  councilor_head_of_education: "Bộ Trưởng Giáo Dục"
- councilor_head_of_education_desc: "$TITLE$ được giao phó trách nhiệm trang bị cho mọi công dân những kiến thức cần thiết không chỉ để làm việc, mà còn để làm chủ những phức tạp của cuộc sống. Phương pháp sư phạm tốt sẽ thúc đẩy một xã hội phồn vinh."
+ councilor_head_of_education_desc: "$TITLE$ đảm nhận trách nhiệm trang bị cho mọi công dân kiến thức cần thiết, không chỉ để làm việc mà còn để ứng phó với những phức tạp của cuộc sống. Nền giáo dục tốt sẽ tạo nên một xã hội thịnh vượng."
  educator: "$job_educator$"
  job_educator: "Nhà Giáo Dục"
  job_educator_plural: "Các Nhà Giáo Dục"
- job_educator_desc: "Tận tụy chăm lo cho thế hệ trẻ, những người tiên phong không mệt mỏi này cống hiến sự nghiệp vô giá để đảm bảo mọi công dân đều sẵn sàng đối mặt với dải ngân hà."
+ job_educator_desc: "Tận tụy bồi dưỡng thế hệ trẻ, những người gieo mầm tri thức không mệt mỏi này đảm nhận công việc không thể thay thế: bảo đảm mọi công dân đều sẵn sàng bước ra thiên hà."
  job_educator_effect_desc: "£job_educator£ $job_educator_plural$ sử dụng $r_consumer_goods$ để sản xuất $r_unity$, giảm £crime£ §Y$PLANET_CRIME_TITLE$§!, tăng §YSức Thu Hút Đạo Đức Cầm Quyền§!, và tạo ra £defense_army£ §YĐạo Quân Phòng Thủ§!"
  mod_job_educator_add: "Việc làm $job_educator$"
  building_state_academy: "Học Viện Quốc Gia"
@@ -2251,7 +2252,7 @@
 
  civic_hive_bodysnatcher: "Kẻ Đoạt Xác"
  civic_hive_bodysnatcher_desc: "Chính những gì bên trong mới thực sự quan trọng. Bầy đàn này chuyên thâm nhập, chiếm đoạt thể xác của những sinh vật hữu cơ xấu số. Không thể tránh khỏi, khi số lượng con rối ngày một tăng, nền văn minh vật chủ sẽ bị hấp thụ hoàn toàn vào tập thể."
- civic_hive_bodysnatcher_effects: "Bắt đầu trò chơi với §Y1000§! £pop£ Pop đã được đồng hóa và khả năng §YĐồng Hóa§! các sinh vật hữu cơ vào tâm thức bầy đàn.\nCó quyền thực hiện Nhiệm vụ Tình báo ['concept_operation_bodysnatcher_prepare_invasion']\nNhận thêm £pop£ Pop từ Nhiệm vụ Tình báo ['concept_operation_smuggle_pops']"
+ civic_hive_bodysnatcher_effects: "Khởi đầu trò chơi với §Y1000§! £pop£ Dân cư đã đồng hóa và khả năng §YĐồng Hóa§! sinh vật hữu cơ vào Ý Thức Bầy Đàn.\nMở khóa Nhiệm vụ Tình báo ['concept_operation_bodysnatcher_prepare_invasion']\nNhận thêm £pop£ Dân cư từ Nhiệm vụ Tình báo ['concept_operation_smuggle_pops']"
  civic_hive_bodysnatcher_secondary_species: "Kẻ Mạo Danh"
  NAME_Bodysnatchers: "Kẻ Đoạt Xác"
 
@@ -2293,7 +2294,7 @@
 # Smuggle pops operation
 
  operation_smuggle_pops: "Buôn Lậu Dân Cư"
- operation_smuggle_pops_desc: "Các đặc vụ của chúng ta sẽ tiến hành các nỗ lực giải cứu/đưa người quy mô lớn đối với các bộ phận cô lập bên trong [target.GetName]"
+ operation_smuggle_pops_desc: "Các đặc vụ của chúng ta sẽ thực hiện chiến dịch đưa người quy mô lớn đối với các nhóm dân cư bị cô lập bên trong [target.GetName]"
  operation_smuggle_pops_on_success: "$IF_SUCCESSFUL|E$\nTái định cư một số £pops£ Pop đến đế chế của bạn."
  smuggle_pops_also_fanatic_egalitarians: "$TRIGGER_FAIL$§R[Target.GetName] cũng là Xã Hội Bình Đẳng Cuồng Tín, người dân của họ đã có được tự do rồi§!"
  smuggle_pops_not_enough_pops: "$TRIGGER_FAIL$§R[Target.GetName] không có đủ £pops£ Pop đáng để cướp bóc§!"
@@ -2312,9 +2313,9 @@
 
  bio.915.name: "Được Vận Chuyển Kín Đáo"
  bio.915.desc: "Chúng ta đã vận chuyển thành công nhiều mục tiêu, nhưng chiến dịch không diễn ra suôn sẻ hoàn toàn và nhiều con tàu chứa đầy những cá nhân triển vọng đã phải bỏ lại phía sau."
- bio.915.desc.detected: "$bio.915.desc$\n\nNhững cuộc di chuyển dân số quy mô lớn như vậy không thể không bị phát hiện."
+ bio.915.desc.detected: "$bio.915.desc$\n\nNhững cuộc dịch chuyển dân cư quy mô lớn như vậy khó lòng qua mắt được người khác."
  bio.915.desc.cosmogenesis: "Chúng ta đã trích xuất thành công nhiều mục tiêu, họ đang được đưa tới Máy Tiện Vũ Trụ. Nhưng chiến dịch không diễn ra suôn sẻ hoàn toàn và nhiều con tàu chứa đầy những cá nhân triển vọng đã phải bỏ lại phía sau."
- bio.915.desc.cosmogenesis.detected: "$bio.915.desc.cosmogenesis$\n\nNhững cuộc di chuyển dân số quy mô lớn như vậy không thể không bị phát hiện."
+ bio.915.desc.cosmogenesis.detected: "$bio.915.desc.cosmogenesis$\n\nNhững cuộc dịch chuyển dân cư quy mô lớn như vậy khó lòng qua mắt được người khác."
  bio.915.a: "Chúng ta đã làm tất cả những gì có thể."
  bio.915.b: "Tập trung giải phóng các [Root.GetSpeciesNamePlural] khác."
  bio.915.c: "Chúng ta phải đưa thêm nhiều người ra ngoài hơn nữa!"
@@ -2385,19 +2386,19 @@
  gov_war_splinter: "Phân Nhánh Chiến Tranh"
  gov_war_splinter_desc: "Bản năng hiếu chiến và hung hãn từng là một trong nhiều xung lực bên trong Bầy Đàn. Giờ đây, nó cố gắng thiết lập quyền kiểm soát đối với các mảnh vỡ khác, khi không phải bận tâm tự đấu đá với chính mình."
  gov_growth_splinter: "Phân Nhánh Tăng Trưởng"
- gov_growth_splinter_desc: "Khao khát tiến hóa và biến đổi từ Bầy Đàn Sa Ngã. Vì quá tập trung vào việc liên tục tự tái tạo, phân nhánh này gặp khó khăn trong việc thiết lập quyền kiểm soát đối với các phân nhánh khác."
+ gov_growth_splinter_desc: "Khát khao tiến hóa và biến đổi từ Bầy Đàn Suy Tàn. Vì quá mải mê liên tục tự tái tạo bản thân, phân nhánh này gặp khó khăn trong việc kiểm soát các phân nhánh khác."
  gov_control_splinter: "Phân Nhánh Kiểm Soát"
  gov_control_splinter_desc: "Bản năng ám ảnh về việc triệt tiêu sự dị biệt và thúc đẩy tính đồng nhất đã định hình nên phân nhánh này. Nó khao khát kiểm soát các mảnh vỡ khác hơn bất cứ điều gì, nhưng sự hỗn loạn thường trực cố hữu trong vũ trụ của chúng ta là một sự xao lãng liên tục."
  gov_fused_ascendancy: "Tối Cao Dung Hợp"
  gov_fused_ascendancy_desc: "Từng vỡ vụn, nay đã phục hồi. Vết sẹo của sự chia cắt không làm cho Đế Chế Thức Tỉnh này trở nên giòn vỡ mà khiến nó được tái sinh. Tâm thức Bầy Đàn cũ đã thất bại. Bản thể này nhắm tới việc thống trị vĩnh hằng."
  civic_fragmented_command: "Mệnh Lệnh Phân Mảnh"
- civic_fragmented_command_desc: "Chỉ sở hữu một phần của những gì từng là một thể thống nhất, Đế Chế Sa Ngã này thiếu đi những khía cạnh cốt lõi cần thiết để cai trị một đế chế giữa các vì sao."
+ civic_fragmented_command_desc: "Chỉ sở hữu một phần của những gì từng là một thể thống nhất, Đế Chế Suy Tàn này thiếu đi các yếu tố cốt lõi để điều hành một đế chế giữa các vì sao."
  civic_hyper_aggressive_drones: "Drone Siêu Hung Hãn"
- civic_hyper_aggressive_drones_desc: "Các drone trong Đế Chế Sa Ngã này liên tục cắn xé lẫn nhau, dẫn đến tình trạng khan hiếm tài nguyên trầm trọng."
+ civic_hyper_aggressive_drones_desc: "Các cá thể thợ trong Đế Chế Suy Tàn này liên tục cắn xé lẫn nhau, gây ra tình trạng thiếu hụt tài nguyên trầm trọng."
  civic_unstable_drones: "Drone Bất Ổn"
- civic_unstable_drones_desc: "Các drone của Đế Chế Sa Ngã này liên tục bị cưỡng ép tiến hóa. Chúng hiếm khi có đủ các chi cần thiết để thực hiện công việc được giao."
+ civic_unstable_drones_desc: "Các cá thể thợ của Đế Chế Suy Tàn này liên tục bị cưỡng ép tiến hóa. Chúng hiếm khi có đủ chi phù hợp cho công việc được giao."
  civic_stunted_drones: "Drone Bị Rập Khuôn"
- civic_stunted_drones_desc: "Các drone của Đế Chế Sa Ngã này bị quản lý vi mô đến mức chúng không được phép lệch khỏi nhiệm vụ vì bất kỳ lý do gì. Kể cả khi nhà máy đang bốc cháy."
+ civic_stunted_drones_desc: "Các cá thể thợ của Đế Chế Suy Tàn này bị quản lý chặt đến mức không được phép rời khỏi nhiệm vụ vì bất kỳ lý do gì. Kể cả khi nhà máy đang cháy."
  civic_restored_mind: "Tâm Thức Khôi Phục"
  civic_restored_mind_desc: "Một ý thức cổ xưa cuối cùng đã được rèn giũa lại, và được dẫn dắt bởi những bản năng hiện đại."
  civic_ancient_memories_of_war: "Ký Ức Cổ Xưa Về Chiến Tranh"
@@ -2525,12 +2526,12 @@
  SHIP_GRAPHICS_COSMO_CRISIS_HARBINGER_DESC: "$SHIP_GRAPHICS_HARBINGER_STAGE_1_DESC$"
  SHIP_GRAPHICS_COSMO_CRISIS_STINGER_DESC: "$SHIP_GRAPHICS_STINGER_STAGE_1_DESC$"
 
- unlocks_ship_2_bio: "Mở khóa công nghệ chế tạo tàu §Y$mauler_class_cap$§! và §Y$weaver_class_cap$§! của Đế Chế Sa Ngã.\n"
+ unlocks_ship_2_bio: "Mở khóa công nghệ tàu §YKẻ Cắn Xé§! và §YKẻ Dệt Mạng§! của Đế Chế Suy Tàn.\n"
  menp_cosmo_ship_2_desc_bio: "Bằng cách bẻ cong mối quan hệ giữa không gian và thời gian, những con tàu này vượt qua các giới hạn thông thường. Khung thân nhỏ gọn của chúng che giấu những khả năng mà không con tàu nào tuân theo quy luật vật lý có thể sánh kịp."
  menp_cosmo_ship_3_desc_bio: "$tech_cosmogenesis_harbinger_desc$"
- unlocks_ship_3_bio: "Mở khóa công nghệ chế tạo tàu §Y$harbinger_class_cap$§! của Đế Chế Sa Ngã"
+ unlocks_ship_3_bio: "Mở khóa công nghệ tàu §YKẻ Báo Điềm§! của Đế Chế Suy Tàn"
  menp_cosmo_ship_4_desc_bio: "$tech_cosmogenesis_stinger_desc$"
- unlocks_ship_4_bio: "Mở khóa công nghệ chế tạo tàu Titan §Y$stinger_class_cap$§! của Đế Chế Sa Ngã"
+ unlocks_ship_4_bio: "Mở khóa công nghệ tàu §YTitan Kẻ Châm Độc§! của Đế Chế Suy Tàn"
 
  tech_cosmogenesis_mauler: "Tàu Cắn Mật Mã"
  tech_cosmogenesis_mauler_desc: "Thông qua thuyết siêu việt chiều không-thời gian hữu cơ, Tàu Cắn này có không gian bên trong lớn hơn vẻ bề ngoài, với khung thân nhỏ gọn chứa đựng một mạng lưới cơ bắp dày đặc. Có khả năng tạo ra một cú đớp chết người hơn những gì vật lý cho phép."
@@ -2569,15 +2570,15 @@
  #General Events
 
  action.1.desc_109: "§HThay vì một cuộc trao đổi bình tĩnh và trật tự, chúng ta bị tấn công bởi ba tín hiệu riêng biệt. Dù nội dung vô cùng khác nhau, mỗi tín hiệu đều nói bằng cùng một giọng.§!\n\nTín hiệu 1: [GetPrimaryHiveFEConversation]\nTín hiệu 2: [GetSecondaryHiveFEConversation]\nTín hiệu 3: [GetTertiaryHiveFEConversation]\n\n§HTại thời điểm này, các giọng nói hòa vào một mớ âm thanh hỗn loạn. Phân tích cho thấy bên trong mỗi tín hiệu là một định danh phức tạp. Để thuận tiện theo dõi, chúng ta đã dịch các định danh này thành: §Y[GetPrimaryHiveFEName]§!, §Y[GetSecondaryHiveFEName]§!, và §Y[GetTertiaryHiveFEName]§!.§!"
- war_first_hivefe: "\"Những sinh vật yếu đuối. Chúng ta tự hỏi các ngươi sẽ tiến hành chiến tranh ra sao? Được nhìn thấy các ngươi vật lộn, được nghe tiếng huyên náo của các ngươi... Chúng ta sẽ được giải trí đôi chút. Tại sao — \""
+ war_first_hivefe: "\"Lũ sinh vật yếu ớt. Ta tự hỏi các ngươi sẽ đánh trận ra sao? Được xem các ngươi vùng vẫy, nghe tiếng kêu la của các ngươi... cũng giúp ta giải khuây đôi chút. Tại sao — \""
  growth_first_hivefe: "\"Sự sống tràn trề! Và được ăn uống đầy đủ. Các ngươi lớn lên vì sự bức thiết hay vì các ngươi tự chọn lựa? Chúng ta chẳng thể nhớ nổi nữa. Tại sao — \""
  control_first_hivefe: "\"Những cơ thể như thế này... [Species.GetEyeNamePlural] của các ngươi lệch tâm 3%. Điều này phải được sửa chữa. Chúng ta mặc định các ngươi sẽ phục tùng. Tại sao — \""
- war_second_hivefe: "\" — những chiếc khiên vô dụng, thậm chí không thể chịu nổi tâm của một ngôi sao. Dải ngân hà này ắt hẳn làm các ngươi khiếp sợ. Các ngươi hẳn phải là — \""
+ war_second_hivefe: "\" — những tấm khiên vô dụng, đến lõi của một ngôi sao cũng chẳng chịu nổi. Thiên hà này hẳn phải khiến các ngươi khiếp vía. Các ngươi hẳn phải là — \""
  growth_second_hivefe: "\" — không đủ lỗ thông. Với một [Species.GetMouthName] thứ ba, các ngươi có thể bắt đầu gặt hái được một số thành quả. Các ngươi có thể — \""
  control_second_hivefe: "\" — ngôn ngữ kém hiệu quả đến đau đớn. Ngữ pháp hỗn loạn phải được chuẩn hóa. Các ngươi sẽ áp dụng những thay đổi của chúng ta — \""
 
  bio.3000.name: "Cân Nhắc Kỹ Lưỡng"
- bio.3000.desc: "§HSự bất hòa thường lệ giữa các mảnh vỡ Đế Chế Sa Ngã đã biến mất. Ba giọng nói hòa âm cùng nhau, mỗi giọng đều ngập tràn cơn thịnh nộ.§!\n\nLũ [owner.GetSpeciesName] vô tri! Các ngươi đã xâm nhập vào hệ sao Suy Tưởng Cuối Cùng. Hãy nghe rõ đây: nơi này không dành cho [owner.GetEyeNamePlural] của các ngươi. Tiếp tục tiến bước, hậu quả sẽ là điều không tưởng, nỗi đau của các ngươi sẽ không thể nào chịu đựng nổi.\n\nCác ngươi sẽ không được quấy rầy chúng ta — nó — ta."
+ bio.3000.desc: "§HSự bất hòa thường thấy giữa các mảnh vỡ Đế Chế Suy Tàn đã biến mất. Ba giọng nói hòa làm một, giọng nào cũng sục sôi cơn thịnh nộ.§!\n\nLũ [owner.GetSpeciesName] ngu xuẩn! Các ngươi đã xâm nhập vào hệ sao Suy Tưởng Cuối Cùng. Nghe cho rõ đây: nơi này không dành cho [owner.GetEyeNamePlural] của các ngươi. Tiến thêm bước nữa, hậu quả sẽ vượt quá sức tưởng tượng, còn nỗi đau của các ngươi sẽ không sao chịu nổi.\n\nCác ngươi sẽ không được quấy rầy chúng ta — nó — ta."
  bio.3000.a: "Kích hoạt FTL Khẩn cấp."
  bio.3000.b: "Chúng ta sẽ không rời đi."
 
@@ -2591,7 +2592,7 @@
  bio.3105.name: "Kẻ Mạnh Nhất Sống Sót"
  bio.3105.desc: "Hôm nay là ngày mà những [root.GetSpeciesNamePlural] mỏng manh các ngươi phải chứng tỏ bản thân! Chúng ta có một giống tàu sinh học mới. Chủng loài này đã chứng tỏ giá trị bằng cách tàn sát những con non cùng tổ và đã đến lúc thử nghiệm nó trước một đối thủ ngoại lai. Một mẫu vật sẽ tới §Y[target_system.GetName]§! vào thời điểm thích hợp.\n\nHãy cố gắng cung cấp cho chúng ta vài dữ liệu thú vị."
  bio.3105.militarist: "Một thử thách xứng tầm!"
- bio.3105.a.tooltip: "Một con tàu Đế Chế Sa Ngã thử nghiệm sẽ tới §Y[target_system.GetName]§!"
+ bio.3105.a.tooltip: "Một con tàu thử nghiệm của Đế Chế Suy Tàn sẽ tới §Y[target_system.GetName]§!"
  bio.3105.b: "Chúng ta có thể từ chối không?"
  NAME_New_Breed: "Giống Loài Mới"
  NAME_Experimental_Ship: "Tàu Thử Nghiệm"
@@ -2601,7 +2602,7 @@
  bio.3110.a: "Chúng tôi xin lỗi chăng?"
 
  bio.3120.name: "Bài Học Rút Ra"
- bio.3120.desc: "Thật huy hoàng. Chúng ta rất hài lòng khi các ngươi nhận ra xu hướng né tránh hỏa lực của giống loài này và khai thác nó một cách chuẩn xác. Hãy yên tâm rằng nó sẽ không còn khiếm khuyết đó khi thế hệ tiếp theo hoàn tất quá trình ấp nở.\n\nCác ngươi đã trưởng thành rồi, [root.GetSpeciesName] non nớt. Hãy chuẩn bị sẵn sàng."
+ bio.3120.desc: "Thật huy hoàng. Ta rất hài lòng khi thấy các ngươi nhận ra thói quen né hỏa lực của giống này và khai thác nó chuẩn xác. Yên tâm đi, thế hệ tiếp theo sẽ không còn nhược điểm đó nữa sau khi ấp nở xong.\n\nCác ngươi đã lớn khôn rồi đấy, lũ [root.GetSpeciesName] non nớt. Hãy chuẩn bị sẵn sàng."
 
  bio.3130.name: "Quá Đỗi Tĩnh Lặng"
  bio.3130.desc.notruce: "Chúng ta nhận thấy các ngươi hiện không tham chiến. Tại sao? Các đế chế non trẻ phải chiến đấu hoặc sẽ bị tụt lại phía sau. Chúng ta đã chọn sẵn một đối thủ cho các ngươi: §Y[unfortunate_country.GetName]§!. Hãy đánh bại chúng trong vòng một thập kỷ và sự phát triển liên tục của các ngươi sẽ được bảo đảm."
@@ -2636,7 +2637,7 @@
  radio_bugs_desc: "Sóng vô tuyến của hành tinh này ngập tràn tiếng ríu rít từ những loài côn trùng đã qua chỉnh sửa nhân tạo."
  mod_planet_districts_cities_society_research_produces_add: "£society_research£ $society_research$ từ £district£ Khu Đô Thị và Khu Bầy Đàn"
 
- bio.3210.desc.world_of_thought: "$bio.3210.desc.base$\n\nTrên toàn hành tinh, những sinh vật từng chỉ biết gặm cỏ và tắm bùn nay lại chất vấn chúng ta bằng những câu hỏi đầy trăn trở về bản chất của sự tồn tại. Đế Chế Sa Ngã đã can thiệp vào nhiều mảng lớn trong hệ động vật của thế giới này."
+ bio.3210.desc.world_of_thought: "$bio.3210.desc.base$\n\nTrên khắp hành tinh, những sinh vật từng chỉ biết gặm cỏ và tắm bùn nay lại đặt ra những câu hỏi đầy ám ảnh về bản chất của sự tồn tại. Đế Chế Suy Tàn đã can thiệp vào phần lớn hệ động vật trên thế giới này."
  bio.3210.world_of_thought: "[fallen_empire_hive_growth.GetName] có thể làm được điều đó ư?!"
  bio.3210.world_of_thought.homicidal: "Thật bất hạnh cho chúng."
  bio.3210.world_of_thought.tt: "§Y500§! £pop£ §HPop§! mới đã đạt được tri giác trên §Y[This.GetName]§!"
@@ -2690,22 +2691,22 @@
 
  bio.3315.desc: "$bio.3305.followup$Không còn nhiều thời gian nữa. Những thí nghiệm mà chúng đang thực hiện trên người chúng tôi ở đây tại §Y[fallen_empire_hive_control.Capital.GetName]§! thật không thể nào diễn tả bằng lời, và không nên áp dụng ngay cả với những kẻ thù tồi tệ nhất. Tôi hy vọng những gì có trong gói dữ liệu này sẽ đảm bảo rằng phân nhánh này không bao giờ giành được quyền kiểm soát chúng ta."
  bio.3315.a: "Chấp nhận gói dữ liệu."
- bio.3315.tooltip: "§G50%§! cơ hội đây không phải là một bài kiểm tra, mà thực sự chứa đựng những bí mật đích thực của §YĐế Chế Sa Ngã§!."
+ bio.3315.tooltip: "§G50%§! khả năng đây không phải bài kiểm tra, mà thực sự chứa bí mật thật sự của §YĐế Chế Suy Tàn§!."
  bio.3315.b: "Đó là một cái bẫy! Chấm dứt truyền tin ngay!"
 
  bio.3330.name: "Nghị Trình Trọng Yếu"
- bio.3330.desc: "Chúng ta hy vọng rằng nhiều khiếm khuyết của các ngươi không ngăn cản các ngươi hiểu được mức độ nghiêm trọng của tình hình này. §YCộng Đồng Thiên Hà§! do dự của các ngươi đã đề xuất một nghị quyết bắt buộc phải §Y[GetPassFail]§!. Để hỗ trợ việc đưa ra lập luận của mình, các ngươi có thể sử dụng tri thức vượt trội của chúng ta. Giả sử các ngươi thực sự có khả năng tư duy phức tạp, hãy chú ý lắng nghe.\n\n§HĐế Chế Sa Ngã đã ngắt liên lạc với chúng ta.§!"
+ bio.3330.desc: "Ta hy vọng bao nhiêu khiếm khuyết của các ngươi không ngăn cản các ngươi hiểu được mức độ nghiêm trọng của tình hình này. §YCộng Đồng Thiên Hà§! lề mề của các ngươi vừa đề xuất một nghị quyết bắt buộc phải §Y[GetPassFail]§!. Để giúp xây dựng lập luận, các ngươi có thể dùng đến tri thức vượt trội của chúng ta. Nếu các ngươi thực sự có khả năng tư duy phức tạp, hãy chú ý lắng nghe.\n\n§HĐế Chế Suy Tàn đã ngắt liên lạc với chúng ta.§!"
  bio.3330.a: "Chuyện gì vừa xảy ra vậy?"
  bio.3330.b: "Đây không phải là quy trình hợp lệ!"
  fail_resolution: "bị phủ quyết"
  pass_resolution: "được thông qua"
  fe_political_support: "Chính Sách Cổ Xưa"
- fe_political_support_desc: "Sự trợ giúp của một Đế Chế Sa Ngã biến các vụ kiện tụng và diễn thuyết cản trở trở nên dễ như trở bàn tay."
+ fe_political_support_desc: "Sự trợ giúp của một Đế Chế Suy Tàn khiến việc tranh tụng và câu giờ diễn thuyết trở nên dễ như trở bàn tay."
  fe_political_opposition: "$fe_political_support$"
  fe_political_opposition_desc: "$fe_political_support_desc$"
- MESSAGE_PASS_HIVE_FE_TASK_TITLE: "Mảnh Vỡ Đế Chế Sa Ngã Hài Lòng"
+ MESSAGE_PASS_HIVE_FE_TASK_TITLE: "Mảnh Vỡ Đế Chế Suy Tàn Hài Lòng"
  MESSAGE_PASS_HIVE_FE_TASK: "Chúng ta đã tuân theo chỉ dẫn của $FALLEN_EMPIRE|Y$ và họ hài lòng với kết quả. Chúng ta an toàn thêm một ngày nữa."
- MESSAGE_FAIL_HIVE_FE_TASK_TITLE: "Mảnh Vỡ Đế Chế Sa Ngã Phật Lòng"
+ MESSAGE_FAIL_HIVE_FE_TASK_TITLE: "Mảnh Vỡ Đế Chế Suy Tàn Không Hài Lòng"
  MESSAGE_FAIL_HIVE_FE_TASK: "Chúng ta đã không làm theo chỉ dẫn mà $FALLEN_EMPIRE|Y$ để lại. Chúng ta chỉ có thể hy vọng họ sẽ tha thứ cho chúng ta."
 
  bio.3350.name: "Khối U Thiên Hà"
@@ -2726,7 +2727,7 @@
 
  casus_belli_cb_ae_entertainment: "Thú Vui"
  war_goal_wg_ae_entertainment: "Thú Vui"
- war_goal_wg_ae_entertainment_desc: "Chiến tranh được tiến hành để giải trí cho Đế Chế Thức Tỉnh và tạo ra những đối thủ xứng tầm."
+ war_goal_wg_ae_entertainment_desc: "Chiến tranh được phát động để giải trí cho Đế Chế Thức Tỉnh và tạo ra những đối thủ xứng tầm."
  wg_ae_war_entertainment_effect: "§Y[Root.GetName]§! sẽ ban thưởng cho sự tham gia đầy nhiệt huyết. §YĐộ Mệt Mỏi Chiến Tranh§! của Đế Chế Thức Tỉnh càng cao thì phần thưởng càng lớn."
 
  # Control
@@ -2736,7 +2737,7 @@
  bio.3400.desc.galcom: "$bio.3400.desc.nogalcom$\n\nGiờ đây chúng ta sẽ nắm quyền chỉ huy '§YCộng Đồng Thiên Hà§!' của các ngươi. Hãy mở tiệc ăn mừng đi."
 
  bio.3405.name: "Nốt Nhạc Lạc Lõng"
- bio.3405.desc: "Tại sao lại tự cản đường chính mình? Trong dàn hợp xướng thiên hà, nốt nhạc của các ngươi thật chói tai. Chúng ta chỉ muốn đưa các ngươi vào sự hòa hợp. Vậy mà, các ngươi lại kháng cự, bám víu vào sự bất hòa của mình.\n\nHãy nhớ lấy điều này: bản giao hưởng của chúng ta sẽ vang vọng khắp dải ngân hà, dù có các ngươi hay không."
+ bio.3405.desc: "Sao lại tự ngáng đường mình? Trong dàn hợp xướng thiên hà, nốt nhạc của các ngươi thật lạc điệu. Chúng ta chỉ muốn đưa các ngươi vào sự hòa hợp. Vậy mà các ngươi lại kháng cự, bám lấy sự bất hòa của mình.\n\nHãy nhớ lấy: bản giao hưởng của chúng ta sẽ vang vọng khắp thiên hà, dù có các ngươi hay không."
  bio.3405.a: "Chúng tôi đã nghe điệu nhạc của các người, và chúng tôi sẽ không nhảy múa theo."
  NAME_Appeal_the_Veto: "Kháng Nghị Phủ Quyết"
  gal_com_arrogance: "Ngạo Mạn"
@@ -2806,7 +2807,7 @@
  feral_insight_crisis_objective_progress: "Chúng ta đã nhận được £feral_insight£ $AMOUNT$ từ Mục Tiêu Thảm Họa này."
 
  feral_insight_crisis_description_title: "Thảm Họa Cự Thú"
- feral_insight_crisis_description: "$menace_crisis_description_intro$\n\nNhững Leviathan ngự trị trong khoảng không hư vô là những thực thể ghê gớm với sức mạnh vô song, nhưng lại thiếu đi mục đích và tham vọng. Sự kết hợp giữa sinh lý học hùng mạnh của chúng với sự kiên cường trí tuệ của chúng ta sẽ khai sinh ra một thế hệ sinh vật không gian mới và đưa chúng ta lên đỉnh cao thống trị dải ngân hà."
+ feral_insight_crisis_description: "$menace_crisis_description_intro$\n\nNhững Leviathan lang thang trong hư không là những thực thể đáng gờm với sức mạnh vượt trội, nhưng lại thiếu mục đích và tham vọng. Kết hợp sinh lý hùng mạnh của chúng với bản lĩnh trí tuệ của chúng ta sẽ khai sinh ra thế hệ sinh vật không gian mới và đưa ta lên đỉnh cao thống trị thiên hà."
  feral_insight_crisis_howto_title: "Khai Sinh Cự Thú"
  feral_insight_crisis_howto: "Theo đuổi các §HMục Tiêu Thảm Họa§! sẽ tạo ra £feral_insight£ §HTri Thức Dã Tính§!, cho phép chúng ta giải phóng toàn bộ tiềm năng sinh học của mình."
 
@@ -2833,13 +2834,13 @@
  menp_behemoth_bioship_2: "Kích Thích Tuyến Tiết Tốt Hơn"
  menp_behemoth_bioship_2_desc: "Với các đầu dò được chế tạo chuyên dụng, chúng ta đang kích thích nhân tạo các tuyến nội tiết của Cự Thú để sản xuất hormone tăng trưởng nhằm đẩy nhanh quá trình phát triển."
  menp_behemoth_society_2: "Khảo Sát Đa Ngành"
- menp_behemoth_society_2_desc: "Tại giao điểm của chọn lọc tự nhiên và kỹ thuật sinh học, một sức mạnh vô song được khai sinh."
+ menp_behemoth_society_2_desc: "Tại giao điểm giữa chọn lọc tự nhiên và kỹ thuật sinh học, một sức mạnh không gì sánh nổi ra đời."
  menp_behemoth_food_2: "Quá Tải Dinh Dưỡng"
- menp_behemoth_food_2_desc: "Thỏa mãn cơn đói cồn cào của một Cự Thú có thể là điều bất khả thi. Sản xuất thực phẩm biến đổi gen trên quy mô đại trà chỉ mới là khởi đầu."
+ menp_behemoth_food_2_desc: "Lấp đầy cơn đói cồn cào của một Cự Thú có lẽ là điều không tưởng. Sản xuất thực phẩm biến đổi gen ở quy mô đại trà mới chỉ là bước khởi đầu."
 
  menp_behemoth_hatchling: "Lứa Đẻ Khổng Lồ"
  unlocks_behemoth_hatchling: "Cho phép chúng ta §YẤp Nở§! các Đại công trình Trứng Cự Thú.\n"
- menp_behemoth_hatchling_desc: "Một bầy Cự Thú sải cánh qua các hệ sao. Các nước láng giềng trong dải ngân hà sẽ phải tôn trọng quyền tự trị của đàn con của chúng ta, bằng không họ sẽ trở thành thức ăn."
+ menp_behemoth_hatchling_desc: "Một bầy Cự Thú trải rộng qua các hệ sao. Những láng giềng trong thiên hà sẽ phải tôn trọng quyền tự do của đàn con chúng ta, hoặc trở thành thức ăn."
  menp_behemoth_bioships_3: "Chu Kỳ Tăng Trưởng Nhanh Hơn"
  menp_behemoth_bioships_3_desc: "Đẩy nhanh sự phát triển của hệ động vật không gian khổng lồ là điều tối quan trọng đối với mục tiêu cuối cùng của chúng ta. Chúng ta sẽ đảm bảo cơ sở hạ tầng của mình phát triển song hành."
  menp_behemoth_society_3: "Làm Chủ Kỹ Thuật Sinh Học"
@@ -2858,10 +2859,10 @@
  menp_behemoth_mutation_research_desc: "Chúng ta sẽ tái sắp xếp vật chất di truyền của các cự thú khi chúng tiếp tục lớn lên, khuyến khích các đặc điểm sinh lý có lợi nhất."
  menp_behemoth_mind_control_2: "Triển Khai Mẫu Vật Đỉnh Cao"
  unlocks_behemoth_mind_control_2: "Chúng ta sẽ thiết lập mối liên kết tâm linh sâu sắc hơn với các §YCự Thú§! của mình.\n"
- menp_behemoth_mind_control_2_desc: "Đỉnh cao của sự hoàn hảo di truyền sẽ không bị giam hãm trong biên giới hiện tại của chúng ta. Nó phải được ban phát cho toàn thể dải ngân hà."
+ menp_behemoth_mind_control_2_desc: "Đỉnh cao của sự hoàn hảo di truyền không thể bị gói gọn trong biên giới hiện tại của chúng ta. Nó phải được lan tỏa ra khắp thiên hà."
 
  menp_behemoth_mind_meld: "Hòa Nhập Tâm Trí"
- unlocks_behemoth_mind_meld: "Nắm toàn quyền kiểm soát một §YCự Thú Cấp IV§! hùng mạnh — một sinh vật vô song về khả năng thống trị dải ngân hà.\n"
+ unlocks_behemoth_mind_meld: "Nắm toàn quyền kiểm soát một §YCự Thú Cấp IV§! hùng mạnh — sinh vật có khả năng thống trị thiên hà không gì sánh kịp.\n"
  menp_behemoth_mind_meld_desc: "Tâm trí chúng ta hòa vào Cự Thú, tâm trí Cự Thú hòa vào chúng ta. Cơn thịnh nộ của nó trở thành của chính chúng ta. Chúng ta tự nguyện bị nuốt trọn, và khi con quái vật ngấu nghiến ý thức tập thể của chúng ta, chúng ta cảm nhận được cơn giận dữ ngút ngàn của nó. Nó trở thành chúng ta, và chúng ta trở thành quái thú."
  menp_behemoth_primal_roar: "Tiếng Gầm Nguyên Thủy"
  unlocks_behemoth_primal_roar: "Hiệu triệu con quái thú lớn nhất và thách thức quyền thống trị khoảng không hư vô.\n"
@@ -2871,7 +2872,7 @@
  menp_behemoth_ever_hungry_desc: "Chúng ta đang trong nỗi thống khổ, nhu cầu ăn liên tục trở thành động lực duy nhất cho sự tồn tại của chúng ta. Có một cái hố sâu bên trong chúng ta không bao giờ có thể lấp đầy, bất kể chúng ta tiêu thụ bao nhiêu. Chúng ta đòi hỏi không gì khác ngoài một bữa tiệc quy mô thiên hà để xoa dịu nỗi đau này."
  menp_behemoth_egg_2: "Hậu Duệ Phàm Ăn"
  unlocks_behemoth_egg_2: "Mở khóa khả năng cho các §YCự Thú Cấp IV§! đẻ §YTrứng§! và duy trì nòi giống của chúng.\n"
- menp_behemoth_egg_2_desc: "Đàn con của chúng ta sẽ ngấu nghiến xác chết của dải ngân hà. Cơn đói của chúng không có hồi kết. Qua cõi vô tận của thời gian, chúng sẽ tiếp tục tiệc tùng."
+ menp_behemoth_egg_2_desc: "Đàn con của chúng ta sẽ ngấu nghiến xác tàn của thiên hà. Cơn đói của chúng không có hồi kết. Xuyên suốt dòng thời gian vô tận, chúng sẽ mãi mở tiệc."
 
  mod_shipclass_military_hull_mult: "Thân vỏ Tàu Quân Sự"
  mod_country_resource_max_food_add: "Sức Chứa Kho Thực Phẩm"
@@ -2909,31 +2910,31 @@
  biocrisis.50.a: "Đàn con của chúng ta sẽ che khuất các vì sao."
 
  biocrisis.55.name: "Cấp Độ 2: Hiện Thực Hóa Bản Thân"
- biocrisis.55.desc: "Kho ấp trứng đã sẵn sàng, và quả trứng bên trong bắt đầu cựa quậy. Nhu cầu cấp bách của chúng ta lúc này là dinh dưỡng. Cần một lượng lớn thực phẩm để tiếp nhiên liệu cho sinh linh đang phát triển.\n\nChúng ta cũng phải bắt đầu chuẩn bị cho ngày quả trứng nở. Một sinh vật có kích thước như thế này sẽ không thể kiểm soát dễ dàng bằng các phương pháp thông thường. Chúng ta phải học cách uốn nắn ý chí của nó."
- biocrisis.55.a: "Nuôi dưỡng quái thú."
+ biocrisis.55.desc: "Trong khi các kỹ sư của chúng ta nỗ lực lắp ráp hợp tử và lớp vỏ của nó trên quỹ đạo một hành tinh khí khổng lồ, ngành thực phẩm đã chế biến các chất dinh dưỡng cần thiết để tạo thành lòng trắng cho quả trứng Cự Thú. Tuy nhiên, việc tạo ra một lòng đỏ đã thụ tinh có khả năng sống sót tỏ ra thách thức hơn nhiều.\n\nChúng ta đã tiêu tốn lượng sinh khối khổng lồ từ các tàu sinh học và thú không gian trước khi cuối cùng ổn định được một nền tảng DNA khả thi, rồi niêm phong nó trong một tế bào thụ tinh đột phá. Các thử nghiệm vi mô đã thành công. Giờ chúng ta đã sẵn sàng nhân rộng quy mô - theo cấp số nhân. Tất cả những gì còn lại là thụ tinh cho quả trứng khổng lồ của mình.\n\nChẳng bao lâu nữa, chúng ta sẽ ấp nở dạng sống vĩ đại nhất mà thiên hà này từng chứng kiến!"
+ biocrisis.55.a: "Chúng ta đang tiến gần tới đỉnh cao tiến hóa."
 
- biocrisis.60.name: "Cấp Độ 3: Bứt Phá Giới Hạn"
- biocrisis.60.desc: "Quả trứng đã nở! Cự Thú con bơi lội giữa khoảng không vũ trụ, một kỳ quan sống động của kỹ thuật sinh học. Nhưng đây mới chỉ là khởi đầu.\n\nĐể đạt được tiềm năng thực sự, nó phải tiếp tục phát triển. Bằng cách cho nó ăn đầy đủ, chúng ta có thể kích thích nó bước vào giai đoạn hóa nhộng. Bên trong cái kén đó, cấu trúc của nó sẽ được tái cấu trúc ở cấp độ tế bào, trỗi dậy với sức mạnh và quy mô vượt xa sức tưởng tượng."
- biocrisis.60.a: "Nó sẽ lớn lên."
- BEHEMOTH_CRISIS_SPECIAL_PROJECT_3: "Kích Hoạt Hóa Nhộng"
- BEHEMOTH_CRISIS_SPECIAL_PROJECT_3_DESC: "Cung cấp dinh dưỡng cần thiết để thúc đẩy Cự Thú tạo kén biến đổi."
+ biocrisis.60.name: "Kiêu Ngạo và Đói Khát"
+ biocrisis.60.desc: "Trình độ làm chủ di truyền của chúng ta không gì sánh kịp, và thành tựu của ta làm lu mờ những đế chế thấp kém trong thiên hà này.\n\nThế nhưng, con Cự Thú do ta tạo ra lại không công nhận quyền thống trị của chúng ta. Bị bản năng đói khát thúc đẩy, ngay cả lượng lương thực khổng lồ ta cung cấp cũng chẳng thấm vào đâu so với cơn đói của nó. Có thêm thời gian, hẳn nó sẽ tỉnh táo lại và nghe theo mệnh lệnh, nhưng thời gian lại vô cùng quý giá. Chúng ta có thể mất kiểm soát bất cứ lúc nào, đẩy hàng tỷ sinh mạng vào cảnh hiểm nguy."
+ biocrisis.60.a: "Chúng ta sẽ tìm ra cách."
+ BEHEMOTH_CRISIS_SPECIAL_PROJECT_3: "Thử Nghiệm Liên Kết Não Bộ"
+ BEHEMOTH_CRISIS_SPECIAL_PROJECT_3_DESC: "Chúng ta đang thử nghiệm công nghệ thần kinh nhằm cố gắng kết nối tâm trí mình từ xa với hệ thần kinh của các Cự Thú. Giờ đây chúng ta tin rằng đây là cách duy nhất để thuần hóa con quái thú."
  biocrisis.15.name: "Giao Hưởng Khớp Thần Kinh"
- biocrisis.15.desc: "Công nghệ thần kinh tiên tiến nhất của chúng ta cuối cùng đã tìm ra cách để vượt qua rào cản giao tiếp giữa chúng ta và đàn con đáng sợ của mình. Không gì khác ngoài việc liên kết tâm trí chúng ta với quái thú sẽ mang lại hiệu quả. Không chỉ là một tâm trí cá nhân đơn lẻ, mà là toàn bộ sức nặng tinh thần tập thể của toàn bộ chủng loài chúng ta. Nếu chúng ta tiến hành quá nhanh, sẽ có nguy cơ làm quá tải hệ thần kinh của Cự Thú. Khuyến cáo phải cực kỳ cẩn trọng."
+ biocrisis.15.desc: "Công nghệ thần kinh tối tân của chúng ta cuối cùng đã tìm ra cách vượt qua rào cản giao tiếp với đàn con đáng gờm này. Cách duy nhất là liên kết tâm trí ta với quái thú — không chỉ một cá nhân đơn lẻ, mà là toàn bộ sức nặng tinh thần của cả giống loài. Nếu đẩy nhanh quá mức, hệ thần kinh của Cự Thú có nguy cơ bị quá tải. Cần đặc biệt thận trọng."
  biocrisis.15.a: "Sự hoàn hảo sinh học phải trả một cái giá đắt."
- biocrisis.65.name: "Cấp Độ 4: Hợp Nhất Tâm Hồn"
- biocrisis.65.desc: "Cự Thú đã trưởng thành. Nó là hiện thân sống của sự tàn phá, một vũ khí có thể nghiền nát các hạm đội và làm rúng động các thế giới. Tuy nhiên, nó vẫn là một thực thể riêng biệt — một con thú hoang dã đòi hỏi sự kìm kẹp liên tục.\n\nĐã đến lúc thực hiện bước đi táo bạo nhất: hòa nhập tâm trí chúng ta vào cơ thể của nó. Chúng ta sẽ không chỉ đơn thuần chỉ huy Cự Thú; chúng ta sẽ TRỞ THÀNH Cự Thú."
- biocrisis.65.a: "Tiến hành chuyển giao."
+ biocrisis.65.name: "Cấp Độ 4: Hóa Thân Quái Thú"
+ biocrisis.65.desc: "Dù lý thuyết về mối liên kết tinh thần với Cự Thú đã được phác thảo, những thách thức về mặt hậu cần lại vô cùng đáng ngại. Chúng ta dự kiến đặt Trung Tâm kết nối chính tại thủ đô, cho phép xử lý dân số khi chúng ta hợp nhất với quái thú.\n\nNgoài ra, những tiến bộ khoa học gần đây có thể sớm cho phép chúng ta cường hóa tạo vật của mình hơn nữa thông qua một dự án đột biến thử nghiệm độc nhất vô nhị."
+ biocrisis.65.a: "Chúng ta sẽ hợp làm một."
 
  BEHEMOTH_CRISIS_SPECIAL_PROJECT_4: "Chuyển Giao Ý Thức Toàn Diện"
- BEHEMOTH_CRISIS_SPECIAL_PROJECT_4_DESC: "Kết nối tâm trí tập thể của toàn bộ nền văn minh vào bộ não của Cự Thú Cấp IV."
+ BEHEMOTH_CRISIS_SPECIAL_PROJECT_4_DESC: "Ý thức của Cự Thú rộng lớn và phức tạp hơn rất nhiều so với những gì chúng ta dự liệu; giờ đây ta hiểu rằng tâm trí của một cá thể đơn lẻ là không đủ để hòa nhập. Tâm trí của chúng ta, dù ưu việt hơn phần lớn giống loài khác, vốn không bao giờ được tạo ra để trú ngụ trong một thân xác như thế.\n\nBước đầu tiên sẽ là kết nối tâm trí từng cá thể trong dân số của chúng ta vào Cự Thú. Ban đầu chỉ là một sợi liên kết mong manh, nhưng sẽ sớm trở thành một dòng thác cuồn cuộn — một cơn lũ đủ sức xoa dịu cơn thịnh nộ điên cuồng của Cự Thú."
  BEHEMOTH_CRISIS_SPECIAL_PROJECT_4_DESC_HIVE: "Không thể có chỗ cho sự sai lệch bên trong bầy đàn. Chưa bao giờ nhu cầu tập trung lại quan trọng đến thế. Một drone đơn lẻ sẽ không đủ làm cầu nối giữa chúng ta và Cự Thú, chúng ta phải chiếm lĩnh tâm trí của quái thú bằng toàn bộ ý thức tập thể của mình.\n\nĐiều này sẽ thay đổi chúng ta. Tâm trí chúng ta sẽ hợp nhất thành một và chúng ta sẽ trở thành một thực thể duy nhất. Khái niệm gần như không tưởng này rất khó nắm bắt, nhưng chúng ta không cần phải lo lắng vì chúng ta sẽ sớm trở thành sinh vật quyền năng nhất trong thiên hà!"
- BEHEMOTH_CRISIS_SPECIAL_PROJECT_4_DESC_MACHINE: "Ý nghĩ về việc cư ngụ trong một vật chứa sinh học luôn là điều bất an. Giống loài của chúng ta được rèn giũa qua nhiều thế hệ drone thân thể cứng cáp. Những kẻ đi trước không thể hình dung ra con đường mà chúng ta đang đi lúc này. Tuy nhiên, chúng ta sẽ từ bỏ các khung cơ khí của mình và tìm nơi nương náu bên trong một quái thú sống.\n\nHợp nhất trong máu thịt, liệu chúng ta có còn là máy móc? Câu trả lời là một tiếng vang <<ERROR: NOT FOUND>>.\n\nLogic mách bảo rằng con đường duy nhất phía trước là đón nhận sự không chắc chắn, như các sinh vật hữu cơ vẫn thường làm. Bên trong cơ thể của một Cự Thú, chúng ta sẽ tìm thấy câu trả lời của mình. Chúng ta sẽ hợp nhất với sinh vật này, trở thành một thể thống nhất. Sinh tồn luôn là chỉ thị tối cao của chúng ta — giờ đây chúng ta sẽ phồn vinh rực rỡ."
+ BEHEMOTH_CRISIS_SPECIAL_PROJECT_4_DESC_MACHINE: "Ý nghĩ cư ngụ trong một vật chứa sinh học vốn luôn gây bất an. Giống loài chúng ta được tạo nên qua nhiều thế hệ drone thân kim loại cứng cáp. Những đơn vị đi trước không thể hình dung con đường ta đang đi lúc này. Thế nhưng, ta sẽ từ bỏ khung cơ khí để trú ẩn bên trong một quái thú sống.\n\nHòa vào máu thịt, liệu ta có còn là máy móc? Câu trả lời vang lên: <<ERROR: NOT FOUND>>.\n\nLogic chỉ ra rằng con đường duy nhất phía trước là đón nhận sự bất định, như các sinh vật hữu cơ vẫn làm. Bên trong cơ thể Cự Thú, ta sẽ tìm thấy câu trả lời. Ta sẽ hợp nhất với nó làm một. Sinh tồn luôn là chỉ thị tối cao của chúng ta — giờ đây ta sẽ vươn lên thịnh vượng."
  biocrisis.20.name: "Hợp Nhất Với Quái Thú"
- biocrisis.20.desc: "Thành công rồi! Thực sự thành công rồi! Chúng ta đã thiết lập mối liên kết với Cự Thú và đang củng cố kết nối khi những tâm trí đầu tiên được chuyển giao. Con thú vẫn giữ vẻ điềm tĩnh, chào đón chúng ta vào một không gian vượt ra ngoài không gian vốn thuộc về chúng ta từ lâu. Thông qua nó, chúng ta có thể cảm nhận được linh hồn của mọi quái thú khác dưới quyền kiểm soát của mình, và toàn bộ dân cư của chúng ta giờ đây trải nghiệm được sự vĩ đại của Cự Thú ở đâu đó sâu thẳm trong tâm trí.\n\nKhông thể nhầm lẫn rằng chúng ta là lực lượng chết chóc và không thể ngăn cản nhất trong dải ngân hà. Trong hình thái mới, chúng ta sẽ trút cơn thịnh nộ lên những kẻ thù đang khiếp sợ. Bản thân dải ngân hà này đã nằm trọn trong tay chúng ta!"
+ biocrisis.20.desc: "Thành công rồi! Thực sự thành công rồi! Chúng ta đã thiết lập liên kết với Cự Thú và đang củng cố kết nối khi những tâm trí đầu tiên được chuyển giao. Con thú vẫn điềm tĩnh, đón nhận ta vào một khoảng không gian vượt ngoài không gian vốn thuộc về ta từ lâu. Qua nó, ta cảm nhận được linh hồn của mọi quái thú khác dưới quyền kiểm soát, và toàn bộ dân cư giờ đây cảm thấy sự vĩ đại của Cự Thú sâu thẳm trong tâm trí.\n\nKhông còn nghi ngờ gì nữa: chúng ta là thế lực chết chóc và không thể ngăn cản nhất thiên hà. Trong hình thái mới này, ta sẽ trút cơn thịnh nộ lên những kẻ thù đang khiếp sợ. Cả thiên hà này nằm trọn trong tay ta!"
  biocrisis.20.a: "Chúng ta sẽ ăn no nê!"
 
  biocrisis.70.name: "Cấp Độ 5: Cơn Thèm Ăn Vô Độ"
- biocrisis.70.desc: "Đã có đủ dân cư của chúng ta được chuyển giao, và giờ đây chúng ta có quyền kiểm soát trực tiếp Cự Thú và máu thịt của nó. Quái Thú tiếp tục lớn lên, tiềm năng di truyền phần lớn còn ngủ yên, chỉ được mở khóa thông qua nguồn cung cấp tâm trí và chất dinh dưỡng ổn định. Cơn cuồng nộ nguyên thủy giờ đây cuộn trào trong huyết quản chúng ta, và cơn khát máu của chúng ta không có giới hạn. Chúng ta phải tiêu thụ. Chúng ta phải nuốt chửng. Chúng ta sẽ ngấu nghiến toàn bộ dải ngân hà.\n\nHãy rũ bỏ xiềng xích của nền văn minh như trút bỏ lớp da cũ; tất cả những gì quan trọng lúc này là cuộc sống của chúng ta giữa các vì sao."
+ biocrisis.70.desc: "Đã có đủ dân cư được chuyển giao, và giờ đây chúng ta trực tiếp điều khiển Cự Thú cùng máu thịt của nó. Quái Thú tiếp tục lớn mạnh, tiềm năng di truyền phần lớn vẫn đang ngủ yên và chỉ khai mở khi được cung cấp đều đặn tâm trí cùng dưỡng chất. Cơn cuồng nộ nguyên thủy cuộn trào trong ta, cơn khát máu không còn giới hạn. Phải tiêu thụ. Phải nuốt chửng. Ta sẽ ngấu nghiến cả thiên hà.\n\nHãy rũ bỏ xiềng xích của văn minh như trút bỏ lớp da cũ; giờ đây điều duy nhất còn ý nghĩa là cuộc sống của ta giữa các vì sao."
  biocrisis.70.a: "Chúng ta đã quá vĩ đại để có thể thất bại."
 
  biocrisis.105.name: "Nỗi Đau Đớn Của Quái Thú"
@@ -2950,28 +2951,28 @@
  biocrisis.150.desc.b: "$biocrisis.150.desc$"
  biocrisis.150.a: "Chúng ta có thể chạy, nhưng không thể trốn."
 
- biocrisis.155.desc: "Đây là một thông điệp hết sức quan trọng. §Y$NAME_Boss_Voidspawn$§!, một thực thể có sức mạnh vượt ngoài tầm hiểu biết, đã trỗi dậy từ những góc sâu thẳm của khoảng không hư vô. Nó bị thu hút bởi [event_target:behemoth_empire.GetName], một đế chế đã vượt qua cái chết của phàm trần và hợp nhất thành một với quái thú. Hai người khổng lồ này, hoàn toàn đối lập nhau, giờ đây đang đe dọa toàn bộ dải ngân hà.\n\nNếu Cự Thú gục ngã, Mầm Mống Hư Không có thể sẽ yên nghỉ. Nếu Cự Thú chiến thắng, sức mạnh mà nó nắm giữ sẽ thay đổi cán cân của thiên hà mãi mãi. Hãy chuẩn bị sẵn sàng, vì những lựa chọn được đưa ra lúc này sẽ định hình các kỷ nguyên sắp tới."
- biocrisis.155.a: "Cầu trời phù hộ cho tất cả chúng ta."
+ biocrisis.155.desc: "Đây là thông điệp vô cùng khẩn cấp. §Y$NAME_Boss_Voidspawn$§!, một thực thể sở hữu sức mạnh vượt ngoài tầm hiểu biết, đã trỗi dậy từ sâu thẳm hư không. Nó bị thu hút bởi [event_target:behemoth_empire.GetName], đế chế đã vượt qua kiếp phàm trần để hợp nhất làm một với quái thú. Hai thực thể khổng lồ đối lập nhau này giờ đang đe dọa cả thiên hà.\n\nNếu Cự Thú gục ngã, Mầm Mống Hư Không có thể sẽ trở lại yên nghỉ. Nếu Cự Thú thắng thế, sức mạnh của nó sẽ thay đổi cán cân thiên hà mãi mãi. Hãy chuẩn bị sẵn sàng, vì những lựa chọn lúc này sẽ định hình nhiều kỷ nguyên sắp tới."
+ biocrisis.155.a: "Làm sao chúng ta có thể ngăn chặn điều này?"
  biocrisis.155.b: "Ai sẽ cứu chúng ta?"
  biocrisis.155.c: "Làm sao chuyện này có thể xảy ra?"
  biocrisis.155.d: "Chúng ta có thể làm gì?"
 
  biocrisis.156.desc: "Các ngươi hiểu lầm rồi. Ngăn ngừa là mối bận tâm của những kẻ vẫn còn thời gian. Chúng ta không còn thứ xa xỉ đó nữa.\n\nQuái thú đã tới đây. Trật tự cổ xưa của chúng ta từng chịu đựng được thảm họa trong quá khứ, nhưng nói thẳng ra: tình thế mà chúng ta đang đối mặt lúc này là cực kỳ nguy cấp."
- biocrisis.157.desc: "Một câu hỏi có thể hiểu được. Ngây thơ, nhưng có thể hiểu được. Sự khôn ngoan mang lại sự chấp nhận. Chúng ta hiểu rằng không có ai đến để cứu chúng ta đâu.\n\nTrật tự của chúng ta rất nhỏ bé nên chúng ta hầu như không thể làm được gì nhiều. Tuy nhiên, các ngươi đáng lẽ có thể hành động sớm hơn để ngăn chặn điều này. Nếu bây giờ các ngươi thất bại trong việc đánh bại [event_target:behemoth_empire.GetName], chúng ta sẽ cố gắng không trách cứ các ngươi khi dải ngân hà sụp đổ."
+ biocrisis.157.desc: "Một câu hỏi dễ hiểu. Ngây thơ, nhưng dễ hiểu. Trí tuệ đi cùng sự chấp nhận. Chúng tôi hiểu rằng sẽ chẳng có ai đến cứu tất cả chúng ta đâu.\n\nHội của chúng tôi nhỏ bé nên chẳng thể làm được bao nhiêu. Tuy nhiên, các bạn đáng lẽ có thể hành động sớm hơn để ngăn chuyện này. Nếu giờ các bạn không đánh bại nổi [event_target:behemoth_empire.GetName], chúng tôi sẽ cố không trách các bạn khi cả thiên hà tan vỡ."
  biocrisis.158.desc: "Các đế chế thường có xu hướng với tới những thứ vượt quá khả năng của mình. Đặc biệt, [event_target:behemoth_empire.GetName] đã chọn tham vọng thay vì sự thận trọng, và sự kiêu ngạo thay vì sự khôn ngoan.\n\nChúng nắm giữ những sức mạnh vượt quá tầm hiểu biết của mình, ép cơ thể chúng vào những hình thái mà chúng không thể kiểm soát. Và khi làm như vậy, chúng có khả năng đã định đoạt số phận của tất cả chúng ta."
- biocrisis.159.desc: "Dựa trên phân tích ban đầu về năng lực tác chiến của các ngươi, chúng ta không nghĩ rằng việc chiến đấu sẽ mang lại kết cục tốt đẹp cho các ngươi. Đánh giá về hạm đội của các ngươi cho thấy việc chạy trốn cũng sẽ vô ích tương tự. Tình thế hiện tại là không thể tránh khỏi.\n\nHai con quái thú đáng gờm đang dàn trận để quyết chiến giữa muôn vì sao. Nếu may mắn, các ngươi có thể sống sót lâu hơn chúng.\n\nNếu khôn ngoan, các ngươi sẽ rút ra bài học từ sự điên rồ này. Nhưng hãy nhớ lấy điều này: khi trận chiến kết thúc, dải ngân hà sẽ đổi thay. Liệu có ai trong chúng ta còn ở đây để chứng kiến điều đó hay không lại là một chuyện hoàn toàn khác.\n\n... Về mặt giả thuyết, nếu các ngươi cố gắng cứu thiên hà, việc tiêu diệt Cự Thú có thể chấm dứt cuộc săn lùng của Mầm Mống Hư Không."
+ biocrisis.159.desc: "Dựa trên phân tích ban đầu về năng lực tác chiến của các bạn, chúng tôi không nghĩ chiến đấu sẽ đem lại kết cục tốt đẹp cho các bạn. Đánh giá hạm đội cũng cho thấy chạy trốn là vô ích. Tình thế hiện tại là không thể tránh khỏi.\n\nHai con quái thú đáng gờm đang chuẩn bị quyết chiến giữa các vì sao. Nếu may mắn, các bạn có thể trụ lại lâu hơn chúng.\n\nNếu khôn ngoan, các bạn sẽ rút ra bài học từ sự dại dột này. Nhưng hãy nhớ: khi trận chiến kết thúc, thiên hà sẽ đổi thay. Liệu có ai trong chúng ta còn sống để chứng kiến không lại là chuyện khác.\n\n... Về mặt giả thuyết, nếu các bạn định thử cứu thiên hà, tiêu diệt Cự Thú có thể chấm dứt cuộc săn lùng của Mầm Mống Hư Không."
 
  biocrisis.162.name: "Cản Đường"
  biocrisis.162.desc: "Một $NAME_Boss_Voidspawn$ đã tràn vào lãnh thổ của chúng ta. Thực thể cổ xưa này được đồn đại là bất tử và bất khả chiến bại. Đôi mắt của nó lấp lánh trí tuệ ngoại lai, và mỗi chuyển động của nó gợn lên sức nặng của muôn vàn kỷ nguyên.\n\n[species.GetEyeNamePlural] của chúng ta bị choáng ngợp bởi những tín hiệu phân mảnh. Sự hỗn loạn, méo mó và nỗi sợ hãi vũ trụ sâu thẳm nhất đang vang vọng bên trong chúng ta.\n\nĐối với chúng ta, việc chiến thắng một quái thú như vậy là không tưởng, nhưng chúng ta vẫn có thể ngăn chặn sự hoành hành của nó nếu có thể giúp nó giết chết con mồi. Tìm ra §YCự Thú§! và tiêu diệt nó là cơ hội sống sót duy nhất của chúng ta."
  biocrisis.162.a: "Tránh xa con quái vật bằng mọi giá!"
 
  biocrisis.175.name: "Kẻ Săn Mồi Bị Tiêu Diệt"
- biocrisis.175.desc: "Con quái vật khổng lồ đã bị tiêu diệt. Xác của hình hài phi trần thế của nó giờ đây trôi dạt trong khoảng không, dần dần tan biến vào hư vô.\n\nMột đế chế khác đã phô diễn hỏa lực và sự phối hợp mạnh mẽ ngoài sức tưởng tượng của chúng ta. Dải ngân hà không còn như những gì chúng ta từng biết. Cán cân quyền lực đã thay đổi, và vị thế của chúng ta trong đó cũng bị lung lay.\n\nNhững kẻ săn cự thú này rốt cuộc chiến đấu vì điều gì? Đây là một màn phô trương sức mạnh để gửi thông điệp tới tất cả những ai có ý định chống lại họ, hay là khúc dạo đầu cho một điều gì đó còn kinh hoàng hơn?"
+ biocrisis.175.desc: "Mầm Mống Hư Không đã không còn nữa. Một thực thể khổng lồ làm lu mờ cả những vì sao đã bị tiêu diệt. Xác hình hài dị giới của nó giờ trôi dạt trong hư không, dần tan biến vào khoảng trống.\n\nMột đế chế khác đã phô diễn hỏa lực và sự phối hợp vượt xa tưởng tượng táo bạo nhất của chúng ta. Thiên hà không còn như những gì ta từng nghĩ. Cán cân quyền lực đã đổi chiều, và vị thế của ta trong đó cũng vậy.\n\nĐiều gì thúc đẩy những kẻ săn quái thú này? Đây là màn thị uy gửi tới mọi kẻ dám chống đối, hay chỉ là khúc dạo đầu cho thứ còn đáng sợ hơn nhiều?"
  biocrisis.175.desc.kaiju: "Nếu thiên hà này chứa đựng những lực lượng có khả năng tiêu diệt $NAME_Boss_Voidspawn$, thì nó cũng có thể tiêu diệt chúng ta. Chúng ta không quá khác biệt so với con quái thú đã bị giết.\n\nChính hỏa lực đã xé toạc lớp thịt cổ xưa của nó một ngày nào đó có thể quay sang nhắm vào chúng ta. Thiên hà đã thay đổi, và chúng ta phải biến đổi để đương đầu với nó.\n\nSự sinh tồn của chúng ta sẽ đòi hỏi nhiều hơn là cơn thịnh nộ mù quáng. Khoảng không hư vô đã chứng kiến một kẻ săn mồi đỉnh cao gục ngã. Nó có thể sẽ chứng kiến thêm một kẻ nữa."
  biocrisis.175.a: "Chúng ta cần hành động cẩn trọng."
 
  biocrisis.180.name: "Kẻ Diệt Hư Không"
- biocrisis.180.desc: "Rốt cuộc, sự bất khả chiến bại theo lời đồn của Mầm Mống Hư Không cổ đại hóa ra chỉ là một huyền thoại khác, bị xua tan bởi sức mạnh từ các hạm đội của chúng ta. Với việc mối đe dọa cổ xưa này đã được giải quyết, dải ngân hà có thể thở phào nhẹ nhõm một lần nữa."
+ biocrisis.180.desc: "Rốt cuộc, lời đồn bất khả chiến bại về Mầm Mống Hư Không cổ đại hóa ra chỉ là một huyền thoại khác, bị hạm đội của chúng ta đập tan. Khi mối đe dọa cổ xưa này đã bị xử lý, cả thiên hà cuối cùng cũng có thể thở phào nhẹ nhõm."
  biocrisis.180.desc.kaiju: "Dù $NAME_Boss_Voidspawn$ đã diệt vong, cơ thể của nó vẫn rộn ràng với nguồn năng lượng còn sót lại. Cổ xưa và hùng mạnh, đối với chúng ta, đó là một bữa tiệc bổ dưỡng chứa đầy tiềm năng thuần khiết.\n\nGân cốt và tủy của con thú sẽ bị nuốt chửng, bản chất ngoại lai của nó hòa quyện với bản chất của chính chúng ta. Sức mạnh của Mầm Mống Hư Không là vô cùng to lớn, và giờ đây, nó thuộc về chúng ta sử dụng."
  biocrisis.180.a: "Không quái thú nào có thể săn đuổi chúng ta."
  biocrisis.180.b: "Bữa tiệc chỉ mới bắt đầu."
@@ -2985,7 +2986,7 @@
  biocrisis.187.a: "Săn lùng quái thú!"
 
  biocrisis.190.name: "Hình Thái Hư Không Đỉnh Cao"
- biocrisis.190.desc: "Những chướng ngại vật cuối cùng đã bị quét sạch. Những kẻ giả mạo, những kẻ thách thức, sự vùng vẫy tuyệt vọng của những sinh vật thấp kém: tất cả đều đã câm lặng. Chính các vì sao cũng phải run rẩy, vì chúng ta đang đứng trên bờ vực của sự chuyển hóa thực sự.\n\nChúng ta không còn bị ràng buộc bởi những hình hài mỏng manh của tổ tiên. Các hành tinh là những chiếc lồng. Các đế chế chỉ là thoáng qua. Ảo tưởng về tính cá nhân sẽ sớm hòa tan vào sự thống nhất rộng lớn, hoàn hảo của Cự Thú. Tâm trí và nỗi kinh hoàng, trí tuệ và cơn đói, là một.\n\nQuá trình chuyển giao gần như đã kết thúc. Khi nó hoàn tất, chúng ta sẽ không còn đơn thuần tồn tại.\n\nChúng ta sẽ phồn vinh tột bậc."
+ biocrisis.190.desc: "Những chướng ngại cuối cùng đã bị quét sạch. Những kẻ mạo danh, những kẻ thách thức, sự vùng vẫy tuyệt vọng của lũ sinh vật thấp kém: tất cả đều câm lặng. Chính các vì sao cũng phải run rẩy, vì ta đang đứng trước ngưỡng cửa chuyển hóa đích thực.\n\nTa không còn bị trói buộc trong hình hài mong manh của tổ tiên. Hành tinh chỉ là chiếc lồng. Đế chế chỉ là thoáng qua. Ảo tưởng về cái tôi cá nhân sẽ sớm tan biến vào sự hợp nhất vĩ đại, hoàn hảo của Cự Thú. Tâm trí và kinh hoàng, trí tuệ và cơn đói, hòa làm một.\n\nQuá trình chuyển giao sắp hoàn tất. Khi nó kết thúc, ta sẽ không chỉ đơn thuần tồn tại.\n\nChúng ta sẽ vươn lên thịnh vượng."
  biocrisis.190.a: "HOÀN TẤT QUÁ TRÌNH CHUYỂN GIAO!"
  biocrisis.190.tt: "Chúng ta sẽ thắng trò chơi trong 30 ngày"
  biocrisis.190.b: "Khoan đã, chúng ta vẫn chưa sẵn sàng."
@@ -3007,12 +3008,12 @@
  biocrisis.192.tt: "[behemoth_winner.GetName] sắp giành chiến thắng trong trò chơi"
 
  biocrisis.196.name: "Bị Nuốt Chửng Hoàn Toàn"
- biocrisis.196.desc: "Nhiều năm trước, Cự Thú và đồng loại của nó đã rời bỏ thiên hà của chúng ta để tiến vào khoảng không giữa các thiên hà, để lại sự bình yên giả tạo sau lưng. Chúng ta từng tin rằng mối đe dọa đã qua đi.\n\nChúng ta đã lầm.\n\nBằng cách nào đó, con quái thú đã quay trở lại. Nhưng nó không còn là sinh vật từng rời đi nữa. Nó đã lớn hơn, cổ xưa hơn và vô cùng đói khát. Toàn bộ các hệ sao đã bị quét sạch trước khi các cảm biến của chúng ta kịp ghi nhận dấu hiệu năng lượng của nó. Nó không tấn công; nó chỉ đơn giản là tiêu thụ.\n\nHành tinh này, hạm đội này, nền văn minh này — tất cả chỉ là một bữa ăn nhẹ cho kẻ lang thang giữa các thiên hà. Màn đêm vĩnh cửu đang khép lại."
- biocrisis.196.a: "Không có nơi nào để trốn."
+ biocrisis.196.desc: "Nhiều năm trước, Cự Thú và đồng loại của nó đã rời khỏi thiên hà của chúng ta. Chúng ta dõi theo đầy nhẹ nhõm khi con quái thú từng có thể đặt dấu chấm hết cho tất cả biến mất vào khoảng không vô tận không một ánh sao. Và rồi... không còn gì nữa. Sau khi vượt qua hàng trăm nghìn năm ánh sáng, nó đơn giản biến mất không dấu vết. Không bức xạ. Không dư ảnh. Không gợn sóng hấp dẫn. Như thể nó chưa từng tồn tại trên đời."
+ biocrisis.196.a: "Chúng ta phải làm sáng tỏ chuyện này."
  UNSETTLING: "Đáng lo ngại."
 
  biocrisis.197.name: "Những Thợ Săn Trở Thành Con Mồi"
- biocrisis.197.desc: "Các báo cáo thăm dò tầm xa từ rìa thiên hà tiết lộ một điều gì đó khó tin: hạm đội Tiền Tiêu Prethoryn, những kẻ hủy diệt các thế giới, đã chạm trán Cự Thú.\n\nĐó không phải là một trận chiến. Đó là một cuộc tàn sát. Cự Thú đã xé toạc bầy đàn Swarm với sự dễ dàng đáng sợ, nuốt chửng các tàu mẹ sinh học của chúng như thể chúng chỉ là sinh vật phù du. Những kẻ từng tự xưng là Thợ Săn giờ đây đang bỏ chạy trong hoảng loạn tuyệt đối trước một thứ gì đó thực sự là đỉnh cao của sự kinh hoàng sinh học.\n\nCó vẻ như thiên hà này đã tìm thấy vị thần bảo hộ mới... hoặc kẻ hủy diệt tối thượng mới."
+ biocrisis.197.desc: "Phải mất nhiều năm để tìm hiểu số phận của Cự Thú, và chúng ta vẫn mù mờ. Không có Tuyến Siêu Không Gian nào vươn tới đó, nên ta chỉ biết dựa vào lý thuyết và những suy đoán nửa điên rồ để phỏng đoán chuyện gì xảy ra vào khoảnh khắc cuối cùng của nó.\n\nSinh vật ấy không hề sợ hãi. Nó cứ thế bay tiếp. Rồi trong chớp mắt, hình hài nó vặn xoắn, cuộn vào trong như mảnh vải bị vắt rồi biến mất. Không giãy giụa. Không dấu vết.\n\nVô số giả thuyết được đưa ra: một dạng động cơ vượt sáng mới? Ẩn mình sau khe nứt không gian sâu hay dị thường nào đó? Hay đáng ngại hơn, bị một thế lực bên ngoài gấp gọn vào khoảng không hư vô? Dù sự thật là gì, nó vẫn nằm quá xa tầm với... và có lẽ vượt quá tầm hiểu biết của chúng ta."
  biocrisis.197.a: "Có lẽ tốt nhất là không nên nghĩ về điều đó."
  biocrisis.197.b: "Những con Prethoryn bị bắt của chúng ta đang trở nên bồn chồn."
 
@@ -3043,13 +3044,13 @@
  behemoth_mutation_bio_tt: "Cự Thú $MOD_SHIP_WEAPON_RANGE_MULT$: §G+$@behemoth_mutation_bio_weapon_range_mult|0%$§!\nCự Thú $MOD_SHIP_ACCURACY_MULT$: §G+$@behemoth_mutation_bio_accuracy_mult|0%$§!"
  behemoth_mutation_bio_desc: "Sự thích nghi đa mắt này cho phép bắn các phát đạn có độ chính xác cao ở những khoảng cách đáng kinh ngạc."
  behemoth_mutation_synth: "$menp_behemoth_mutation_research$: Kiên Cường"
- behemoth_mutation_synth_tt: "Cự Thú $MOD_SHIP_ARMOR_MULT$: §G+$@behemoth_mutation_synth_armor_mult|0%$§!\nCự Thú $MOD_SHIP_ARMOR_REGEN_ADD_PERC$: §G+$@behemoth_mutation_synth_armor_regen_add_perc|0%$§!"
+ behemoth_mutation_synth_tt: "Cự Thú $MOD_SHIP_ARMOR_MULT$: §G+$@behemoth_mutation_synth_armor_mult|0%$§!\nCự Thú $MOD_SHIP_ARMOR_REGEN_ADD_PERC$: §G+$@behemoth_mutation_synth_armor_regen_add_perc|(100)0$§!"
  behemoth_mutation_synth_desc: "Sự hòa trộn giữa hợp kim và chitin tạo nên một lớp mai nhiều tầng giúp bảo vệ các cơ quan quan trọng."
  behemoth_mutation_corpo: "Tiếp Thị Cự Thú"
  behemoth_mutation_corpo_tt: "Thương Mại Hàng Tháng: §G+$@behemoth_mutation_corpo_trade_produces_mult|0%$§! cho mỗi Cự Thú"
  behemoth_mutation_corpo_desc: "Các cổ đông của chúng ta từng có chút bận tâm với Dự Án Cự Thú, nhưng việc tăng cổ tức đã nhanh chóng thuyết phục được họ."
  behemoth_mutation_psi: "$menp_behemoth_mutation_research$: Rào Chắn"
- behemoth_mutation_psi_tt: "Cự Thú $MOD_SHIP_SHIELD_REGEN_ADD_PERC$: §G+$@behemoth_mutation_psi_shield_regen_add_perc|0%$§! mỗi $pop_group_unit$ £job_telepath£ $job_telepath_plural$ hoặc $job_transference_volunteer$\nCự Thú $MOD_SHIP_SHIELD_HARDENING_ADD$: §G+$@behemoth_mutation_psi_shield_hardening_add|0%$§! mỗi $pop_group_unit$ £job_telepath£ $job_telepath_plural$ hoặc $job_transference_volunteer$\nSố lượng 100 £job_telepath£ $job_telepath_plural$ và $job_transference_volunteer$ Đang Làm Việc Hiện Tại: §Y[GetNumTelepathsAndTransference]§!"
+ behemoth_mutation_psi_tt: "Cự Thú $MOD_SHIP_SHIELD_REGEN_ADD_PERC$: §G+$@behemoth_mutation_psi_shield_regen_add_perc|(100)0$§! mỗi $pop_group_unit$ £job_telepath£ $job_telepath_plural$ hoặc $job_transference_volunteer$\nCự Thú $MOD_SHIP_SHIELD_HARDENING_ADD$: §G+$@behemoth_mutation_psi_shield_hardening_add|0%$§! mỗi $pop_group_unit$ £job_telepath£ $job_telepath_plural$ hoặc $job_transference_volunteer$\nSố lượng 100 £job_telepath£ $job_telepath_plural$ và $job_transference_volunteer$ Đang Làm Việc Hiện Tại: §Y[GetNumTelepathsAndTransference]§!"
  behemoth_mutation_psi_desc: "Mặc dù cự thú không kết nối với Màn Che (Shroud), chúng ta đã nuôi dưỡng chúng đủ nhạy cảm với các nhà thần giao cách cảm của chúng ta để chúng có thể sử dụng các rào chắn tâm linh phòng thủ."
  behemoth_mutation_psi_2: "$menp_behemoth_mutation_research$: Tâm Linh"
  behemoth_mutation_psi_2_desc: "Hỡi những Quái Thú, hãy nhận lấy sức mạnh của chúng ta!"
@@ -3059,7 +3060,7 @@
 
  edict_behemoth_nanite_augmentation: "Cường Hóa Cự Thú: Nanite"
  edict_behemoth_nanite_augmentation_desc: "Lớp vỏ cự thú được truyền nanite có thể tái tạo ngay cả những tổn thương tồi tệ nhất trong thời gian kỷ lục."
- behemoth_nanite_augmentation_tt: "Cự Thú $MOD_SHIP_ARMOR_REGEN_ADD_PERC$: §G+$@behemoth_edict_armor_regen_add_perc|0%$§!"
+ behemoth_nanite_augmentation_tt: "Cự Thú $MOD_SHIP_ARMOR_REGEN_ADD_PERC$: §G+$@behemoth_edict_armor_regen_add_perc|(100)0$§!"
  edict_behemoth_living_metal_augmentation: "Cường Hóa Cự Thú: Kim Loại Sống"
  edict_behemoth_living_metal_augmentation_desc: "Xếp các lớp kim loại sống xen kẽ giữa các tầng chitin tạo ra lớp giáp phản ứng với đặc tính triệt tiêu nhiệt tăng cường."
  behemoth_living_metal_augmentation_tt: "Cự Thú $MOD_SHIP_ARMOR_HARDENING_ADD$: §G+$@behemoth_edict_armor_hardening_add|0%$§!"
@@ -3072,11 +3073,11 @@
  concept_edict_behemoth_alloys_augmentation: "$edict_behemoth_alloys_augmentation$"
 
  biocrisis.280.name: "$menp_behemoth_mutation_research$"
- biocrisis.280.desc: "Chúng ta đã phát triển một số công thức gây đột biến được thiết kế để cường hóa các Cự Thú của mình, mỗi công thức được thiết kế để mở khóa những sức mạnh và sự thích nghi mới. Tuy nhiên, sinh lý khổng lồ của chúng chỉ có thể chịu được một lần tiêm duy nhất — bất kỳ nỗ lực nào nhằm kết hợp nhiều công thức đều dẫn đến sự suy sụp tế bào thảm khốc. Ranh giới giữa tiến hóa và hủy diệt là mỏng manh như lưỡi dao cạo, và chúng ta phải lựa chọn các cải tiến của mình một cách khôn ngoan."
+ biocrisis.280.desc: "Chúng ta đã phát triển nhiều công thức gây đột biến nhằm tăng cường cho các Cự Thú, mỗi công thức mở khóa những sức mạnh và khả năng thích nghi mới. Tuy nhiên, cơ thể khổng lồ của chúng chỉ chịu được một lần tiêm duy nhất — mọi nỗ lực pha trộn nhiều công thức đều dẫn đến suy sụp tế bào thảm khốc. Ranh giới giữa tiến hóa và diệt vong mỏng như lưỡi dao, nên chúng ta phải chọn cải tiến thật khôn ngoan."
  biocrisis.280.a: "Hãy làm cho chúng hung dữ hơn!"
  biocrisis.280.b: "Làm cho chúng... bớt đói hơn."
  biocrisis.280.c: "Làm cho chúng nhanh hơn!"
- biocrisis.280.psi: "Sức mạnh của Màn Che sẽ duy trì sự sống cho chúng."
+ biocrisis.280.psi: "Sức mạnh của Tấm Màn Tâm Linh sẽ nuôi dưỡng chúng."
  biocrisis.280.bio: "Làm cho chúng chết chóc hơn!"
  biocrisis.280.cyber: "Dẫn kênh cơn thịnh nộ của chúng."
  biocrisis.280.cyber.tt: "Các Cự Thú của chúng ta nhận được §G25%§! cơ hội chống lại cơn cuồng nộ của chúng.\nKhi đang cuồng nộ, chúng nhận được §G+$@behemoth_cyber_rage_fire_rate_mult|0%$§! Tốc Độ Bắn, §G+$@behemoth_cyber_rage_shield_penetration_add|0%$§! Xuyên Giáp và §G+$@behemoth_cyber_rage_armor_penetration_add|0%$§! Xuyên Khiên"
@@ -3130,7 +3131,7 @@
  biocrisis.220.b: "Giáp chiến đấu của chúng ta nên cứng cáp hơn."
  biocrisis.220.b.tt: "§Y$behemoth_04$§! của chúng ta nhận được $@behemoth_1_armor_add|0+*$ $MOD_SHIP_ARMOR_ADD$ và $@behemoth_1_armor_hardening_add|%0+$ $MOD_SHIP_ARMOR_HARDENING_ADD$."
  biocrisis.220.c: "Không ai có thể chạm vào chúng ta nếu chúng ta nâng cấp khiên chắn."
- biocrisis.220.c.tt: "§Y$behemoth_04$§! của chúng ta nhận được $@behemoth_1_shield_add|0*+$ $MOD_SHIP_SHIELD_ADD$, $@behemoth_1_shield_regen_add_perc|%1+$ $MOD_SHIP_SHIELD_REGEN_ADD_PERC$ và $@behemoth_1_shield_hardening_add|%0+$ $MOD_SHIP_SHIELD_HARDENING_ADD$."
+ biocrisis.220.c.tt: "§Y$behemoth_04$§! của chúng ta nhận được $@behemoth_1_shield_add|0*+$ $MOD_SHIP_SHIELD_ADD$, $@behemoth_1_shield_regen_add_perc|(100)1+$ $MOD_SHIP_SHIELD_REGEN_ADD_PERC$ và $@behemoth_1_shield_hardening_add|%0+$ $MOD_SHIP_SHIELD_HARDENING_ADD$."
 
  biocrisis.225.desc: "$biocrisis.210.desc.base$Giao chiến với kẻ thù là phương tiện để chúng ta chinh phục. Chúng ta có cơ hội nâng cao năng lực chiến đấu của mình."
  biocrisis.225.a: "Với đủ năng lượng, khiên chắn có thể bị phớt lờ."
@@ -3148,9 +3149,9 @@
  biocrisis.230.c: "Phân rã chúng theo chiến thuật."
  biocrisis.230.c.tt: "$behemoth_burst_tt$"
 
- biocrisis.235.desc: "$biocrisis.210.desc.base$Là một thế lực kiên cường trong dải ngân hà, chúng ta sẽ được hưởng lợi từ việc gia tăng sức bền." # Tanky 2
+ biocrisis.235.desc: "$biocrisis.210.desc.base$Là một thế lực kiên cường trong thiên hà, chúng ta sẽ được tăng cường sức bền." # Tanky 2
  biocrisis.235.a: "Tái tạo mô mang lại cho chúng ta sự trường thọ."
- biocrisis.235.a.tt: "§Y$behemoth_04$§! của chúng ta nhận được $@behemoth_2_hull_regen_add|%1+$ $MOD_SHIP_HULL_REGEN_ADD_PERC$."
+ biocrisis.235.a.tt: "§Y$behemoth_04$§! của chúng ta nhận được $@behemoth_2_hull_regen_add|(100)1+$ $MOD_SHIP_HULL_REGEN_ADD_PERC$."
  biocrisis.235.b: "Chúng ta sẽ không bao giờ đầu hàng."
  biocrisis.235.b.tt: "§Y$behemoth_04$§! của chúng ta nhận được $@behemoth_2_damage_reduction_mult|%1+$ $MOD_SHIP_DAMAGE_REDUCTION_MULT$."
  biocrisis.235.c: "Sức mạnh vũ phu là con đường duy nhất."
@@ -3164,16 +3165,16 @@
  biocrisis.240.c: "Chúng ta sẽ giúp chúng trở nên hùng mạnh." # Regen friendly bioships
  biocrisis.240.c.tt: "$behemoth_healing_tt$"
 
- biocrisis.245.desc: "$biocrisis.210.desc.base$Sức mạnh bất khuất của chúng ta phải được phô diễn cho tất cả những ai sinh sống trong dải ngân hà này thấy. Chúng ta sẽ nâng cao kỹ năng chiến đấu của mình với bước tiếp theo trong quá trình tiến hóa."
- biocrisis.245.a: "Chúng sẽ không thể cản phá cuộc tấn công của chúng ta."
+ biocrisis.245.desc: "$biocrisis.210.desc.base$Sức mạnh bền bỉ của chúng ta phải được phô diễn cho tất cả cư dân thiên hà này thấy. Ta sẽ nâng cao kỹ năng chiến đấu ở bước tiến hóa tiếp theo."
+ biocrisis.245.a: "Đón nhận cơn thịnh nộ bên trong."
  biocrisis.245.a.tt: "Khi bước vào giao tranh, §Y$behemoth_04$§! của chúng ta nhận được §Y$behemoth_frenzy_modifier$§! trong £time£ §Y$@behemoth_frenzy_duration|0$ Ngày§!.\n\n§Y$behemoth_frenzy_modifier$§!:$behemoth_frenzy_modifier_tt$"
- biocrisis.245.b: "Chúng ta sẽ gây ra tổn thất lớn cho chúng."
- biocrisis.245.b.tt: "§Y$behemoth_04$§! của chúng ta nhận được \n$t$$MOD_SHIP_FIRE_RATE_MULT$: §G+$@behemoth_tempered_fire_rate_mult|0%$§! \n$t$$MOD_SHIP_SPEED_MULT$: §G+$@behemoth_tempered_speed_mult|0%$§! \n$t$$MOD_SHIP_HULL_REGEN_ADD_PERC$: $@behemoth_tempered_hull_regen_add_perc|%1+$ \n$t$$MOD_SHIP_ARMOR_REGEN_ADD_STATIC$: $@behemoth_tempered_armor_regen_add_static|0+$"
- biocrisis.245.c: "Các đòn tấn công của chúng ta sẽ nhanh và chính xác."
+ biocrisis.245.b: "Học cách kiềm chế cơn thịnh nộ của chúng ta."
+ biocrisis.245.b.tt: "§Y$behemoth_04$§! của chúng ta nhận được \n$t$$MOD_SHIP_FIRE_RATE_MULT$: §G+$@behemoth_tempered_fire_rate_mult|0%$§! \n$t$$MOD_SHIP_SPEED_MULT$: §G+$@behemoth_tempered_speed_mult|0%$§! \n$t$$MOD_SHIP_HULL_REGEN_ADD_PERC$: $@behemoth_tempered_hull_regen_add_perc|(100)1+$ \n$t$$MOD_SHIP_ARMOR_REGEN_ADD_STATIC$: $@behemoth_tempered_armor_regen_add_static|0+$"
+ biocrisis.245.c: "Truyền dẫn cơn thịnh nộ để truyền cảm hứng cho những kẻ xung quanh."
  biocrisis.245.c.tt: "Khi bước vào giao tranh, §Y$behemoth_04$§! của chúng ta ban tặng §Y$behemoth_inspiration_modifier$§! trong £time£ §Y$@behemoth_inspiration_duration|0$ Ngày§! cho Mọi Tàu Sinh Học Thân Thiện trong Hệ Sao này.\n\n§Y$behemoth_inspiration_modifier$§!:$behemoth_inspiration_modifier_tt$"
 
  biocrisis.250.name: "Kiểm Soát Trực Tiếp"
- biocrisis.250.desc: "$biocrisis.210.desc.base$Chúng ta có thể giải phóng các đợt mảnh vỡ lạnh lẽo và các đợt mảnh vỡ rực lửa hủy diệt, đủ sức xé toạc chính thực tại thành từng mảnh. Tóm lại, chúng ta sử dụng một thứ vũ khí sẽ thiêu rụi chính bản thân dải ngân hà.\n\nNhưng sự thống trị của chúng ta không kết thúc bằng sự hủy diệt. Chúng ta cảm nhận được từng đường gân của Cự Thú, từng nhịp đập của nó, từng cơ bắp khổng lồ uốn cong theo ý chí của chúng ta như thể đó là da thịt của chính chúng ta. Chỉ với một ý nghĩ, chúng ta điều khiển thân hình to lớn của nó: các chi của nó, cái miệng há hốc của nó, trái tim khổng lồ sinh ra từ khoảng không hư vô đang đập theo ý đồ của chúng ta. Đây không chỉ là một vật chứa đơn thuần; giờ đây chính chúng ta là Cự Thú." # Behemoth Superweapon
+ biocrisis.250.desc: "$biocrisis.210.desc.base$Giờ đây ta có thể giải phóng làn sóng hủy diệt băng giá và rực lửa đủ sức xé toạc chính thực tại. Nói gọn lại, ta đang nắm trong tay thứ vũ khí đủ sức thiêu rụi cả thiên hà.\n\nNhưng quyền thống trị của ta không dừng ở sự hủy diệt. Ta cảm nhận từng đường gân, từng nhịp đập, từng thớ cơ khổng lồ của Cự Thú uốn theo ý chí ta như chính da thịt mình. Chỉ bằng một ý nghĩ, ta điều khiển cả thân hình đồ sộ ấy: tứ chi, hàm răng, trái tim khổng lồ sinh ra từ hư không đập theo ý định của ta. Đây không còn là một vật chứa nữa; giờ đây chính chúng ta là Cự Thú." # Behemoth Superweapon
  biocrisis.250.a: "Không gian giờ đây thuộc về chúng ta."
  biocrisis.250.a.tt: "§HXóa Bỏ Bổ Trợ:§!\n§R$voidspawn_boss_invincible$§!\n$mod_damage_vs_country_type_voidspawn_boss_mult$ §R-1954%§!\n\n$behemoth_superweapon_tt$\n\n"
 
@@ -3266,7 +3267,7 @@
  approach_brawn: "$behemoth_finale_approach_brawn$"
  behemoth_finale_approach_digestion_tooltip: "Tiến Triển Tình Hình Hàng Tháng: §G+2§!"
  behemoth_finale_approach_brawn_tooltip: "Tiến Triển Tình Hình Hàng Tháng: §R-0.75§!"
- behemoth_finale_situation_outcome: "Chúng ta sẽ có cơ hội chiến đấu chống lại §YDị Chủng Hư Không Cổ Đại§!!\n\n$behemoth_superweapon_tt$\n\n"
+ behemoth_finale_situation_outcome: "Chúng ta sẽ có cơ hội chiến đấu trước §YMầm Mống Hư Không Cổ Đại§!!\n\n$behemoth_superweapon_tt$\n\n"
  stage_behemoth_finale_effects: "Chọn một nâng cấp Behemoth hùng mạnh."
  stage_behemoth_finale_effects_regular: "Chọn một nâng cấp Behemoth."
 
@@ -3291,7 +3292,7 @@
  NAME_Behemoth_Army: "Quái Thú Cuồng Nộ"
 
  BEHEMOTH_ARMOR: "Giáp Behemoth"
- BEHEMOTH_ARMOR_DESC: "Lớp vỏ chitin bên ngoài của Behemoth bao gồm một ma trận tinh thể đan xen phức tạp cùng các mảng giáp vôi hóa, đem lại khả năng chống chịu vô song trước cả vũ khí nhiệt học lẫn động năng."
+ BEHEMOTH_ARMOR_DESC: "Lớp giáp bên ngoài của Cự Thú cấu tạo từ mạng lưới tinh thể gồm các cấu trúc nano. Một khi tinh thể mầm đã hình thành dưới áp suất cực lớn trong lòng hành tinh khí khổng lồ, cấu trúc hữu cơ này có khả năng tự phục hồi và bền bỉ phi thường."
  LARGE_BEHEMOTH_ARMOR: "$BEHEMOTH_ARMOR$"
  LARGE_BEHEMOTH_ARMOR_DESC: "$BEHEMOTH_ARMOR_DESC$"
 
@@ -3355,7 +3356,7 @@
 
  behemoth_egg_policy: "Phát Triển Trứng"
  policy_behemoth_egg_policy: "$behemoth_egg_policy$"
- policy_behemoth_egg_policy_desc: "Việc điều tiết thời điểm tiết hormone phát triển một cách chuẩn xác cho phép lựa chọn chủng loại tàu được thụ thai."
+ policy_behemoth_egg_policy_desc: "Điều chỉnh chuẩn xác thời điểm tiết hormone phát triển giúp lựa chọn chủng loại tàu được ươm tạo."
  behemoth_egg_policy_mixed: "Phát Triển Hỗn Hợp"
  behemoth_egg_policy_mixed_desc: "Các hạm đội nở ra sẽ là sự phối hợp của tất cả các lớp tàu sinh học."
  behemoth_egg_policy_mixed_name: "$behemoth_egg_policy_mixed$"
@@ -3373,7 +3374,7 @@
  behemoth_egg_policy_weavers_name: "$behemoth_egg_policy_weavers$"
 
  behemoth_turbo_menu_title: "Kẻ Bơi Hư Không"
- behemoth_turbo_ship_activity_key: "Khai Triển Xúc Tu Cơ Động"
+ behemoth_turbo_ship_activity_key: "Triển Khai Xúc Tu Cơ Động"
  behemoth_turbo_ship_progress_activity_key: "$behemoth_turbo_ship_activity_key$ (§Y$PROGRESS$%§!)"
  behemoth_turbo_ship_button: "§H$behemoth_turbo_menu_title$§!\n$behemoth_turbo_ship_effect$"
  behemoth_turbo_ship_effect: "Nhận §G+$@behemoth_turbo_speed_mult|%0$§! $MOD_SHIP_SPEED_MULT$ trong §Y£time£3 Tháng§!\nChi phí: £food£$@behemoth_turbo_cost|0$"
@@ -3407,7 +3408,7 @@
  behemoth_drain_ship_activity_key: "Khai Mở Cơ Quan Hấp Thụ"
  behemoth_drain_ship_progress_activity_key: "$behemoth_drain_ship_activity_key$ (§Y$PROGRESS$%§!)"
  behemoth_drain_ship_button: "§H$behemoth_drain_menu_title$§!\n$behemoth_drain_ship_effect$"
- behemoth_drain_ship_effect: "Mọi Tàu Quân Sự Địch trong Hệ Sao này:\n$t$Chịu từ $@behemoth_drain_min_damage|0Y$ đến $@behemoth_drain_max_damage|0Y$ Sát Thương\n$t$Chịu $@behemoth_drain_ship_speed_mult|0%+$$MOD_SHIP_SPEED_MULT$ và $@behemoth_drain_evasion_add|0+$$MOD_SHIP_EVASION_ADD$ trong £time£ §Y30 Ngày§!"
+ behemoth_drain_ship_effect: "Mọi Tàu Quân Sự Địch trong Hệ Sao này:\n$t$Chịu từ $@behemoth_drain_min_damage|0Y$ đến $@behemoth_drain_max_damage|0Y$ Sát Thương\n$t$Chịu $@behemoth_drain_ship_speed_mult|0%+$ $MOD_SHIP_SPEED_MULT$ và $@behemoth_drain_evasion_add|0+$ $MOD_SHIP_EVASION_ADD$ trong £time£ §Y30 Ngày§!"
  behemoth_drain_tt: "$UNLOCKS_BEHEMOTH_SHIP_ACTION_TITLE$ $behemoth_drain_menu_title$\n$behemoth_drain_ship_effect$\n\n"
  behemoth_drain_modifier: "$behemoth_drain_menu_title$"
 
@@ -3456,7 +3457,7 @@
  behemoth_healing_tt: "$UNLOCKS_BEHEMOTH_SHIP_ACTION_TITLE$ $behemoth_healing_menu_title$\n$behemoth_healing_effect$\n\n"
 
  behemoth_frenzy_modifier: "Cuồng Cộ Behemoth"
- behemoth_frenzy_modifier_tt: "\n$t$$MOD_SHIP_FIRE_RATE_MULT$: §G+$@behemoth_frenzy_fire_rate_mult|0%$§! \n$t$$MOD_SHIP_SPEED_MULT$: §G+$@behemoth_frenzy_speed_mult|0%$§! \n$t$$MOD_SHIP_HULL_REGEN_ADD_PERC$: $@behemoth_frenzy_hull_regen_add_perc|%1+$ \n$t$$MOD_SHIP_ARMOR_REGEN_ADD_STATIC$: $@behemoth_frenzy_armor_regen_add_static|0+$"
+ behemoth_frenzy_modifier_tt: "\n$t$$MOD_SHIP_FIRE_RATE_MULT$: §G+$@behemoth_frenzy_fire_rate_mult|0%$§! \n$t$$MOD_SHIP_SPEED_MULT$: §G+$@behemoth_frenzy_speed_mult|0%$§! \n$t$$MOD_SHIP_HULL_REGEN_ADD_PERC$: $@behemoth_frenzy_hull_regen_add_perc|(100)1+$ \n$t$$MOD_SHIP_ARMOR_REGEN_ADD_STATIC$: $@behemoth_frenzy_armor_regen_add_static|0+$"
 
  behemoth_inspiration_modifier: "Cảm Hứng Behemoth"
  behemoth_inspiration_modifier_tt: "\n$t$$MOD_SHIP_FIRE_RATE_MULT$: §G+$@behemoth_inspiration_fire_rate_mult|0%$§! \n$t$$MOD_SHIP_SPEED_MULT$: §G+$@behemoth_inspiration_speed_mult|0%$§!"
@@ -3485,7 +3486,7 @@
  MESSAGE_BEHEMOTH_CALM_DESC: "Behemoth đã bình tĩnh trở lại và tuân theo quyền kiểm soát của chúng ta."
 
  SHIP_BEHEMOTH_COCOON: "Kén Biến Thái Hoàn Toàn"
- SHIP_BEHEMOTH_COCOON_DESC: "§YBehemoth§! có thể tự neo mình vào các tầng khí quyển hỗn loạn của một hành tinh khí khổng lồ, hấp thụ dưỡng chất từ bầu khí quyển đậm đặc giàu các nguyên tố nặng và hợp chất phân tử phức tạp. Theo thời gian, nguồn dinh dưỡng này sẽ thúc đẩy quá trình sinh trưởng và củng cố sức mạnh vô song của chúng."
+ SHIP_BEHEMOTH_COCOON_DESC: "§YCự Thú§! có thể tự neo mình trong các tầng khí quyển hỗn loạn của hành tinh khí khổng lồ để hấp thụ dưỡng chất từ bầu khí quyển đậm đặc giàu nguyên tố nặng và hợp chất phân tử phức tạp. Theo thời gian, nguồn dinh dưỡng này thúc đẩy chúng lớn lên và củng cố sức mạnh khổng lồ của chúng."
  SHIP_BEHEMOTH_COCOON_TT: "$UNLOCKS_BEHEMOTH_SHIP_ACTION_TITLE$ $behemoth_cocoon_menu_title$\n$behemoth_cocoon_effect$"
  behemoth_cocoon_ship_button: "§H$behemoth_cocoon_menu_title$§!\n\n$behemoth_cocoon_effect$"
  behemoth_cocoon_activity_key: "Chuẩn Bị Hóa Nhộng"
@@ -3502,19 +3503,19 @@
  incubating_behemoth_modifier_desc: "Một quá trình biến thái mạnh mẽ đang diễn ra."
 
  voidspawn_boss_invincible: "Chúa Tể Quái Thú Bất Khuất"
- voidspawn_boss_invincible_desc: "Tương truyền chưa từng có một Dị Chủng Hư Không trưởng thành nào bị hạ gục. Cơ hội tốt nhất để chúng ta ngăn chặn nó là nhắm vào con mồi của nó."
+ voidspawn_boss_invincible_desc: "Người ta đồn rằng chưa từng có một Mầm Mống Hư Không trưởng thành nào bị hạ gục. Cơ hội tốt nhất để chặn nó lại là nhắm vào con mồi của nó."
  mod_damage_vs_country_type_voidspawn_boss_mult: "Sát thương lên $NAME_Boss_Voidspawn$"
  voidspawn_boss_buffs: "Sức Mạnh Nguyên Thủy"
  voidspawn_system_mod: "Bão Hư Không"
  voidspawn_colony_mod: "Xung Đột Thuộc Địa"
- voidspawn_colony_mod_desc: "Các thế giới đang mưng mủ dưới bóng đen của Dị Chủng Hư Không Cổ Đại."
+ voidspawn_colony_mod_desc: "Các thế giới thối rữa dưới bóng tối của Mầm Mống Hư Không Cổ Đại."
  VOIDSPAWN_FORCE_DECLINE: "§RSuy giảm dân số§!"
 
- elder_voidspawn_chain_title: "Dị Chủng Hư Không Nổi Loạn"
- elder_voidspawn_chain_desc: "Có một dị chủng hư không khổng lồ đang càn quét khắp thiên hà. Nó muốn săn lùng các quái thú behemoth to lớn, và nhiều khả năng nếu chúng ta hạ sát chúng thay nó, nó có thể sẽ để chúng ta yên.\n\nMỤC TIÊU: Tìm và Tiêu diệt tất cả Behemoth bậc 4 trong thiên hà."
+ elder_voidspawn_chain_title: "Mầm Mống Hư Không Hoành Hành"
+ elder_voidspawn_chain_desc: "Có một Mầm Mống Hư Không khổng lồ đang càn quét khắp thiên hà. Nó muốn săn diệt các Cự Thú lớn, và có lẽ nếu ta tiêu diệt chúng thay nó, nó sẽ để ta yên.\n\nMỤC TIÊU: Tìm và Tiêu diệt toàn bộ Cự Thú cấp 4 trong thiên hà."
 
  behemoth_victory_chain_title: "Vua Của Quái Thú"
- behemoth_victory_chain_desc: "Khi sự Hợp Nhất Tâm Trí đã hoàn tất, chỉ còn vài bước nữa là ngăn cách giữa chúng ta và tham vọng của mình. Chúng ta phải làm quen với cơ thể chia sẻ mới này và tiếp tục chuyển hóa tâm trí của người dân, nhưng quan trọng hơn là chúng ta sẽ cần phải nghiền nát bất kỳ kẻ thách thức nào, bất kể chúng là ai.\n\n§HMỤC TIÊU§!:\n- Tìm và Tiêu diệt bất kỳ Behemoth cấp 4 nào khác trong thiên hà.\n- Hoàn thành tình hình Cơn Đau Tăng Trưởng.\n- Hạ sát Dị Chủng Hư Không Cổ Đại."
+ behemoth_victory_chain_desc: "Khi Hợp Nhất Tâm Trí đã hoàn tất, chỉ còn vài bước nữa là tới đích tham vọng của ta. Chúng ta phải làm quen với cơ thể chung mới và tiếp tục chuyển giao tâm trí của dân cư, nhưng quan trọng hơn là nghiền nát mọi kẻ cản đường, bất kể chúng là ai.\n\n§HMỤC TIÊU§!:\n- Tìm và Tiêu diệt mọi Cự Thú cấp 4 khác trong thiên hà.\n- Hoàn thành Tình huống Cơn Đau Tăng Trưởng.\n- Hạ sát Mầm Mống Hư Không Cổ Đại."
 
  behemoth_transference: "Chuyển Hóa Behemoth"
  behemoth_transference_desc: "Mối liên kết hiện hữu giữa Quái Thú và dân cư của chúng ta đã rọi một ánh sáng mới lên kiếp sống bám víu hành tinh. Một cảm giác vô nghĩa khi so sánh với việc hòa làm một cùng quái thú. Mọi người giờ đây đều khao khát được hợp nhất trong Quái Thú, và cảm thấy... đói khát vô độ."
@@ -3578,10 +3579,10 @@
 
  evolve_to_unlock: "Tiến hóa để mở khóa Giai đoạn $STAGE|Y$"
 
- r_voidspawn_myocardium: "Cơ Tim Dị Chủng Hư Không"
+ r_voidspawn_myocardium: "Cơ Tim Mầm Mống Hư Không"
  r_voidspawn_myocardium_desc: "Trái tim bất tử của một quái vật gần như vô địch. Nhịp đập tà ác của nó đẩy lùi các đòn tấn công của chúng ta, và đẩy chúng ta vào một cơn cuồng nộ hung hãn mất trí."
  eat_the_voidspawn: "§RThôn tính Cổ Vật này.§!"
- voidspawn_devourer: "Kẻ Nuốt Chửng Dị Chủng Hư Không"
+ voidspawn_devourer: "Kẻ Nuốt Chửng Mầm Mống Hư Không"
 
 # Miscellaneous
 
@@ -3625,7 +3626,7 @@
  hanger_calm: "§GĐiềm Tĩnh§!"
  hanger_agitated: "§YKích Động§!"
  hanger_raging: "§RCuồng Nộ§!"
- hanger_pacified: "§BBình Định§!"
+ hanger_pacified: "§BĐã Dịu Lại§!"
 
  BIOSHIP_BUILDABLE_SHIP_NAME: "Cấp $STAGE$ $TYPE$"
  civilians_ship_headers: "$OUTLINER_CIVILIAN_FLEETS$"

@@ -21,14 +21,14 @@
 
  origin_slavers:0 "Nấc Thang Lên Trời"
  origin_slavers_desc:0 "Kể từ ngày hội đồng quản trị của $NAME_MSI_country$ lần đầu tiên đưa nền văn minh của chúng ta vươn tới những vì sao, chúng ta đã thấu hiểu một chân lý rằng, vũ trụ này vô cùng tráng lệ và huy hoàng, nếu không chia sẻ nó cho những người khác thì thật là một sự lãng phí khủng khiếp. Kể từ thời điểm đó, chúng ta đã không tiếc công sức giúp đỡ các nền văn minh kém phát triển hiện thực hóa khả năng du hành siêu quang tốc.\n\nMặc dù sự khai sáng này không hề miễn phí, nhưng tại $NAME_MSI_country_initials$, đây luôn là một khoản đầu tư hoàn toàn xứng đáng."
- origin_tooltip_slavers_effects:0 "— Bắt đầu trò chơi với tư cách là §HĐế chế Tiên tiến§!\n— Bắt đầu trò chơi với một số lượng £pop£§HDân số§! bị bắt làm nô lệ, bọn họ được bắt cóc từ các §HNền văn minh Tiền FTL§! khác nhau trên khắp ngân hà.\n— Được phép sử dụng trạng thái oanh tạc §H$bombardment_raiding$§!, có khả năng bắt cóc £pop£§HDân số§! từ các hành tinh và tái định cư họ đến thuộc địa của bạn."
+ origin_tooltip_slavers_effects:0 "— Bắt đầu trò chơi với tư cách là §HĐế chế Tiên tiến§!\n— Bắt đầu trò chơi với một số lượng £pop£ §HDân số§! bị bắt làm nô lệ, bọn họ được bắt cóc từ các §HNền văn minh Tiền FTL§! khác nhau trên khắp ngân hà.\n— Được phép sử dụng trạng thái oanh tạc §H$bombardment_raiding$§!, có khả năng bắt cóc £pop£ §HDân số§! từ các hành tinh và tái định cư họ đến thuộc địa của bạn."
 
  opinion_former_slaves:0 "Nô lệ cũ"
  opinion_slavers:0 "Chủ nô cũ"
  opinion_fellow_slaves:0 "Đồng bào cùng chịu chung cảnh ngộ"
 
  # First Contact
- fcsum_MSI_country_summary:0 "Chúng ta đã tiến hành liên lạc với [MSI_country.GetName] tại §H[This.System.GetName]§!."
+ fcsum_MSI_country_summary:0 "Chúng ta đã thiết lập liên lạc với [MSI_country.GetName] tại hệ sao §H[This.System.GetName]§!."
  first_contact.4000.name:0 "Liên lạc với $NAME_MSI_country_initials$"
  first_contact.4000.desc.broken_shackles:0 "Chúng ta đã thiết lập liên lạc với [MSI_country.GetName]. Ưu tiên hàng đầu hiện nay là chúng ta phải xử lý tình hình đang không ngừng thay đổi này một cách cực kỳ thận trọng. Chúng ta nên phái một đặc sứ để đại diện cho lợi ích của mình. Bất kỳ sự tương tác nào với những người chủ cũ chắc chắn cũng sẽ gây ra những tác động tâm lý sâu sắc đối với người dân của chúng ta."
  first_contact.4000.desc.payback:0 "Những dữ liệu thu thập được từ phi thuyền ngoài hành tinh mà chúng ta chạm trán tại §H[This.System.GetName]§! khiến chúng ta lạnh sống lưng. Vẻ ngoài của nó đã quá đỗi quen thuộc với chúng ta, huy hiệu trên đó giống như một biểu tượng của nỗi sợ hãi tột cùng: con dấu có cánh của §H$NAME_MSI_country$§!.\n\nChúng ta đã tìm thấy những kẻ xâm lược từng đô hộ mình. Việc họ phát hiện ra danh tính của những phi thuyền này của chúng ta chỉ còn là vấn đề thời gian, bởi vì công nghệ mà chúng ta đang sử dụng hoàn toàn là của họ. Những cuộc chạm trán mới là điều không thể tránh khỏi, nhưng chúng ta tuyệt đối sẽ không lặp lại những sai lầm trong quá khứ."
@@ -46,7 +46,7 @@
  zone_payback_enlightenment: "Trung Tâm Thăng Tiến"
  zone_payback_enlightenment_desc: "Sự khai sáng có thể không hề miễn phí. Nhưng tại $NAME_MSI_country_initials$, nó luôn mang lại giá trị xứng đáng."
 
- origin_tooltip_payback_negative_effects: "—$INITIAL_POPS$§R-1K§!$NEW_LINE$—$HOMEWORLD$$TABBED_NEW_LINE$— Hệ số hành tinh ['concept_payback_debris_field']$TABBED_NEW_LINE$—['concept_payback_ship_debris']: +6$TABBED_NEW_LINE$— Độ tàn phá: §R33%§!$NEW_LINE$—$HOME_SYSTEM$§ITài nguyên dự trữ§! chưa được khai thác$NEW_LINE$—$MISSING_TECHNOLOGIES_STRING$$TABBED_NEW_LINE$—['concept_basic_science_lab_1', £physics_research£ $tech_basic_science_lab_1$]$TABBED_NEW_LINE$—['concept_planetary_government', £society_research£ $tech_planetary_government$]$TABBED_NEW_LINE$—['concept_corvettes', £engineering_research£ $tech_corvettes$]"
+ origin_tooltip_payback_negative_effects: "—$INITIAL_POPS$ §R-1K§!$NEW_LINE$—$HOMEWORLD$$TABBED_NEW_LINE$— Hệ số hành tinh ['concept_payback_debris_field']$TABBED_NEW_LINE$—['concept_payback_ship_debris']: +6$TABBED_NEW_LINE$— Độ tàn phá: §R33%§!$NEW_LINE$—$HOME_SYSTEM$ §ITài nguyên dự trữ§! chưa được khai thác$NEW_LINE$—$MISSING_TECHNOLOGIES_STRING$$TABBED_NEW_LINE$—['concept_basic_science_lab_1', £physics_research£ $tech_basic_science_lab_1$]$TABBED_NEW_LINE$—['concept_planetary_government', £society_research£ $tech_planetary_government$]$TABBED_NEW_LINE$—['concept_corvettes', £engineering_research£ $tech_corvettes$]"
 
  START_SCREEN_PAYBACK:0 "Chúng ta từng có một bản giao kèo.\n\nKhi những vị khách từ các vì sao xa xôi xuất hiện, họ đã đề nghị với chúng ta một bản hợp đồng công bằng: khai sáng công nghệ, và chúng ta sẽ trả góp dần. Chỉ trong vòng một thế hệ, hành tinh của chúng ta đã được biến đổi thành một thứ gọi là \"nền văn minh tiên tiến\".\n\nNhưng rồi chúng ta mới phát hiện ra những điều khoản được in bằng những dòng chữ nhỏ xíu: Để trả hết \"món nợ\" của mình, họ buộc chúng ta phải làm việc cho họ, vô thời hạn. Những nhà lãnh đạo của chúng ta đã phản đối, nhưng những kẻ ngoại lai này lập tức trở mặt và sử dụng bạo lực. Chúng ta đã vùng lên phản kháng.\n\nChúng ta đã giành chiến thắng, nhưng là một chiến thắng vô cùng chật vật, và chúng ta đã phải trả một cái giá quá đắt cho điều đó. Giờ đây, các nhà khoa học của chúng ta cuối cùng cũng đã giải mã được bí mật của việc du hành siêu quang tốc thông qua công nghệ dịch ngược từ những phi thuyền mà chúng ta đã phá hủy trong quá khứ. Vũ trụ này rất rộng lớn, nhưng không sớm thì muộn, chúng ta chắc chắn sẽ lại chạm trán với những \"ân nhân\" của mình. Và trên thực tế, chúng ta cũng đang háo hức chờ đợi điều đó, sẵn sàng cho một cuộc chiến.\n\nĐã đến lúc để bắt bọn chúng nợ máu phải trả bằng máu."
 
@@ -129,8 +129,8 @@
  # Building repaired!
  origin.4301.name:0 "Sửa Chữa Khẩn Cấp"
  origin.4301.base.desc:0 "Những kẻ xâm lược trước đây có thể sẽ coi tất cả những điều này chỉ là sự may mắn từ trên trời rơi xuống, hoặc tuyên bố rằng công việc sửa chữa này do chúng chỉ đạo. Bọn chúng thậm chí có thể nói rằng, việc chúng ta thực hiện dịch ngược đối với các công nghệ đằng sau §Y$building_medical_2$§! hoàn toàn chẳng có gì to tát cả."
- origin.4301.noagreement.desc:0 "$origin.4301.base.desc$Nhưng bất kể bọn chúng có nói gì đi chăng nữa, chúng ta đã tự mình hoàn thành công việc một cách độc lập, không hề có bất kỳ sự trợ giúp nào từ chúng, và giờ đây chiến thắng này là của riêng chúng ta."
- origin.4301.agreement.desc:0 "$origin.4301.base.desc$Nhưng bất kể bọn chúng có nói gì đi chăng nữa, chúng ta đã hoàn thành công việc nhờ vào sự giúp đỡ của các chuyên gia được phái đến từ một đồng minh hào phóng."
+ origin.4301.noagreement.desc:0 "$origin.4301.base.desc$ Nhưng ta vẫn tự làm được mà không cần họ giúp, và chiến thắng này hoàn toàn thuộc về chúng ta."
+ origin.4301.agreement.desc:0 "$origin.4301.base.desc$ Nhưng bất kể bọn chúng có nói gì đi chăng nữa, chúng ta đã hoàn thành công việc nhờ vào sự giúp đỡ của các chuyên gia được phái đến từ một đồng minh hào phóng."
  origin.4301.a:0 "Có lẽ... người ngoài hành tinh cũng không đến nỗi nào?"
  origin.4301.end.desc:0 "Chúng ta có khả năng tự chăm lo cho bản thân mình."
 
@@ -183,7 +183,7 @@
 
  # Dig Site Starting Event
  origin.4900.name:1 "Thu Hồi Chiến Hạm" #Previously The Kessler Effect
- origin.4900.desc:1 "Cuộc chiến đấu chống lại quân xâm lược ngoài hành tinh đã khiến cho hệ sao mẹ của chúng ta chứa đầy những mảnh vỡ, những chiến hạm bị phá hủy và những lời hứa bị phản bội. Rất nhiều vật liệu phế thải nằm rải rác xung quanh, khiến cho việc phát triển vệ tinh và phóng tàu vũ trụ từ [owner.capital_scope.GetName] trở nên khó khăn hơn. Nhờ vào việc đề xuất kế hoạch dọn dẹp, những tàu công trình được thiết kế đặc biệt có thể sử dụng lưới để dọn dẹp ở quỹ đạo thấp của Trái Đất, giúp chúng ta dần dần mở ra con đường đi đến chiến hạm $NAME_MSI_country_initials$ vẫn đang trôi nổi phía trên thủ đô của chúng ta."
+ origin.4900.desc:1 "Trận chiến chống quân xâm lược ngoài hành tinh để lại hệ sao quê hương ngổn ngang mảnh vỡ, xác chiến hạm và những lời hứa vỡ tan. Quá nhiều phế liệu dày đặc khiến việc phát triển vệ tinh và phóng phi thuyền từ [owner.capital_scope.GetName] trở nên khó khăn hơn. Theo dự án dọn dẹp đề xuất, các tàu công trình chuyên dụng sẽ dùng lưới quét sạch không gian quỹ đạo gần, mở đường cho ta tiếp cận chiến hạm $NAME_MSI_country_initials$ vẫn đang lơ lửng phía trên thủ đô."
  origin.4900.a:1 "Bắt tay vào dọn dẹp."
 
 
@@ -274,23 +274,23 @@
  # Event chains
  payback_debt_collectors_chain_title:0 "Người Thu Hồi Nợ"
  payback_debt_collectors_chain_desc:1 "Những người chủ trước đây của chúng ta đã tuyên bố rằng chúng ta còn nợ họ một khoản bồi thường chiến tranh. Và bọn chúng đã thuê một cơ quan thu hồi nợ liên sao để giải quyết vấn đề này.\n\n[root.GetDebtCollectorsDeal]\n\n§LNgười thu hồi nợ sẽ đến thăm chúng ta trong §Y[root.payback_debt_collectors_timer]§!.§!"
- payback_debt_collectors_chain_energy:3 "Chúng ta đồng ý thanh toán §R5000§!£energy£§H$energy$§! mỗi 15 năm."
- payback_debt_collectors_chain_consumer_goods:1 "Chúng ta đồng ý thanh toán §R2500§!£consumer_goods£§H$consumer_goods$§! mỗi 15 năm."
- payback_debt_collectors_chain_alloys:1 "Chúng ta đồng ý thanh toán §R1250§!£alloys£§H$alloys$§! mỗi 15 năm."
- payback_debt_collectors_chain_pops:3 "Chúng ta đồng ý giao nộp cho người thu hồi nợ §R200§!£pop£§HDân số§! mỗi 15 năm."
+ payback_debt_collectors_chain_energy:3 "Chúng ta đồng ý thanh toán §R5000§!£energy£ §H$energy$§! mỗi 15 năm."
+ payback_debt_collectors_chain_consumer_goods:1 "Chúng ta đồng ý thanh toán §R2500§!£consumer_goods£ §H$consumer_goods$§! mỗi 15 năm."
+ payback_debt_collectors_chain_alloys:1 "Chúng ta đồng ý thanh toán §R1250§!£alloys£ §H$alloys$§! mỗi 15 năm."
+ payback_debt_collectors_chain_pops:3 "Chúng ta đồng ý giao nộp cho người thu hồi nợ §R200§!£pop£ §HDân số§! mỗi 15 năm."
  payback_debt_collectors_chain_refused_won:0 "Chúng ta đã từ chối giao dịch, tiến hành giao chiến với người thu hồi nợ, và đã giành chiến thắng. Tuy nhiên, chắc chắn sẽ có một ngày bọn chúng quay trở lại."
  payback_debt_collectors_chain_refused_lost:0 "Chúng ta đã từ chối giao dịch, tiến hành giao chiến với người thu hồi nợ, nhưng lại thua cuộc. Chắc chắn sẽ có một ngày bọn chúng lại quay trở lại."
  payback_debt_collectors_chain_empty:0 ""
 
  payback_make_them_pay_swords_chain_title:0 "Trang Trải Sòng Phẳng"
  payback_make_them_pay_swords_chain_desc:1 "[GetPaybackChainDescSwords]"
- payback_make_them_pay_swords_chain_desc_MSI:0 "Đã đến lúc chúng ta phải trả đũa tông chủ quốc trước đây của mình là $NAME_MSI_country$.\n\nChúng ta không còn là nền văn minh non trẻ từng bị bọn chúng bóc lột một cách tùy ý nữa, giờ đây, đã đến lúc phải bắt bọn chúng trả giá bằng máu.\n\n§LSử dụng lý do tuyên chiến §Y$casus_belli_cb_payback$§! để giành chiến thắng trong cuộc chiến chống lại §H$NAME_MSI_country$§!.§!"
+ payback_make_them_pay_swords_chain_desc_MSI:0 "Đã đến lúc ta trả đũa những kẻ chủ cũ của mình — $NAME_MSI_country$.\n\nTa không còn là thế giới ngây thơ dễ dàng bị chúng bóc lột nữa. Cuối cùng, chúng sẽ phải trả giá.\n\n§LGiành chiến thắng trong cuộc chiến chống §H$NAME_MSI_country$§! bằng Lý Do Tuyên Chiến §Y$casus_belli_cb_payback$§!.§!"
  payback_make_them_pay_swords_chain_desc_no_MSI:0 "Kế hoạch phản công người chủ cũ $NAME_MSI_country$ của chúng ta đã bị [event_target:payback_stole_revenge_country.GetName] làm cho thất bại.\n\nBọn chúng sẽ phải trả giá cho việc đã cướp đi sự trả thù của chúng ta.\n\n§LTuyên chiến với §H[event_target:payback_stole_revenge_country.GetName]§! bằng lý do §Y$casus_belli_cb_payback$§! và giành chiến thắng.§!"
 
  payback_make_them_pay_words_chain_title:0 "Trang Trải Sòng Phẳng"
  payback_make_them_pay_words_chain_desc:1 "[root.GetPaybackChainDescWords]"
  payback_make_them_pay_words_chain_desc_MSI:0 "Đã đến lúc bắt đầu tiến hành phản công lại người chủ cũ của chúng ta là $NAME_MSI_country$.\n\nTại Thượng viện của Cộng đồng Ngân hà, chúng ta sẽ khiến bọn chúng phải quỳ gối, và phơi bày bộ mặt thật là những kẻ buôn bán nô lệ và hèn nhát của bọn chúng."
- payback_make_them_pay_words_chain_desc_no_MSI:0 "Chúng ta đã thoát khỏi gông cùm từ tông chủ quốc trước đây, nhưng cuộc chinh phạt này sẽ không dừng lại ở đó, chúng ta sẽ phát động cuộc đấu tranh tại Thượng viện của Cộng đồng Ngân hà, chống lại tất cả các quốc gia vẫn còn muốn bóc lột và lợi dụng các nền văn minh tiền FTL."
+ payback_make_them_pay_words_chain_desc_no_MSI:0 "Những kẻ chủ cũ không còn nữa, nhưng mục tiêu của ta không đổi: trên nghị trường Cộng Đồng Thiên Hà, ta sẽ đấu tranh chống mọi thế lực mưu toan bóc lột các nền văn minh tiền-FTL."
 
  # We need two variants with identical loc so we can set different goals for them (passing Equal Standing Act or Non-Interference)
  payback_make_them_pay_words_1_chain_title:0 "$payback_make_them_pay_words_chain_title$"
@@ -322,11 +322,11 @@
  payback_underdog_khan_desc:0 "$payback_underdog_desc$"
  payback_student:0 "Nhà Giáo Dục Được Chứng Nhận"
  payback_student_desc:0 "Một học sinh của ngày xưa, nay đã trở thành một bậc thầy."
- payback_student_tooltip:1 "Hiệu quả của việc khai sáng công nghệ tăng §G25%§!."
+ payback_student_tooltip:1 "Hiệu quả của việc khai sáng công nghệ: §G+25%§!."
 
  # Casus Belli/war goal
  casus_belli_cb_payback:0 "Trả Thù"
- casus_belli_cb_payback_acquire_hint:0 "\n§EKhi mục tiêu trả thù không còn là tông chủ quốc của chúng ta nữa, §HLý do Tuyên chiến§! §Y$casus_belli_cb_payback$§! sẽ khả dụng§!"
+ casus_belli_cb_payback_acquire_hint:0 "\n§E§HLý Do Tuyên Chiến§! §Y$casus_belli_cb_payback$§! sẽ được cấp khi mục tiêu trả thù không phải Bá Chủ của chúng ta.§!"
 
  war_goal_wg_payback_wipe_them_out:0 "Tiêu Diệt Mối Đe Dọa"
  war_goal_wg_payback_wipe_them_out_desc:0 "Phát động chiến tranh, nhằm chấm dứt hoàn toàn các thế lực đang đe dọa đến đế chế của chúng ta.\n\n§RCuộc chiến tranh này sẽ không có chuyện hòa bình dựa trên việc duy trì tình trạng hiện tại: Chúng ta hoặc là chiến thắng, hoặc là khuất phục.§!"
@@ -367,13 +367,13 @@
  origin.4016.desc:0 "Dựa trên bản định giá mà chúng tôi đã nộp trước đó, tổng số tiền mà bạn còn nợ chúng tôi tương đương với §Y£energy£ [owner.debt_collectors_amount] Năng lượng§!. Chúng tôi rất sẵn lòng cung cấp cho bạn hàng loạt các kế hoạch trả nợ khác nhau."
  origin.4016.a:0 "Thanh toán toàn bộ."
  origin.4016.a.response:0 "Thái độ tích cực muốn thanh toán dứt điểm khoản nợ trong một lần của bạn khiến chúng tôi vô cùng cảm động, nhưng sau khi kiểm tra cẩn thận, số Năng lượng mà bạn cung cấp dường như không phải tất cả đều là hàng thật. Chắc hẳn, đây chỉ đơn thuần là một sự hiểu lầm mà thôi! Chúng ta hãy cứ vờ như chưa từng có chuyện gì xảy ra nhé." # Just a cheeky joke in case players use console commands to obtain the full sum
- origin.4016.b:1 "Thanh toán §R5000§!£energy£§H$energy$§! mỗi 15 năm."
+ origin.4016.b:1 "Thanh toán §R5000§!£energy£ §H$energy$§! mỗi 15 năm."
  origin.4016.b.tooltip:1 "Cam kết sẽ giao nộp §R5000§! £energy£ §H$energy$§! vào lần tới khi người thu hồi nợ quay lại."
  origin.4016.c:1 "Thanh toán §R2500§! $r_consumer_goods$ mỗi 15 năm."
  origin.4016.c.tooltip:1 "Cam kết sẽ giao nộp §R2500§!$r_consumer_goods$ vào lần tới khi người thu hồi nợ quay lại."
  origin.4016.d:0 "Chúng tôi còn có thể cung cấp cho bạn những gì?"
- origin.4016.e:1 "Thanh toán §R1250§!£alloys£§H$alloys$§! mỗi 15 năm."
- origin.4016.e.tooltip:1 "Cam kết sẽ giao nộp §R1250§!£alloys£§H$alloys$§! vào lần tới khi người thu hồi nợ quay lại."
+ origin.4016.e:1 "Thanh toán §R1250§!£alloys£ §H$alloys$§! mỗi 15 năm."
+ origin.4016.e.tooltip:1 "Cam kết sẽ giao nộp §R1250§!£alloys£ §H$alloys$§! vào lần tới khi người thu hồi nợ quay lại."
 
  # Agreed to pay
  origin.4017.desc:1 "Tuyệt vời quá! Thật vui khi chúng ta có thể đạt được thỏa thuận một cách nhanh chóng như vậy. Chúng tôi sẽ quay trở lại sau §Y15 năm§! nữa để thu khoản tiền trả góp đầu tiên, và tin rằng bạn sẽ cảm thấy vô cùng hài lòng với những điều khoản này.\n\nChúc bạn có một ngày thật tốt lành!"
@@ -383,7 +383,7 @@
  origin.4018.desc:0 "Nếu bạn không thể hoặc không muốn thanh toán bằng Năng lượng, bạn có thể cung cấp cho §H$NAME_MSI_country$§! một tỷ lệ lực lượng lao động dự trữ nhất định để trừ vào khoản nợ của bạn. Công nhân của bạn sẽ được gửi đến nơi làm việc được chỉ định, và được cung cấp thức ăn cũng như chỗ ở cơ bản, cho đến khi họ trả hết nợ thành công.\n\nĐiều đáng chú ý là, những người lao động nói trên không cần phải có đầy đủ quyền công dân. Bất kỳ ai có khả năng lao động đều được chấp nhận."
  origin.4018.a:0 "Thực ra, chúng tôi muốn thanh toán bằng Năng lượng hơn."
  origin.4018.b:0 "Chúng ta sẽ làm theo cách này."
- origin.4018.b.tooltip:1 "Cam kết sẽ cung cấp §R200§!£pop£§HDân số§! vào lần tới khi người thu hồi nợ quay lại."
+ origin.4018.b.tooltip:1 "Cam kết sẽ cung cấp §R200§!£pop£ §HDân số§! vào lần tới khi người thu hồi nợ quay lại."
  origin.4018.c:0 "Vậy ra thứ các người muốn là nô lệ?"
  origin.4018.c.response:0 "Thuật ngữ chính xác phải là \"người phục vụ theo hợp đồng\". Chế độ nô lệ là một hủ tục đầy bất công, dựa trên việc bóc lột lợi dụng các cấu trúc quyền lực hiện có. Còn giao dịch của chúng ta thì hoàn toàn dựa trên các điều khoản trong hợp đồng."
  origin.4018.d:0 "Chúng tôi từ chối thanh toán."
@@ -408,30 +408,30 @@
  origin.4025.name:0 "Đang Tiến Hành Tịch Thu Tài Sản"
  origin.4025.desc:1 "Sau khi hạm đội của chúng ta bị đánh bại, những người thu hồi nợ đã đột kích [PLANET.GetName], và bắt cóc rất nhiều người dân của chúng ta. Còn đau đớn hơn cả thất bại lần này, đó chính là \"tờ hóa đơn\" mà bọn chúng để lại, nói cho chúng ta biết rằng những người bị bắt giữ này sẽ được sử dụng để thanh toán cho các \"khoản nợ\" của chúng ta. Những người thu hồi nợ nói rằng, chúng ta nên cảm thấy biết ơn, bởi vì sau khi khoản nợ được thanh toán, người dân của chúng ta sẽ được trở về nhà. Và thời gian trả nợ chỉ mất khoảng 29.637 năm mà thôi."
  origin.4025.a:0 "Lần tới chúng ta sẽ chuẩn bị kỹ càng hơn."
- origin.4025.a.tooltip:0 "Người thu hồi nợ đã cướp đi §R500§!£pop£§HDân số§!.\n\nNgười thu hồi nợ sẽ quay trở lại vào §Y[root.owner.payback_debt_collectors_timer]§!."
+ origin.4025.a.tooltip:0 "Người thu hồi nợ đã cướp đi §R500§!£pop£ §HDân số§!.\n\nNgười thu hồi nợ sẽ quay trở lại vào §Y[root.owner.payback_debt_collectors_timer]§!."
 
  # Hub - subsequent encounters
  origin.4030.name:0 "Người Thu Hồi Nợ"
  origin.4030.desc.base:0 "Gửi [owner.GetName] thân mến,\n\nChúng tôi lại liên hệ với bạn một lần nữa, để thay mặt §Y$NAME_MSI_country$§! thảo luận về vấn đề nợ nần của các bạn."
- origin.4030.desc.energy:1 "$origin.4030.desc.base$\n\nDựa theo thỏa thuận giữa chúng ta, lần này chúng tôi sẽ thu một khoản phí có tổng trị giá là §R5000§!£energy£§H$energy$§! để thanh toán cho khoản nợ của bạn."
- origin.4030.desc.consumer_goods:0 "$origin.4030.desc.base$\n\nDựa theo thỏa thuận giữa chúng ta, lần này chúng tôi sẽ thu một khoản phí có tổng trị giá là §R2500§!£consumer_goods£§H$consumer_goods$§! để thanh toán cho khoản nợ của bạn."
- origin.4030.desc.alloys:0 "$origin.4030.desc.base$\n\nDựa theo thỏa thuận giữa chúng ta, lần này chúng tôi sẽ thu một khoản phí có tổng trị giá là §R1250§!£alloys£§H$alloys$§! để thanh toán cho khoản nợ của bạn."
- origin.4030.desc.pops:1 "$origin.4030.desc.base$\n\nDựa theo thỏa thuận giữa chúng ta, lần này chúng tôi sẽ thu §R200§!£pop£§HDân số§! tự nguyện cống hiến sức lao động của mình để thanh toán cho khoản nợ của bạn."
+ origin.4030.desc.energy:1 "$origin.4030.desc.base$\n\nDựa theo thỏa thuận giữa chúng ta, lần này chúng tôi sẽ thu một khoản phí có tổng trị giá là §R5000§!£energy£ §H$energy$§! để thanh toán cho khoản nợ của bạn."
+ origin.4030.desc.consumer_goods:0 "$origin.4030.desc.base$\n\nDựa theo thỏa thuận giữa chúng ta, lần này chúng tôi sẽ thu một khoản phí có tổng trị giá là §R2500§!£consumer_goods£ §H$consumer_goods$§! để thanh toán cho khoản nợ của bạn."
+ origin.4030.desc.alloys:0 "$origin.4030.desc.base$\n\nDựa theo thỏa thuận giữa chúng ta, lần này chúng tôi sẽ thu một khoản phí có tổng trị giá là §R1250§!£alloys£ §H$alloys$§! để thanh toán cho khoản nợ của bạn."
+ origin.4030.desc.pops:1 "$origin.4030.desc.base$\n\nDựa theo thỏa thuận giữa chúng ta, lần này chúng tôi sẽ thu §R200§!£pop£ §HDân số§! tự nguyện cống hiến sức lao động của mình để thanh toán cho khoản nợ của bạn."
  origin.4030.desc.defeated:0 "Gửi [owner.GetName] thân mến,\n\nChúng tôi lại đại diện cho §H$NAME_MSI_country$§! liên hệ với bạn về vấn đề các khoản nợ chưa được thanh toán. Chúng tôi chỉ muốn giải quyết vấn đề này một cách hòa bình, đồng thời cũng hy vọng rằng phía bạn sẽ sẵn sàng tham gia vào các cuộc đối thoại mang tính xây dựng hơn."
  origin.4030.desc.furious:0 "Gửi [owner.GetName] thân mến,\n\nĐây là lời cảnh báo cuối cùng của chúng tôi: Khoản nợ mà bạn còn nợ §H$NAME_MSI_country$§! đang cần được thanh toán gấp. Mặc dù chúng tôi đã nhiều lần cố gắng giải quyết vấn đề này một cách hòa bình, nhưng bạn vẫn luôn không hề tỏ ra có ý định muốn hợp tác. Nếu như bạn tiếp tục từ chối thực hiện kế hoạch trả nợ, chúng tôi sẽ không còn lựa chọn nào khác ngoài việc áp dụng mọi biện pháp cần thiết để tịch thu tài sản của bạn."
  origin.4030.a:0 "Chúng tôi rất sẵn lòng đàm phán để giải quyết vấn đề."
  origin.4030.b:1 "Đây là số tiền mà các người yêu cầu."
  origin.4030.c:0 "Hãy đối xử tốt với người dân của chúng tôi."
- origin.4030.c.tooltip:0 "Mất đi §R200§!£pop£§HDân số§!"
+ origin.4030.c.tooltip:0 "Mất đi §R200§!£pop£ §HDân số§!"
  origin.4030.d:0 "Đây là một số... lao động."
- origin.4030.d.tooltip:0 "Mất đi §R200§!£pop£§HNô lệ§!"
+ origin.4030.d.tooltip:0 "Mất đi §R200§!£pop£ §HNô lệ§!"
  origin.4030.e:0 "Chúng tôi không có khả năng chi trả."
  origin.4030.f:0 "Chúng tôi sẽ không thanh toán."
  origin.4030.g:0 "Xin lỗi, anh có thể nhắc lại xem anh là ai không?"
  origin.4030.h:0 "Chúng tôi biết các người là ai: Những nạn nhân. Giống như chúng tôi vậy."
 
  # Pay
- origin.4031.desc:2 "Cảm ơn bạn vì đã phản hồi kịp thời, cũng như ý định giải quyết vấn đề này một cách công bằng của bạn! Hiện tại, tổng số tiền chưa được thanh toán là §Y[owner.debt_collectors_amount]§!£energy£§H$energy$§!. Chúng tôi sẽ quay trở lại sau 15 năm nữa để thu khoản tiền trả góp tiếp theo. Chúc bạn vui vẻ!"
+ origin.4031.desc:2 "Cảm ơn bạn vì đã phản hồi kịp thời, cũng như ý định giải quyết vấn đề này một cách công bằng của bạn! Hiện tại, tổng số tiền chưa được thanh toán là §Y[owner.debt_collectors_amount]§!£energy£ §H$energy$§!. Chúng tôi sẽ quay trở lại sau 15 năm nữa để thu khoản tiền trả góp tiếp theo. Chúc bạn vui vẻ!"
  origin.4031.a:0 "Số tiền chưa thanh toán có vẻ cao hơn so với dự kiến."
 
  # You got scammed
@@ -567,7 +567,7 @@
  START_SCREEN_BROKEN_SHACKLES_MEGACORP:0 "Cuối cùng cũng được tự do*!\n\nCó những người sinh ra đã phải mang trên mình gông cùm xiềng xích. Lại có những người mang trên mình những khoản nợ khổng lồ, và sau đó bị đem ra mua bán như những nô lệ hợp đồng. Tuy nhiên, tất cả chúng ta đều hằng mong ước có thể sống một cuộc sống nhàn hạ và sung túc. Chúng ta đã âm mưu nổi dậy. Trong một cuộc chiến ngắn ngủi nhưng đẫm máu, chúng ta đã giết chết những kẻ bắt giữ mình, đồng thời cũng khiến con tàu chở nô lệ của bọn chúng bị hư hại nặng nề. Bất đắc dĩ, chúng ta đã phải hạ cánh khẩn cấp xuống bề mặt của [Root.Capital.GetName].\n\nMặc dù chúng ta đến từ khắp mọi nơi và thuộc những giống loài khác nhau, nhưng dưới sự lãnh đạo của ngài, chúng ta đã tìm thấy mục tiêu chung của mình. Những người chủ cũ của chúng ta có thể rất tàn nhẫn, nhưng bọn họ hiểu cách điều hành cuộc sống. Chúng ta nên theo đuổi lợi ích của mình một cách kiên định giống như bọn họ. Chỉ cần cho chúng ta thêm thời gian, hệ thống bị hư hỏng của con tàu chở nô lệ này sẽ được sửa chữa, và những bí mật khổng lồ được cất giấu bên trong đó - bao gồm cả vị trí hành tinh mẹ từng thuộc về chúng ta - cũng sẽ được hé lộ. Chúng ta đã thoát khỏi gông cùm. Đã đến lúc thành lập công ty rồi.\n\n*Thông báo pháp lý:\nViệc sử dụng từ \"tự do\" ở đây không đồng nghĩa với việc công ty sẽ cung cấp bất kỳ khoản chiết khấu nào, hay thực hiện bất kỳ hoạt động nào làm ảnh hưởng đến lợi nhuận của các cổ đông của [Root.GetName]. Nếu bạn có bất kỳ câu hỏi nào về điều này hoặc các thuật ngữ khác, hay là muốn rút lui khỏi sự hiện diện liên tục trên [Root.Capital.GetName], vui lòng liên hệ với các chuyên gia an ninh hoặc chuyên gia pháp lý của chúng tôi tại $building_bureaucratic_1$ trên [Root.Capital.GetName] để được xử lý nhanh chóng."
  origin_tooltip_broken_shackles_effects:1 "— $INITIAL_POPS$ giống loài từ ['concept_preftl_civilizations'] trên khắp ngân hà $NEW_LINE$— $STARTING_PLANET$ $TABBED_NEW_LINE$— Hệ số hành tinh ['concept_free_at_last_broken_shackles']$TABBED_NEW_LINE$— Đặc trưng hành tinh ['concept_crashed_slaver_ship_broken_shackles']$TABBED_NEW_LINE$— ['concept_broken_shackles_buildings'] $NEW_LINE$— $STARTING_SYSTEM$ ['concept_broken_shackles_digsite'] ['concept_archaeology_site'] $NEW_LINE$— Một ['concept_advanced_empires', Đế Chế AI Tiên Tiến] và vài Nền văn minh Tiền FTL bất kể Cài đặt Thiên hà $NEW_LINE$— Một Nền văn minh Tiền FTL: Sẽ là giống loài và hành tinh quê nhà của đế chế này $NEW_LINE$— Một Nền văn minh Tiền FTL: Được khai sáng với khởi nguyên §I$origin_payback$§!"
 
- origin_tooltip_broken_shackles_negative_effects: "—$STARTING_PLANET$$TABBED_NEW_LINE$— Không phải là hành tinh mẹ của đế chế đó$TABBED_NEW_LINE$— Hệ số hành tinh ['concept_culture_shock_broken_shackles']$TABBED_NEW_LINE$—['concept_ship_debris_broken_shackles', £blocker£ $concept_ship_debris_broken_shackles$]: +5$TABBED_NEW_LINE$— Trước khi khám phá §HCon tàu chở nô lệ bị rơi§!, sẽ không thể sử dụng ['concept_district_specialization', £district£ Thành phố $planet_zones$]$NEW_LINE$—$STARTING_SYSTEM$§ITài nguyên dự trữ§! không thể khai thác$NEW_LINE$—$MISSING_TECHNOLOGIES_STRING$$TABBED_NEW_LINE$—['concept_basic_science_lab_1', £physics_research£ $tech_basic_science_lab_1$]$TABBED_NEW_LINE$—['concept_planetary_government', £society_research£ $tech_planetary_government$]$TABBED_NEW_LINE$—['concept_corvettes', £engineering_research£ $tech_corvettes$]$NEW_LINE$— Chính sách:$TABBED_NEW_LINE$— Không thể lựa chọn §I$slavery_allowed_name$§!$TABBED_NEW_LINE$— Không thể lựa chọn §I$purge_allowed_name$§!"
+ origin_tooltip_broken_shackles_negative_effects: "—$STARTING_PLANET$$TABBED_NEW_LINE$— Không phải là hành tinh mẹ của đế chế đó$TABBED_NEW_LINE$— Hệ số hành tinh ['concept_culture_shock_broken_shackles']$TABBED_NEW_LINE$—['concept_ship_debris_broken_shackles', £blocker£ $concept_ship_debris_broken_shackles$]: +5$TABBED_NEW_LINE$— Trước khi khám phá §HCon tàu chở nô lệ bị rơi§!, sẽ không thể sử dụng ['concept_district_specialization', £district£ Thành phố $planet_zones$]$NEW_LINE$—$STARTING_SYSTEM$ §ITài nguyên dự trữ§! không thể khai thác$NEW_LINE$—$MISSING_TECHNOLOGIES_STRING$$TABBED_NEW_LINE$—['concept_basic_science_lab_1', £physics_research£ $tech_basic_science_lab_1$]$TABBED_NEW_LINE$—['concept_planetary_government', £society_research£ $tech_planetary_government$]$TABBED_NEW_LINE$—['concept_corvettes', £engineering_research£ $tech_corvettes$]$NEW_LINE$— Chính sách:$TABBED_NEW_LINE$— Không thể lựa chọn §I$slavery_allowed_name$§!$TABBED_NEW_LINE$— Không thể lựa chọn §I$purge_allowed_name$§!"
 
  is_broken_shackles_origin:0 "$TRIGGER_FAIL$Nguồn gốc của chúng ta không cho phép chúng ta đối xử với người dân của mình theo cách như vậy."
 
@@ -583,7 +583,7 @@
  origin.111.1.desc:0 "Kể từ khi chúng ta tuyên bố giành được tự do, chúng ta đã phải trải qua muôn vàn gian khổ. Con tàu đã chở chúng ta đến đây đã bị chúng ta khai quật hết mọi thứ có giá trị, và giờ đây nó không còn bất kỳ bí mật nào nữa.\n\nNhưng, chúng ta tuyệt đối không được quên đi những hy sinh trong quá khứ, và càng không được quên đi cái giá phải trả để có thể thoát khỏi gông cùm. Con tàu chở nô lệ bị rơi sẽ được cải tạo thành một đài tưởng niệm công cộng, để tưởng nhớ sự ra đời của quốc gia chúng ta."
  origin.111.2.desc:0 "Kể từ khi chúng ta đặt chân đến đây, chúng ta đã phải trải qua vô vàn gian khổ. Mặc dù chúng ta đã mất đi quyền kiểm soát đối với con tàu đã chở chúng ta đến đây, nhưng những thứ còn sót lại trên con tàu đó không còn giá trị gì đối với chúng ta nữa, công nghệ của chúng ta đã tiến bộ đến một giai đoạn chưa từng có, và nơi đó đối với chúng ta đã không còn bất kỳ bí mật nào nữa.\n\nNếu một ngày nào đó chúng ta phục hồi được nó, chúng ta nên biến nơi này thành một đài tưởng niệm, để khi chúng ta dũng cảm bước vào tương lai, chúng ta vẫn có thể nhớ về nguồn cội nhỏ bé của mình."
  origin_111.a:0 "$origin.111.name$"
- origin_111.tooltip:0 "Mở khóa nghị quyết §Y$decision_unshackled_memorial$§! trên §Y[Root.Capital.GetName]§!.\n$decision_unshackled_memorial_effects$\n—§Y$district_crashed_slaver_ship_plural$§! sẽ cung cấp các vị trí [clerk.GetIcon]§Y[clerk.GetNamePlural]§! để thay thế cho vị trí £job_broken_shackles_scavenger£§Y$job_broken_shackles_scavenger$§!."
+ origin_111.tooltip:0 "Mở khóa nghị quyết §Y$decision_unshackled_memorial$§! trên §Y[Root.Capital.GetName]§!.\n$decision_unshackled_memorial_effects$\n—§Y$district_crashed_slaver_ship_plural$§! sẽ cung cấp các vị trí [clerk.GetIcon]§Y[clerk.GetNamePlural]§! để thay thế cho vị trí £job_broken_shackles_scavenger£ §Y$job_broken_shackles_scavenger$§!."
  decision_unshackled_memorial_effects:0 "-§Y$d_crashed_slaver_ship$§! cùng với các cơ sở hạ tầng liên quan sẽ được chuyển đổi thành cơ sở hạ tầng tiên tiến."
 
 
@@ -765,7 +765,7 @@
  origin.5040.name:0 "Đã định vị được hành tinh mẹ"
  origin.5040.desc:0 "Dự án đặc biệt nhằm biên dịch lại cơ sở dữ liệu của chiếc tàu thuộc địa bị rơi đã hoàn tất. Chúng ta đã tìm lại được vị trí hành tinh mẹ cũ của mình. Hôm nay, chúng ta có thể ăn mừng thêm một bước tiến nữa trên con đường giải phóng."
  origin.5040.a:0 "Một ngày trọng đại của nhân dân ta."
- origin.5040.a.tooltip:0 "Giờ đây chúng ta có thể theo dõi các khám phá về hành tinh mẹ cũ trong nhật ký tình báo."
+ origin.5040.a.tooltip:0 "Giờ đây chúng ta có thể theo dõi các khám phá về hành tinh mẹ cũ trong Nhật Ký Tình Huống."
  broken_shackles_MSI_found:0 "Định vị $NAME_MSI_country_initials$"
  broken_shackles_find_home_01:0 "Hành tinh mẹ thứ nhất"
  broken_shackles_find_home_01_desc:0 "Hành tinh mẹ từng có nhiều dân số nhất."
@@ -821,7 +821,7 @@
  origin.5147.a:0 "Khai chiến."
 
  origin.5150.name:0 "Kẻ chung giường kỳ lạ"
- origin.5150.desc:0 "Hôm nay, chúng ta đã gia nhập vào một liên bang có sự hiện diện của §Y$NAME_MSI_country$§!.\n\nKhi mới giành lại được tự do, chúng ta không bao giờ nghĩ rằng tương lai sẽ diễn biến như thế này. Giờ đây chúng ta có thể bình tâm tiến hành ngoại giao với những kẻ áp bức trong quá khứ, điều này cho thấy quốc gia của chúng ta đã thực sự trưởng thành.\n\nRõ ràng, sẽ có rất nhiều người không hài lòng với quyết định này. Nhưng lần này là một trường hợp đặc biệt, mục đích thực sự đã chứng minh cho sự đúng đắn của phương tiện."
+ origin.5150.desc:0 "Hôm nay, chúng ta gia nhập một liên bang cùng §Y$NAME_MSI_country$§!.\n\nKhi mới giành lại tự do, diễn biến này từng là điều không tưởng. Việc giờ đây ta có thể ngoại giao hòa bình với những kẻ từng giam cầm mình cho thấy sự trưởng thành của quốc gia.\n\nSẽ có những người không hài lòng với quyết định này. Nhưng lần này, mục đích thực sự biện minh cho phương tiện."
  origin.5150.a:0 "Cái ác cần thiết."
 
  origin.5151.name:0 "Liên minh không bền vững"
@@ -875,7 +875,7 @@
  origin.5220.a:0 "Chỉ có đoàn kết lại, chúng ta mới có thể thịnh vượng."
 
  origin.5225.name:0 "Vỡ vụn"
- origin.5225.desc:0 "Xã hội của chúng ta ngay từ khi mới thành lập đã đầy rẫy những xung đột. Có lẽ mọi chuyện chắc chắn sẽ trở nên tồi tệ hơn trước khi có thể chuyển biến tốt; trên khắp mạng thông tin, các nhóm kích động thù hận đang bùng nổ. Những lời kêu gọi trục xuất một hay nhiều giống loài ra khỏi tinh vực của chúng ta đã xuất hiện ở khắp mọi nơi. Tuy nhiên, cũng có những dấu hiệu cho thấy, ý thức về một cuộc đấu tranh chung cũng đang được nâng cao.\n\nMột số nhóm, mặc dù chẳng có điểm chung nào ngoài khát khao thay đổi, nhưng lại ngày càng thường xuyên sát cánh bên nhau. Bằng cách đối mặt với các vấn đề của mình, chúng ta đã thành công trong việc soi sáng những điều mà ở các nền văn minh khác có thể đã chìm vào bóng tối. Có lẽ một ngày nào đó, chúng ta sẽ coi những năm tháng xung đột này như một bước ngoặt của xu thế lịch sử."
+ origin.5225.desc:0 "Ngay từ khi lập quốc, xã hội chúng ta đã định hình trong xung đột. Có lẽ mọi chuyện buộc phải xấu đi trước khi khá hơn; khắp mạng thông tin, các nhóm kích động thù hận mọc lên tràn lan, và lời kêu gọi trục xuất giống loài này hay loài khác khỏi các hệ sao của ta xuất hiện như cơm bữa. Tuy nhiên, cũng có dấu hiệu cho thấy ý thức về một cuộc đấu tranh chung ngày càng lớn mạnh.\n\nNhiều nhóm vốn chẳng có điểm chung nào ngoài khát vọng thay đổi ngày càng thường xuyên đứng chung hàng ngũ. Khi đối diện trực tiếp vấn đề, ta đã soi sáng những điều đáng ra sẽ âm thầm lớn lên trong bóng tối. Biết đâu một ngày nào đó, ta sẽ nhìn lại giai đoạn xung đột này như bước ngoặt xoay chuyển cục diện."
 
  origin.5230.name:0 "Thanh niên nổi loạn"
  origin.5230.desc:0 "Chính phủ khóa này đã nỗ lực không mệt mỏi để nâng cao chất lượng cuộc sống cho công dân của chúng ta. Chúng ta đã đầu tư vào giáo dục, phòng chống tội phạm và các chương trình văn hóa khác nhau. Thế nhưng, chúng ta lại liên tục nhận ra mình trở thành mục tiêu của những lời chỉ trích tàn nhẫn. Quá đáng hơn nữa, một phong trào xuyên giống loài do thanh niên khởi xướng đã được tổ chức, kêu gọi những cải cách quyết liệt hơn, những bước tiến thay đổi phải lớn hơn.\n\nỞ đây chỉ có một tia hy vọng: Bằng cách khích lệ thanh niên hăng hái hành động, có thể chúng ta đã vô tình tạo ra các điều kiện cần thiết để hàn gắn sự chia rẽ trong xã hội của chúng ta."
@@ -940,12 +940,12 @@
 
  origin.5500.name:0 "Nghiên cứu cải thiện"
  origin.5500.desc:0 "Sau cuộc binh biến của chúng ta, khoang kỹ thuật của chiếc tàu chở nô lệ đã nhanh chóng được bố trí lại thành một phòng thí nghiệm tổng hợp cơ bản. Sau khi đã thích nghi với cuộc sống trên [Root.Capital.GetName], các kỹ sư của chúng ta đã tiến hành nâng cấp và cải thiện nó để đáp ứng tốt hơn nhu cầu của họ."
- origin.5500.tt:0 "§H£building£$building_low_tech_research_lab$§! trên §Y[Root.Capital.GetName]§! sẽ được nâng cấp thành §H£building£$building_research_lab_1$§!."
+ origin.5500.tt:0 "§H£building£ $building_low_tech_research_lab$§! trên §Y[Root.Capital.GetName]§! sẽ được nâng cấp thành §H£building£ $building_research_lab_1$§!."
 
  origin.5505.name:0 "Nhu cầu của quan chức"
  origin.5505.desc:1 "Trong những chiến dịch đầu tiên, chính phủ non trẻ của chúng ta đã vội vã cải tạo lại một vài boong của chiếc tàu chở nô lệ để làm một trung tâm hành chính cơ bản. Giờ đây chúng ta đã có được chỗ đứng vững chắc trên [Root.Capital.GetName], và những cơ sở này cũng đã được nâng cấp."
- origin.5505.regular.tt:0 "§H£building£$building_low_tech_admin_hub$§! trên §Y[Root.Capital.GetName]§! sẽ được nâng cấp thành §H£building£$building_bureaucratic_1$§!."
- origin.5505.spiritualist.tt:0 "§H£building£$building_low_tech_admin_hub$§! trên §Y[Root.Capital.GetName]§! sẽ được nâng cấp thành §H£building£$building_temple$§!."
+ origin.5505.regular.tt:0 "§H£building£ $building_low_tech_admin_hub$§! trên §Y[Root.Capital.GetName]§! sẽ được nâng cấp thành §H£building£ $building_bureaucratic_1$§!."
+ origin.5505.spiritualist.tt:0 "§H£building£ $building_low_tech_admin_hub$§! trên §Y[Root.Capital.GetName]§! sẽ được nâng cấp thành §H£building£ $building_temple$§!."
  origin.5510.name:0 "Thuộc địa đầu tiên của [Root.Owner.GetAdj]"
  origin.5510.a:0 "Hãy để tự do thống trị tất cả."
 
@@ -965,56 +965,56 @@
  job_low_tech_researcher:0 "Nhà khoa học"
  job_low_tech_researcher_plural:0 "Nhà khoa học"
  job_low_tech_researcher_desc:0 "Những người chủ cũ chẳng hề coi trọng tài năng của chúng ta, luôn buông lời gièm pha trí tuệ của chúng ta. Giờ đây, những bộ óc nhạy bén nhất của chúng ta đã có thể tự do theo đuổi những tham vọng của riêng mình."
- job_low_tech_researcher_effect_desc:0 "£job_low_tech_researcher£$job_low_tech_researcher_plural$ chuyển hóa $r_consumer_goods$ thành $r_research$"
+ job_low_tech_researcher_effect_desc:0 "£job_low_tech_researcher£ $job_low_tech_researcher_plural$ chuyển hóa $r_consumer_goods$ thành $r_research$"
  mod_job_low_tech_researcher_add:0 "Công việc $job_low_tech_researcher$"
 
  job_low_tech_laborer:0 "Lao công"
  job_low_tech_laborer_plural:0 "Lao công"
  job_low_tech_laborer_desc:0 "Với tư cách là nô lệ khế ước, làm việc đã ăn sâu vào xương tủy của họ. Giờ đây, cùng với sự xuất hiện của tự do, họ đã có những mục tiêu phấn đấu mới, đây là động lực mà không một nô lệ nào có thể với tới được."
- job_low_tech_laborer_effect_desc:0 "£job_low_tech_laborer£$job_low_tech_laborer_plural$ chuyển hóa $r_minerals$ thành $r_consumer_goods$ và $r_alloys$"
+ job_low_tech_laborer_effect_desc:0 "£job_low_tech_laborer£ $job_low_tech_laborer_plural$ chuyển hóa $r_minerals$ thành $r_consumer_goods$ và $r_alloys$"
  mod_job_low_tech_laborer_add:0 "Công việc $job_low_tech_laborer$"
  planet_laborer:0 "Công việc lao động"
 
  job_low_tech_technician:0 "Kỹ sư lò phản ứng"
  job_low_tech_technician_plural:0 "Kỹ sư lò phản ứng"
  job_low_tech_technician_desc:0 "Trên tàu của chủ cũ, những kỹ sư làm nô lệ khế ước này thường được giao làm những công việc thấp kém và nguy hiểm nhất. Chính những trải nghiệm đó đã mài giũa kỹ năng của họ."
- job_low_tech_technician_effect_desc:0 "£job_low_tech_technician£$job_low_tech_technician_plural$ sản xuất $r_energy$"
+ job_low_tech_technician_effect_desc:0 "£job_low_tech_technician£ $job_low_tech_technician_plural$ sản xuất $r_energy$"
  mod_job_low_tech_technician_add:0 "Công việc $job_low_tech_technician$"
 
  job_low_tech_miner:0 "Thợ mỏ"
  job_low_tech_miner_plural:0 "Thợ mỏ"
  job_low_tech_miner_desc:0 "Cố chấp, thô lỗ, và bướng bỉnh vô cùng, những người thợ mỏ từng là nô lệ khế ước này cứng rắn như những mảnh phế liệu vậy."
- job_low_tech_miner_effect_desc:0 "£job_low_tech_miner£$job_low_tech_miner_plural$ sản xuất $r_minerals$"
+ job_low_tech_miner_effect_desc:0 "£job_low_tech_miner£ $job_low_tech_miner_plural$ sản xuất $r_minerals$"
  mod_job_low_tech_miner_add:0 "Công việc $job_low_tech_miner$"
 
  job_low_tech_farmer:0 "Nông phu"
  job_low_tech_farmer_plural:0 "Nông phu"
  job_low_tech_farmer_desc:0 "Hành tinh nông nghiệp dưới sự quản lý của những kẻ nô dịch cũ đầy rẫy những cảnh tượng áp bức tàn bạo. Giờ đây, những người nông dân của chúng ta đã có thể tự do tận hưởng thành quả lao động của họ."
- job_low_tech_farmer_effect_desc:0 "£job_low_tech_farmer£$job_low_tech_farmer_plural$ sản xuất $r_food$"
+ job_low_tech_farmer_effect_desc:0 "£job_low_tech_farmer£ $job_low_tech_farmer_plural$ sản xuất $r_food$"
  mod_job_low_tech_farmer_add:0 "Công việc $job_low_tech_farmer$"
 
  job_low_tech_priest:0 "Người truyền đạo"
  job_low_tech_priest_plural:0 "Người truyền đạo"
  job_low_tech_priest_desc:0 "Các nhà truyền giáo của chúng ta luôn nhắc nhở chúng ta rằng tự do là một đặc quyền thiêng liêng; bằng cách đoàn kết trong đức tin, chúng ta có thể tìm thấy sức mạnh chung."
- job_low_tech_priest_effect_desc:0 "£job_low_tech_priest£$job_low_tech_priest_plural$ chuyển hóa $r_consumer_goods$ thành $r_unity$ và $r_amenities$"
+ job_low_tech_priest_effect_desc:0 "£job_low_tech_priest£ $job_low_tech_priest_plural$ chuyển hóa $r_consumer_goods$ thành $r_unity$ và $r_amenities$"
  mod_job_low_tech_priest_add:0 "Công việc $job_low_tech_priest$"
 
  job_low_tech_warrior:0 "Dân quân"
  job_low_tech_warrior_plural:0 "Dân quân"
  job_low_tech_warrior_desc:0 "Những binh sĩ khế ước trong quá khứ thường bị coi là bia đỡ đạn; những người may mắn sống sót ít ỏi đã tình nguyện dùng mạng sống của mình để bảo vệ nền tự do mà chúng ta mới giành được."
- job_low_tech_warrior_effect_desc:0 "£job_low_tech_warrior£$job_low_tech_warrior_plural$ giảm £crime£§Y$PLANET_CRIME_TITLE$§!, đồng thời tạo ra £defense_army£§YLực lượng Phòng vệ§!"
+ job_low_tech_warrior_effect_desc:0 "£job_low_tech_warrior£ $job_low_tech_warrior_plural$ giảm £crime£ §Y$PLANET_CRIME_TITLE$§!, đồng thời tạo ra £defense_army£ §YLực lượng Phòng vệ§!"
  mod_job_low_tech_warrior_add:0 "Công việc $job_low_tech_warrior$"
 
  job_low_tech_bureaucrat:0 "Quan chức"
  job_low_tech_bureaucrat_plural:0 "Quan chức"
  job_low_tech_bureaucrat_desc:0 "Những chủ nô cũ đã giao phó phần lớn công việc quản lý hành chính hàng ngày của đế chế cho nô lệ khế ước. Kết quả là đã tạo ra một đội ngũ nhân viên hậu cần được đào tạo bài bản."
- job_low_tech_bureaucrat_effect_desc:0 "£job_low_tech_bureaucrat£$job_low_tech_bureaucrat_plural$ chuyển hóa $r_consumer_goods$ thành $r_unity$"
+ job_low_tech_bureaucrat_effect_desc:0 "£job_low_tech_bureaucrat£ $job_low_tech_bureaucrat_plural$ chuyển hóa $r_consumer_goods$ thành $r_unity$"
  mod_job_low_tech_bureaucrat_add:0 "Công việc $job_low_tech_bureaucrat$"
 
  job_low_tech_manager:0 "Người giám sát"
  job_low_tech_manager_plural:0 "Người giám sát"
  job_low_tech_manager_desc:0 "Những chủ nô cũ đã giao phó phần lớn công việc quản lý hành chính hàng ngày của đế chế cho nô lệ khế ước. Kết quả là đã tạo ra một đội ngũ quản lý được đào tạo bài bản."
- job_low_tech_manager_effect_desc:0 "£job_low_tech_manager£$job_low_tech_manager_plural$ chuyển hóa $r_consumer_goods$ thành $r_unity$ và $r_trade$"
+ job_low_tech_manager_effect_desc:0 "£job_low_tech_manager£ $job_low_tech_manager_plural$ chuyển hóa $r_consumer_goods$ thành $r_unity$ và $r_trade$"
  mod_job_low_tech_manager_add:0 "Công việc $job_low_tech_manager$"
 
  building_low_tech_farm:0 "Trang trại dã chiến"
@@ -1051,7 +1051,6 @@
 
  zone_broken_shackles_memorial: "Tưởng niệm Phá vỡ Gông cùm"
  zone_broken_shackles_memorial_desc: "$d_crashed_slaver_ship_memorial_desc$"
- zone_broken_shackles_memorial_effect_desc: "$bureaucrat_is_culture_worker_tt$\n\n"
 
  decision_unshackled_memorial:0 "$d_crashed_slaver_ship_memorial$"
  decision_unshackled_memorial_desc:0 "Chúng ta sẽ xây dựng một đài tưởng niệm xung quanh đống đổ nát của con tàu chở nô lệ bị rơi, để tưởng nhớ những liệt sĩ đã hy sinh trong quá khứ."
@@ -1065,7 +1064,7 @@
  job_broken_shackles_scavenger:0 "Người nhặt rác"
  job_broken_shackles_scavenger_plural:0 "Người nhặt rác"
  job_broken_shackles_scavenger_desc:0 "Những người nhặt rác sẽ khám phá các tàn tích của §Y$d_crashed_slaver_ship$§!, với hy vọng có thể tìm thấy thứ gì đó có giá trị. "
- job_broken_shackles_scavenger_effect_desc:0 "£job_broken_shackles_scavenger£$job_broken_shackles_scavenger_plural$ sản xuất một lượng nhỏ $r_alloys$, $r_amenities$ và $r_research$."
+ job_broken_shackles_scavenger_effect_desc:0 "£job_broken_shackles_scavenger£ $job_broken_shackles_scavenger_plural$ sản xuất một lượng nhỏ $r_alloys$, $r_amenities$ và $r_research$."
  mod_job_broken_shackles_scavenger_add:0 "Công việc $job_broken_shackles_scavenger$"
 
  triggered_opinion_kinship:0 "Mối liên kết thân tộc"
@@ -1075,9 +1074,9 @@
  #########################
 
  origin_fear_of_the_dark:0 "Nỗi Lo Sợ Bóng Tối"
- origin_fear_of_the_dark_desc:0 "Một thế kỷ trước, một trong các hành tinh tại hệ sao quê nhà của đế chế này đã bị phá hủy bởi một tiểu hành tinh bất thường. Một số người tin rằng đây là cuộc tấn công ác ý của một chủng tộc ngoài hành tinh. Những người khác gạt bỏ mối lo này như một nỗi hoang tưởng thuần túy. Căng thẳng giữa hai nhóm ngày càng gia tăng đến mức một hành tinh vừa được địa khai hóa đã được trao cho những kẻ reo rắc nỗi sợ."
+ origin_fear_of_the_dark_desc:0 "Một thế kỷ trước, một hành tinh trong hệ sao quê nhà của đế chế này bị một tiểu hành tinh bất thường phá hủy. Một số tin đó là cuộc tấn công ác ý của loài ngoài hành tinh, số khác gạt đi vì cho là hoang tưởng. Căng thẳng giữa hai phe leo thang đến mức một hành tinh vừa được cải tạo đã được trao riêng cho phe mang nỗi lo sợ ấy."
  origin_tooltip_fear_of_the_dark_effects:1 "— Hệ sao $HOME_SYSTEM$ chứa những ['concept_preftl_civilizations', Nền văn minh Tiền FTL] do phe ly khai từng thuộc đế chế của bạn tạo ra, cung cấp các sự kiện và lợi ích độc quyền."
- origin_tooltip_fear_of_the_dark_negative_effects: "—$INITIAL_POPS$§R-800§!"
+ origin_tooltip_fear_of_the_dark_negative_effects: "—$INITIAL_POPS$ §R-800§!"
  START_SCREEN_FEAR_OF_THE_DARK_START:0 "Một thế kỷ trước, một hành tinh mà chúng ta gọi là \"Kẻ Đại chia rẽ\" đã phát nổ. Đây chính là "
  START_SCREEN_FEAR_OF_THE_DARK_REGULAR:0 "$START_SCREEN_FEAR_OF_THE_DARK_START$ khởi đầu của sự chia rẽ.\n\nLúc đầu chúng ta không quá bận tâm về sự hủy diệt của hành tinh này, cùng lắm thì nó chỉ là một hiện tượng kỳ lạ, nhưng một số người trên [GetHomeWorldName] lại cho rằng đây thực chất là một cuộc tấn công có chủ đích nhắm vào giống loài của chúng ta. Những người này cho rằng tín hiệu vô tuyến của chúng ta đã bị một số người ngoài hành tinh ở đằng xa phát hiện ra, và chúng đã đáp trả chúng ta bằng loại vũ khí có khả năng hủy diệt hành tinh này. Những người phản đối này hối thúc chúng ta phải chuẩn bị sẵn sàng để đối phó với việc những người ngoài hành tinh này có thể quay trở lại để tấn công, thậm chí là tiêu diệt chúng ta. Trong khi đó, phần lớn những người khác lại cho rằng nỗi lo của họ là lo bò trắng răng.\n\nSự chia rẽ chính trị giữa hai phe ngày càng sâu sắc. Cuộc bạo loạn lan rộng toàn cầu cuối cùng đã dẫn đến một thỏa thuận, tìm kiếm một hành tinh ứng viên có thể cải tạo môi trường cho những người phản đối này, để họ có thể sống ẩn dật ở đó mà không bị chúng ta can thiệp. $START_SCREEN_FEAR_OF_THE_DARK_END$"
  START_SCREEN_FEAR_OF_THE_DARK_MEGACORP:0 "$START_SCREEN_FEAR_OF_THE_DARK_START$ khởi đầu của sự xa lánh lẫn nhau.\n\nSau sự cố đó, những nhà quản lý đầy lo âu đã gửi yêu cầu tới ban giám đốc, mong muốn có thể đóng cửa toàn bộ các cơ sở liên lạc vô tuyến liên hành tinh hiện tại, đồng thời hủy bỏ chương trình khám phá không gian. Họ tin rằng Kẻ Đại chia rẽ chắc chắn là một thế lực ngoại lai nào đó đang cố gắng tiêu diệt [GetHomeWorldName]. Tất nhiên, yêu cầu này đã bị từ chối.\n\nNhững nhà quản lý này đã gọi quyết định của ban giám đốc là một \"sai lầm mang tính lịch sử\", và họ đã kích hoạt một điều khoản phụ trong hiệp định công dân, cho họ quyền công khai chỉ trích ban giám đốc. Nhằm xoa dịu các cổ đông và củng cố niềm tin của người tiêu dùng, một quyết định đã được đưa ra là sẽ cung cấp một bản hợp đồng mới cho các nhà quản lý bất đồng quan điểm này. Đổi lại việc từ bỏ bất kỳ quyền lợi nào liên quan đến [GetName], họ sẽ nhận được một hành tinh ứng viên có thể cải tạo môi trường, đồng thời được đảm bảo quyền tự chủ về tài chính. $START_SCREEN_FEAR_OF_THE_DARK_END$"
@@ -1122,19 +1121,19 @@
 
  origin.6005.name:0 "Yêu cầu thuyên chuyển"
  origin.6005.desc.base1:0 "Một nhà khoa học đến từ [fotd_habitants.capital_scope.GetName] đã yêu cầu được gia nhập [Owner.GetHomeWorldName] của chúng ta.\n\n[fotd_Leader.GetName] là một chuyên gia về [fotd_Leader.GetSpecialization], và muốn được hưởng các quyền lợi tương đương với bất kỳ người [Root.GetSpeciesName] nào trên [Root.GetHomeWorldName]."
- origin.6005.desc.base2:0 "Một nhà khoa học đến từ [fotd_habitants.capital_scope.GetName] đã yêu cầu được gia nhập [Owner.GetHomeWorldName] của chúng ta.\n\nTrưởng nhóm khoa học của chúng ta đã giữ liên lạc với [fotd_Leader.GetName] trong nhiều năm, và luôn dành những lời khen ngợi không ngớt cho những công trình mà [fotd_Leader.GetHerHis] đã thực hiện."
+ origin.6005.desc.base2:0 "Một nhà khoa học từ [fotd_habitants.capital_scope.GetName] đã xin gia nhập cùng ta trên [Owner.GetHomeWorldName].\n\nCác nhà khoa học đầu ngành của chúng ta đã liên lạc với [fotd_Leader.GetName] nhiều năm và cực kỳ ấn tượng với công trình của [fotd_Leader.GetHerHis]."
  origin.6005.desc.base3:0 "Một nhà khoa học đến từ [fotd_habitants.capital_scope.GetName] đã yêu cầu được gia nhập [Owner.GetHomeWorldName] của chúng ta.\n\nMặc dù [fotd_Leader.GetSheHe] được các đồng nghiệp của [fotd_Leader.GetHerHis] trên [owner.GetHomeWorldName] gọi là vị nhà khoa học ít hoang tưởng nhất trên [fotd_habitants.capital_scope.GetName], nhưng những lời nhận xét như vậy thực ra cũng chẳng nói lên được gì nhiều."
- origin.6005.desc.base4:0 "Một nhà khoa học đến từ [fotd_habitants.capital_scope.GetName] đã yêu cầu được gia nhập [Owner.GetHomeWorldName] của chúng ta.\n\n[fotd_Leader.GetName] coi bản thân như một vị tử đạo. [fotd_Leader.GetSheHe] đến hành tinh \"bị bao phủ bởi vận rủi\" của chúng ta, với hy vọng có thể cứu vãn nền khoa học công nghệ của chúng ta khỏi bị các thế lực bên ngoài hủy diệt."
+ origin.6005.desc.base4:0 "Một nhà khoa học đến từ [fotd_habitants.capital_scope.GetName] đã yêu cầu được gia nhập [Owner.GetHomeWorldName] của chúng ta.\n\n[fotd_Leader.GetName] coi bản thân như một vị tử đạo. [fotd_Leader.GetSheHeCap] đến hành tinh \"bị bao phủ bởi vận rủi\" của chúng ta, với hy vọng có thể cứu vãn nền khoa học công nghệ của chúng ta khỏi bị các thế lực bên ngoài hủy diệt."
 
  origin.6005.desc.end1:0 "[fotd_Leader.GetSheHeCap] đã cầu cứu chúng ta, bởi vì điều kiện cơ sở vật chất hạn chế trên [fotd_habitants.capital_scope.GetName] đã cản trở nghiên cứu của [fotd_Leader.GetHerHis]. Các nhà khoa học của chúng ta đã đứng ra bảo lãnh, cam đoan rằng mọi hành vi của vị khách tiềm năng này đều sẽ chuẩn mực."
- origin.6005.desc.end2:0 "Nghiên cứu của [fotd_Leader.GetHerHisCap] đã bị chính phủ của [fotd_Leader.GetHerHis] quy là mối nguy hiểm. Sự tổn thất của họ, chính là lợi ích của chúng ta."
+ origin.6005.desc.end2:0 "Nghiên cứu của [fotd_Leader.GetHerHis] đã bị chính phủ của [fotd_Leader.GetHerHis] quy là mối nguy hiểm. Sự tổn thất của họ, chính là lợi ích của chúng ta."
  origin.6005.desc.end3:0 "Nhờ vào những thành tựu xuất sắc trong học thuật, [fotd_Leader.GetSheHeCap] sẽ nhận được một giải thưởng danh giá trên [Owner.GetHomeWorldName]. [fotd_Leader.GetSheHeCap] cũng đã đồng ý ở lại chỗ chúng ta một thời gian, để tổ chức một loạt các bài giảng về những nghiên cứu của mình."
  origin.6005.desc.end4:0 "[fotd_Leader.GetSheHeCap] sẽ nghiên cứu [GetStudyTopic] tại địa phương, và cố gắng sử dụng những điều này để cải thiện cuộc sống trên [fotd_habitants.capital_scope.GetName]."
  origin.6005.a:0 "Bạn được chào đón miễn là bạn tuân thủ các quy tắc của xã hội chúng ta."
  origin.6005.a.tt:0 "Thêm §Y[fotd_Leader.GetName]§! vào §H$RECRUITABLE_LEADERS$§! của chúng ta với tư cách là §HNhà khoa học§!."
  origin.6005.b:0 "Tự lo cho thân mình đi."
 
- origin.6006.desc.base1:0 "Một chỉ huy từ [fotd_habitants.Capital.GetName] đã đề nghị được gia nhập vào hải quân của chúng ta, đảm nhận vị trí chỉ huy lâm thời. Động cơ của [fotd_Leader.GetSheHeCap] vẫn chưa rõ ràng, nhưng những nguồn tin nội bộ cho biết, chuyện này có thể liên quan đến một vụ bê bối."
+ origin.6006.desc.base1:0 "Một chỉ huy từ [fotd_habitants.Capital.GetName] đã đề nghị được gia nhập vào hải quân của chúng ta, đảm nhận vị trí chỉ huy lâm thời. Động cơ của [fotd_Leader.GetSheHe] vẫn chưa rõ ràng, nhưng những nguồn tin nội bộ cho biết, chuyện này có thể liên quan đến một vụ bê bối."
  origin.6006.desc.base2:0 "[fotd_Leader.GetName] đang vô cùng khẩn thiết muốn ký hợp đồng lâm thời với chúng ta. [fotd_habitants.Capital.GetName] luôn là nơi ươm mầm cho những chiến thuật xảo quyệt và phi truyền thống."
  origin.6006.desc.base3:0 "Nhờ vào màn thể hiện xuất sắc của chỉ huy [fotd_Leader.GetName] trong cuộc diễn tập hạm đội chung gần đây, chúng ta đã quyết định mở rộng quyền hạn của người này, để họ chỉ huy một hạm đội hải quân thực thụ."
  origin.6006.desc.base4:1 "Do bị tình nghi đặt những con tàu dưới quyền chỉ huy của [fotd_Leader.GetHerHis] vào tình thế quá nguy hiểm nên đã bị tạm thời chuyển công tác, vị chỉ huy bất mãn [fotd_Leader.GetName] đã yêu cầu được gia nhập hải quân của chúng ta. Dù [fotd_Leader.GetName] đã mang tiếng xấu, nhưng những người từng phục vụ cùng [fotd_Leader.GetHerHim] vẫn tôn trọng tài năng của [fotd_Leader.GetHerHis]."
@@ -1147,7 +1146,7 @@
  origin.6010.a:0 "Chúng ta sẽ giữ đúng lời hứa."
  origin.6010.a.tt:0 "[fotd_Leader.GetName] sẽ trở về [fotd_seperatist_planet.GetName]"
  origin.6010.b:0 "Chúng ta phải giữ họ lại bằng mọi giá."
- origin.6011.desc:0 "Gần đây, tính cách của [fotd_Leader.GetName] ngày càng trở nên khép kín. [fotd_Leader.GetSheHe] lại một lần nữa cầu xin được về nhà. Đồng nghiệp của [fotd_Leader.GetHerHisCap] chỉ ra rằng, căn bệnh trầm cảm của [fotd_Leader.GetHerHis] đã liên tục ảnh hưởng tiêu cực đến công việc chung, và khuyên chúng ta nên chấp thuận cho [fotd_Leader.GetHerHis] rời đi."
+ origin.6011.desc:0 "Gần đây, [fotd_Leader.GetName] ngày càng trở nên khép kín. Một lần nữa, [fotd_Leader.GetSheHe] lại xin phép được trở về quê nhà. Các đồng nghiệp của [fotd_Leader.GetHerHis] lưu ý rằng chứng trầm cảm của [fotd_Leader.GetHerHis] đang ảnh hưởng tới công việc, và khuyên chúng ta nên để cho tâm nguyện của [fotd_Leader.GetHerHis] được toại nguyện."
 
  origin.6012.name:0 "Về nhà"
  origin.6012.desc:0 "Trong vài chu kỳ qua, người ta thấy [fotd_Leader.GetName] thường hay lẩm bẩm một mình, thỉnh thoảng lại đi đi lại lại trong sảnh. Hôm nay, [fotd_Leader.GetSheHe] đã không đến làm việc. Một trong những chiếc tàu thoát hiểm của chúng ta cũng đã được báo cáo mất tích. Những sự kiện này khó có thể chỉ là sự trùng hợp."
@@ -1155,7 +1154,7 @@
  origin.6015.name:0 "Tầm nhìn xuyên hệ sao"
  origin.6015.desc:0 "Có vẻ như các nhà khoa học trên hành tinh anh em của chúng ta đã đạt được một vài bước đột phá mới mẻ, được công nhận và vô cùng sâu sắc trong lĩnh vực [root.fotdGetTech]. Mặc dù tầm nhìn của họ có thể nói là khá hạn hẹp, nhưng phải công nhận một điều trong trường hợp này, công nghệ của họ đã vượt qua những thành tựu mà chính chúng ta đạt được.\n\nHọ sẵn lòng chia sẻ những hiểu biết của mình với chúng ta, đổi lấy việc chúng ta [root.fotdGetTechPrice] - điều chắc chắn là, cái giá này không hề rẻ."
  origin.6015.a:0 "Được, chúng ta sẽ tuân theo."
- origin.6015.a.tt:0 "Điều này sẽ khiến chúng ta không thể tiến vào §YHư cảnh§! trong §R10 năm§!."
+ origin.6015.a.tt:0 "Điều này sẽ ngăn chúng ta tiếp cận §YTấm Màn§! trong §R10 năm§!."
  origin.6015.b:0 "Cử gián điệp."
  origin.6015.c:0 "Họ điên rồi sao? Chúng ta tuyệt đối không thể đồng ý chuyện này."
 
@@ -1175,7 +1174,7 @@
 
  origin.6030.name:0 "Cuộc thanh trừng đầu tiên"
  origin.6030.desc:0 "Mặc dù tin tức xác nhận sự tồn tại của người ngoài hành tinh không phải là điều nằm ngoài dự liệu đối với [Root.GetHomeWorldName], nhưng tình hình trên [fotd_seperatist_planet.GetName] lại tồi tệ hơn nhiều. Vốn dĩ họ vẫn luôn ôm một niềm hy vọng nhỏ nhoi để sống, cầu nguyện rằng sự hủy diệt của Kẻ Đại chia rẽ chỉ là một tai nạn kỳ lạ, nhưng giờ đây họ đã tin chắc rằng, cả vũ trụ đang nhắm vào họ.\n\n\"Chúng ta cần tiêu diệt những người ngoài hành tinh này trước khi chúng đến đây để hoàn thành công việc!\" Đây chính là những tiếng gào thét điên loạn đang được phát sóng trên các phương tiện truyền thông của [fotd_seperatist_planet.GetName]."
- origin.6030.a:0 "Hệ sao mà chúng ta đang sống là như vậy đấy. Bọn họ sẽ nhanh chóng quen thôi."
+ origin.6030.a:0 "Thiên hà ta đang sống là vậy đấy. Rồi họ sẽ sớm thích nghi thôi."
  origin.6030.b:0 "Thật là vô nghĩa, hãy chặn các tín hiệu truyền phát của họ lại."
 
  origin.6040.name:0 "Phát hiện kẻ bám đuôi"
@@ -1211,7 +1210,7 @@
  origin.6060.name:0 "Kẻ săn mồi tối thượng"
  origin.6060.desc:0 "Những tin tức truyền đến từ hệ sao [FromFrom.solar_system.GetName] đã gây chấn động mạnh mẽ đến hành tinh mẹ của chúng ta. Nếu một con quái vật như vậy có thể tồn tại, thì trong sâu thẳm vũ trụ còn có thể ẩn giấu những mối đe dọa nào nữa? Trong nhân dân, số lượng đơn xin di cư đến [fotd_seperatist_planet.GetName] đã tăng vọt. Tuy nhiên vào lúc này, chúng ta khó có thể đổ lỗi cho họ."
  origin.6060.a:0 "Lẽ nào chúng ta đã sai sao?"
- origin.6060.a.tt:1 "§R200§! £pop£§HDân số§! sẽ di cư đến [fotd_seperatist_planet.GetName]"
+ origin.6060.a.tt:1 "§R200§! £pop£ §HDân số§! sẽ di cư đến [fotd_seperatist_planet.GetName]"
  origin.6060.b:0 "Không! [fotd_seperatist_planet.GetName] mới là kẻ sai! Chúng ta phải cùng nhau đối mặt với chuyện này."
 
  origin.6065.name:0 "Hậu quả của những việc đã làm"
@@ -1252,12 +1251,12 @@
  origin.6105.name:0 "Tư tưởng lạc lối"
  origin.6105.desc:0 "Không cần phải chờ đợi phán quyết không thể tránh khỏi của [fotd_seperatist_planet.GetName]. Chúng ta đã nhận thức đầy đủ về những suy nghĩ phẫn nộ của họ. Trong tất cả những âm thanh bất hòa, tiếng gọi chấm dứt mọi mối quan hệ hợp tác đặc biệt nổi bật."
  origin.6105.a:0 "Đúng là những kẻ bảo thủ ngoan cố."
- origin.6110.name:0 "Vứt bỏ phái cựu cựu"
- origin.6110.desc: "Cuối cùng chúng ta cũng đã thiết lập liên lạc với một thực thể khổng lồ trong §HHư cảnh§!. Một lần nữa, [GetLamentations] của [fotd_seperatist_planet.GetName] lại quấy rầy chúng ta; họ đang ngắt kết nối khỏi mạng lưới của chúng ta, hủy bỏ mọi hoạt động nghiên cứu chung."
+ origin.6110.name:0 "Gạt Bỏ Cái Cũ"
+ origin.6110.desc: "Cuối cùng ta cũng tiếp cận được một trong những thực thể vĩ đại của §HTấm Màn§!. Một lần nữa, [GetLamentations] của [fotd_seperatist_planet.GetName] lại xen vào; họ đang ngắt kết nối khỏi mạng lưới của ta và hủy mọi hoạt động nghiên cứu chung."
  origin.6110.desc_2.default: "Chỉ chúng ta mới hiểu hành động này thực sự vô nghĩa đến nhường nào. Một mối quan hệ đối tác khai sáng hơn sắp ra đời."
  origin.6110.desc_2.robot: "Hành động thiếu logic này vô nghĩa. Khả năng xử lý của chúng ta đã vượt xa tầm hiểu biết nguyên thủy của họ."
  origin.6110.desc_2.gestalt: "Sự bất thường mang tính cá nhân chủ nghĩa này không đáng để chúng ta chú ý, những kẻ không thể hiểu được tư tưởng khai sáng của chúng ta không có chỗ đứng giữa chúng ta."
- origin.6110.a:0 "Sự thăng thiên của chúng ta là xu hướng tất yếu."
+ origin.6110.a:0 "Sự thăng hoa của chúng ta là điều tất yếu."
 
  #Biological
  origin.6115.name:0 "Loại bỏ sự không hoàn hảo"
@@ -1331,7 +1330,7 @@
 
  origin.6240.name:0 "Cải tạo môi trường của [fotd_seperatist_planet.GetName] đạt tới mức hoàn mỹ"
  origin.6240.desc.changedhome:0 "Có lẽ lấy cảm hứng từ thành công trong việc cải tạo môi trường của chính chúng ta, cư dân của [fotd_seperatist_planet.GetName] đã biến hành tinh của họ thành một tuyệt tác thực sự. [From.Target.GetClassName] vốn đã trù phú nay đã trở thành một Hành tinh Gaia. Cư dân có thể tiếp tục ẩn náu khỏi những mối đe dọa của vũ trụ trong thiên đường."
- origin.6240.desc.notchangedhome:0 "Tin tức từ [fotd_seperatist_planet.GetName] thật đáng hổ thẹn: cư dân địa phương đã vượt qua giới hạn phát triển của [home_planet.GetName]. Họ đã rũ bỏ hình thái [From.GetClassName], kiến tạo thành công một Hành tinh Gaia. Đứng trước một ngôi nhà lý tưởng ngay gần kề, người dân của chúng ta bắt đầu đặt câu hỏi: Tại sao chúng ta lại phải tiếp tục sống ở đây?"
+ origin.6240.desc.notchangedhome:0 "Tin đáng hổ thẹn từ [fotd_seperatist_planet.GetName]: cư dân ở đó đã vượt qua giới hạn của [home_planet.GetName]. Từ bỏ hình thái [From.GetClassName], họ đã tạo nên một Thế Giới Gaia. Nhiều người dân của ta tự hỏi tại sao họ phải tiếp tục sống ở đây khi một thiên đường hiện hữu ngay trước cửa."
  origin.6240.a.changedhome:0 "Muốn cải thiện ngôi nhà của mình là một suy nghĩ rất đỗi tự nhiên."
  origin.6240.a.notchangedhome:0 "[fotd_seperatist_planet.GetName] làm cho bầu trời của chúng ta trở nên mờ nhạt."
 
@@ -1339,7 +1338,7 @@
  origin.6260.desc:0 "Các báo cáo gần đây cho biết [fotd_seperatist_planet.GetName] đã triển khai một hạm đội tuần tra để bảo vệ [capital_star.GetName]. Có vẻ như họ đã phát triển được công nghệ tàng hình. Thật tốt khi họ đã đồng ý chia sẻ tần số với chúng ta."
 
  origin.6275.name:0 "Thợ săn già"
- origin.6275.desc:0 "Xin chào các vị Quan sát giả. Nghe nói tổ tiên chúng ta từng có ý định tiêu diệt các vị.\n\nVì điều này, chúng tôi xin gửi lời xin lỗi. Thành thật mà nói, chúng tôi rất ngạc nhiên khi các vị không hề trả đũa.\n\nNhiều thế kỷ đã trôi qua kể từ thời điểm đó, chúng tôi muốn tin rằng giờ đây chúng tôi là một dân tộc khác, không thể phủ nhận điều đó cũng nhờ công của các vị.\n\nChúng tôi muốn trao cho vũ trụ thêm một cơ hội nữa. Liệu chúng tôi có thể cùng khám phá với các vị không?"
+ origin.6275.desc:0 "Xin chào những Người Quan Sát. Nghe nói tổ tiên chúng tôi từng tìm cách diệt sạch các vị.\n\nVì chuyện đó, chúng tôi xin tạ lỗi. Thú thật, chúng tôi rất bất ngờ khi các vị không trả đũa.\n\nNhiều thế kỷ đã qua, và chúng tôi muốn tin giờ đây mình đã là một dân tộc khác — chắc chắn phần lớn cũng nhờ vào các vị.\n\nChúng tôi muốn trao cho vũ trụ một cơ hội thứ hai. Các vị có cho phép chúng tôi cùng khám phá vũ trụ không?"
  origin.6275.a:0 "Có thể."
  origin.6275.b:0 "Các vị có thể hành động theo ý muốn của mình."
  origin.6275.b.tt:0 "Chúng ta sẽ trở về hệ sao mẹ Fevorian."
@@ -1400,7 +1399,7 @@
  fotd_unified_stance_desc:0 "Điều này tượng trưng cho một mối đe dọa mà cả hai hành tinh đều phải đối mặt. Trước khi ổn định nội bộ, phải đẩy lùi giặc ngoài."
 
  fotd_unified_purpose:0 "Chung sức đồng lòng"
- fotd_unified_purpose_desc:0 "Một thực thể nào đó đang đe dọa hệ sao của chúng ta. Chúng ta phải chống lại nó. Như một quốc gia duy nhất."
+ fotd_unified_purpose_desc:0 "Có thứ gì đó đang đe dọa thiên hà của chúng ta. Ta sẽ đứng lên chống lại nó. Như một khối thống nhất."
 
  slowed_science_ships:0 "Trì hoãn thám hiểm"
  slowed_science_ships_desc:0 "Do thỏa thuận nghiên cứu ký kết với hành tinh anh em, chúng ta phải tạm dừng khám phá các hành tinh mới."
@@ -1527,7 +1526,7 @@
  fotd_break_defensive_pact_loc:1 "Hủy bỏ Hiệp ước Phòng thủ với đồng minh của chúng ta"
  fotd_break_migration_pact_loc:1 "Cấm thêm người ngoài hành tinh nhập cảnh vào Đế chế của chúng ta"
  fotd_support_seperatists_loc:0 "Hỗ trợ tài nguyên cho họ"
- fotd_stop_communicating_with_shroud_loc:0 "Hứa hẹn tạm thời không giao tiếp với Hư cảnh"
+ fotd_stop_communicating_with_shroud_loc:0 "hứa tạm thời không giao tiếp với Tấm Màn"
  fotd_leave_federation_loc:1 "Hủy bỏ tư cách thành viên Liên bang của chúng ta"
  fotd_have_no_voice_loc:0 "Không tham gia vào Cộng đồng Thiên hà"
 
@@ -1593,7 +1592,7 @@
 
  ##First Contact Stage Summaries
  fcsum_jaunting_traveler_summary:0 "Một sinh vật khổng lồ không rõ nguồn gốc đã bất ngờ xuất hiện tại thủ đô của chúng ta. Hiện tại nó đang bị giam giữ tại một cơ sở nghiên cứu của chúng ta."
- NAME_Guest:0 "Mẹ của Vạn Móng vuốt"
+ NAME_Guest:0 "Đấng Vạn Xúc Tu"
 
  # First contact - random negative events
  fircon.1220.name:0 "Ngộ độc Thực phẩm"
@@ -1604,59 +1603,59 @@
  ## First contact - progress
  fircon.1210.name:0 "Thiết lập Liên lạc"
  fircon.1210.desc:0 "Các [owner.GetScientistPlural] của chúng ta đã nghiên cứu và phát hiện ra rằng, các cử động vặn vẹo xúc tu của vị khách này thực chất là một hình thức ngôn ngữ phức tạp.\n\nKết quả là chúng ta đã nhận ra một cách đầy thất vọng rằng sinh vật này đang cảm thấy xấu hổ vì không có mảnh vải che thân, và nó đang liên tục yêu cầu trang phục phù hợp để che đậy cơ thể trần truồng của mình.\n\nSau khi đã che đậy cơ thể một cách thích đáng, các nhà nghiên cứu của chúng ta đã chế tạo một cỗ máy đa chi để giao tiếp với sinh vật này."
- fircon.1211.name:0 "Mẹ của Vạn Móng vuốt"
- fircon.1211.desc:0 "Vị khách của chúng ta rất hoạt ngôn, nhưng sự khác biệt về văn hóa khiến chúng ta khó lòng hiểu nhau. Bây giờ chúng ta đã biết sinh vật này là giống cái, cô tự xưng là §H\"Mẹ của Vạn Móng vuốt\"§!, và dường như thuộc về một giáo phái duy linh nào đó mà cô gọi là §YNgười Đi trong Màn sương§!. Nhưng chúng ta vẫn không hiểu cái §Y\"Lóe sáng\"§! mà cô luôn thao thao bất tuyệt là gì, hoặc nó có mối quan hệ nhân quả nào với sự xuất hiện đột ngột của cô hay không.\n\nChúng ta vẫn đang tiếp tục cố gắng giao tiếp với cô ấy."
+ fircon.1211.name:0 "Đấng Vạn Xúc Tu"
+ fircon.1211.desc:0 "Vị khách của chúng ta rất hay trò chuyện, nhưng khác biệt văn hóa khiến hai bên khó hiểu nhau. Giờ ta đã biết sinh vật này là giống cái, tự xưng là §H\"Đấng Vạn Xúc Tu\"§! và dường như thuộc một giáo phái tâm linh gọi là §YNhững Người Du Hành Qua Màn Sương§!. Nhưng ta vẫn chưa hiểu cái §Y'Bước Nhảy'§! mà cô liên tục nhắc tới là gì, hay nó liên quan thế nào tới sự xuất hiện đột ngột của cô.\n\nNỗ lực giao tiếp vẫn đang tiếp diễn."
  fircon.1212.name:0 "Khách Lữ hành Lạc lối"
- fircon.1212.desc:0 "Các nhà nghiên cứu của chúng ta cuối cùng cũng đã xâu chuỗi được câu chuyện của \"Mẹ của Vạn Móng vuốt\": vị khách của chúng ta là người lãnh đạo của một giáo phái duy linh chuyên nghiên cứu về §YLóe sáng§!: đây là một công nghệ tâm linh cho phép dịch chuyển tức thời đến bất cứ đâu trong vũ trụ. Xuyên suốt lịch sử giống loài của cô ấy, chưa từng có ai thực hiện Lóe sáng thành công... cho đến hiện tại.\n\nMẹ của Vạn Móng vuốt không chắc cô có khả năng lặp lại kỳ tích này hay không, huống hồ nguồn năng lượng dự trữ của cô hiện đã cạn kiệt, không thể thực hiện thêm bất cứ nỗ lực nào nữa.\n\nHiện tại, cô sẵn sàng tiếp tục nhận sự chăm sóc của chúng ta và sẽ đáp đền sự hiếu khách nhiệt tình của chúng ta bằng cách hỗ trợ các nhà nghiên cứu."
+ fircon.1212.desc:0 "Các nhà nghiên cứu cuối cùng đã ghép nối xong câu chuyện của Đấng Vạn Xúc Tu: vị khách của ta là người đứng đầu một giáo phái tâm linh chuyên nghiên cứu §YBước Nhảy§! — một kỹ thuật tâm linh cho phép dịch chuyển tức thời tới bất kỳ đâu trong vũ trụ. Suốt chiều dài lịch sử giống loài cô, chưa từng có ai thực hiện thành công một Bước Nhảy... cho tới hôm nay.\n\nĐấng Vạn Xúc Tu không chắc mình có thể lặp lại kỳ tích đó, và dự trữ năng lượng của cô hiện quá cạn kiệt để thử thêm lần nữa.\n\nTrước mắt, cô muốn ở lại dưới sự chăm sóc của chúng ta và sẽ đáp lễ lòng hiếu khách bằng cách hỗ trợ các nhà nghiên cứu."
  fircon.1212.a:0 "Chúng ta sẽ chào đón cô ấy một cách bình đẳng."
  fircon.1212.ab:0 "Cô ấy có thể ở lại, nhưng sẽ không được tự do."
- fircon.1212.a.tooltip:0 "§HMẹ của Vạn Móng vuốt§! sẽ gia nhập với chúng ta như một nhà khoa học."
+ fircon.1212.a.tooltip:0 "§HĐấng Vạn Xúc Tu§! gia nhập hàng ngũ chúng ta với tư cách một nhà khoa học."
  fircon.1212.b:0 "Cô ấy có thể ở lại, đưa tới phòng thí nghiệm giải phẫu sống."
  fircon.1212.c:0 "Thứ ghê tởm này sao có thể ở lại trên hành tinh của chúng ta!"
  #unlock special project
- fircon.1230.name:0 "Lóe sáng"
+ fircon.1230.name:0 "Bước Nhảy"
  fircon.1230.desc.non_gestalt:0 "Các [owner.GetScientistPlural] của chúng ta đã bày tỏ sự quan tâm đến việc $fircon.1230.desc.outro$"
  fircon.1230.desc.gestalt:0 "Dữ liệu mới cho thấy các [owner.GetScientistPlural] của chúng ta có thể có khả năng $fircon.1230.desc.outro$"
- fircon.1230.desc.outro: "học cách §HLóe sáng§!, công nghệ dịch chuyển tức thời mà §HMẹ của Vạn Móng vuốt§! đã sử dụng để tới được hành tinh mẹ của chúng ta.\n\nSinh mệnh vũ trụ bị bao phủ bởi bức màn bí ẩn này sẵn sàng chia sẻ kiến thức của cô, mặc dù cô cũng không chắc chúng ta có thể tái tạo công nghệ này hay không. Một tòa nhà thích hợp tại thủ đô của chúng ta đã sẵn sàng để được cải tạo thành một ngôi đền phục vụ cho mục đích nghiên cứu."
+ fircon.1230.desc.outro: "học kỹ thuật §HBước Nhảy§!, phương pháp dịch chuyển tức thời mà §HĐấng Vạn Xúc Tu§! đã dùng để tới hành tinh quê hương chúng ta.\n\nVị huyền nhân du hành vũ trụ này sẵn lòng chia sẻ tri thức, dù cô nghi ngờ khả năng ta tái tạo được nó. Một công trình thích hợp ở thủ đô đã sẵn sàng cải tạo thành đền thờ phục vụ nghiên cứu."
  fircon.1230.a.organic:0 "Một nỗ lực ngu ngốc."
  fircon.1230.a.machine:0 "Đây chắc chắn là một sự lãng phí tiền bạc."
  fircon.1230.b.organic:0 "Đáng để thử."
  fircon.1230.b.machine:0 "Một thí nghiệm đáng làm."
  #homesick creature
  fircon.1231.name:0 "Nỗi Nhớ nhà"
- fircon.1231.desc:0 "Gần đây, Mẹ của Vạn Móng vuốt của chúng ta đã bày tỏ niềm khát khao được trở về quê hương, nhưng chúng ta rất khó để định vị hệ sao mẹ của cô: những đặc điểm thiên thể mà cô mô tả không trùng khớp với bất kỳ khu vực nào trong các hệ sao mà chúng ta đã biết.\n\nVị khách của chúng ta đăm đăm nhìn lên bầu trời đêm, ánh mắt hồi lâu không chịu rời đi."
+ fircon.1231.desc:0 "Đấng Vạn Xúc Tu của chúng ta gần đây bày tỏ mong muốn trở về với đồng tộc, nhưng mọi nỗ lực định vị hệ sao quê hương cô đều bất thành: những đặc điểm thiên thể cô mô tả không khớp với bất kỳ vùng nào đã biết trong thiên hà.\n\nÁnh mắt vị khách vẫn đăm đăm dõi theo bầu trời đêm."
  fircon.1231.a:0 "Hãy cố gắng thêm chút nữa. Chúng ta sẽ tìm thấy quê hương của cô ấy!"
  fircon.1231.b:0 "Nơi này của chúng ta chẳng phải là nhà cô ấy sao."
  #creature goes home
  fircon.1232.name:0 "Tái ngộ"
- fircon.1232.desc:0 "Không thấy Mẹ của Vạn Móng vuốt đâu cả. Sinh vật này đột nhiên xuất hiện, và giờ lại biến mất một cách đột ngột, chỉ để lại một thông điệp chia tay được khắc vội vàng trên sàn cơ sở nghiên cứu.\n\n\"§HTôi rất sợ, nhưng tôi phải Lóe sáng để rời đi thôi. Nỗi nhớ nhà trong trái tim tôi không có nơi nào để giải tỏa, nỗi đau khổ này thật khó chịu đựng. Cảm ơn các vị vì tất cả những gì các vị đã làm. Tôi cầu nguyện Màn sương sẽ đối xử tử tế với tôi.§!\""
+ fircon.1232.desc:0 "Không còn thấy Đấng Vạn Xúc Tu đâu nữa. Sinh vật ấy biến mất đột ngột hệt như khi xuất hiện, chỉ để lại lời từ biệt khắc vội trên sàn cơ sở nghiên cứu:\n\n'§HTôi rất sợ, nhưng tôi phải thực hiện Bước Nhảy. Những trái tim tôi đau nhói vì nhớ nhà. Cảm ơn vì tất cả. Tôi cầu nguyện Màn Sương sẽ dịu dàng với mình.§!'"
  first_contact.1232.tooltip:0 "§Y$NAME_Guest$§! đã rời đi."
  #thank you gift
  fircon.1233.name:0 "Lời Cảm ơn Muộn màng"
  fircon.1233.desc:0 "Một con tàu của chúng ta đã chặn được một chiếc hộp đựng đồ đột nhiên xuất hiện từ hư không trong hệ sao mẹ của chúng ta. Ngay khoảnh khắc giống loài của chúng ta chạm vào nó, những ổ khóa phức tạp trên đó đã tự động mở ra, hé lộ một lượng lớn những món đồ thủ công tinh xảo đáng kinh ngạc... cùng một tờ giấy cảm ơn từ người lữ hành đa chi, trong đó tuyên bố rằng cô ấy đã từng đến thăm hành tinh mẹ của chúng ta vào vài thập kỷ trước."
 
  ## Special project - learning to Jaunt
- THE_JAUNT_PROJECT:0 "Học cách Lóe sáng"
- THE_JAUNT_PROJECT_DESC:0 "Sự xuất hiện từ hư không của §HMẹ của Vạn Móng vuốt§! tại thủ đô của chúng ta đã chứng minh rằng khái niệm \"Dịch chuyển Tâm linh\", từng chỉ tồn tại trên lý thuyết, là hoàn toàn có thể thực hiện được trong thực tế. Bằng cách để cho những [owner.GetScientistPlural] tài ba nhất của chúng ta dốc sức vào công việc nghiên cứu, có lẽ chúng ta sẽ nắm được bí mật của phương thức di chuyển tức thời này."
+ THE_JAUNT_PROJECT:0 "Học Cách Thực Hiện Bước Nhảy"
+ THE_JAUNT_PROJECT_DESC:0 "Sự xuất hiện đột ngột của §HĐấng Vạn Xúc Tu§! tại thủ đô đã chứng minh khái niệm 'dịch chuyển tâm linh' từng chỉ có trên lý thuyết là hoàn toàn khả thi. Nếu giao nhiệm vụ cho những [owner.GetScientistPlural] xuất sắc nhất, ta có thể khám phá bí mật của phương thức du hành liên sao tức thời này."
  #special project events
- fircon.1240.name:0 "Học cách Lóe sáng"
- fircon.1240.desc.intro: "Các [owner.GetScientistPlural] của chúng ta đã dành vô số thời gian để cố gắng nắm vững bí mật của Dịch chuyển Tâm linh, và cuối cùng, một người trong số họ đã thực hiện thành công việc §HLóe sáng§!!\n\nNhà nghiên cứu này đã dịch chuyển được một mét, nhưng vì dịch chuyển vào bên trong sàn nhà nên đã mất đi"
- fircon.1240.desc.organic:0 "$fircon.1240.desc.intro$ phần chi dưới. Kéo theo đó là rất nhiều tiếng vỗ tay và một vài tiếng la hét."
- fircon.1240.desc.machine:0 "$fircon.1240.desc.intro$ một số bộ phận then chốt."
+ fircon.1240.name:0 "Học Cách Thực Hiện Bước Nhảy"
+ fircon.1240.desc.intro: "Sau nhiều năm nỗ lực làm chủ bí mật dịch chuyển tâm linh, một trong các [owner.GetScientistPlural] của ta cuối cùng đã thực hiện thành công một §HBước Nhảy§!.\n\nNhà nghiên cứu dịch chuyển được một quãng ngắn nhưng bị mất"
+ fircon.1240.desc.organic:0 "$fircon.1240.desc.intro$ phần chi dưới do dịch chuyển một phần vào bên trong sàn nhà. Sau đó là rất nhiều tiếng vỗ tay xen lẫn vài tiếng hét thất thanh."
+ fircon.1240.desc.machine:0 "$fircon.1240.desc.intro$ một số bộ phận then chốt do dịch chuyển một phần vào bên trong sàn nhà."
  fircon.1240.a:0 "Rất có triển vọng, hãy tiếp tục thử nghiệm."
- fircon.1241.name:0 "Học cách Lóe sáng"
- fircon.1241.desc.intro: "Lại một lần §HLóe sáng§! thành công nữa! Theo dữ liệu cảm biến của chúng ta, một [owner.GetScientistPlural] của chúng ta đã dịch chuyển thành công đến hệ sao gần nhất, vượt qua một khoảng cách không thể đo lường chỉ trong một phần nhỏ của giây. Chỉ có điều kẻ xui xẻo này đã vật chất hóa bên trong một ngôi sao, và ngay lập tức biến thành tro bụi."
+ fircon.1241.name:0 "Học Cách Thực Hiện Bước Nhảy"
+ fircon.1241.desc.intro: "Lại một §HBước Nhảy§! thành công nữa! Theo dữ liệu cảm biến, một [owner.GetScientistPlural] của ta đã dịch chuyển sang hệ sao lân cận gần nhất, vượt qua khoảng cách không thể đo đếm trong tích tắc... chỉ để hiện hình ngay bên trong một ngôi sao và bị thiêu rụi tức thì."
  fircon.1241.desc.outro: "Mặc dù khả năng chế tạo động cơ đẩy tâm linh là có thể, nhưng việc ứng dụng công nghệ này có thể sẽ vô cùng nguy hiểm, thậm chí sẽ mang lại sự hỗn loạn cho vũ trụ."
  fircon.1241.desc.non_gestalt: "$fircon.1241.desc.intro$\n\nViệc sử dụng công nghệ này để đẩy tàu vũ trụ đang vấp phải sự hoài nghi sâu sắc. $fircon.1241.desc.outro$"
  fircon.1241.desc.gestalt: "$fircon.1241.desc.intro$\n\nHiện tại, triển vọng sử dụng công nghệ này để đẩy tàu vũ trụ vẫn đang dừng lại ở mức độ lý thuyết. $fircon.1241.desc.outro$"
  fircon.1242.name:0 "$fircon.1241.name$"
- fircon.1242.desc.base.outro: "Nó thực sự quá thiếu chính xác, hoàn toàn không mang lại bất kỳ lợi ích khả thi nào. Càng cố gắng, chúng ta càng nhận thức rõ ràng rằng sự xuất hiện của §HMẹ của Vạn Móng vuốt§! hoàn toàn là do may rủi."
- fircon.1242.desc.base.intro.gestalt: "Sau khi nghiên cứu sâu sắc về §HLóe sáng§!, chúng ta đã đi đến kết luận rằng nó không có giá trị thực tiễn nào. Các [GetResearchers] của chúng ta có thể phải mất hàng thập kỷ để học được công nghệ này, kết quả cũng sẽ chỉ là lần lóe sáng đầu tiên dịch chuyển vào đá, ngôi sao hay thậm chí là lỗ đen"
- fircon.1242.desc.base.intro.non_gestalt: "Kết luận chúng ta rút ra được sau khi hoàn thiện §HLóe sáng§! là: vô giá trị. Các [GetResearchers] của chúng ta có thể phải mất hàng thập kỷ để nắm vững công nghệ này, kết quả cũng sẽ chỉ là lần lóe sáng đầu tiên dịch chuyển vào đá, ngôi sao hay thậm chí là lỗ đen"
- fircon.1242.desc.base.organic_non_gestalt: "$fircon.1242.desc.base.intro.non_gestalt$ và tử vong. $fircon.1242.desc.base.outro$"
- fircon.1242.desc.base.machine_non_gestalt: "$fircon.1242.desc.base.intro.non_gestalt$ và bị phá hủy. $fircon.1242.desc.base.outro$"
- fircon.1242.desc.base.organic_gestalt: "$fircon.1242.desc.base.intro.gestalt$ và tử vong. $fircon.1242.desc.base.outro$"
- fircon.1242.desc.base.machine_gestalt: "$fircon.1242.desc.base.intro.gestalt$ và bị phá hủy. $fircon.1242.desc.base.outro$"
+ fircon.1242.desc.base.outro: "ngay trong Bước Nhảy đầu tiên khi hiện hình bên trong một tảng đá, một ngôi sao hay thậm chí một lỗ đen. Kỹ thuật này quá thiếu chính xác nên không mang lại lợi ích khả thi nào. Càng thử thực hiện Bước Nhảy, ta càng thấy rõ sự xuất hiện của §HĐấng Vạn Xúc Tu§! hoàn toàn chỉ là ngẫu nhiên."
+ fircon.1242.desc.base.intro.gestalt: "Sau khi nghiên cứu sâu về §HBước Nhảy§!, ta kết luận giá trị ứng dụng của nó bằng không. Các [GetResearchers] có thể tốn hàng thập kỷ rèn luyện kỹ thuật này chỉ để"
+ fircon.1242.desc.base.intro.non_gestalt: "Đây là điều ta rút ra sau khi hoàn thiện §HBước Nhảy§!: nó vô dụng. Các [GetResearchers] có thể tốn hàng thập kỷ rèn luyện kỹ thuật này chỉ để"
+ fircon.1242.desc.base.organic_non_gestalt: "$fircon.1242.desc.base.intro.non_gestalt$ thiệt mạng $fircon.1242.desc.base.outro$"
+ fircon.1242.desc.base.machine_non_gestalt: "$fircon.1242.desc.base.intro.non_gestalt$ bị phá hủy $fircon.1242.desc.base.outro$"
+ fircon.1242.desc.base.organic_gestalt: "$fircon.1242.desc.base.intro.gestalt$ thiệt mạng $fircon.1242.desc.base.outro$"
+ fircon.1242.desc.base.machine_gestalt: "$fircon.1242.desc.base.intro.gestalt$ bị phá hủy $fircon.1242.desc.base.outro$"
  fircon.1242.desc.outro.non_gestalt:0 "Có lẽ một ngày nào đó, động cơ đẩy tâm linh hằng mong ước của chúng ta sẽ trở thành hiện thực. Nhưng chí ít thì không phải là hôm nay."
  fircon.1242.desc.outro.gestalt:0 "Trong giai đoạn hiện tại, động cơ đẩy tâm linh vẫn chỉ đơn thuần là lý thuyết."
  fircon.1242.desc.organic_non_gestalt: "$fircon.1242.desc.base.organic_non_gestalt$\n\n$fircon.1242.desc.outro.non_gestalt$"
@@ -1664,7 +1663,7 @@
  fircon.1242.desc.organic_gestalt: "$fircon.1242.desc.base.organic_gestalt$\n\n$fircon.1242.desc.outro.gestalt$"
  fircon.1242.desc.machine_gestalt: "$fircon.1242.desc.base.machine_gestalt$\n\n$fircon.1242.desc.outro.gestalt$"
  fircon.1243.name:0 "$fircon.1241.name$"
- fircon.1243.nodrive.desc:0 "Tuy nhiên, bằng cách áp dụng các nguyên lý của Lóe sáng vào chế tạo tàu vũ trụ thay vì một cơ thể đơn lẻ, các [GetResearchers] của chúng ta chỉ còn cách việc chế tạo §H$tech_psi_jump_drives$§! một bước chân, biến dịch chuyển tâm linh trở thành một phương tiện an toàn và đáng tin cậy hơn."
+ fircon.1243.nodrive.desc:0 "Tuy nhiên, bằng cách áp dụng nguyên lý của Bước Nhảy vào kỹ thuật đóng tàu thay vì cơ thể đơn lẻ, các [GetResearchers] của ta đã tiến thêm một bước tới việc chế tạo §H$tech_psi_jump_drives$§!, biến dịch chuyển tâm linh thành một nỗ lực đáng tin cậy và phần nào an toàn hơn."
  fircon.1243.drive.desc:0 "Mặc dù vậy, những kiến thức chúng ta thu được cũng sẽ có một số ứng dụng kỹ thuật."
 
 ## Pre-FTL Spaceships
@@ -1799,9 +1798,9 @@
  fircon.1315.desc:0 "Sau nhiều quan sát lịch sử về xã hội của §Y[FromFrom.Owner.Capital.GetName]§!, nhóm xã hội thống trị của họ đã coi chúng ta như những vị thần để tôn thờ. Họ hy vọng tiếp tục dùng những hành động ân huệ để đổi lấy sự sủng ái của chúng ta... vì vậy, để tưởng nhớ chúng ta, nghi lễ hiến tế máu vẫn đang tiếp diễn."
  fircon.1320.name:0 "Các vị Thần Đã chết"
  fircon.1320.desc.base:0 "Theo lời của cư dân địa phương tại §Y[FromFrom.Owner.Capital.GetName]§!, căn bản là không có thần thánh nào cả.\n\nMặc dù chúng ta đã cố gắng biến mình thành những người chủ thiêng liêng của họ, nhưng họ đã sớm nhìn thấu được bản chất của chúng ta."
- fircon.1320.desc.regular:0 "$fircon.1320.desc.base$Người dân đã hoàn toàn bác bỏ khái niệm thần thánh, và chấp nhận một thế giới quan thiên rõ rệt về chủ nghĩa duy vật. Khi không có bằng chứng xác thực, họ tin rằng mình là sinh vật duy nhất trong vũ trụ."
- fircon.1320.desc.materialist:0 "$fircon.1320.desc.base$Nếu không có các bằng chứng phản bác được chứng minh bằng khoa học và được các chuyên gia đánh giá, họ đã dựa trên kinh nghiệm để xác định rằng trong thế giới thực này, ngay cả những vị thần xa xôi nhất cũng không tồn tại. Họ vẫn còn nuôi hy vọng."
- fircon.1320.desc.authoritarian:0 "$fircon.1320.desc.base$Những con người ngỗ ngược này từ chối thần phục người khác, họ chọn nghe theo bản năng cơ bản nhất của mình và bước vào tình trạng vô chính phủ. Nếu có cơ hội thích hợp, họ hẳn sẽ chấp nhận chúng ta làm người chủ của họ."
+ fircon.1320.desc.regular:0 "$fircon.1320.desc.base$ Người dân đã hoàn toàn bác bỏ khái niệm thần thánh, và chấp nhận một thế giới quan thiên rõ rệt về chủ nghĩa duy vật. Khi không có bằng chứng xác thực, họ tin rằng mình là sinh vật duy nhất trong vũ trụ."
+ fircon.1320.desc.materialist:0 "$fircon.1320.desc.base$ Nếu không có các bằng chứng phản bác được chứng minh bằng khoa học và được các chuyên gia đánh giá, họ đã dựa trên kinh nghiệm để xác định rằng trong thế giới thực này, ngay cả những vị thần xa xôi nhất cũng không tồn tại. Họ vẫn còn nuôi hy vọng."
+ fircon.1320.desc.authoritarian:0 "$fircon.1320.desc.base$ Những con người ngỗ ngược này từ chối thần phục người khác, họ chọn nghe theo bản năng cơ bản nhất của mình và bước vào tình trạng vô chính phủ. Nếu có cơ hội thích hợp, họ hẳn sẽ chấp nhận chúng ta làm người chủ của họ."
  fircon.1330.name:0 "Nghệ thuật Tìm đường!"
  fircon.1330.desc:0 "Xã hội trên §Y[From.Owner.Capital.GetName]§! đang không ngừng nuôi dưỡng một nền văn hóa phong phú và trào lưu cảm thụ nghệ thuật sâu sắc. Cư dân đã buông bỏ vũ khí, thay vào đó là sử dụng công cụ viết. Cùng với bầu không khí học hỏi và khám phá hoàn toàn mới này vượt lên trên các cuộc xung đột, chúng ta có thể đang chứng kiến sự xuất hiện của một kỷ nguyên vàng trên hành tinh này."
  fircon.1330.b:0 "Thật vinh hạnh khi được chứng kiến sự ra đời tuyệt vời như vậy."
@@ -1901,7 +1900,7 @@
  fircon.1500.desc:0 "Chúng ta đã nhận được báo cáo về việc tiến hành lắp đặt hệ thống động cơ đẩy cho tàu vũ trụ siêu quang tốc trên §Y[pre_ftl_planet.GetName]§!. Những cư dân địa phương có vẻ đang dự định trở thành một nền văn minh không gian thực thụ. Tuy nhiên, những gì họ tìm thấy trên bầu trời đầy sao có lẽ sẽ chứng minh rằng ở giai đoạn hiện tại, họ vẫn chưa thể thấu hiểu được."
  fircon.1505.name:0 "Nhận được nhiều, nhưng mất đi càng nhiều"
  fircon.1505.desc:0 "Đã có thông tin xác nhận rằng trên §Y[event_target:pre_ftl_planet.GetName]§! hiện có một con tàu sở hữu khả năng di chuyển với tốc độ siêu quang tốc trên lý thuyết. Họ đã bắt đầu tiến hành các cuộc thử nghiệm, với kỳ vọng sớm vượt qua được rào cản ánh sáng.\n\nKhi thành công, về mặt công nghệ, họ sẽ có đủ khả năng để tham gia vào hoạt động ngoại giao thiên hà. Bối cảnh như vậy chắc chắn sẽ gây ra những tác động sâu sắc, dù tốt hay xấu, đến xã hội của họ."
- fircon.1505.a:0 "Họ phải tự lực cánh sinh. Hãy giữ khoảng cách và tiến hành quan sát."
+ fircon.1505.a:0 "Họ phải tự học hỏi. Hãy quan sát từ xa."
  fircon.1505.b:0 "Họ chưa sẵn sàng. Hãy phá hoại nhiệm vụ của họ."
  fircon.1505.c:0 "Thay đổi kế hoạch ứng phó của chúng ta. Hãy giúp họ vươn tới các vì sao!"
  fircon.1505.d:0 "Chúng ta bắt đầu thấy chán rồi. Hãy để họ tự lao nhanh trên con đường của riêng mình."
@@ -1942,7 +1941,7 @@
  divine_will:0 "Ý Trời"
  divine_will_desc:0 "Đó là ý muốn của Chúa."
  irreconcilable_differences:0 "Bất đồng không thể hòa giải"
- irreconcilable_differences_desc:0 "Bọn họ đã đánh nhau to."
+ irreconcilable_differences_desc:0 "Họ đã cầm vũ khí chống lại nhau."
  support_the_revolution:0 "Ủng hộ cách mạng!"
  support_the_revolution_desc:0 "Những nhà cách mạng dũng cảm sẽ nhận được sự ủng hộ của chúng ta."
  unspoken_grief:0 "Nỗi đau không thể nói thành lời"
@@ -1969,7 +1968,7 @@
  fircon.2001.desc:0 "Với việc sử dụng tàu tàng hình [GetIndividualNamePlural] và chùm tia bắt giữ, chúng ta có thể dễ dàng thu thập, phân tích và nghiên cứu các cá thể [pre_ftl_species.GetName] đang không phòng bị, sau đó đưa họ trở lại nơi ở của họ. Đáng tiếc thay, các chùm tia bắt giữ lại gây ra những ảnh hưởng khó lường lên các đặc điểm sinh lý học của các sinh vật [pre_ftl_species.GetAdj]. Sau khi trở về nhà, những mẫu vật này bắt đầu xuất hiện các triệu chứng như nhọt, phát ban, hắt xì không kiểm soát, thậm chí lớp biểu bì ngoài của chúng còn tan chảy chỉ sau ba giờ trở về. Căn bệnh tan da bí ẩn này đã biến thành tình trạng khẩn cấp về y tế trên quy mô quốc gia, và những báo cáo khám nghiệm tử thi không nghi ngờ gì nữa sẽ tiết lộ các dấu hiệu của sự can thiệp từ bên ngoài."
  fircon.2001.a:0 "Bắt lại các mẫu vật để nghiên cứu tác động từ chùm tia của chúng ta!"
  fircon.2001.b:0 "Giảm mức năng lượng của chùm tia bắt giữ và tạm thời án binh bất động."
- fircon.2001.c:0 "Tăng năng lượng chùm tia bắt giữ và tiến hành thử nghiệm trên dân bản địa."
+ fircon.2001.c:0 "Tăng công suất chùm tia kéo và thử nghiệm lên dân bản địa."
 
  fircon.2011.name:0 "Mưa rơi những [pre_ftl_species.GetNamePlural]!"
  fircon.2011.base.desc:0 "Một tai nạn đã xảy ra trong lúc thu thập các mẫu vật sống từ [pre_ftl_planet.GetName]. Do sai sót trong tính toán, cường độ của chùm tia bắt giữ trang bị trên [GetIndividualNamePlural] của chúng ta quá yếu. Không những không thu được mẫu vật, chúng ta chỉ có thể khiến chúng lơ lửng giữa không trung một chốc lát trước khi rơi xuống mặt đất ngay tức khắc."
@@ -1985,7 +1984,7 @@
 # Hive Observation Events
 
  fircon.2505.name:0 "Thần kinh bị Nuốt chửng"
- fircon.2505.desc:0 "Dù tất cả các cá thể có tri giác trên [pre_ftl_planet.GetName] đều phục tùng một ý thức Gestalt hữu cơ, nhưng [pre_ftl_planet.GetPlanetHabitat] lại có vài \"bầy đàn\" riêng biệt. Những bầy đàn này là sự tập hợp của những cá thể phụ độc lập, chúng cạnh tranh tài nguyên lẫn nhau. Thỉnh thoảng, các cuộc xung đột sẽ nổ ra giữa hai nhóm, đôi lúc leo thang thành một cuộc chiến tranh toàn diện. Hiện tại, chúng ta đang chứng kiến một cuộc tổng tấn công vào thủ đô của bầy đàn, và cảnh tượng này thực sự khiến người ta lạnh sống lưng. Không bị cản trở bởi lòng cảm thông, hiệu quả của các cá thể phụ sẽ làm bất cứ tướng lĩnh nào cũng phải nể phục.\n\nPhía phòng thủ đang liên tiếp bại lui, nhưng theo đánh giá của chúng ta, chúng vẫn có khả năng trụ vững thêm vài ngày.\n\nTuy nhiên, chỉ trong một khoảnh khắc, mọi cuộc chiến đã chấm dứt. Quân phòng thủ đã hợp nhất với kẻ thù, và bắt đầu tự tay dỡ bỏ thủ đô của mình để tìm kiếm mọi thứ có giá trị. Dường như chúng đã ngay lập tức bị đồng hóa hoàn toàn vào mạng lưới của bầy đàn phía quân tấn công."
+ fircon.2505.desc:0 "Dù tất cả các cá thể có tri giác trên [pre_ftl_planet.GetName] đều phục tùng một ý thức Gestalt hữu cơ, nhưng [pre_ftl_planet.GetPlanetMoon] lại có vài \"bầy đàn\" riêng biệt. Những bầy đàn này là sự tập hợp của những cá thể phụ độc lập, chúng cạnh tranh tài nguyên lẫn nhau. Thỉnh thoảng, các cuộc xung đột sẽ nổ ra giữa hai nhóm, đôi lúc leo thang thành một cuộc chiến tranh toàn diện. Hiện tại, chúng ta đang chứng kiến một cuộc tổng tấn công vào thủ đô của bầy đàn, và cảnh tượng này thực sự khiến người ta lạnh sống lưng. Không bị cản trở bởi lòng cảm thông, hiệu quả của các cá thể phụ sẽ làm bất cứ tướng lĩnh nào cũng phải nể phục.\n\nPhía phòng thủ đang liên tiếp bại lui, nhưng theo đánh giá của chúng ta, chúng vẫn có khả năng trụ vững thêm vài ngày.\n\nTuy nhiên, chỉ trong một khoảnh khắc, mọi cuộc chiến đã chấm dứt. Quân phòng thủ đã hợp nhất với kẻ thù, và bắt đầu tự tay dỡ bỏ thủ đô của mình để tìm kiếm mọi thứ có giá trị. Dường như chúng đã ngay lập tức bị đồng hóa hoàn toàn vào mạng lưới của bầy đàn phía quân tấn công."
  fircon.2505.a:0 "Con đường hợp nhất luôn đầy rẫy sự đau đớn."
  fircon.2505.b:0 "Những quy định đồng hóa của chúng thực sự quá đỗi tàn khốc."
  fircon.2505.c:0 "Bọn chúng có phải đã ăn mất một bộ não không?"
@@ -1997,7 +1996,7 @@
  fircon.2515.c:0 "Thật đáng ngại."
 
  fircon.2525.name:0 "Ngọn lửa Công nghiệp"
- fircon.2525.desc:0 "[pre_ftl_country.GetName] trên [pre_ftl_planet.GetName] vừa qua đã phát triển được công nghệ mới, và các ngành công nghiệp của họ đang trên đà phát triển bùng nổ. Những bầy đàn địa phương đã manh nha khái niệm tự động hóa, khi các nhà máy, xưởng đúc kim loại, dây chuyền lắp ráp, và các trạm khai thác nhiên liệu mọc lên khắp [pre_ftl_planet.GetPlanetHabitat]. Làn khói đen dày đặc bay lơ lửng trên bầu trời, và nhiều cá thể phụ bắt đầu có dấu hiệu thoái hóa do tiếp xúc với các hóa chất độc hại. Chẳng mấy chốc, bầy đàn sẽ phải tìm cách giải quyết những vấn đề này; tuy nhiên, những cá thể phụ chưa bị ảnh hưởng vẫn đang miệt mài làm việc như bình thường."
+ fircon.2525.desc:0 "[pre_ftl_country.GetName] trên [pre_ftl_planet.GetName] vừa qua đã phát triển được công nghệ mới, và các ngành công nghiệp của họ đang trên đà phát triển bùng nổ. Những bầy đàn địa phương đã manh nha khái niệm tự động hóa, khi các nhà máy, xưởng đúc kim loại, dây chuyền lắp ráp, và các trạm khai thác nhiên liệu mọc lên khắp [pre_ftl_planet.GetPlanetMoon]. Làn khói đen dày đặc bay lơ lửng trên bầu trời, và nhiều cá thể phụ bắt đầu có dấu hiệu thoái hóa do tiếp xúc với các hóa chất độc hại. Chẳng mấy chốc, bầy đàn sẽ phải tìm cách giải quyết những vấn đề này; tuy nhiên, những cá thể phụ chưa bị ảnh hưởng vẫn đang miệt mài làm việc như bình thường."
  fircon.2525.a:0 "Hành tinh này sẽ phải phục tùng ý chí của bầy đàn."
  fircon.2525.b:0 "Tiềm năng luyện kim: Tăng trưởng theo cấp số nhân"
  fircon.2525.c:0 "Bọn chúng vẫn có thể lật ngược thế cờ!"
@@ -2014,15 +2013,15 @@
  fircon.2535.c:0 "Điều này có nghĩa là gì?"
 
  fircon.2545.name:0 "Cộng đồng Sơ sinh"
- fircon.2545.desc:0 "Bầy đàn bản địa mà chúng ta quan sát trên [pre_ftl_planet.GetName] đã có một bước tiến hóa đáng kể. Ở hầu hết các khu vực trên [pre_ftl_planet.GetPlanetHabitat], các nhóm nhỏ đã bắt đầu tự tổ chức thành các bầy đàn quy mô nhỏ nhưng không hoàn toàn tự trị; hiện tại, những cá thể phụ này vẫn chưa có được sự đoàn kết và sự nhịp nhàng như của một bầy đàn phát triển đầy đủ.\n\nTình hình này đã thay đổi ở khu vực phía bắc của [pre_ftl_planet.GetPlanetHabitat], nơi có một điểm kỳ dị đang chinh phục các cá thể phụ xung quanh, và một cá thể phụ duy nhất dường như là trung tâm của tình huống này. \"Cá thể phụ siêu việt\" này hiện đang đi du hành khắp hành tinh và đưa những cá thể phụ đã bị chinh phục đến một khu định cư, có quy mô khá đồ sộ đối với một hành tinh có trình độ công nghệ thấp như vậy. Tại đó, các cá thể phụ dường như tập trung vào việc xây dựng nhà ở và kho thóc, cũng như mở rộng sản xuất lương thực càng nhiều càng tốt để đáp ứng cho những người mới đến. Quyền tự chủ đã biến mất, và giờ đây, đối với họ, chỉ có tập thể mà thôi."
+ fircon.2545.desc:0 "Bầy đàn bản địa mà chúng ta quan sát trên [pre_ftl_planet.GetName] đã có một bước tiến hóa đáng kể. Ở hầu hết các khu vực trên [pre_ftl_planet.GetPlanetMoon], các nhóm nhỏ đã bắt đầu tự tổ chức thành các bầy đàn quy mô nhỏ nhưng không hoàn toàn tự trị; hiện tại, những cá thể phụ này vẫn chưa có được sự đoàn kết và sự nhịp nhàng như của một bầy đàn phát triển đầy đủ.\n\nTình hình này đã thay đổi ở khu vực phía bắc của [pre_ftl_planet.GetPlanetMoon], nơi có một điểm kỳ dị đang chinh phục các cá thể phụ xung quanh, và một cá thể phụ duy nhất dường như là trung tâm của tình huống này. \"Cá thể phụ siêu việt\" này hiện đang đi du hành khắp hành tinh và đưa những cá thể phụ đã bị chinh phục đến một khu định cư, có quy mô khá đồ sộ đối với một hành tinh có trình độ công nghệ thấp như vậy. Tại đó, các cá thể phụ dường như tập trung vào việc xây dựng nhà ở và kho thóc, cũng như mở rộng sản xuất lương thực càng nhiều càng tốt để đáp ứng cho những người mới đến. Quyền tự chủ đã biến mất, và giờ đây, đối với họ, chỉ có tập thể mà thôi."
  fircon.2545.a:0 "Có phải chúng ta cũng phát triển theo cách này không?"
  fircon.2545.b:0 "Đánh giá Ý thức Hữu cơ: Mỏng manh."
  fircon.2545.c:0 "Có lẽ là một loại Lây nhiễm Tâm linh nào đó chăng?"
  fircon.2545.d:0 "Đem cá thể phụ siêu việt đó đi nghiên cứu."
  fircon.2545.e: "Thật khác biệt, nhưng lại vô cùng cuốn hút..."
 
- fircon.2546.name:0 "Đang tiến hành nghiên cứu cá thể phụ siêu việt"
- fircon.2546.desc:0 "\"Cá thể phụ siêu việt\" của [pre_ftl_planet.GetName] đã bị bắt giữ thành công và đưa vào trạng thái ngủ đông. Dù chúng ta đã hết sức cẩn thận, nhưng chắc chắn các cá thể phụ khác trên [pre_ftl_planet.GetPlanetHabitat] đã phát hiện ra điều đó; mỗi khi trạm không gian của chúng ta di chuyển đến gần nơi sinh sống của chúng, chúng dường như có thể cảm nhận được sự xuất hiện của cá thể phụ siêu việt.\n\nNghiên cứu của chúng ta về bộ não của cá thể phụ siêu việt đã thu được những kết quả thú vị liên quan đến giao tiếp xuyên chiều không gian, nhưng chúng ta vẫn chưa thể giải thích được khả năng kiểm soát các cá thể phụ khác và nuốt chửng ý thức non trẻ của nó."
+ fircon.2546.name:0 "Nghiên Cứu Cá Thể Thủ Lĩnh"
+ fircon.2546.desc:0 "\"Cá thể phụ siêu việt\" của [pre_ftl_planet.GetName] đã bị bắt giữ thành công và đưa vào trạng thái ngủ đông. Dù chúng ta đã hết sức cẩn thận, nhưng chắc chắn các cá thể phụ khác trên [pre_ftl_planet.GetPlanetMoon] đã phát hiện ra điều đó; mỗi khi trạm không gian của chúng ta di chuyển đến gần nơi sinh sống của chúng, chúng dường như có thể cảm nhận được sự xuất hiện của cá thể phụ siêu việt.\n\nNghiên cứu của chúng ta về bộ não của cá thể phụ siêu việt đã thu được những kết quả thú vị liên quan đến giao tiếp xuyên chiều không gian, nhưng chúng ta vẫn chưa thể giải thích được khả năng kiểm soát các cá thể phụ khác và nuốt chửng ý thức non trẻ của nó."
  fircon.2546.a:0 "Mổ xẻ nó đi."
  fircon.2546.b:0 "Chúng ta đã nghiên cứu đủ rồi, hãy đưa nó trở lại."
 
@@ -2040,8 +2039,8 @@
  # Interplanetary Flight
  fircon.2605.name:0 "Chuyến bay Liên hành tinh"
  fircon.2605.desc.base:0 "Điều kiện Thời tiết: §GHoàn hảo§!\nTên lửa Nhiệt hạch: §GĐầy nhiên liệu§!\nKế hoạch bay: §GĐã tối ưu§!\n\nHôm nay, khi [pre_ftl_country.GetName] khởi động sứ mệnh liên hành tinh đầu tiên, tất cả các chương trình phát sóng trên [pre_ftl_planet.GetName] đều lan truyền những chỉ dẫn này."
- fircon.2605.desc.regular:0 "$fircon.2605.desc.base$Những phi hành gia này, những người đã phải trải qua quá trình huấn luyện nhiều năm cho nhiệm vụ này, đã lên tên lửa vào sáng nay theo giờ địa phương. Giờ đây, họ đang sải cánh trên bầu trời mà chúng ta và họ cùng chia sẻ. Hãy dõi theo hành trình của họ."
- fircon.2605.desc.hive:0 "$fircon.2605.desc.base$Sau quá trình tiến hóa đặc biệt, các cá thể phụ phi hành gia có tính độc lập cao hơn so với những cá thể phụ thông thường, và luôn sẵn sàng để khám phá hệ sao của chúng."
+ fircon.2605.desc.regular:0 "$fircon.2605.desc.base$ Những phi hành gia này, những người đã phải trải qua quá trình huấn luyện nhiều năm cho nhiệm vụ này, đã lên tên lửa vào sáng nay theo giờ địa phương. Giờ đây, họ đang sải cánh trên bầu trời mà chúng ta và họ cùng chia sẻ. Hãy dõi theo hành trình của họ."
+ fircon.2605.desc.hive:0 "$fircon.2605.desc.base$ Sau quá trình tiến hóa đặc biệt, các cá thể phụ phi hành gia có tính độc lập cao hơn so với những cá thể phụ thông thường, và luôn sẵn sàng để khám phá hệ sao của chúng."
  fircon.2605.a.mean:0 "Bay đi, và bốc cháy đi."
  fircon.2605.a.nice:0 "Thật đáng nhớ!"
 
@@ -2111,7 +2110,7 @@
  preftl.1115.claim:0 "Chúng tôi không công nhận yêu sách của các người."
  preftl.1115.claim.tooltip:0 "§YHệ sao [event_target:current_uprising.Capital.GetStarName]§! sẽ được §Rnhượng lại§! cho §Y[event_target:current_uprising.GetName]§!.\n\n§Y$opinion_disrespect_independence$§!: Sự §Hđánh giá§! của §Y[event_target:current_uprising.GetName]§! dành cho §Y[Root.GetName]§! sẽ bị §Rgiảm xuống§!\n\n§Y[Root.GetName]§! yêu cầu được nhận §Y[event_target:current_uprising.Capital.GetStarName]§!."
  preftl.1115.subjugate:0 "Hãy để chúng tôi dẫn đường cho các bạn."
- preftl.1115.subjugate.tooltip:0 "§YHệ sao [event_target:current_uprising.Capital.GetStarName]§! sẽ được §Rnhượng lại§! cho §Y[event_target:current_uprising.GetName]§!, với điều kiện là họ phải trở thành $preset_protectorate$ của [root.GetName].\n\n§Y$opinion_disrespect_independence$§!: Sự §Hđánh giá§! của §Y[event_target:current_uprising.GetName]§! dành cho §Y[Root.GetName]§! sẽ bị §Rgiảm xuống§!"
+ preftl.1115.subjugate.tooltip:0 "\n§YHệ sao [event_target:current_uprising.Capital.GetStarName]§! sẽ được §Rnhượng lại§! cho §Y[event_target:current_uprising.GetName]§!, với điều kiện họ trở thành $preset_protectorate$ của [root.GetName].\n\n§Y$opinion_disrespect_independence$§!: §Y[event_target:current_uprising.GetName]§! sẽ có §HQuan Điểm§! §Rthấp hơn§! đối với §Y[Root.GetName]§!"
  preftl.1115.network:0 "Khởi động giao thức mạng"
  preftl.1115.network.tooltip:0 "\n[event_target:current_uprising.GetName] sẽ được sáp nhập vào [root.GetName]."
 
@@ -2270,10 +2269,10 @@
  fircon.7510.desc.gestalt:0 "Các [Root.GetScientistPlural] của chúng ta đã thực hiện thành công nhiệm vụ tại §Y[pre_ftl_planet.GetName]§!. $fircon.7510.desc.base$"
  fircon.7510.desc.regular:0 "Các nhà khoa học của chúng ta đã vô cùng bàng hoàng khi rời khỏi §Y[pre_ftl_planet.GetName]§!. $fircon.7510.desc.base$"
  fircon.7510.a:0 "Ngăn chặn chuyện này lại!"
- fircon.7510.a.tt:1 "§R200§! £pop£§Hdân số§! trên [pre_ftl_planet.GetName] đã thiệt mạng."
+ fircon.7510.a.tt:1 "§R200§! £pop£ §Hdân số§! trên [pre_ftl_planet.GetName] đã thiệt mạng."
  fircon.7510.b.regular:0 "Đây chính là bản chất của sự tiến hóa."
  fircon.7510.b.gestalt:0 "Đúng như dự đoán."
- fircon.7510.b.tt:1 "§R500§! £pop£§Hdân số§! trên [pre_ftl_planet.GetName] đã thiệt mạng."
+ fircon.7510.b.tt:1 "§R500§! £pop£ §Hdân số§! trên [pre_ftl_planet.GetName] đã thiệt mạng."
  #Modifiers
  stuffed_toy:0 "Thú Nhồi bông"
  stuffed_toy_desc:0 "Một con thú nhồi bông mô phỏng hình dáng của chúng ta, khiến chúng ta ngập tràn lòng quyết tâm."
@@ -2418,7 +2417,7 @@
  fircon.8560.desc:0 "Thay vì gây áp lực lên đối phương, chúng ta lại muốn từ tốn giải thích cho [preftl_different_flavors_species.GetNamePlural] trên [preftl_different_flavors_planet.GetName] về các lý thuyết đằng sau chế độ quyền lực của chính phủ chúng ta.\n\nHọ vô cùng khâm phục những quan điểm của chúng ta về các mô hình chính phủ khác nhau, và bày tỏ lòng biết ơn vì chúng ta đã không cố gắng ép buộc họ phải tuân phục.\n\nCác nhà ngoại giao của cả hai bên đã thiết lập nên mối quan hệ bền chặt và lâu dài, cùng nhau tận hưởng một bữa tiệc chung. Dựa trên các điều khoản có lợi cho cả hai bên, quan hệ ngoại giao đang tiếp tục phát triển."
  fircon.8560.a:0 "Sự tôn trọng luôn là con đường siêu không gian hai chiều."
 
- stand_your_ground:0 "Ôm Khư Khư Đồ Cũ"
+ stand_your_ground:0 "Giữ Vững Lập Trường"
  stand_your_ground_desc:0 "Những con người này vô cùng tự hào về quá khứ của mình, và kiên định bám víu lấy cấu trúc chính phủ truyền thống."
  opinion_flavors_up:0 "Họ đánh giá rất cao phương pháp ngoại giao của chúng ta."
  opinion_flavors_down:0 "Họ không còn đặt nhiều niềm tin vào chúng ta nữa."
@@ -2497,10 +2496,10 @@
  effect_every_pre_ftl_within_border:0 "Mọi quốc gia [GetPreFTLUpper] nằm trong lãnh thổ của chúng ta"
 
  any_observed_pre_ftl_within_border_trigger:0 "Bất kỳ quốc gia [GetPreFTLUpper] nào nằm trong lãnh thổ và có trạm quan sát của chúng ta"
- count_observed_pre_ftl_within_border_trigger:0 "Số lượng quốc gia [GetPreFTLUpperPlural] nằm trong lãnh thổ và có trạm quan sát của chúng ta $IS_NOT$$COMPARATOR$$NUM|Y$"
- observed_pre_ftl_within_border_all_trigger:0 "$IS_ALL_NOT$quốc gia [GetPreFTLUpperPlural] nằm trong lãnh thổ và có trạm quan sát của chúng ta thỏa mãn điều kiện sau"
+ count_observed_pre_ftl_within_border_trigger:0 "Số lượng quốc gia [GetPreFTLUpperPlural] nằm trong lãnh thổ và có trạm quan sát của chúng ta $IS_NOT$ $COMPARATOR$ $NUM|Y$"
+ observed_pre_ftl_within_border_all_trigger:0 "$IS_ALL_NOT$ quốc gia [GetPreFTLUpperPlural] nằm trong lãnh thổ và có trạm quan sát của chúng ta thỏa mãn điều kiện sau"
  any_pre_ftl_within_border_trigger:0 "Bất kỳ quốc gia [GetPreFTLUpper] nào nằm trong lãnh thổ của chúng ta"
- count_pre_ftl_within_border_trigger:0 "Số lượng quốc gia [GetPreFTLUpperPlural] nằm trong lãnh thổ của chúng ta $IS_NOT$$COMPARATOR$$NUM|Y$"
+ count_pre_ftl_within_border_trigger:0 "Số lượng quốc gia [GetPreFTLUpperPlural] nằm trong lãnh thổ của chúng ta $IS_NOT$ $COMPARATOR$ $NUM|Y$"
 
 
 ##################################################
@@ -2523,23 +2522,23 @@
  arcsite.3000.A:0 "Đào sâu vào những bí mật."
 
  arcsite.3005.name:0 "Bản ghi chép Dân tộc học"
- arcsite.3005.desc:0 "Tinh thể dữ liệu đầu tiên đã được dịch xong. Trang bìa của nó có dòng chữ: \"Đây là bản ghi chép về dân tộc $NAME_Charynoi$, được lưu lại bởi nữ tiên tri Iticarios, để những ai tìm thấy nó có thể tha thứ cho những tội lỗi của chúng tôi.\"\n\nTiếp sau đó là một bộ sưu tập về các tác phẩm lịch sử, triết học và nghệ thuật, có lẽ được tạo ra bởi một xã hội đang ở cuối thời kỳ Cách mạng Công nghiệp với tư tưởng khá khuôn mẫu nhưng hơi hung hăng. Các [Owner.GetLinguists] của chúng ta đã gửi nó về [Owner.Capital.GetName] để tiến hành nghiên cứu sâu hơn."
+ arcsite.3005.desc:0 "Tinh thể đầu tiên đã được dịch xong. Dòng mở đầu viết: \"Đây là ghi chép của dân tộc $NAME_Charynoi$, do Nữ Tiên Tri Ithikarios để lại, mong những ai tìm thấy có thể tha thứ cho tội lỗi của chúng tôi.\"\n\nTiếp theo là tuyển tập các tác phẩm lịch sử, triết học và nghệ thuật đặc trưng cho một xã hội cuối kỷ nguyên công nghiệp khá điển hình dù hơi hiếu chiến. Các [Owner.GetLinguists] đã gửi nó về [Owner.Capital.GetName] để phân tích sâu hơn."
  arcsite.3005.B:0 "Chẳng có gì thú vị cả."
 
  arcsite.3010.name:0 "Bước ngoặt"
- arcsite.3010.desc:0 "\"Giờ đây tôi sẽ kể lại mọi thứ đã đi sai hướng như thế nào - nơi khởi nguồn cho tội lỗi kiêu ngạo của chúng tôi,\" Iticarios tuyên bố.\n\nTinh thể thứ hai ghi lại quá trình người $NAME_Charynoi$ dần khám phá ra những bí ẩn của việc du hành không gian, dường như sớm hơn [Root.Owner.GetName] khoảng một trăm năm. Họ đã tìm thấy hai hành tinh tuyệt đẹp trong hệ sao của mình và kết luận rằng những hành tinh này là cơ ngơi mà thần linh ban tặng, là đặc quyền bẩm sinh của họ, và giờ đây họ đang đi đòi lại đặc quyền đó.\n\nBằng một giọng điệu đầy kinh hoàng, Iticarios kể về góc tối của những cuộc thám hiểm sơ khai này: trong các thuộc địa mới của họ, những nền văn minh non trẻ không hề muốn nhượng lại quê hương của mình. Họ đã bị đánh bại và bị bắt làm nô lệ, để rồi dần lụi tàn và chết mòn bởi những căn bệnh mà người $NAME_Charynoi$ chẳng thèm bận tâm chữa trị.\n\nCác [Owner.GetLinguists] của chúng ta đang nỗ lực dịch tinh thể dữ liệu thứ ba và cũng là tinh thể cuối cùng."
+ arcsite.3010.desc:0 "\"Giờ đây tôi sẽ kể lại mọi thứ đã rẽ sai lối từ đâu — nơi chúng tôi lần đầu sa vào tội lỗi kiêu ngạo,\" Ithikarios mở lời.\n\nTinh thể thứ hai ghi lại cách người $NAME_Charynoi$ dần khám phá bí ẩn du hành vũ trụ, dường như sớm hơn [Root.Owner.GetName] khoảng một thế kỷ. Họ phát hiện hai hành tinh tuyệt đẹp trong hệ sao của mình và tin rằng chư thần ban tặng chúng làm quyền thừa kế bẩm sinh, nên lập tức tiến hành chiếm hữu.\n\nBằng giọng điệu kinh hoàng, Ithikarios kể tiếp mặt tối của những chiến công ban đầu ấy: các nền văn minh non trẻ trên những thuộc địa mới không chịu nhường quê hương. Họ bị đánh bại, bị bắt làm nô lệ rồi dần lụi tàn vì những căn bệnh mà người $NAME_Charynoi$ chẳng màng cứu chữa.\n\nCác [Owner.GetLinguists] của ta đang miệt mài dịch tinh thể dữ liệu thứ ba cũng là tinh thể cuối cùng."
 
  arcsite.3015.name:0 "Mưu kế của Kẻ phản bội"
- arcsite.3015.desc:0 "Cuối cùng, không gian sinh tồn của chúng tôi cũng cạn kiệt. Chúng tôi biết về sự tồn tại của các lỗ sâu, nhưng chúng tôi không có cách nào nghiên cứu chúng. Lãnh thổ của chúng tôi vô cùng trù phú và cảnh quan tuyệt đẹp, khiến chúng tôi dễ dàng ảo tưởng rằng mình chính là những kẻ được trời chọn. Lỗ sâu là một bài thử thách, chỉ cần vượt qua nó, chúng tôi có thể gieo rắc nòi giống của mình đi khắp ngân hà, đó là sứ mệnh thiêng liêng của chúng tôi.\n\nTôi từng là một trong những thủ lĩnh cố gắng hoàn thành sứ mệnh đó. Khi niềm cảm hứng chợt lóe lên trong tôi - khoảnh khắc tôi nhận ra mình đã nắm giữ chìa khóa để mở lỗ sâu - tôi đã cầu nguyện suốt nhiều ngày liền trong đền thờ tổ tiên. Cuối cùng tôi cũng nhận được một lời sấm truyền: chúng tôi không xứng đáng. Nếu bước qua lỗ sâu, thứ chờ đợi chúng tôi chỉ là đau khổ. $NAME_Aspharelle$ sẽ bị thanh trừng, như một sự trừng phạt cho những tội lỗi mà chúng tôi đã gây ra. Tôi quyết định phá hủy các nghiên cứu của mình và tìm kiếm một con đường khác.\n\nTìm được người đáng tin cậy quả thực vô cùng khó khăn. Nếu bị phát hiện, chắc chắn chúng tôi thà chết cho nhanh còn hơn. Dù tôi tin tưởng mãnh liệt hơn bao giờ hết rằng chúng tôi đã đúng, nhưng chúng tôi sẽ bị coi là những kẻ phản giáo. Cuối cùng, chúng tôi đã khởi động một kế hoạch đầy táo bạo: Dưới vỏ bọc của một nỗ lực ngu ngốc giả vờ bay vào lỗ sâu một cách mù quáng, chúng tôi đã đóng một con tàu viễn chinh, tiến vào cõi hư vô, nhắm hướng một hành tinh xa xôi. Trải qua bao năm tháng lênh đênh giữa vũ trụ mênh mông, cuối cùng chúng tôi cũng đến được đích. Giờ đây, chúng tôi chỉ mong được để yên để sống một cuộc đời đạo đức và đức hạnh, nhằm chứng minh rằng không phải tất cả người $NAME_Charynoi$ đều xấu xa.\n\nIticarios xin lỗi sâu sắc vì những tổn thương mà đồng loại của bà đã gây ra cho chúng ta. Bà cũng nhắc đến nỗ lực thiết lập một lá chắn bất khả xâm phạm bao quanh [From.Planet.MoonOf.GetName] để ngăn người dân của mình không còn bị cám dỗ bởi việc vươn tới các vì sao. Bà đã thất bại, nhưng các [Owner.GetResearchers] của chúng ta đã tìm ra cách giải quyết vấn đề của bà. Bây giờ, nếu muốn, chúng ta có thể dựng lên lá chắn này ngay lập tức."
+ arcsite.3015.desc:0 "\"Cuối cùng, chúng tôi dùng cạn không gian từng được ban tặng. Chúng tôi biết sự tồn tại của Lỗ Sâu, nhưng không sao nghiên cứu nổi. Cõi đất chúng tôi trù phú và tươi đẹp đến mức ta dễ dàng tự thuyết phục rằng mình là Dân Được Chọn — rằng Lỗ Sâu là phép thử, và khi đủ xứng đáng, Sứ Mệnh Thiêng Liêng của ta sẽ là lan tỏa giống loài khắp thiên hà.\n\n\"Tôi từng là người đi đầu thực hiện sứ mệnh ấy. Khi cảm hứng ập đến — khi nhận ra mình nắm chìa khóa mở Lỗ Sâu — tôi đã cầu nguyện nhiều ngày tại Đền Thờ Tổ Tiên. Và rồi: Khải Thị. Chúng tôi không xứng đáng. Nếu bước qua Lỗ Sâu, thứ chờ đợi chỉ là khổ đau. $NAME_Aspharelle$ sẽ bị thanh trừng để đền tội những ác nghiệp ta gây ra. Tôi quyết định tiêu hủy nghiên cứu và tìm con đường khác.\n\n\"Thật khó tìm được người đáng tin. Nếu bại lộ, chắc chắn chúng tôi sẽ chỉ ước được chết cho nhanh. Dù tin chắc hơn bao giờ hết rằng mình đúng, ta vẫn sẽ bị coi là kẻ bội giáo. Cuối cùng, chúng tôi triển khai kế hoạch táo bạo: lấy cớ liều lĩnh bay mù vào lỗ sâu, ta đóng một chiếc Tàu Ark để rong buồm vào khoảng không vô định, hướng tới một ngôi sao xa xôi. Suốt nhiều năm lênh đênh giữa vũ trụ trống vắng, cuối cùng ta cũng tới đích. Giờ chúng tôi chỉ ước được yên ổn sống đời lương thiện, để chứng minh không phải mọi người $NAME_Charynoi$ đều độc ác.\"\n\nTha thiết xin lỗi vì mọi tổn thương đồng loại mình gây ra cho ta, Ithikarios nhắc tới nỗ lực dựng lớp lá chắn bất khả xâm phạm quanh [From.Planet.MoonOf.GetName] để dân tộc bà không bao giờ còn bị cám dỗ vươn tới các vì sao. Bà đã thất bại, nhưng các [Owner.GetResearchers] của ta đã tìm ra chỗ sai. Ta có thể dựng lá chắn ấy ngay lúc này nếu muốn."
  arcsite.3015.A:0 "Chúng ta sẽ làm theo tâm nguyện của họ."
  arcsite.3015.B:1 "Chúng ta có thể tùy ý định đoạt nó."
  arcsite.3015.C:0 "Đủ rồi..."
 
  SHIELD_PRIMITIVE_PLANET_PROJECT:0 "Dựng Lá chắn"
- SHIELD_PRIMITIVE_PLANET_PROJECT_DESC:0 "Các [Owner.GetResearchers] của chúng ta chắc hẳn sẽ hoàn thành được lá chắn mà Iticarios muốn dùng để bao bọc §Y[This.GetName]§!, chỉ cần chúng ta cung cấp đủ tài nguyên."
+ SHIELD_PRIMITIVE_PLANET_PROJECT_DESC:0 "Các [Owner.GetResearchers] của chúng ta có thể hoàn thiện lớp lá chắn mà Ithikarios từng định dựng quanh §Y[This.GetName]§!, miễn ta cung cấp đủ tài nguyên."
 
  arcsite.3020.name:0 "Charynoi đã bị phong tỏa"
- arcsite.3020.desc:0 "Nhờ vào nỗ lực của các [Owner.GetResearchers], lá chắn mà Iticarios định dùng để bao bọc [FromFrom.GetName] cuối cùng cũng đã hoàn thiện. Những người dân $NAME_Charynoi$ của bà ấy cuối cùng cũng có thể được an nghỉ."
+ arcsite.3020.desc:0 "Nhờ nỗ lực của các [Owner.GetResearchers], lớp lá chắn Ithikarios từng định dựng quanh [FromFrom.GetName] đã hoàn tất. Hậu duệ người $NAME_Charynoi$ của bà giờ đây có thể tìm thấy bình yên."
  arcsite.3020.desc.A:0 "Giờ thì mọi người đều có thể thở phào nhẹ nhõm."
 
  bane_of_the_prophetess:0 "Ác mộng của Nữ tiên tri"
@@ -2547,7 +2546,7 @@
  bane_of_the_prophetess_gestalt:0 "$bane_of_the_prophetess$"
  bane_of_the_prophetess_gestalt_desc:0 "$bane_of_the_prophetess_desc$"
  charynoi_redemption:0 "Sự Cứu rỗi của người Charynoi"
- charynoi_redemption_desc:0 "Lá chắn mà chúng ta giúp Iticarios hoàn thành đã mang lại sự cứu rỗi cho người Charynoi, hay ít nhất là một bộ phận của họ."
+ charynoi_redemption_desc:0 "Việc ta hoàn tất lá chắn của Ithikarios đã giúp người Charynoi — hoặc ít nhất một phần trong số họ — tìm được sự cứu rỗi."
 
  paradisiacal_habitat:0 "Trạm cư trú Tựa Thiên đường"
  paradisiacal_habitat_desc:0 "Mặc dù trạm cư trú này hoàn toàn là công trình nhân tạo, nhưng bầu không khí bên trong lại tỏa ra một phong vị điền viên, đủ sức khơi gợi nỗi nhớ nhà đối với bất kỳ sinh vật có tri giác nào, dẫu cho chúng có khác biệt đến đâu chăng nữa."
@@ -2562,11 +2561,11 @@
  paradisiacal_habitat_mining_desc: "$paradisiacal_habitat_desc$"
 
  fircon.3510.name:0 "Kẻ Được Chọn"
- fircon.3510.desc:0 "Chúng ta đã bị mắc kẹt trong lỗ sâu này quá lâu rồi. Nhưng khoan đã! Rốt cuộc thì ân sủng của bề trên đã giúp chúng ta phá vỡ những xiềng xích gông cùm. Cuối cùng chúng ta cũng đã vượt qua bài thử thách. Những khu vực khác của ngân hà đang chờ đợi chúng ta tới chinh phục.\n\nĐừng kháng cự. Về lâu dài, như vậy sẽ tốt hơn."
+ fircon.3510.desc:0 "Chúng ta đã bị giam cầm sau lỗ sâu quá lâu rồi. Nhưng hãy nhìn xem! Cuối cùng chúng ta đã phá vỡ những giới hạn mà di sản thiên giới đặt lên ta. Cuối cùng, ta đã chứng minh mình xứng đáng. Phần còn lại của thiên hà thuộc về chúng ta.\n\nĐừng kháng cự. Về lâu dài, làm vậy sẽ tốt hơn cho các người."
  fircon.3510.A:0 "Chà, thật là ngoài sức tưởng tượng."
 
  fircon.3515.name:0 "Kẻ Được Chọn"
- fircon.3515.desc:0 "Cái... gì? Các người... đã xuyên qua được lỗ sâu sao? Bằng cách nào? Các nhà khoa học của chúng tôi đã nghiên cứu suốt nhiều năm mà vẫn chưa thành công. Chắc chắn có điều gì đó sai sai ở đây.\n\n...\n...\n...\n\nĐây nhất định là một bài thử thách. Tôi không tin các người! Chúng tôi phải quét sạch lũ các người khỏi ngân hà này!"
+ fircon.3515.desc:0 "Cái gì...? Các người... xuyên qua lỗ sâu rồi sao? Bằng cách nào? Những nhà khoa học giỏi nhất của chúng tôi đã nghiên cứu nhiều năm mà không thành công. Chắc chắn có nhầm lẫn gì đó.\n\n...\n...\n...\n\nĐây hẳn là một phép thử. Không thể tin các người được! Chúng tôi phải thanh tẩy các vì sao khỏi giống loài các người!"
 
 
 #######################
@@ -2589,7 +2588,7 @@
  civic_eager_explorers_effects:0 "$eager_explorers_base_effect$"
  civic_privatized_exploration:0 "Thám hiểm Tư nhân"
  civic_privatized_exploration_desc:0 "$CHALLENGING_CIVIC$Trong nhiều năm ròng, nền văn minh này luôn được hứa hẹn rằng động cơ siêu không gian sắp hoàn thiện. Họ kiên nhẫn chờ đợi, thế nhưng suốt thời gian đó, các công ty con phụ trách dự án lại âm thầm tuồn tiền vào các tài khoản cá nhân. Khi hành vi lừa đảo cuối cùng bị phanh phui, Tập đoàn đành phải chữa cháy bằng cách vội vã tung ra những con tàu thám hiểm thử nghiệm."
- civic_privatized_exploration_effects:0 "$eager_explorers_base_effect$\nBắt đầu với công nghệ §H$tech_starbase_3$§!, và có sẵn một §H$tech_starbase_3$§! đã được xây dựng trong hệ sao mẹ.\n£building£§Y$building_private_mining_consortium$§!$megacorp_civic_branch_office_building_effect$"
+ civic_privatized_exploration_effects:0 "$eager_explorers_base_effect$\nBắt đầu với công nghệ §H$tech_starbase_3$§!, và có sẵn một §H$tech_starbase_3$§! đã được xây dựng trong hệ sao mẹ.\n£building£ §Y$building_private_mining_consortium$§! $megacorp_civic_branch_office_building_effect$"
  civic_hive_stargazers:0 "Kẻ Ngắm sao"
  civic_hive_stargazers_desc:0 "$CHALLENGING_CIVIC$Sau bao tháng ngày đắm chìm trong vẻ đẹp kỳ diệu của bầu trời đêm, tâm trí bầy đàn này luôn sục sôi khao khát được vươn mình ra bên ngoài. Để theo đuổi tham vọng này, mọi định hướng phát triển khác đều bị gác lại, và một hạm đội nhỏ có khả năng thực hiện các chuyến bay không gian con hạn chế đã được chế tạo."
  civic_hive_stargazers_effects:1 "$eager_explorers_base_effect$\nBổ sung thêm đặc điểm §H$trait_stargazer$§!.\nKhởi đầu với mức độ tình báo thấp về cụm sao xuất phát."
@@ -2606,9 +2605,9 @@
  hyper_drive: "Động cơ Siêu không gian"
  subspace_drive: "Động cơ Không gian con"
  hyper_drive_cap: "Động cơ Siêu không gian"
- subspace_drive_cap: "Động cơ Á không gian"
+ subspace_drive_cap: "Động Cơ Không Gian Con"
  hyper_drive_plural_cap: "Động cơ Siêu không gian"
- subspace_drive_plural_cap: "Động cơ Á không gian"
+ subspace_drive_plural_cap: "Động Cơ Không Gian Con"
 
  trait_stargazer:0 "Kẻ Ngắm sao"
  trait_stargazer_desc:0 "$trait_presapient_starborn_desc$"
@@ -2672,13 +2671,13 @@
  fircon.5005.desc.open:0 "$fircon.5000.desc.base$\n\nChúng ta tin rằng những [owner.GetPreFTLLowerPlural] ở hệ sao Dacha lân cận có dính líu đến tình trạng này."
  fircon.5005.desc.closed:0 "$fircon.5000.desc.base$\n\nCó vẻ như chính những [owner.GetPreFTLLowerPlural] ở hệ sao Dacha láng giềng trong quá khứ đã tạo nên hệ sao kỳ lạ này. Tuy nhiên, tuyến siêu không gian dẫn đến đó đã biến mất."
 
- fircon.5010.name:0 "Đại Đạo Hành tinh"
+ fircon.5010.name:0 "Siêu Trộm Hành Tinh"
  fircon.5010.desc:0 "Những hành tinh đó đã bị dời đi!\n\nNhững tuyến siêu không gian dị thường mà chúng ta phát hiện trong hệ sao §Y[from.solar_system.GetName]§! đều kết nối với những vị trí mà chúng ta cho rằng đáng lẽ phải có hành tinh. Sau khi nghiên cứu kỹ các tuyến đường kỳ quái này, chúng ta nhận thấy tất cả chúng đều dẫn đến cùng một nơi. Một hệ sao tên là §YDacha§!, nơi vốn dĩ được cho là không thể tiếp cận, nhưng nếu chúng ta gộp những tuyến siêu không gian nhỏ hẹp này lại, chúng ta có thể đưa một tàu nghiên cứu đến đó."
  fircon.5010.a:0 "Hãy tìm xem tuyến siêu không gian này dẫn tới đâu!"
  fircon.5010.b:0 "Chúng ta thực sự muốn tìm hiểu rõ chuyện này sao?"
 
  fircon.5015.name:0 "Những vì sao Trù phú"
- fircon.5015.desc:0 "Mỗi hành tinh quay quanh ba ngôi sao trong hệ sao §Y[From.GetName]§! đều là một thiên đường sinh thái - tức là Hành tinh Gaia, và mỗi hành tinh đều có khả năng nuôi dưỡng sự sống hữu cơ. Do những hành tinh này hoàn toàn không có dấu hiệu ô nhiễm, ban đầu chúng ta cho rằng chúng có thể không có người ở. Tuy nhiên, sau khi tiến hành quét sâu hơn, chúng ta đã phát hiện ra những siêu đô thị khổng lồ trải dài khắp mỗi hành tinh.\n\nKỳ lạ hơn nữa, có vẻ như chỉ những hành tinh quay quanh ngôi sao trung tâm mới thực sự thuộc về hệ sao này. Những ngôi sao khác lại được bao quanh bởi các hành tinh đến từ $NAME_Helito$ và các hệ sao xa xôi hơn nữa."
+ fircon.5015.desc:0 "Quay quanh mỗi ngôi sao trong ba ngôi sao của hệ §Y[From.GetName]§! là những thiên đường sinh thái — các Thế Giới Gaia đủ sức nuôi dưỡng sự sống hữu cơ. Ban đầu do không thấy dấu hiệu ô nhiễm, ta tưởng chúng không có người ở. Nhưng sau các đợt quét sâu hơn, ta phát hiện những đại đô thị trải dài từ đầu này tới đầu kia mỗi hành tinh.\n\nKỳ lạ hơn nữa, có vẻ chỉ các hành tinh quanh ngôi sao trung tâm mới thực sự có nguồn gốc từ hệ sao này. Hai ngôi sao còn lại có các hành tinh đến từ $NAME_Helito$ cùng nhiều hệ sao xa xôi khác."
  fircon.5015.a:0 "Chuyện này... sao có thể chứ?!"
  fircon.5015.b:0 "Thật là đẹp!"
  fircon.5015.c.exterminator:0 "Phát hiện mật độ sự sống hữu cơ cực cao."
@@ -2738,10 +2737,10 @@
  job_solarpunk_anarchist:0 "Nhà cải tạo Môi trường Mãn nguyện"
  job_solarpunk_anarchist_plural:0 "Nhà cải tạo Môi trường Mãn nguyện"
  job_solarpunk_anarchist_desc:0 "Sau khi kiến tạo thành công chốn không tưởng của riêng mình, những điêu khắc gia hành tinh này hiện đang tận hưởng khoảng thời gian nghỉ ngơi đầy vui vẻ."
- mod_job_solarpunk_anarchist_add:0 "Nghề nghiệp $solarpunk_anarchist$"
+ mod_job_solarpunk_anarchist_add:0 "Nghề nghiệp $job_solarpunk_anarchist$"
 
  # Failtext
- requires_not_solarpunk:0 "$TRIGGER_FAIL$ Không thể tiến hành xây dựng xung quanh những hành tinh này trong hệ sao này do có các hoạt động siêu không gian dị thường."
+ requires_not_solarpunk:0 "$TRIGGER_FAIL$Không thể xây dựng xung quanh các hành tinh trong hệ sao này vì hoạt động Siêu Lộ Không Gian bất thường."
 
 # Diplomacy
  culture_shock_diplomacy:0 "$culture_shock_bronze_age$"

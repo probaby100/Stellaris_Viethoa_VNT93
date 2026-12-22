@@ -1,7 +1,7 @@
 ﻿l_english:
 # Defense Platform Protocols policy
  policy_defense_platform_protocols: "Giao thức Nền tảng Phòng thủ"
- policy_defense_platform_protocols_desc: "Mệnh lệnh thường trực chi phối cách thức các nền tảng phòng thủ của chúng ta được bọc giáp, cấp năng lượng và phục hồi."
+ policy_defense_platform_protocols_desc: "Mệnh lệnh thường trực quy định cách bọc giáp, cấp năng lượng và phục hồi cho các nền tảng phòng thủ của chúng ta."
 
  defense_platform_standard: "Học thuyết Tiêu chuẩn"
  defense_platform_standard_name: "$defense_platform_standard$"
@@ -9,13 +9,13 @@
 
  defense_platform_synchronized_shielding: "Lá chắn Đồng bộ"
  defense_platform_synchronized_shielding_name: "$defense_platform_synchronized_shielding$"
- defense_platform_synchronized_shielding_desc: "Dao động hài hòa phân tán của lá chắn bảo vệ các nền tảng phòng thủ của chúng ta trước hỏa lực dữ dội nhất.\n\n§ENền tảng phòng thủ chịu giảm sát thương từ Pháo Tinh Tú.§!"
+ defense_platform_synchronized_shielding_desc: "Hệ thống cộng hưởng lá chắn phân tán giúp che chở các nền tảng phòng thủ của chúng ta trước hỏa lực dữ dội nhất.\n\n§ECác nền tảng phòng thủ chịu ít sát thương hơn từ Pháo Tinh Tú.§!"
  defense_platform_synchronized_shielding_effect: "Giảm sát thương từ Pháo Tinh Tú: §G+60%§!"
 
  defense_platform_reinforced_plating: "Giáp Tấm Gia cường"
  defense_platform_reinforced_plating_name: "$defense_platform_reinforced_plating$"
- defense_platform_reinforced_plating_desc: "Các lớp giáp tiêu tán nhiều tầng tăng cường khả năng chống đỡ hỏa lực của các trạm không gian cùng các nền tảng phòng thủ đi kèm.\n\n§ETrạm không gian và các nền tảng phòng thủ chịu giảm sát thương từ mọi loại vũ khí.§!"
- defense_platform_reinforced_plating_effect: "Giảm sát thương Trạm Không gian và Nền tảng Phòng thủ: §G+15%§!"
+ defense_platform_reinforced_plating_desc: "Các lớp giáp tiêu tán nhiều tầng giúp gia cố Căn Cứ Sao cùng các nền tảng phòng thủ đi kèm trước hỏa lực địch.\n\n§ECăn Cứ Sao và các nền tảng phòng thủ chịu ít sát thương hơn từ mọi loại vũ khí.§!"
+ defense_platform_reinforced_plating_effect: "Giảm sát thương Căn Cứ Sao và Nền Tảng Phòng Thủ: §G+15%§!"
 
  defense_platform_resilient_frames: "Khung Vỏ Kiên cố"
  defense_platform_resilient_frames_name: "$defense_platform_resilient_frames$"
@@ -23,7 +23,7 @@
 
  defense_platform_provocation_arrays: "Mảng Cảm biến Khiêu khích"
  defense_platform_provocation_arrays_name: "$defense_platform_provocation_arrays$"
- defense_platform_provocation_arrays_desc: "Khóa cảm biến chủ động và tư thế sẵn sàng khai hỏa sẽ nhử hỏa lực đối phương nhắm vào các nền tảng của chúng ta, chuyển hướng khỏi hạm đội.\n\n§ETàu địch có nhiều khả năng nhắm mục tiêu vào các nền tảng phòng thủ của chúng ta trong giao tranh.§!"
+ defense_platform_provocation_arrays_desc: "Khóa cảm biến chủ động cùng tư thế sẵn sàng khai hỏa sẽ hút hỏa lực đối phương về phía các nền tảng phòng thủ thay vì hạm đội.\n\n§ETàu địch có khả năng cao hơn nhiều sẽ nhắm bắn vào các nền tảng phòng thủ của chúng ta trong giao tranh.§!"
 
 # Fleet modifier from the Reinforced Plating doctrine
  defense_platform_reinforced_field: "Giáp Tấm Gia cường"

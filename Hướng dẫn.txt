@@ -1,7 +1,7 @@
 Hướng dẫn chạy qua mod Stellaris Việt hóa dành cho anh em chơi bản quyền
 
 1. Mở file "TiengViet2.mod" bằng ứng dụng Notepad
-2. Sửa đường dẫn path="C:\Users\tuyen\OneDrive\Documents\Paradox Interactive\Stellaris\mod\TiengViet2" thành đường dẫn thư mục chứa tệp tin mod
+2. Sửa đường dẫn path="C:/Users/tuyen/OneDrive/Documents/Paradox Interactive/Stellaris/mod/TiengViet2" thành đường dẫn thư mục chứa tệp tin mod
 3. Chạy lại Launcher Paradox để xem bản mod đã được nhận chưa, nhận rồi thì kích hoạt và chạy game ở ngôn ngữ tiếng Anh
 4. Lỗi thì gửi bình luận lên video Youtube của mình nhé
 
@@ -10,8 +10,8 @@ Hướng dẫn chạy qua mod Stellaris Việt hóa dành cho anh em chơi bản
 Hướng dẫn chạy qua mod Stellaris Việt hóa dành cho anh em hệ hắc ám
 
 1. Mở file "TiengViet2.mod" bằng ứng dụng Notepad
-2. Sửa đường dẫn path="C:\Users\tuyen\OneDrive\Documents\Paradox Interactive\Stellaris\mod\TiengViet2" thành đường dẫn thư mục chứa tệp tin mod
-3. Tạo một lối tắt (shortcut) của tệp tin stellaris.exe nằm trong thư mục gốc của trò chơi, thêm dòng sau vào đường dẫn, lưu ý nhớ sửa đường dẫn đúng theo nơi lưu game ---- "D:\Stellaris\stellaris.exe -mod=mod/TiengViet2.mod"
+2. Sửa đường dẫn path="C:/Users/tuyen/OneDrive/Documents/Paradox Interactive/Stellaris/mod/TiengViet2" thành đường dẫn thư mục chứa tệp tin mod
+3. Tạo một lối tắt (shortcut) của tệp tin stellaris.exe nằm trong thư mục gốc của trò chơi, thêm dòng sau vào đường dẫn, lưu ý nhớ sửa đường dẫn đúng theo nơi lưu game ---- "D:\Stellaris\stellaris.exe" -mod=mod/TiengViet2.mod
 4. Chạy bản lối tắt Stellaris đó để vào game
 5. Lỗi thì gửi bình luận lên video Youtube của mình nhé
 

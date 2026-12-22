@@ -47,7 +47,7 @@
 
 # Prosperous Unification
  concept_planetary_unification: "$tech_planetary_unification$"
- concept_planetary_unification_desc: "- Khi Nghiên Cứu Hoàn Thành: Nhận sản lượng ['concept_unity', £unity£ Điểm Đoàn Kết] trong 12 Tháng\n- Điểm Đoàn Kết Hàng Tháng: §G+5%§!.\n- $i_unlocks_feature$ Bổ sung ['concept_edicts'] (Chiến dịch).\n\n§L$tech_planetary_unification_desc$§!"
+ concept_planetary_unification_desc: "- Khi Nghiên Cứu Hoàn Thành: Nhận sản lượng ['concept_unity', £unity£ Điểm Đoàn Kết] trong 12 Tháng\n- Điểm Đoàn Kết Hàng Tháng: §G+2.5%§!.\n- $i_unlocks_feature$ Bổ sung ['concept_edicts'] (Chiến dịch).\n\n§L$tech_planetary_unification_desc$§!"
 
  concept_prosp_uni: "$prosp_uni_mod$"
  concept_prosp_uni_desc: "- $MOD_POP_HAPPINESS$: §G+15%§!\n- $MOD_PLANET_AMENITIES_MULT$: §G+25%§!\n- $mod_planet_jobs_produces_mult$: §G+10%§!\n- Sẽ hết hạn sau §I20§! Năm.\n\n§L$prosp_uni_mod_desc$§!"
@@ -60,7 +60,7 @@
  concept_robot_assembly_plant_desc: "- Việc làm [roboticist.GetIcon] ['concept_roboticist', [roboticist.GetName]]: §G+100§!\n\n§L$building_robot_assembly_plant_desc$§!"
 
  concept_powered_exoskeletons: "$tech_powered_exoskeletons$"
- concept_powered_exoskeletons_desc: "- $MOD_ARMY_DAMAGE_MULT$: §G+5%§!\n- Hiệu Suất Việc Làm Lao Công: §G+5%§!\n\n§L$tech_powered_exoskeletons_desc$§!"
+ concept_powered_exoskeletons_desc: "- $MOD_ARMY_DAMAGE_MULT$: §G+5%§!\n- Hiệu Suất Việc Làm $WORKER_NO_ICON$: §G+5%§!\n\n§L$tech_powered_exoskeletons_desc$§!"
 
  concept_robotic_workers: "$tech_robotic_workers$"
  concept_robotic_workers_desc: "- $i_unlocks_building$ $building_robot_assembly_plant$\n- $i_unlocks_feature$ $feature_robots$\n\n§L$tech_robotic_workers_desc$§!"
@@ -231,7 +231,7 @@
  concept_devouring_swarm: "$civic_hive_devouring_swarm$"
  concept_devouring_swarm_desc: "§EHiệu Quả:§!\n$civic_tooltip_devouring_swarm_effects$\n§EHiệu Số:§!\n$devouring_swarm_modifiers$\n\n§L$civic_hive_devouring_swarm_desc$§!"
 
- devouring_swarm_modifiers: "- $MOD_COUNTRY_STARBASE_INFLUENCE_COST_MULT$: §G-50%§!\n- $MOD_SHIP_HULL_MULT$: §G+25%§!\n- $MOD_SHIP_HULL_REGEN_ADD_PERC$: §G+5%§!\n- $MOD_SHIP_ARMOR_REGEN_ADD_PERC$: §G+5%§!\n- $MOD_ARMY_DAMAGE_MULT$: §G+40%§!\n- $mod_category_biology_research_speed_mult$: §G+20%§!\n- $MOD_STARBASE_SHIPYARD_BUILD_COST_MULT$: §G-25%§!\n- $MOD_COUNTRY_NAVAL_CAP_MULT$: §G+33%§!"
+ devouring_swarm_modifiers: "- $MOD_COUNTRY_STARBASE_INFLUENCE_COST_MULT$: §G-50%§!\n- $MOD_SHIP_HULL_MULT$: §G+25%§!\n- $MOD_SHIP_HULL_REGEN_ADD_PERC$: §G+5§!\n- $MOD_SHIP_ARMOR_REGEN_ADD_PERC$: §G+5§!\n- $MOD_ARMY_DAMAGE_MULT$: §G+40%§!\n- $mod_category_biology_research_speed_mult$: §G+20%§!\n- $MOD_STARBASE_SHIPYARD_BUILD_COST_MULT$: §G-25%§!\n- $MOD_COUNTRY_NAVAL_CAP_MULT$: §G+33%§!"
 
 
 # Subterranean
@@ -248,7 +248,7 @@
  concept_latent_psionic_desc: "Hiệu Suất Việc Làm cho ['concept_intelligent']: §G+10%§!\n- $mod_pop_bureaucrat_bonus_workforce_mult$: §G+5%§!\n\n§L$trait_latent_psionic_desc$§!"
 
  concept_psionic_ascension: "Thăng Hoa Tâm Linh"
- concept_psionic_ascension_desc: "Bằng cách khai mở tiềm năng tâm linh tiềm ẩn của tâm trí, chúng ta có thể kết nối và rút ra nguồn sức mạnh vô tận từ Cõi Màn Che."
+ concept_psionic_ascension_desc: "Bằng cách khai mở năng lực tâm linh tiềm ẩn trong tâm trí, chúng ta có thể kết nối và rút ra nguồn sức mạnh to lớn từ Tấm Màn Tâm Linh."
 
  concept_attunement: "Độ Đồng Điệu"
  concept_attunement_desc: "$ATTUNEMENT_TT$"
@@ -294,13 +294,13 @@
 # Overtuned
 
  concept_overtuned_traits: "Đặc Trưng $origin_overtuned$"
- concept_overtuned_traits_desc: "Đặc trưng Biến Biến Vượt Ngưỡng đem lại lợi ích lớn hơn nhiều so với đặc trưng chủng tộc thông thường, nhưng phải trả giá bằng việc giảm tuổi thọ của lãnh đạo."
+ concept_overtuned_traits_desc: "Các đặc điểm Biến Đổi Siêu Cường mang lại lợi ích lớn hơn so với các đặc điểm chủng tộc thông thường, đánh đổi bằng việc rút ngắn tuổi thọ lãnh đạo."
 
  concept_gene_tailoring: "$tech_gene_tailoring$"
  concept_gene_tailoring_desc: "- $i_unlocks_feature$ $feature_modify_traits$ \n- $i_unlocks_feature$ $feature_pop_self_modification$\n\n§L$tech_gene_tailoring_desc$§!"
 
  concept_damn_the_consequences: "$edict_damn_the_consequences$"
- concept_damn_the_consequences_desc: "- Hiệu ứng tích cực từ Đặc Trưng §IBiến Biến Vượt Ngưỡng§!: §G+100%§!\n- $mod_planet_pops_organics_upkeep_mult$: §R+100%§!\n\n§L$edict_damn_the_consequences_desc$§!"
+ concept_damn_the_consequences_desc: "- Hiệu ứng tích cực từ các Đặc Điểm §IBiến Đổi Siêu Cường§!: §G+100%§!\n- $mod_planet_pops_organics_upkeep_mult$: §R+100%§!\n\n§L$edict_damn_the_consequences_desc$§!"
 
 # Knights of the Toxic God
 
@@ -558,10 +558,10 @@
  concept_seed_bombing_desc: "\n- Không gây sát thương lên §ILục Quân§!\n- Gây sát thương nặng lên §IHành Tinh§!\n- Không gây sát thương lên §IDân Cư§!\n- Sẽ oanh tạc các hành tinh không có phòng thủ\n- Tạo các chướng ngại vật trên hành tinh\n\n§L$bombardment_seed_bombing$ rải thảm hành tinh bằng các quả kén hạt giống siêu thụ phấn, kích thích sự bùng nổ sinh trưởng.§!"
 
  concept_tiyanki: "Tiyanki"
- concept_tiyanki_desc: "§LTiyanki là loài Thú Không Gian hiền lành, có khả năng di chuyển dọc theo các luồng siêu không gian để tìm kiếm các hành tinh khí khổng lồ nhằm gặm cỏ kiếm ăn.§!"
+ concept_tiyanki_desc: "§LTiyanki là loài Thú Không Gian hiền lành, có thể di chuyển dọc theo các tuyến siêu không gian để tìm các hành tinh khí khổng lồ kiếm ăn.§!"
 
  concept_seed_pod: "Quả Kén Hạt Giống"
- concept_seed_pod_desc: "- Được phát tán tới các hành tinh có thể thuộc địa hóa bởi Thú Không Gian đã kiếm ăn tại Vườn Hạt Giống Tinh Tú\n- Trên Hành Tinh Chưa Thuộc Địa: ['concept_seeded_planet_0_modifier' ]\n- Trên Hành Tinh Đã Thuộc Địa: ['concept_seeded_planet_1_modifier' ]"
+ concept_seed_pod_desc: "- Được phát tán tới các hành tinh có thể thuộc địa hóa bởi Thú Không Gian đã kiếm ăn tại Vườn Hạt Giống Tinh Tú\n- Trên Hành Tinh Chưa Thuộc Địa: ['concept_seeded_planet_0_modifier']\n- Trên Hành Tinh Đã Thuộc Địa: ['concept_seeded_planet_1_modifier']"
 
  concept_seeded_planet_0_modifier: "$seeded_planet_0_modifier$"
  concept_seeded_planet_0_modifier_desc: "- $seeded_planet_0_modifier_tooltip$ \n\n§L$seeded_planet_0_modifier_desc$§!"
@@ -601,7 +601,7 @@
  concept_voidlure_desc: "$sm_voidlure_desc$"
 
  concept_primal_calling_stance: "Lập Trường"
- concept_primal_calling_stance_desc: "Dựa trên đạo đức đế chế, chọn ['concept_wrangler_stance'], ['concept_rancher_stance'], ['concept_animal_handler_stance'], ['concept_trophy_hunter_stance'], hoặc các Lập Trường Gestalt tương đương ['concept_wild_consciousness_stance'], ['concept_symbiotic_partnership_stance'] hoặc ['concept_hunter_killers_stance']."
+ concept_primal_calling_stance_desc: "Dựa trên tư tưởng đế chế, chọn ['concept_wrangler_stance'], ['concept_rancher_stance'], ['concept_animal_handler_stance'], ['concept_trophy_hunter_stance'], hoặc các Lập Trường Ý Thức Tập Thể tương đương ['concept_wild_consciousness_stance'], ['concept_symbiotic_partnership_stance'] hay ['concept_hunter_killers_stance']."
 
  concept_wrangler_stance: "Chăn Thả"
  concept_wrangler_stance_desc: "- ['concept_wrangler', $job_wrangler_plural_with_icon$] giữ nguyên\n- $GET_UNIQUE_EDICT$, ['edict:space_fauna_exhibition']\n - Nhận hiệu số ['modifier:primal_calling_exhibit_modifier']"
@@ -633,7 +633,7 @@
 
 # Galactic Curators
  concept_megastructure_grand_archive: "$grand_archive$"
- concept_megastructure_grand_archive_desc: "- Cho phép trưng bày ['concept_specimen', Mẫu Vật] thu thập được.\n- Sức Chứa Vườn Sinh Thái: §G+$@grand_archive_vivarium_capacity$§!\n\n§LĐại Lưu Trữ Viện bảo tồn và trưng bày những cổ vật có giá trị nhất mà chúng ta đã thu thập trên khắp dải ngân hà. Nơi đây cũng có một Vườn Sinh Thái chuyên dụng để giam giữ và quan sát Thú Không Gian sống.§!"
+ concept_megastructure_grand_archive_desc: "- Cho phép trưng bày ['concept_specimen', Mẫu Vật] thu thập được.\n- Sức Chứa Vườn Sinh Thái: §G+$@grand_archive_vivarium_capacity$§!\n\n§LĐại Lưu Trữ Viện bảo tồn và trưng bày những cổ vật giá trị nhất mà chúng ta thu thập trên khắp thiên hà. Bên trong còn có một Vườn Sinh Thái chuyên dụng để nuôi nhốt và quan sát Thú Không Gian sống.§!"
 
 # Beastmasters
 
@@ -658,7 +658,7 @@
 
 # Wilderness (overlapping with Environmentalist)
  concept_natural_blocker: "Chướng Ngại Tự Nhiên"
- concept_natural_blocker_desc: "Chướng ngại £blocker£ ['concept_blockers'] là một dạng Đặc Trưng Hành Tinh bao gồm:\n- $d_deep_sinkhole$\n- $d_quicksand_basin$\n- $d_active_volcano$\n- $d_mountain_range$\n- $d_dangerous_wildlife_blocker$\n- $d_dense_jungle$\n- $d_toxic_kelp$\n- $d_noxious_swamp$\n- $d_massive_glacier$"
+ concept_natural_blocker_desc: "£blocker£ ['concept_blockers'] là một dạng Đặc Trưng Hành Tinh bao gồm:\n- $d_deep_sinkhole$\n- $d_quicksand_basin$\n- $d_active_volcano$\n- $d_mountain_range$\n- $d_dangerous_wildlife_blocker$\n- $d_dense_jungle$\n- $d_toxic_kelp$\n- $d_noxious_swamp$\n- $d_massive_glacier$"
  concept_natural_blockers: "Các Chướng Ngại Tự Nhiên"
  concept_natural_blockers_desc: "$concept_natural_blocker_desc$"
  concept_purity_ascension: "Thăng Hoa Thuần Khiết"
@@ -679,3 +679,5 @@
  concept_experimental_testing_hive_mind_desc: "$concept_experimental_testing_desc$"
  concept_experimental_testing_corporate: "$concept_experimental_testing$"
  concept_experimental_testing_corporate_desc: "$concept_experimental_testing_desc$"
+ concept_lost_makers_site: "$lost_makers_precursor_site$"
+ concept_lost_makers_site_desc: "§LMột công trình ngầm đã được xác định trong hệ sao quê hương của chúng ta. Thiết kế của nó gợi nhớ đến các kiến trúc mạng lưới cổ xưa từng tìm thấy trên hành tinh gốc, song không có bất kỳ hồ sơ lưu trữ nào còn sót lại lý giải về việc xây dựng nó.\n\nMọi mối liên hệ với các hoạt động thuở sơ khai của chúng ta vẫn chưa được kiểm chứng.§!"

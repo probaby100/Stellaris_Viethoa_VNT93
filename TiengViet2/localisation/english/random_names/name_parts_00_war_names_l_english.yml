@@ -8,7 +8,7 @@
  Freedom_Struggle:0 "Khởi Nghĩa Đòi Tự Do"
  Secessionist_War:0 "Chiến Tranh Ly Khai"
  Great_War:0 "Đại Chiến"
- Galactic_War:0 "Đại Chiến Ngân Hà"
+ Galactic_War:0 "Đại Chiến Thiên Hà"
  War_of_the_Alliances:0 "Chiến Tranh Đồng Minh"
  Federation_War:0 "Chiến Tranh Liên Bang"
  War_of_Conquest:0 "Chiến Tranh Chinh Phạt"
@@ -63,3 +63,4 @@
  War_of_Annihilation: "Chiến Tranh Tiêu Diệt"
  Extermination_War: "Chiến Tranh Tận Diệt"
  War_of_Eradication: "Chiến Tranh Quét Sạch"
+ Ideological_War: "Chiến Tranh Hệ Tư Tưởng"

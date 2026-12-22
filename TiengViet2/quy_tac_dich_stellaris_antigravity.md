@@ -345,3 +345,21 @@ Hãy dịch các dòng localization game Stellaris dưới đây sang tiếng Vi
    - Tầng 3 (Ngoại giao NPC / Fallen Empire / Crisis / Marauder): dịch đúng vai vế, chính thể và tính cách của từng Đế chế.
 4. Áp dụng đúng Bảng Thuật Ngữ Chuẩn Stellaris.
 ```
+
+---
+
+## 9. QUY TRÌNH CẬP NHẬT MOD, ĐÓNG GÓI FILE `.ZIP` & FILE EXCEL TRA CỨU
+
+Khi có bản dịch mới, bản vá hoặc cập nhật phiên bản Stellaris tiếp theo, luôn tuân thủ phân tách rạch ròi 2 thư mục sau:
+
+1. **Thư mục chạy Mod trực tiếp trong Game (`C:\Users\tuyen\OneDrive\Documents\Paradox Interactive\Stellaris\mod`)**:
+   - Luôn cập nhật trực tiếp bộ 3 thành phần chạy mod tại đây để vào game kiểm tra/chơi ngay:
+     - Thư mục `TiengViet2\` (toàn bộ `localisation\english\*.yml`, `descriptor.mod`, font & giao diện)
+     - Tệp `TiengViet2.mod`
+     - Tệp `Hướng dẫn.txt`
+   - **TUYỆT ĐỐI KHÔNG đặt các file `.zip` đóng gói ở thư mục `Documents\Paradox Interactive\Stellaris\mod`.**
+
+2. **Thư mục Dự án & Lưu trữ Bản phát hành (`C:\Users\tuyen\OneDrive\Desktop\1 Stellaris`)**:
+   - **File `.zip` phát hành** (`v<phiên_bản>_<DD-MM-YYYY>.zip`, đóng gói từ `Hướng dẫn.txt`, `TiengViet2.mod` và `TiengViet2\`): Lưu trực tiếp tại `C:\Users\tuyen\OneDrive\Desktop\1 Stellaris\`.
+   - **File Excel tra cứu (`Tra cứu thuật ngữ Stellaris.xlsx`)**: Lưu tại `C:\Users\tuyen\OneDrive\Desktop\1 Stellaris\Tra cứu thuật ngữ Stellaris.xlsx` và tái xuất đồng bộ mỗi khi cập nhật bản dịch mới.
+   - **Thư mục ngôn ngữ gốc (`4.6.0\`, v.v.)**: Giữ nguyên **chỉ đọc (read-only)** để đối chiếu nghĩa và cấu trúc biến số gốc.

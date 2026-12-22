@@ -771,7 +771,7 @@
 
 
  INF: "Hỏa Ngục"
- INF_desc: "Lớp loài không ảnh hưởng nhiều đến đế chế của bạn, nhưng so với các lớp khác, những giống loài cùng hệ $INF$ sẽ có sự đồng cảm mạnh mẽ hơn với nhau."
+ INF_desc: "Lớp Loài không ảnh hưởng đến Đế chế của bạn, nhưng các Loài thuộc lớp $INF$ có thể coi các $INF_plural$ khác là ít xa lạ hơn so với các Lớp Loài khác."
  INF_plural: "Hỏa Ngục"
  INF_insult_01: "Than củi"
  INF_insult_plural_01: "Than củi"

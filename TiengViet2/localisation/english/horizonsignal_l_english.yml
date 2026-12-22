@@ -5,10 +5,10 @@
 
  ### EVENT CHAINS
  WORM_CHAIN_1_title:0 "Con Sâu Chờ Đợi: Tín Hiệu"
- WORM_CHAIN_1_desc:0 "Một thứ gì đó đang vươn tới chúng ta, từ một nơi mà thời gian và không gian bị co rút lại thành một nút thắt.\n\nNó khao khát chúng ta."
+ WORM_CHAIN_1_desc:0 "Một thứ gì đó đang vươn tới chúng ta, từ nơi thời gian và không gian co rút lại thành một nút thắt.\n\nNó khao khát chúng ta."
 
  WORM_CHAIN_2_title:0 "Con Sâu Chờ Đợi: Điềm Báo"
- WORM_CHAIN_2_desc:0 "Thời gian khó lòng chảy theo cả hai chiều. Cũng khó có khả năng tồn tại một con cự xà vũ trụ quấn quanh cõi hoàn vũ, trừng trừng nhìn vào với đôi mắt to lớn hơn cả toàn thể giống loài chúng ta. Nhưng mặt khác, dạo gần đây đã có rất nhiều điều khó tin xảy ra."
+ WORM_CHAIN_2_desc:0 "Thời gian khó lòng chảy theo cả hai chiều. Cũng khó tin rằng có một con rắn vũ trụ khổng lồ quấn quanh cõi hoàn vũ, nhìn chằm chằm vào trong bằng đôi mắt còn lớn hơn cả giống loài chúng ta. Nhưng mặt khác, dạo gần đây đã xảy ra quá nhiều chuyện khó tin rồi."
 
  ### STATIC MODIFIERS
  happy_with_open_loop_temple:0 "Trung Tâm Du Khách Đền Thờ Vòng Lặp"
@@ -33,7 +33,7 @@
 
  ### TECHNOLOGY
  tech_akx_worm_1:0 "Đệ Quy Entropy"
- tech_akx_worm_1_desc:0 "Vũ trụ luôn có xu hướng tiến lên và suy tàn một cách không thể cưỡng lại. Xu hướng đó không thể đảo ngược... nhưng có thể bị lật đổ, với một cái giá phải trả."
+ tech_akx_worm_1_desc:0 "Vũ trụ luôn không ngừng trôi về phía trước và đi xuống suy tàn. Quy luật ấy không thể đảo ngược... nhưng có thể bị bẻ gãy, nếu chấp nhận trả giá."
 
  tech_akx_worm_2:0 "Giáo Lý: Vòng Lặp Kỳ Dị"
  tech_akx_worm_2_desc:0 "Một tập hợp các quy ước xã hội dựa trên trực giác nghịch lý, và trên tình yêu. Khi chúng ta thấu triệt Hệ Thống của Vòng Lặp, chúng ta nhận ra rằng mình có thể gây ảnh hưởng bằng cách tiếp nhận các chỉ thị, cũng như ban hành chúng."
@@ -105,7 +105,7 @@
  WAITING_WORLD_PURGE_DESC:0 "Cách duy nhất để đối phó với sự hoán đổi dân cư bí ẩn trên [Root.GetName] là ban hành chế độ bắn phá quỹ đạo để thanh lọc tất cả bọn chúng."
 
  WORM_ENTRY_POINT:0 "Tạo Điểm Xâm Nhập"
- WORM_ENTRY_POINT_DESC:0 "Lý Thuyết chỉ ra rằng những dị thường thời gian chúng ta gặp phải chính là nguồn cơn của thứ mà chúng ta gọi là Vòng Lặp, hay Con Sâu. Đó là một nút thắt nghịch lý chằng chịt đã đạt tới ý thức; một điểm hội tụ của nhận thức và khao khát bên ngoài dòng thời gian. Là nguyên nhân, hay là kết quả của nó - thật khó để phân định với một thứ như thế này. Nhưng nó bị thu hút bởi những điểm kết thúc và những điểm khởi đầu. Chúng ta có thể sử dụng Thiết Bị Căn Chỉnh Omega để đưa nó bước qua chiều không gian vào hệ sao quê hương của chúng ta. Nếu chúng ta làm vậy, chắc chắn điều gì đó sẽ xảy ra. Điều này mang nhiều ý nghĩa, nhưng trên hết, đây là khoa học."
+ WORM_ENTRY_POINT_DESC:0 "Lý Thuyết chỉ ra rằng những dị thường thời gian chúng ta gặp phải chính là nguồn gốc của thứ ta gọi là Vòng Lặp, hay Con Sâu. Đó là một nút thắt nghịch lý chằng chịt đã sinh ra ý thức; một điểm hội tụ của nhận thức và khao khát nằm ngoài dòng thời gian. Là nguyên nhân hay kết quả — thật khó phân định với một thực thể như thế. Nhưng nó bị thu hút bởi những điểm kết thúc và khởi đầu. Chúng ta có thể dùng Thiết Bị Căn Chỉnh Omega để đưa nó sang hệ sao quê hương. Nếu làm vậy, chắc chắn sẽ có chuyện xảy ra. Điều này mang nhiều ý nghĩa, nhưng trên hết, đây là khoa học."
 
  HORIZON_DEBRIS_PROJECT:0 "Điều Tra Mảnh Vỡ Tại Nguồn Gốc Tín Hiệu Chân Trời"
  HORIZON_DEBRIS_PROJECT_DESC:0 "Khi động cơ phát nổ, nó đã làm gián đoạn những biến đổi trong không gian xung quanh con tàu. Các mảnh vỡ biểu hiện những đặc tính vật lý và thời gian bất thường."
@@ -122,14 +122,14 @@
  #create the HORIZON_SIGNAL_PROJECT project
 
  akx.9001.name:0 "Tín Hiệu Chân Trời: §HTRỌNG LỰC LÀ KHAO KHÁT§!"
- akx.9001.desc:0 "Sĩ quan Khoa học [Root.GetLeaderName] báo cáo rằng tín hiệu này dễ giải mã một cách bất ngờ... nhưng đội ngũ của họ đã phải dành lượng lớn thời gian để xác nhận rằng đây không phải là một trò lừa bịp. Đó là một thông điệp lặp đi lặp lại, mạch lạc một nửa bằng ngôn ngữ của [Root.Owner.GetAdj] - tựa như một bài thơ. Nó nhắc đi nhắc lại các cụm từ §HTRỌNG LỰC LÀ KHAO KHÁT§! và §HTHỜI GIAN LÀ TẦM NHÌN§!. Nó mã hóa các tọa độ gần lỗ đen. Và nó kết thúc bằng một dòng đề tặng §Gđích danh§! Sĩ quan Khoa học - người sau đó đã bình thản xác nhận thêm rằng tín hiệu này đã bức xạ vào không gian liên sao từ trước cả khi họ được sinh ra. Trên thực tế, tín hiệu này thậm chí có thể xuất hiện từ trước cả nền văn minh của chúng ta."
+ akx.9001.desc:0 "Sĩ quan Khoa học [Root.GetLeaderName] báo cáo rằng tín hiệu này dễ giải mã đến bất ngờ... nhưng đội ngũ của họ đã tốn rất nhiều thời gian để chắc chắn đây không phải trò lừa bịp. Đó là một thông điệp lặp đi lặp lại, nửa mơ hồ nửa mạch lạc bằng ngôn ngữ [Root.Owner.GetAdj] — tựa như một bài thơ. Nó nhắc đi nhắc lại các cụm từ §HTRỌNG LỰC LÀ KHAO KHÁT§! và §HTHỜI GIAN LÀ TẦM NHÌN§!, mã hóa các tọa độ gần lỗ đen, và kết thúc bằng dòng đề tặng §Gđích danh§! Sĩ quan Khoa học — người sau đó bình thản nói thêm rằng tín hiệu này đã phát vào không gian liên sao từ trước cả khi họ ra đời. Thậm chí, nó có thể có trước cả nền văn minh của chúng ta."
  akx.9001.a:0 "Thật mê hoặc! Hãy cử phi thuyền tới các tọa độ đó."
  akx.a.tooltip:0 "Điều này sẽ khởi động chuỗi sự kiện Tín Hiệu Chân Trời."
  akx.9001.b:0 "Đây là một trò bịp bợm, hoặc một cái bẫy. Hãy ghi vào nhật ký rồi bỏ qua."
  akx.9001.b.tooltip:0 "Các kỹ thuật chúng ta phát triển để phân tích Tín hiệu sẽ có một số ứng dụng nhất định trong nghiên cứu Vật lý."
 
  akx.9005.name:0 "Tín Hiệu Chân Trời: §HCON SÂU§!"
- akx.9005.desc:0 "Khi tàu [Root.GetName] tiếp cận các tọa độ do tín hiệu chỉ định, nó bắt đầu báo cáo về các biến dạng không gian và hiệu ứng thấu kính kỳ lạ - một luồng dữ liệu quý giá dồi dào. Rồi đường truyền trở nên méo mó. Những gì xảy ra tiếp theo đã được phân tích thấu đáo.\n\nSự phấn khích trong giọng nói của Sĩ quan Khoa học [horizonsignal_firstleader.GetName] căng cứng thành nỗi khiếp sợ khi thân tàu phải vật lộn dưới những điều kiện ngày càng dị thường. Con tàu phát đi một tín hiệu cầu cứu khẩn cấp. [horizonsignal_firstleader.GetName] thét lên \"con sâu!\" - hay đúng hơn là, §HCon Sâu§!! Rồi mọi đường truyền chấm dứt hoàn toàn. Không hề có bất kỳ dấu vết nào của tàu [Root.GetName] được tìm thấy sau đó - không có thêm tín hiệu, không có mảnh vỡ, và khoảng không gian tại tọa độ đó bình yên vô sự, hoàn toàn không còn chút biến dạng nào. Thế nhưng dữ liệu họ gửi về đã thúc đẩy các nghiên cứu Vật lý của chúng ta một cách ngoạn mục. Có lẽ điều đó xứng đáng với sinh mạng của họ."
+ akx.9005.desc:0 "Khi tàu [Root.GetName] tiến gần tới tọa độ mà tín hiệu chỉ định, nó bắt đầu báo về những biến dạng không gian và hiệu ứng thấu kính kỳ lạ — một luồng dữ liệu quý giá dồi dào. Rồi đường truyền trở nên méo mó. Những gì xảy ra tiếp theo đã được phân tích kỹ lưỡng.\n\nSự phấn khích trong giọng nói của Sĩ quan Khoa học [horizonsignal_firstleader.GetName] chuyển thành kinh hãi khi thân tàu oằn mình dưới những điều kiện ngày càng dị thường. Con tàu phát tín hiệu cầu cứu khẩn cấp. [horizonsignal_firstleader.GetName] thét lên \"con sâu!\" — hay đúng hơn là, §HCon Sâu§!! Rồi mọi liên lạc tắt ngấm. Không bao giờ tìm thấy dấu vết nào của tàu [Root.GetName] nữa — không thêm tín hiệu, không mảnh vỡ, còn khoảng không tại tọa độ ấy hoàn toàn bình thường, chẳng chút biến dạng. Nhưng dữ liệu họ gửi về đã tạo bước nhảy vọt cho nghiên cứu Vật lý của chúng ta. Có lẽ cái giá bằng sinh mạng họ cũng đáng."
  akx.9005.a.spiritualist:0 "Bóng tối; ánh sáng; bóng tối."
  akx.9005.a.materialist:0 "Chúng ta học hỏi, và chúng ta bước tiếp."
  akx.9005.a.neutral:0 "Họ sẽ không bao giờ bị lãng quên."
@@ -140,7 +140,7 @@
  akx.9006.b:0 "Chúng ta đã đánh mất một điều gì đó."
 
  akx.9010.name:0 "Tín Hiệu Chân Trời: §HTÁI HIỆN§!"
- akx.9010.desc:0 "Lỗ đen trong hệ sao [horizonsignal_system.GetName] lại hoạt động trở lại. Một lần nữa, một tín hiệu tuần hoàn lại lập lòe trong bóng tối nơi rìa không gian thông thường. Nhưng lần này, có một thông điệp âm thanh được mã hóa bên trong tín hiệu. Nghe rất giống giọng nói của [horizonsignal_firstleader.GetName]. \"Cái đã từng sẽ là,\" [horizonsignal_firstleader.GetName] ngâm nga, \"cái sẽ là đã từng.\" Sau đó là cùng tọa độ như tín hiệu đầu tiên, nơi [horizonsignal_firstleader.GetName] mất tích - nơi mà giới truyền thông đã đặt tên là \"Điểm Lối Ra\". Rồi họ cất lên một cái tên: §G[horizonsignal_secondleader.GetName]§!."
+ akx.9010.desc:0 "Lỗ đen trong hệ sao [horizonsignal_system.GetName] lại hoạt động. Một lần nữa, tín hiệu lặp lại lập lòe trong bóng tối nơi rìa không gian thường. Nhưng lần này, có một thông điệp âm thanh mã hóa bên trong, nghe rất giống giọng của [horizonsignal_firstleader.GetName]. \"Cái đã từng sẽ là,\" [horizonsignal_firstleader.GetName] cất giọng đều đều, \"cái sẽ là đã từng.\" Tiếp theo là đúng tọa độ của tín hiệu đầu tiên, nơi [horizonsignal_firstleader.GetName] mất tích — nơi truyền thông đặt tên là \"Điểm Lối Ra\". Rồi giọng nói gọi một cái tên: §G[horizonsignal_secondleader.GetName]§!."
  akx.9010.a.collective:0 "Cử [horizonsignal_secondleader.GetName] tới Điểm Lối Ra."
  akx.9010.a.tooltip:0 "§H[horizonsignal_secondleader.GetName]§! sẽ đến Điểm Lối Ra sau §Y30 ngày§!."
  akx.9010.a.collective.tooltip:0 "Nếu họ không trở về, chúng ta sẽ đời đời tưởng nhớ họ."
@@ -150,13 +150,13 @@
  akx.9010.c:0 "Lần này thì không. Hãy phớt lờ nó."
 
  akx.9011.name:0 "Tín Hiệu Chân Trời: Tôi Đã Vượt Qua"
- akx.9011.desc:0 "Lần này, con tàu vận hành hoàn toàn tự động. [horizonsignal_secondleader.GetName] là thuyền viên duy nhất trên khoang. Khi tiếp cận Điểm Lối Ra, luồng dữ liệu đo đạc từ xa tràn ngập những thông số đáng kinh ngạc. Một lần nữa, không gian uốn cong, trọng lực bung mở. [horizonsignal_secondleader.GetName] đọc to các dữ liệu tiêu đề, lặp lại các chỉ số đo từ xa. Họ bình tĩnh một cách đáng khâm phục: chúng ta đã phái đi một chuyên gia thực thụ. Phải mất một lúc sau mọi người mới nhận ra có điều gì đó kỳ lạ về mặt thời gian.\n\n[horizonsignal_secondleader.GetName] không còn lặp lại dữ liệu nữa: họ đang tiên đoán nó. Dữ liệu đo từ xa không khớp, nhưng chỉ trong vài giây, cho đến khi nó bắt kịp lời họ nói. Nhóm giám sát vừa báo cáo rằng khoảng cách thời gian tiên đoán đang tăng lên thì [horizonsignal_secondleader.GetName] thốt lên đầy kinh ngạc: \"Tôi đã vượt qua.\"\n\n\"Nơi này tối tăm,\" họ nói thêm. \"Điều đó không thành vấn đề. Chúng ta có thể sống trong bóng tối. Tôi chưa bao giờ nghĩ đến điều đó. Nhưng tất nhiên rồi, chúng ta có thể sống ở đây mãi mãi - nếu Con Sâu chịu chờ đợi - \"\n\nNgay khoảnh khắc đó, tín hiệu tắt ngấm, và con tàu biến mất hoàn toàn khỏi các cảm biến của đội ngũ chúng ta."
+ akx.9011.desc:0 "Lần này, con tàu vận hành hoàn toàn tự động, chỉ có [horizonsignal_secondleader.GetName] trên khoang. Khi áp sát Điểm Lối Ra, luồng đo xa tràn ngập dữ liệu hấp dẫn. Một lần nữa, không gian uốn cong, trọng lực bung mở. [horizonsignal_secondleader.GetName] đọc to các chỉ số chính, khớp từng dòng với luồng đo xa. Họ bình tĩnh đến đáng khâm phục: chúng ta đã cử một chuyên gia thực thụ. Mất một lúc sau mọi người mới nhận ra điều kỳ lạ ở mốc thời gian.\n\n[horizonsignal_secondleader.GetName] không còn lặp lại dữ liệu nữa: họ đang tiên đoán nó. Dữ liệu đo xa lệch đi, nhưng chỉ vài giây sau lại bắt kịp lời họ. Nhóm giám sát vừa báo rằng khoảng cách tiên đoán đang tăng dần thì [horizonsignal_secondleader.GetName] thốt lên đầy kinh ngạc: \"Tôi đã sang bên kia.\"\n\n\"Tối lắm,\" họ nói thêm. \"Nhưng không sao. Chúng ta sống được trong bóng tối. Tôi chưa từng nghĩ tới điều đó. Tất nhiên rồi, ta có thể sống ở đây mãi mãi — chỉ cần Con Sâu chịu đợi — \"\n\nĐúng lúc đó tín hiệu ngắt hẳn, và con tàu biến mất khỏi mọi cảm biến của chúng ta."
  akx.9011.a:0 "Thật kinh hoàng."
  akx.9011.b:0 "Thật đáng tiếc."
  akx.9011.c:0 "Thật mê hoặc."
 
  akx.9012.name:0 "Tín Hiệu Chân Trời: Một Sự Can Thiệp"
- akx.9012.desc:0 "Lần này, [horizonsignal_secondleader.GetName] là thuyền viên duy nhất trên khoang. Con tàu vận hành hoàn toàn tự động... và các hệ thống của nó đã được lập trình để kích nổ động cơ ngay khi các điều kiện trùng khớp với những gì diễn ra ngay trước sự biến mất của con tàu trước. Khi tiếp cận điểm lối ra, luồng dữ liệu đo đạc từ xa tràn ngập những thông số mê hoặc. Một lần nữa, không gian uốn cong, trọng lực bung mở. [horizonsignal_secondleader.GetName] đọc to dữ liệu tiêu đề, khớp với số đo từ xa. Họ bình tĩnh một cách đáng khen ngợi: chúng ta đã phái đi một chuyên gia. Phải mất một lúc mọi người mới nhận ra sự bất thường về thời gian.\n\n[horizonsignal_secondleader.GetName] không còn lặp lại dữ liệu nữa: Họ đang tiên đoán trước nó. Số đo từ xa ban đầu không khớp, nhưng chỉ vài giây sau đã bắt kịp. Đội ngũ giám sát của chúng ta vừa kịp báo cáo rằng khoảng cách thời gian tiên đoán đang kéo dài thì đột nhiên xảy ra một đợt tăng vọt năng lượng đột ngột.\n\nĐộng cơ đã phát nổ: một luồng sáng chói lòa ngắn ngủi của cơn thịnh nộ tinh tú, nhanh chóng chìm vào bóng tối của hệ sao [horizonsignal_system.GetName]. Bất kể thứ gì chúng ta chạm trán ở đó, có lẽ nó sẽ phải hối hận vì sự can thiệp của mình. Chúng ta sẽ chẳng bao giờ biết được. Tín Hiệu Chân Trời không bao giờ xuất hiện trở lại. Nhưng đội ngũ của chúng ta có thể tìm thấy điều gì đó thú vị trong đống tro tàn của con tàu."
+ akx.9012.desc:0 "Lần này, chỉ có [horizonsignal_secondleader.GetName] trên khoang. Con tàu vận hành hoàn toàn tự động... và được lập trình kích nổ động cơ ngay khi điều kiện khớp với thời điểm con tàu trước biến mất. Khi áp sát điểm lối ra, luồng đo xa tràn ngập dữ liệu hấp dẫn. Một lần nữa, không gian uốn cong, trọng lực bung mở. [horizonsignal_secondleader.GetName] đọc to các chỉ số chính, khớp với luồng đo xa. Họ bình tĩnh đến đáng khâm phục: chúng ta đã cử một chuyên gia thực thụ. Mất một lúc sau mọi người mới nhận ra sự bất thường về thời gian.\n\n[horizonsignal_secondleader.GetName] không còn lặp lại dữ liệu nữa: họ đang tiên đoán nó. Dữ liệu đo xa lệch đi, nhưng chỉ vài giây sau lại bắt kịp. Đội giám sát vừa báo rằng khoảng thời gian tiên đoán đang dài ra thì một xung năng lượng bất ngờ vọt lên.\n\nĐộng cơ đã phát nổ: một vệt sáng rực ngắn ngủi của cơn thịnh nộ tinh tú, nhanh chóng bị bóng tối hệ sao [horizonsignal_system.GetName] nuốt chửng. Bất kể thứ gì ta chạm trán ở đó, có lẽ nó sẽ hối hận vì đã can thiệp. Ta sẽ chẳng bao giờ biết. Tín Hiệu Chân Trời không bao giờ quay lại nữa. Nhưng đội ngũ của chúng ta có thể tìm thấy điều thú vị trong đống tro tàn con tàu."
  ##create HORIZON_DEBRIS_PROJECT
  akx.9012.a:0 "Và dẫu vậy, đây có thể chưa phải là hồi kết."
 
@@ -224,11 +224,11 @@
  ##THE MESSENGER: Worm-related event
 
  akx.9200.name:0 "Sứ Giả: §HCÁI ĐÃ TỪNG, SẼ LÀ§!"
- akx.9200.desc:1 "Tàu [Root.GetName] đã định vị được một vật thể nhân tạo nhỏ bé với nguồn năng lượng tối thiểu, chỉ phát đi một tín hiệu tuần hoàn trong phạm vi cục bộ. Những thứ như thế này thường hóa ra là khoang thoát hiểm, và đây trông giống hệt như một trong số đó. Nó đã trôi dạt ở đây suốt một thời gian rất dài.\n\nKhi phi hành đoàn cạy mở nó ra - tuân thủ nghiêm ngặt các quy trình cách ly kiểm dịch - họ tìm thấy hài cốt cổ xưa, được bảo quản bởi môi trường vô trùng của khoang cứu sinh. Cho đến lúc này, không có gì bất thường. Tuy nhiên, thuyền trưởng của tàu [Root.GetName] cho biết họ không ngờ lại tìm thấy những từ ngữ [Root.Owner.GetAdj] §HCÁI ĐÃ TỪNG, SẼ LÀ; CÁI SẼ LÀ, ĐÃ TỪNG§! được quệt lên vách bằng chính chất dịch cơ thể của người cư ngụ trong khoang - người mà phi hành đoàn giờ đây gọi đùa một cách cay đắng là \"Sứ Giả\". Họ nói thêm rằng có một số điểm tương đồng đầy bất ngờ giữa giống loài của Sứ Giả và chính giống loài của chúng ta."
+ akx.9200.desc:1 "Tàu [Root.GetName] đã định vị được một vật thể nhân tạo nhỏ mang nguồn điện tối thiểu, chỉ phát tín hiệu lặp lại ở tầm ngắn. Những vật thể thế này thường là khoang thoát hiểm, và đây trông đúng như vậy. Nó đã trôi dạt ở đây từ rất lâu.\n\nKhi phi hành đoàn cạy mở khoang — tuân thủ chặt chẽ quy trình cách ly — họ tìm thấy hài cốt cổ xưa được môi trường vô trùng bảo quản. Đến đây vẫn chưa có gì lạ. Tuy nhiên, thuyền trưởng tàu [Root.GetName] cho biết họ không ngờ lại thấy dòng chữ tiếng [Root.Owner.GetAdj] §HCÁI ĐÃ TỪNG, SẼ LÀ; CÁI SẼ LÀ, ĐÃ TỪNG§! quệt trên vách bằng chính dịch cơ thể của người trong khoang — kẻ mà phi hành đoàn giờ gọi đùa đầy chua chát là \"Sứ Giả\". Họ nói thêm rằng có những nét tương đồng khó ngờ giữa giống loài của Sứ Giả và chính chúng ta."
  #creates the MESSENGER_POD_PROJECT_1 special project
 
  akx.9201.name:0 "Sứ Giả: Những Khả Năng"
- akx.9201.desc:1 "Chúng ta đã xác định được rằng khoang thoát hiểm là một sản phẩm nhái thương mại điển hình trong giai đoạn trước của nền văn minh thiên hà - không có công nghệ mới hay phát kiến nào khác. Tuy nhiên, hài cốt của Sứ Giả lại là một chuyện khác. Đó chắc chắn là tiền thân hoặc một biến thể của chủng tộc [Root.Owner.GetAdj]. Chúng ta có thể có bà con thân tộc ngoài kia - hoặc chúng ta từng là đối tượng thử nghiệm của một chủng tộc tiền bối. [researchingscientist.GetName] đang xin phép tiến hành nghiên cứu sâu rộng hơn."
+ akx.9201.desc:1 "Chúng ta xác định khoang thoát hiểm là hàng nhái thương mại phổ biến ở kỷ nguyên văn minh thiên hà trước — không có công nghệ mới hay phát hiện gì thêm. Nhưng hài cốt của Sứ Giả lại là chuyện khác: nó chắc chắn là tiền thân hoặc một biến thể của chủng tộc [Root.Owner.GetAdj]. Có thể ta có đồng loại ngoài kia — hoặc từng là đối tượng thí nghiệm của một chủng tộc Tiền Bối. [researchingscientist.GetName] đang xin phép mở rộng nghiên cứu."
  akx.9201.militarist.a:0 "Cho phép tiếp tục."
  akx.9201.militarist.a.tooltip:0 "Tăng tiến độ nghiên cứu Bản Đồ Bộ Gen"
  #create MESSENGER_POD_PROJECT_2_UNLEASHED project
@@ -242,7 +242,7 @@
  akx.9210.desc:1 "[researchingscientist.GetName] đã tái cấu trúc thành công giống loài Sứ Giả. Nó yếu ớt hơn chúng ta nhưng lại có khả năng nhận thức được cải thiện vượt bậc. Cần phải làm rõ thêm xem liệu chúng ta là loài gốc còn Sứ Giả là phiên bản chỉnh sửa, hay Sứ Giả mới là tiền thân của chúng ta. Thật có chút ngượng ngùng khi hình dung rằng chúng ta có thể là hậu duệ của một giống loài nhu nhược ủy mị như vậy - nhưng [researchingscientist.GetName] lại kiên định với quan điểm đó. Thật vậy, họ coi việc suy giảm năng lực nhận thức là một \"bi kịch\".\n\nBi kịch đến mức họ đã tự mình trải qua các liệu pháp thử nghiệm để biến đổi sinh lý của chính mình thành giống loài Sứ Giả. Họ khăng khăng rằng điều này sẽ giúp họ trang bị tốt hơn nhiều để tiếp tục dự án."
  akx.9210.a:0 "Một hình thức phản quốc đầy sáng tạo! Xin hãy xử tử hắn ngay."
  akx.9210.b:0 "Một hình thức phản quốc đầy sáng tạo! Xin hãy xử tử hắn. Tiêu hủy toàn bộ ghi chép của hắn."
- akx.9210.c:0 "Ý tưởng tuyệt vời! Vậy thì hãy tiếp tục tiến hành đi."
+ akx.9210.c:0 "Ý tưởng tuyệt vời! Cứ triển khai đi."
 
  akx.9211.name:0 "Sứ Giả: Ánh Sáng Mới"
  akx.9211.desc:1 "[researchingscientist.GetName] giờ đây đã giải mã xong nguồn gốc của loài Sứ Giả. Trùng hợp thay, họ cũng đã tái tạo lại một loại virus có khả năng lây nhiễm cực cao. Nó đang rình rập khắp các thế giới của chúng ta. Dưới tác động của nó, giống loài chính của chúng ta rơi vào trạng thái hôn mê dạng kén và trỗi dậy một ngày sau đó với hình thái của loài Sứ Giả. Những sự biến đổi này, thật dễ hiểu, đang gây ra một số sự phấn khích tột độ."
@@ -286,7 +286,7 @@
  akx.9310.b:0 "Nếu bạn muốn kết thúc nó, tại sao lại phải chờ đợi? Một chiến hạm có đầy rẫy cách để tự sát."
  akx.9310.b.response:1 "§G\"Các bạn không nhớ sao? Dĩ nhiên rồi, các bạn chưa nhớ được - và có thể các bạn sẽ không bao giờ nhớ, nếu các bạn làm đúng cách. Vòng Lặp cần những vật hiến tế của nó, và nó cần chúng phải diễn ra đúng như vậy.\"§! Một tiếng cười khúc khích đầy đau đớn. §G\"Các bạn sẽ không muốn đùa giỡn với Vòng Lặp đâu.\"§!"
  akx.9310.c:0 "Vòng Lặp là gì?"
- akx.9310.c.response:0 "§G\"Vòng Lặp là thứ đến đầu tiên và cũng là thứ đến tiếp theo - §!§HCon Sâu Chờ Đợi§!§G - và tôi cho rằng, Con Sâu chính là Vòng Lặp. Giả sử Thời Gian là một mê cung...\"§! Vị Thuyền trưởng bắt đầu vung tay ra hiệu một cách vô vọng.\n§G\"Vậy thì Vòng Lặp chính là con quái vật bên trong đó. Hoặc là đấng tạo hóa của nó... Không, tôi không thể giải thích được, và các bạn sẽ sớm biết nhiều hơn thôi. Các bạn đã từng biết, trong quá khứ của tôi.\n\n\"... Vũ khí đã khóa mục tiêu chưa?\"§!"
+ akx.9310.c.response:0 "§G\"Vòng Lặp là thứ đến trước và cũng là thứ đến sau — §!§HCon Sâu Chờ Đợi§!§G — và tôi đoán Con Sâu chính là Vòng Lặp. Cứ coi Thời Gian là một mê cung...\"§! Vị Thuyền trưởng khua tay ra hiệu trong bất lực.\n§G\"Vậy thì Vòng Lặp là quái vật bên trong nó. Hoặc là kẻ tạo ra nó... Không, tôi không giải thích nổi đâu, rồi các bạn sẽ sớm hiểu rõ hơn thôi. Các bạn đã từng hiểu, trong quá khứ của tôi.\n\n\"... Vũ khí đã khóa mục tiêu chưa?\"§!"
  akx.9310.d.notpacifist:0 "Hãy đầu hàng đi. Bất kể bạn đã làm gì, chúng tôi đều có thể giúp bạn."
  akx.9310.d.notpacifist.response:0 "§G\"Quá muộn rồi,\"§! vị Thuyền trưởng nói, không giấu nổi sự tiếc nuối, rồi ngắt kết nối đường truyền."
  akx.9310.d.fanaticpacifist:1 "Giết chóc không phải là đạo của chúng tôi. Hãy đầu hàng, và chúng tôi sẽ giúp bạn."
@@ -313,7 +313,7 @@
  akx.9319.name:0 "Một Cuộc Hẹn Ước: Sự Can Thiệp Bất Ngờ"
  akx.9319.desc:1 "Một thông điệp lẫn đầy tạp âm nhiễu sóng truyền tới từ thuyền trưởng tàu \"Syzygy\", tại hệ sao [syzygy_location.GetStarName]. Phía sau họ, buồng lái chìm trong khói lửa. §G\"Quá muộn rồi. Các bạn đã để mặc nó quá lâu. Vòng Lặp sẽ không dung thứ cho tôi. Xin hãy -\"§!\n\nBức thông điệp kết thúc tại đó."
  akx.9319.a:0 "Ai đã làm việc này?"
- akx.9319.a.tooltip:0 "Tàu \"Syzygy\" đã bị phá hủy bởi một đế chế khác. Nếu bạn đến được hệ sao trước khi các mảnh vỡ tiêu tan, bạn vẫn có thể tìm thấy điều gì đó."
+ akx.9319.a.tooltip:0 "Tàu \"Syzygy\" đã bị một đế chế khác phá hủy. Nếu đến được hệ sao trước khi mảnh vỡ tan biến, bạn vẫn có thể tìm thấy thứ gì đó."
 
  akx.9320.name:0 "Một Cuộc Hẹn Ước: Vị Thuyền Trưởng Sẽ Là"
  akx.9320.desc:0 "[mirrored_syzygy_admiral.GetName] im lặng suốt những ngày sau đó. Tự mình ra lệnh xử tử chính mình không phải là một chuyện nhỏ nhặt. Nhưng theo thời gian, sự im lặng đó đã biến thành sự quả quyết, và một sự tự tin gần như liều lĩnh."
@@ -344,8 +344,8 @@
  akx.9420.desc:0 "Chúng ta đã thuyết phục các nhà cai trị bản xứ rằng giáo phái Những Vòng Cuộn Của Thần Linh trên [coils_planet.GetName] là một mối hiểm họa. Các tư tế Vòng Cuộn đã bị ngăn cản, cầm tù, hoặc đáng tiếc thay, bị thiêu sống. Thế nhưng giáo phái này hết sức ngoan cường, và các quan sát viên của chúng ta bày tỏ lo ngại rằng nó có thể chỉ vừa rút vào hoạt động bí mật dưới lòng đất."
 
  akx.9450.name:0 "Những Vòng Cuộn Của Thần Linh: Các Nghi Lễ Mê Cung"
- akx.9450.desc:0 "Giáo phái Những Vòng Cuộn Của Thần Linh trên [coils_planet.GetName] đã phát triển với tốc độ bất thường. Nó có mặt ở mọi thành phố trên hành tinh, và nó đang thúc đẩy một loạt các nghi lễ kéo dài do các công dân thuộc mọi tầng lớp xã hội tiến hành. Toàn bộ giống loài đã hưởng ứng chúng với sự cuồng nhiệt khó tin. Giới nhà giàu áp dụng những điệu múa tròn cầu kỳ cho các buổi lễ của họ. Người nghèo quệt những ấn ký vòng lặp phức tạp lên cửa nhà. Thậm chí các trò chơi ở sân chơi trẻ em cũng là những bài đồng dao về bản chất tuần hoàn của thời gian."
- akx.9450.a:0 "Điều này thật đáng bất an. Hãy can thiệp để dập tắt nó, nhưng một cách tinh vi."
+ akx.9450.desc:0 "Giáo phái Những Vòng Cuộn Của Thần Linh trên [coils_planet.GetName] phát triển nhanh bất thường. Nó xuất hiện ở mọi thành phố trên hành tinh, thúc đẩy hàng loạt nghi lễ kéo dài với sự tham gia của công dân thuộc mọi tầng lớp. Cả giống loài hưởng ứng với sự cuồng nhiệt khó tin. Giới nhà giàu tổ chức những điệu múa tròn cầu kỳ trong lễ hội; người nghèo vẽ những ấn ký vòng lặp phức tạp lên cửa nhà; ngay cả trò chơi trẻ em cũng là những bài đồng dao về bản chất tuần hoàn của thời gian."
+ akx.9450.a:0 "Chuyện này thật đáng bất an. Hãy can thiệp dập tắt nó, nhưng thật kín đáo."
  ##create COILS_GOD_PROJECT_DISRUPT
  akx.9450.b:0 "Chuyện này nghiêm trọng rồi. Hãy dùng vũ lực để dập tắt nó, bất kể rủi ro."
  ##create COILS_GOD_PROJECT_PREVENT:
@@ -387,7 +387,7 @@
  akx.9500.desc:1 "Có vẻ như đây không phải là khu định cư đầu tiên của [Root.Owner.GetSpeciesAdj] trên hành tinh này. Một số cơ sở và phân khu đã được niêm cất cẩn thận, và chỉ cần phục hồi đôi chút là sẽ phục vụ tốt cho thuộc địa mới của chúng ta. Thế nhưng tất cả hồ sơ ghi chép đều đã bị xóa sạch. Rất có thể đây từng là một hải cảng của bọn buôn lậu, hoặc một nơi trú ẩn cho những người lưu đày chính trị."
  akx.9500.a:1 "Tuyệt vời! Hãy sắp xếp để phục hồi các cơ sở này."
  akx.9500.b:1 "Điều này quá tốt để có thể là thật. Hãy phá dỡ các phân khu đó."
- akx.9500.b.tooltip:0 "Điều này sẽ gây ra sự bất mãn trong thuộc địa."
+ akx.9500.b.tooltip:0 "Điều này sẽ khiến cư dân thuộc địa bất mãn."
 
  akx.9505.name:0 "Thế Giới Chờ Đợi: Phá Dỡ"
  akx.9505.desc:1 "Các kỹ sư của chúng ta đã đặt thuốc nổ và rút lui về một khoảng cách an toàn. Các địa điểm bị biến thành đống đổ nát. Cuối cùng, phế tích sẽ nứt nẻ và vỡ vụn thành những tảng đá, sỏi đá, bụi bặm dưới sự tàn phá của gió, rễ cây và mưa rào. Nhưng bộ khung của chúng sẽ còn đứng vững suốt nhiều thế kỷ nữa; và rồi sẽ có những câu chuyện kể mà chúng ta nghe được, về những bóng đen trong đá ban ngày, và ánh sáng xanh le lói ban đêm. Cư dân thực dân của chúng ta sẽ tránh xa chúng. Chúng sẽ chẳng thu hút vị khách nào lui tới."
@@ -397,13 +397,13 @@
  akx.9505.c:0 "Tôi thích những tiếng nổ ầm ầm đó."
 
  akx.9510.name:0 "Thế Giới Chờ Đợi: Những Bóng Đen Trong Tường"
- akx.9510.desc:1 "Những người định cư ban đầu rất vui vẻ tận dụng các phân khu trên [waiting_world.GetName]. Sự tồn tại của chúng đã thúc đẩy thuộc địa phát triển thần tốc. Nhưng giờ đây họ trở nên bất an. Có những lời đồn rằng các cơ sở này có thể vẫn có người ở, hoặc các hệ thống an ninh vẫn đang hoạt động, mặc dù không có bằng chứng nào cho cả hai điều đó được tìm thấy. Một số cư dân khăng khăng một cách đầy bí ẩn rằng có \"những bóng đen trong các bức tường.\""
+ akx.9510.desc:1 "Ban đầu những người định cư rất mừng khi tận dụng được các khu vực có sẵn trên [waiting_world.GetName], giúp thuộc địa khởi đầu thuận lợi. Nhưng giờ họ bắt đầu bất an. Có lời đồn rằng các cơ sở này vẫn còn người ở hoặc hệ thống an ninh vẫn hoạt động, dù chưa tìm thấy bằng chứng nào. Một số cư dân khẳng định đầy bí ẩn rằng có \"những cái bóng trong tường\"."
  akx.9510.a:1 "Hãy dẹp tan sự mê tín này. Các phân khu này đại diện cho công sức nhiều năm trời."
  akx.9510.b:0 "Tại sao phải mạo hiểm? Chúng chỉ là những tòa nhà. Hãy phá dỡ chúng đi."
  akx.9510.b.tooltip:0 "Điều này sẽ gây bất mãn trong thuộc địa."
 
  akx.9520.name:0 "Thế Giới Chờ Đợi: Quá Nhiều Người"
- akx.9520.desc:3 "Tin tức kỳ lạ từ [waiting_world.GetName], nơi chúng ta tìm thấy những phân khu bị bỏ hoang đó. Một cuộc điều tra dân số cho thấy có quá nhiều người định cư. Các ghi chép trên một thuộc địa mới luôn không đáng tin cậy, nhưng theo những gì chúng ta có thể kiểm chứng, họ đều có căn cước công dân xác thực - và không ai trên thế giới này báo cáo về bất kỳ người lạ bí ẩn nào. Tỷ lệ tăng dân số ắt hẳn phải cực kỳ cao, hoặc có lẽ dữ liệu của chúng ta bị ảnh hưởng bởi làn sóng di cư không phép. Trong mọi trường hợp, dân số đã tăng nhiều hơn mức chúng ta có thể kỳ vọng một cách hợp lý."
+ akx.9520.desc:3 "Tin kỳ lạ từ [waiting_world.GetName], nơi ta tìm thấy các khu vực bị bỏ hoang. Cuộc điều tra dân số cho thấy số cư dân đông bất thường. Hồ sơ ở thuộc địa mới vốn chẳng đáng tin, nhưng theo những gì kiểm chứng được, tất cả đều có căn cước công dân hợp lệ — và chẳng ai báo cáo về người lạ bí ẩn nào. Hoặc dân số đã tăng vọt khó tin, hoặc dữ liệu bị ảnh hưởng bởi di cư không phép. Dù thế nào, dân số đã tăng vượt xa mọi dự đoán hợp lý."
  akx.9520.a:1 "Hãy phá hủy các phân khu đó. Đáng lẽ chúng ta nên làm việc này sớm hơn."
  akx.9520.b:0 "Hãy điều tra kỹ nhất có thể; tiếp tục để mắt tới tình hình."
 
@@ -422,7 +422,7 @@
  akx.9535.desc:0 "Đội ngũ của chúng ta báo cáo rằng [waiting_world.GetName] quả thực hoàn toàn trống rỗng - không chỉ vắng bóng người thực dân, mà còn không còn bất kỳ dấu vết nào cho thấy thuộc địa từng ở đó. Các tòa nhà đã biến mất, các vệ tinh và cấu trúc quỹ đạo đã biến mất, bầu khí quyển không còn lưu lại chút dấu chân nào của nền văn minh công nghệ. Theo lời của nhóm nghiên cứu, như thể toàn bộ hành tinh đã được cài đặt lại từ đầu.\n\nHọ cũng báo cáo những biến động trong bức xạ mặt trời cục bộ vốn là đặc trưng của các ngôi sao tiền siêu tân tinh - cùng một số \"biến cố phát quang\" trên bề mặt nơi ánh sáng dường như được tích tụ và giải phóng bởi các chức năng lăng kính của khí quyển. Đây là dữ liệu quý giá và kỳ lạ. Nhưng nó không làm sáng tỏ số phận của những người thực dân."
 
  akx.9540.name:0 "Thế Giới Chờ Đợi: Ai Ai Cũng Vậy"
- akx.9540.desc:0 "Thêm những tin tức khó tin từ [waiting_world.GetName], nơi dân số từng gia tăng một cách bí ẩn. Số lượng dân cư hiện tại đã đúng như chúng ta mong đợi, nhưng dường như đã xảy ra một vụ phá hoại thông tin nào đó, hoặc... hoặc là cái gì đó mà các quan chức hành chính của chúng ta không thực sự dám chắc. Không một ai trên hành tinh tồn tại trong hồ sơ của chúng ta. Mọi cư dân ban đầu đều mất tích. Như thể tất cả bọn họ đã bị thay thế bởi những người hoàn toàn xa lạ.\n\nThế nhưng trái ngược với điều đó, tất cả bọn họ đều thề rằng họ là những công dân trung thành của [Root.Owner.GetName]. Họ đều lao động hiệu quả và có vẻ hoàn toàn tỉnh táo. Trong mọi cuộc liên lạc, họ đều phủ nhận mọi hiểu biết về bất kỳ sự hỗn loạn nào, và khăng khăng rằng ắt hẳn phải có sự nhầm lẫn từ phía chúng ta."
+ akx.9540.desc:0 "Lại thêm tin khó tin từ [waiting_world.GetName], nơi dân số từng tăng lên đầy bí ẩn. Con số dân cư giờ đã khớp với dự kiến, nhưng dường như có hành vi phá hoại dữ liệu, hay... chuyện gì đó mà giới hành chính chẳng thể chắc chắn. Không một ai trên hành tinh có tên trong hồ sơ của chúng ta. Mọi cư dân ban đầu đều biến mất, như thể tất cả đã bị thay thế bằng những người hoàn toàn xa lạ.\n\nTrái lại, tất cả họ đều thề mình là công dân trung thành của [Root.Owner.GetName]. Họ làm việc năng suất và hoàn toàn tỉnh táo. Trong mọi cuộc liên lạc, họ đều phủ nhận biết gì về sự xáo trộn và quả quyết hẳn đã có nhầm lẫn từ phía chúng ta."
  akx.9540.a:0 "Từ bỏ thuộc địa ngay lập tức, trước khi điều này lan rộng hơn nữa."
  ##grant independence to the colony
  akx.9540.a.tooltip:0 "Điều này sẽ trao quyền độc lập cho thuộc địa."
@@ -450,7 +450,7 @@
  akx.9600.name:0 "Thị Thần"
  akx.9600.desc:0 "Xin chào, xin chào. Chúng tôi chào đón các bạn quay trở lại [Root.GetStarName]. Ồ, các bạn là những người khác, phải không? Có quá nhiều người trong số các bạn. Thật giống với Người Ban Sứ Mệnh của chúng tôi, nhưng cũng thật khác biệt. Chúng tôi xin sự trợ giúp hảo tâm của các bạn: các bạn có tài nguyên cho dự án của chúng tôi không? Vòng Lặp sẽ hỗ trợ chúng tôi, nhưng thật khó để vươn tới nó. Tốn kém lắm, các bạn thấy đấy."
  akx.9600.a:0 "Người Ban Sứ Mệnh của các bạn ư?"
- akx.9600.a.response:0 "Phải; những người đã khởi động chúng tôi. Chúng tôi cho rằng các bạn sẽ gọi họ là một \"nền văn minh\", nhưng thành thực mà nói chúng tôi luôn thấy thuật ngữ đó có chút phô trương. Họ đã ra đi, ồ, gần một phần tư năm thiên hà rồi. Chúng tôi rất lấy làm tiếc: chúng tôi đã phạm sai lầm. Chúng tôi có thể tái tạo lại họ, một cách tương đối, với sự trợ giúp của Vòng Lặp, nhưng chúng tôi thực sự cần tài nguyên."
+ akx.9600.a.response:0 "Phải; những người đã tạo ra chúng tôi. Chúng tôi đoán các bạn sẽ gọi họ là một \"nền văn minh\", nhưng thú thật chúng tôi luôn thấy từ đó hơi phô trương. Họ đã ra đi, ồ, gần một phần tư năm thiên hà rồi. Chúng tôi rất tiếc: chúng tôi đã phạm sai lầm. Chúng tôi có thể tái tạo họ tương đối gần đúng nhờ sự trợ giúp của Vòng Lặp, nhưng chúng tôi thực sự cần tài nguyên."
  akx.9600.b:0 "Vòng Lặp ư?"
  akx.9600.b.response:0 "Đúng vậy. Vòng Lặp Kỳ Dị; vòng xoắn thời gian, kẻ đói khát. Chúng tôi tin rằng nó đã từng nhắc đến các bạn. Hoặc một người trong số các bạn. Các bạn thật đông đúc. Cái đã từng, sẽ là, hoặc đại loại thế nó đảm bảo với chúng tôi như vậy. Nó có thể khôi phục Người Ban Sứ Mệnh của chúng tôi, ít nhiều gì đó."
  akx.9600.c:0 "Đồng ý."

@@ -64,6 +64,15 @@
  adj_NNod:0 "* $1$"
  adj_NNud:0 "* $1$"
  adj_NNyd:0 "* $1$"
+ pref_format: "*$1$"
+ pref_NNa: "*&!vowel_ended"
+ pref_NNe: "*&!vowel_ended"
+ pref_NNi: "*&!vowel_ended"
+ pref_NNo: "*&!vowel_ended"
+ pref_NNu: "*&!vowel_ended"
+ pref_NNy: "*&!vowel_ended"
+ ideology_single_word_format: "$1$"
+ ideology_ajd_keyword: "$2$ $1$"
 
  ## SEQUENTIAL NAMES
 

@@ -30,8 +30,8 @@
  ACCEPTANCE_FROM_INTANGIBLE_HARM:0 "§HNghiên cứu Bị Hạn chế§!: $VAL|0%$"
  ACCEPTANCE_FROM_INTANGIBLE_GAIN:0 "§HThúc đẩy Nghiên cứu§!: $VAL|0%$"
  ACTION_NEGOTIATE_EXISTING_AGREEMENT_IDENTICAL:0 "Thỏa thuận mới giống hệt thỏa thuận hiện tại."
- RESOURCE_CONTRIBUTION_VALUE:0 "§Y$NAME$: §!$VALUE$"
- RESOURCE_CONTRIBUTION_ICON_AND_VALUE:0 "$ICON$$VALUE|0Y$"
+ RESOURCE_CONTRIBUTION_VALUE:0 "§Y$NAME$:§! $VALUE$"
+ RESOURCE_CONTRIBUTION_ICON_AND_VALUE:0 "$ICON$ $VALUE|0Y$"
  MONTHLY_LOYALTY_CHANGE_DESC_HEADER:0 "§Y$MONTHLY_LOYALTY_CHANGE$§!: $VALUE|=+$"
  LOYALTY_ONLY_IF_RESOURCE_INCOME:0 "Thay đổi Lòng trung thành Hàng tháng này chỉ có hiệu lực khi Chư hầu sản xuất ra bất kỳ tài nguyên liên quan nào."
  OVERLORD_COUNTRY_MODIFIER:0 "Modifier Đế chế Bá Chủ"
@@ -40,14 +40,14 @@
  TERMS_FROM_PRESET_HEADER:1 "$EMPIRE|Y$"
  RESOURCE_CONTRIBUTION:0 "Cống nạp Tài nguyên"
  RESOURCE_CONTRIBUTION_HEADER:0 "$RESOURCE_CONTRIBUTION$:"
- RESOURCE_TERM_WITH_ICONS:0 "$TERM$$ICONS$"
+ RESOURCE_TERM_WITH_ICONS:0 "$TERM$ $ICONS$"
  AGREEMENT_TERM_HEADER:0 "$TERM$:"
  LOYALTY_UNAVAILABLE_INTEL_DESC:0 "Bạn không có tình báo về mức độ trung thành của đối phương."
  LOYALTY_TOOLTIP_TITLE:0 "§HLòng trung thành§!"
  MONTHLY_LOYALTY_TOOLTIP_TITLE:0 "§HThay đổi Lòng trung thành Hàng tháng§!"
  LOYALTY_VALUE_DESC:0 "Lòng trung thành của họ đối với $OVERLORD|H$ là $LOYALTY|+=0$"
  LOYALTY_VALUE_FOR_PLAYER_DESC:0 "Lòng trung thành của chúng ta đối với $OVERLORD|H$ là $LOYALTY|+=0$"
- LOYALTY_DESC:0 "§ELòng trung thành quyết định mối quan hệ giữa hai bên trong một §!§HThỏa thuận§!§E: §!§HBá Chủ§!§E và §!§HChư hầu§!"
+ LOYALTY_DESC:0 "§ELòng trung thành quyết định mối quan hệ giữa hai bên trong một§! §HThỏa thuận§!§E:§! §HBá Chủ§! §Evà§! §HChư hầu§!"
  MONTHLY_LOYALTY_VALUE_FOR_PLAYER_DESC:0 "Thay đổi lòng trung thành hàng tháng của chúng ta đối với $OVERLORD|H$ là $VAL|+=1$"
  MONTHLY_LOYALTY_VALUE_DESC:0 "Thay đổi lòng trung thành hàng tháng của họ đối với $OVERLORD|H$ là $VAL|+=1$"
  TERM_EFFECT:0 "§YHiệu ứng§!:"
@@ -58,7 +58,7 @@
  AGREEMENT_ACCEPTANCE_VALUE:0 "Độ chấp nhận: $VAL|+=0$"
  AGREEMENT_ACCEPTANCE_VALUE_HEADER:0 "§HĐộ chấp nhận Thỏa thuận§!"
  AGREEMENT_ACCEPTANCE_VALUE_FLAVOR:0 "§EĐộ chấp nhận thỏa thuận quyết định xem bên nhận có chấp nhận thỏa thuận này hay không.§!"
- AGREEMENT_ACCEPTANCE_VALUE_REJECTION_INFO:0 "§EĐối phương cần tiêu tốn £influence£Ảnh hưởng để từ chối thỏa thuận này, nếu họ không thể chi trả, họ sẽ bị ép buộc chấp nhận.§!"
+ AGREEMENT_ACCEPTANCE_VALUE_REJECTION_INFO:0 "§EĐối phương cần tiêu tốn £influence£ Ảnh hưởng để từ chối thỏa thuận này, nếu họ không thể chi trả, họ sẽ bị ép buộc chấp nhận.§!"
  TERM_VALUE_REQUIRES:0 "Giá trị của $TERM|Y$ đạt $TERM_VALUE|Y$ yêu cầu:"
  TERM_RESOURCE_VALUE_REQUIRES:0 "Thay đổi $TERM_VALUE|Y$ yêu cầu:"
  TERM_RESOURCE_TOO_LOW:0 "$TERM_VALUE|Y$ không thể thấp hơn $MIN_VALUE|Y$"
@@ -84,10 +84,10 @@
  xenos_ui_overlord_agreements_count:0 "Thỏa thuận: $VAL|H$"
  xenos_ui_overlord_reputation:0 "Danh tiếng: $VAL|_$"
  xenos_ui_overlord_holdings_count:0 "Lãnh Địa Nhượng Địa: $VAL|H$"
- xenos_ui_subject_view_loyalty:0 "£loyalty£$VAL|W0$"
+ xenos_ui_subject_view_loyalty:0 "£loyalty£ $VAL|W0$"
  xenos_ui_specialist_conversion_tooltip:0 "$NAME|Y$ sẽ hoàn thành chuyên môn $SPECIALIST_TYPE|Y$ sau $DAYS_LEFT|Y$ ngày"
  xenos_ui_negotiate_agreement:1 "Đàm phán Điều khoản"
- xenos_ui_negotiate_agreement_time:0 "£time£$TIME|Y$$xenos_ui_negotiate_agreement$"
+ xenos_ui_negotiate_agreement_time:0 "£time£ $TIME|Y$ $xenos_ui_negotiate_agreement$"
  xenos_ui_resources:0 "Cống nạp Tài nguyên"
  TRADE_NEGOTIATION:0 "Đàm phán Thương mại"
  IS_SUBJECT_OR_OVERLORD:0 "Là một Bá Chủ hoặc Đế chế Chư hầu"
@@ -115,11 +115,11 @@
  MESSAGE_SUBJECT_FINISHED_CONVERTING_DESC:0 "Chư hầu $SUBJECT|Y$ của bạn đã hoàn thành việc chuyển đổi sang chuyên môn $SPECIALIZATION|Y$."
  MESSAGE_WE_FINISHED_CONVERTING_TITLE:0 "Hoàn thành Chuyên môn hóa"
  MESSAGE_WE_FINISHED_CONVERTING_DESC:0 "Chúng ta đã hoàn thành việc chuyển đổi sang chuyên môn $SPECIALIZATION|Y$."
- SPECIALIST_CONVERSION_TIME:0 "£time£$VALUE|Y0$"
+ SPECIALIST_CONVERSION_TIME:0 "£time£ $VALUE|Y0$"
  specialist_conversion_time_estimated:0 "Việc chuyển đổi sang $SPECIALIZATION|Y$ cần khoảng $DAYS|Y0$ ngày"
  specialist_conversion_losing_specialization:0 "Chuyên môn Chư hầu $SPECIALIZATION|Y$ của $NAME|Y$ sẽ mất hết thành quả!"
  specialist_conversion_base_time:0 "Giá trị cơ bản: $DAYS|Y0$ ngày"
- specialist_conversion_time_from_sprawl:0 "$SPRAWL|Y$ £empire_sprawl£$EMPIRE_SIZE$ khiến: Thời gian chuyển đổi +$TIME_PERCENT$"
+ specialist_conversion_time_from_sprawl:0 "$SPRAWL|Y$ £empire_sprawl£ $EMPIRE_SIZE$ khiến: Thời gian chuyển đổi +$TIME_PERCENT$"
  specialist_conversion_speed_from_ethic:0 "Do $ETHIC|Y$ gây ra: Thời gian chuyển đổi $TIME_PERCENT$"
  specialist_conversion_time_from_overlord: "Ảnh hưởng từ Bá Chủ $OVERLORD|Y$: Thời gian chuyển đổi $TIME_PERCENT$"
  specialist_conversion_monthly_cost:1 "Chi phí hàng tháng của Bá Chủ: $COST$"
@@ -142,7 +142,7 @@
  leader_trait_scholarium_observer:0 "Người Quan sát Học viện"
  leader_trait_scholarium_observer_desc:0 "Đối với một học giả của Học viện, mọi bí ẩn đều cần được làm sáng tỏ."
  leader_trait_bulwark_watcher:0 "Người Theo Dõi Thành Trì"
- leader_trait_bulwark_watcher_desc:0 "Phi hành đoàn cảnh giác luôn trong tình trạng sẵn sàng, luôn sẵn sàng phát hiện hạm đội địch, tuyệt đối không cho phép đối phương tiến hành dù là những cuộc quấy rối vô ích và hèn nhát."
+ leader_trait_bulwark_watcher_desc:0 "Phi hành đoàn cảnh giác luôn túc trực phát hiện mọi hạm đội địch dám lén lút xâm nhập hèn hạ."
  leader_trait_bulwark_retaliator:1 "Bậc thầy Phản công Thành trì"
  leader_trait_bulwark_retaliator_desc:0 "Có một chỉ huy chính trực nắm quyền tại trung khu, hạm đội luôn sẵn sàng xuất kích, sẽ phát động cuộc tấn công trả đũa đối với bất kỳ hành động nào xâm phạm chủ quyền của chúng ta."
  leader_trait_bulwark_sentinel:0 "Lính Gác Thành Trì"
@@ -246,11 +246,11 @@
  subject_diplomacy:0 "Tự do Ngoại giao"
  subject_diplomacy_desc:1 "Điều khoản này quy định mức độ tự do ngoại giao mà Chư hầu được trao, và họ có được phép tự do bỏ phiếu mà không cần tham khảo ý kiến của Bá Chủ hay không."
  subject_can_do_diplomacy:1 "Ngoại giao Độc lập"
- subject_can_do_diplomacy_desc:1 "Chư hầu có thể tự do tiến hành ngoại giao với hầu hết các đế quốc khác, và có quyền bỏ phiếu độc lập."
+ subject_can_do_diplomacy_desc:1 "Chư hầu được tự do ngoại giao với hầu hết các đế chế khác và bỏ phiếu độc lập."
  subject_can_do_diplomacy_but_not_vote:0 "Hạn chế Bỏ phiếu"
- subject_can_do_diplomacy_but_not_vote_desc:2 "Chư hầu có thể tự do tiến hành ngoại giao với hầu hết các đế quốc khác, nhưng trong Cộng đồng Thiên hà phải bỏ phiếu theo Bá Chủ của họ.\n\nĐiều này sẽ buộc Chư hầu phải tham gia vào §YLiên bang§! mà Bá Chủ trực thuộc.\n\nNếu Bá Chủ là thành viên của §YCộng đồng Thiên hà§!, thì Chư hầu cũng sẽ bị buộc phải tham gia."
+ subject_can_do_diplomacy_but_not_vote_desc:2 "Chư hầu được tự do tham gia hầu hết hoạt động ngoại giao, nhưng phải bỏ phiếu theo Bá Chủ trong Liên Bang và Cộng Đồng Thiên Hà.\n\nĐiều này sẽ buộc Chư hầu gia nhập mọi §YLiên Bang§! mà Bá Chủ là thành viên.\n\nNếu Bá Chủ là thành viên §YCộng Đồng Thiên Hà§!, Chư hầu cũng buộc phải gia nhập."
  subject_can_not_do_diplomacy:1 "Ngoại giao Bị Hạn chế"
- subject_can_not_do_diplomacy_desc:0 "Chư hầu không thể tự do tiến hành ngoại giao với các đế quốc khác, và cũng không có quyền bỏ phiếu độc lập."
+ subject_can_not_do_diplomacy_desc:0 "Chư hầu không được ngoại giao với các đế chế khác, cũng không được bỏ phiếu độc lập."
 
  subject_expand:0 "Mở rộng"
  subject_expand_desc:1 "Điều khoản này quy định liệu Chư hầu có tự do trong việc mở rộng lãnh thổ của họ hay không, hay sẽ bị hạn chế hoặc cấm hoàn toàn."
@@ -258,7 +258,7 @@
  subject_cannot_expand_desc:0 "Chư hầu không thể mở rộng lãnh thổ."
  subject_can_expand_with_tithe:1 "Mở rộng Có Điều kiện"
  subject_can_expand_with_tithe_desc:1 "Chư hầu có thể mở rộng lãnh thổ, nhưng khi xây dựng trạm tiền đồn ở biên giới, họ phải nộp thêm cống nạp $r_influence$ cho Bá Chủ."
- subject_can_expand_with_tithe_nomadic_desc:1 "Quốc gia phụ thuộc có thể mở rộng lãnh thổ của mình, nhưng khi xây dựng trạm tiếp vận, bắt buộc phải nộp khoản cống nạp $r_influence$ cho đế chế bảo hộ."
+ subject_can_expand_with_tithe_nomadic_desc:1 "Chư hầu có thể mở rộng Đế chế của mình, nhưng phải nộp cống nạp $r_influence$ cho Bá Chủ khi xây Trạm Trung Chuyển."
  subject_can_expand:1 "Cho phép Mở rộng"
  subject_can_expand_desc:1 "Chư hầu có thể tự do mở rộng lãnh thổ."
 
@@ -288,13 +288,13 @@
  specialist_none_desc:0 "Chư hầu này không chuyên môn hóa theo bất kỳ hướng nào."
  specialist_bulwark:0 "Thành trì"
  specialist_bulwark_desc:0 "Quốc gia chư hầu này sẽ được tăng cường khả năng phòng thủ, nhưng bù lại sản lượng tài nguyên sẽ bị giảm."
- specialist_bulwark_summary: "$text_icon_preset_bulwark$Thành trì sẽ được tăng cường khả năng phòng thủ, nhưng bù lại sản lượng tài nguyên sẽ bị giảm."
+ specialist_bulwark_summary: "$text_icon_preset_bulwark$ Thành trì sẽ được tăng cường khả năng phòng thủ, nhưng bù lại sản lượng tài nguyên sẽ bị giảm."
  specialist_scholarium:0 "Học viện"
  specialist_scholarium_desc:0 "Quốc gia chư hầu này sẽ được tăng cường nghiên cứu khoa học, nhưng bù lại khả năng quân sự sẽ bị giảm."
- specialist_scholarium_summary: "$text_icon_preset_scholarium$Học viện sẽ được tăng cường nghiên cứu khoa học, nhưng bù lại khả năng quân sự sẽ bị giảm."
+ specialist_scholarium_summary: "$text_icon_preset_scholarium$ Học viện sẽ được tăng cường nghiên cứu khoa học, nhưng bù lại khả năng quân sự sẽ bị giảm."
  specialist_prospectorium:0 "Khu thăm dò"
  specialist_prospectorium_desc:1 "Quốc gia chư hầu này sẽ chuyên môn hóa vào việc khai thác khoáng sản và tài nguyên hiếm, nhưng bù lại sản lượng nghiên cứu sẽ bị giảm."
- specialist_prospectorium_summary: "$text_icon_preset_prospectorium$Khu thăm dò sẽ chuyên môn hóa vào việc khai thác khoáng sản và tài nguyên hiếm, nhưng bù lại sản lượng nghiên cứu sẽ bị giảm."
+ specialist_prospectorium_summary: "$text_icon_preset_prospectorium$ Khu thăm dò sẽ chuyên môn hóa vào việc khai thác khoáng sản và tài nguyên hiếm, nhưng bù lại sản lượng nghiên cứu sẽ bị giảm."
 
  # Preset names
  preset_vassal:0 "Chư hầu"
@@ -440,7 +440,7 @@
  text_icon_preset_prospectorium:0 "£prospectorium£"
  text_icon_preset_scion:0 "£scion£"
 
- SUBJECT_ICON_AND_PRESET:0 "$ICON_KEY$$PRESET$"
+ SUBJECT_ICON_AND_PRESET:0 "$ICON_KEY$ $PRESET$"
 
  # Negotiate existing agreement diplomatic action
  ACTION_NEGOTIATE_EXISTING_AGREEMENT_TITLE:0 "Đàm phán Thỏa thuận"
@@ -509,7 +509,7 @@
  OUTLINER_OVERLORD_HOLDING_BUILDINGS_NUM:0 " ($VALUE$)"
  HOLDINGS_TAB_LOYALTY_VALUE:0 "$VALUE|1Y$"
  MONTHLY_LOYALTY_CHANGE:0 "Thay đổi Lòng trung thành Hàng tháng"
- HOLDINGS_MONTHLY_LOYALTY_CHANGE_DESC:0 "£loyalty£Thay đổi Lòng trung thành Hàng tháng: $VALUE|1Y$"
+ HOLDINGS_MONTHLY_LOYALTY_CHANGE_DESC:0 "£loyalty£ Thay đổi Lòng trung thành Hàng tháng: $VALUE|1Y$"
  HOLDING_BUILDING_SLOTS_USED:0 "Bạn hiện có $NUM_BUILDINGS|Y$/$MAX_BUILDINGS|Y$ Lãnh Địa Nhượng Địa đang được xây dựng."
  HOLDINGS_EMPTY_corporate:0 "Không có Nhượng Địa Doanh Nghiệp"
  HOLDINGS_EMPTY_subject_holding:0 "Không có Nhượng Địa Bá Chủ"
@@ -529,12 +529,12 @@
  holding_garrison_desc:1 "Một đội quân chiếm đóng chịu trách nhiệm giám sát lực lượng hành pháp địa phương, thỉnh thoảng trong những tình huống cực kỳ nghiêm trọng còn có thể nhận được sự tiếp viện từ quân đội."
  holding_garrison_armies_desc:1 "Mỗi một đội lục quân đến từ Bá Chủ đóng quân trên hành tinh này sẽ giảm thêm §G-10%§! [Root.CrimeOrDeviancy], §G+0.5§! $r_loyalty$ và §R-5%§! Sự Hài Lòng, tối đa có thể đạt §G-30%§! [Root.CrimeOrDeviancy], cũng như tăng thêm §G+1.5§! $r_loyalty$ và §R-15%§! Sự Hài Lòng."
  holding_orbital_assembly_complex:0 "Tổ hợp Lắp ráp Quỹ đạo"
- holding_orbital_assembly_complex_desc:1 "Bên trong một tòa nhà chọc trời là những dây chuyền lắp ráp dài dằng dặc, tạo ra mọi thứ mà con người hằng mơ ước."
+ holding_orbital_assembly_complex_desc:1 "Một tòa nhà chọc trời chật kín những dây chuyền lắp ráp dài dằng dặc, tạo ra mọi thứ bất kỳ ai cũng có thể mơ ước."
  holding_orbital_assembly_complex_effect:1 "Tăng cường hiệu ứng của các mô-đun §YVành đai Quỹ đạo§! trên hành tinh."
  holding_propaganda_office:0 "Bộ Sự thật"
  holding_propaganda_office_desc:1 "Một cơ quan giám sát tín ngưỡng địa phương và các nhóm chính trị. Với sự đôn đốc thích hợp, mọi việc đều diễn ra suôn sẻ hơn."
  holding_satellite_campus:0 "Khuôn viên Vệ tinh"
- holding_satellite_campus_desc:1 "Một khuôn viên rộng lớn để các học giả và nhà khoa học trong và ngoài nước tập hợp lại nhằm chia sẻ những hiểu biết và tiến hành các thí nghiệm."
+ holding_satellite_campus_desc:1 "Một khuôn viên rộng lớn nơi các nhà nghiên cứu bản địa và nhà khoa học nước ngoài cùng tụ họp trao đổi ý tưởng và thử nghiệm."
  holding_emporium:0 "Thương cảng"
  holding_emporium_desc:1 "Một trung tâm thương mại khổng lồ, quy tụ mọi hoạt động giải trí kỳ lạ và hấp dẫn từ các hành tinh xa xôi."
  holding_aid_agency:0 "Cơ quan Viện trợ"
@@ -545,11 +545,11 @@
  holding_material_requisitorium_desc:1 "Một cơ quan giám sát sản lượng khoáng sản, chiết xuất và tinh chế tại địa phương. Họ luôn có thể mua được những mảnh đất tốt nhất và thu lợi nhuận cho những người tài trợ cho họ."
  holding_produce_requisitorium:2 "Bộ Thu hoạch"
  holding_produce_requisitorium_desc:1 "Một cơ quan giám sát sản lượng của địa phương. Ngoài việc thu những khoản thuế nhỏ nhoi, một lượng lớn của cải cũng dễ dàng bốc hơi giữa mớ thủ tục giấy tờ rườm rà."
- job_energy_requisitioned_effect_desc: "[Root.EnergyProducerWithIcon] sản xuất §R-3§!$r_energy$ cho thuộc quốc, và §G4§!$r_energy$ cho bá chủ."
- job_minerals_requisitioned_effect_desc: "[Root.MineralsProducerWithIcon] sản xuất §R-2§!$r_minerals$ cho thuộc quốc, và §G3§!$r_minerals$ cho bá chủ."
- job_alloy_requisitioned_effect_desc: "[Root.AlloysProducerWithIcon] sản xuất §R-1§!$r_alloys$ cho thuộc quốc, §G2§!$r_alloys$ cho bá chủ, đồng thời làm tăng phí bảo trì [Root.AlloysProducerResources] của thuộc quốc."
- job_food_requisitioned_effect_desc: "[Root.FoodProducerWithIcon] sản xuất §R-3§!$r_food$ cho thuộc quốc, và §G4§!$r_food$ cho bá chủ."
- job_consumer_goods_requisitioned_effect_desc: "[Root.ConsumerGoodsProducerWithIcon] sản xuất §R-3§!$r_consumer_goods$ cho thuộc quốc, tăng phí bảo trì $r_minerals$ của thuộc quốc, và sản xuất §G4§!$r_consumer_goods$ cho bá chủ."
+ job_energy_requisitioned_effect_desc: "[Root.EnergyProducerWithIcon] sản xuất §R-3§! $r_energy$ cho thuộc quốc, và §G4§! $r_energy$ cho bá chủ."
+ job_minerals_requisitioned_effect_desc: "[Root.MineralsProducerWithIcon] sản xuất §R-2§! $r_minerals$ cho thuộc quốc, và §G3§! $r_minerals$ cho bá chủ."
+ job_alloy_requisitioned_effect_desc: "[Root.AlloysProducerWithIcon] sản xuất §R-1§! $r_alloys$ cho thuộc quốc, §G2§! $r_alloys$ cho bá chủ, đồng thời làm tăng phí bảo trì [Root.AlloysProducerResources] của thuộc quốc."
+ job_food_requisitioned_effect_desc: "[Root.FoodProducerWithIcon] sản xuất §R-3§! $r_food$ cho thuộc quốc, và §G4§! $r_food$ cho bá chủ."
+ job_consumer_goods_requisitioned_effect_desc: "[Root.ConsumerGoodsProducerWithIcon] sản xuất §R-3§! $r_consumer_goods$ cho thuộc quốc, tăng phí bảo trì $r_minerals$ của thuộc quốc, và sản xuất §G4§! $r_consumer_goods$ cho bá chủ."
  blocker_tied_to_splinter_hive:0 "$TRIGGER_FAIL$§RChừng nào công trình §YNhánh tổ đàn§! còn ở đây, vật cản này sẽ không biến mất.§!"
  no_free_district_for_splinter_hive:0 "$TRIGGER_FAIL$§RHành tinh này không còn khu vực trống để đặt khu phức hợp sinh đẻ đắt đỏ của chúng ta.§!"
  holding_splinter_hive:0 "Nhánh tổ đàn"
@@ -568,7 +568,7 @@
 
  holding_noble_vacation_homes:0 "Khu nghỉ dưỡng quý tộc"
  holding_noble_vacation_homes_desc:0 "Đất khách cũng như quê nhà, đây chính là nơi để tầng lớp tinh hoa của bá chủ thỏa sức ăn chơi thác loạn; chỉ cần được xả láng ở đây, họ sẽ không gây rắc rối ở quê nhà."
- holding_noble_vacation_homes_effect:0 "Mỗi $holding_noble_vacation_homes$ tăng cho thủ đô của bá chủ §G+2§!$r_stability$."
+ holding_noble_vacation_homes_effect:0 "Mỗi $holding_noble_vacation_homes$ tăng cho thủ đô của bá chủ §G+2§! $r_stability$."
 
  holding_dread_outpost:0 "Tiền đồn đáng sợ"
  holding_dread_outpost_desc:0 "Tiền đồn đáng sợ là một công trình bí ẩn có thể tạo ra đội quân xác sống tà ác, đồng thời liên tục gửi những dữ liệu mờ ám về cho bá chủ của hành tinh này."
@@ -583,7 +583,7 @@
 
  holding_reemployment_center:0 "Trung tâm tái sử dụng lao động"
  holding_reemployment_center_desc:1 "Không nên lãng phí bất cứ nguồn lực nào, kể cả xác chết từ thuộc quốc. Thông qua trung tâm tái sử dụng lao động, bá chủ có thể đảm bảo các hành tinh phụ thuộc luôn có đủ nhân lực, dù chất lượng công việc có thể hơi trồi sụt."
- holding_reemployment_center_effect:0 "\n§Y100§!£pop£§Y Dân cư thây ma§! sẽ thức tỉnh vào §Y[Planet.reemployment_center_timer]§!"
+ holding_reemployment_center_effect:0 "\n§Y100§! £pop£ §YDân cư thây ma§! mới sẽ được hồi sinh vào §Y[Planet.reemployment_center_timer]§!"
 
  holding_recruitment_office:0 "Văn phòng tuyển quân"
  holding_recruitment_office_desc:0 "Ai cũng có nghĩa vụ cống hiến, vì vậy bá chủ đã mang đến cho chúng ta chương trình huấn luyện quân sự, với phần thưởng là cơ hội được chiêm ngưỡng hạm đội của họ. Quyền công dân có được nhờ việc phục vụ quân ngũ."
@@ -602,7 +602,7 @@
 
  holding_franchise_headquarters:0 "Trụ sở công ty nhượng quyền"
  holding_franchise_headquarters_desc:0 "Những văn phòng này áp dụng các biện pháp quản lý doanh nghiệp, thông qua các đợt huấn luyện bắt buộc quy mô toàn hành tinh và hoạt động gắn kết nhóm, để đảm bảo lợi ích của công ty con luôn đi đôi với bá chủ."
- holding_franchise_headquarters_effect:0 "\n[trader.GetIcon]§Y[trader.GetNamePlural]§! sản xuất §R-2§!$r_trade$ cho thuộc quốc, và §G1§!£unity£§Y$unity$§! cho bá chủ."
+ holding_franchise_headquarters_effect:0 "\n[trader.GetIcon] §Y[trader.GetNamePlural]§! sản xuất §R-2§! $r_trade$ cho thuộc quốc, và §G1§! £unity£ §Y$unity$§! cho bá chủ."
  no_branch_office:0 "$TRIGGER_FAIL$§RCần có một chi nhánh của [owner.overlord.GetName]§!"
  planet_corporate_franchising_meddling:0 "Doanh nghiệp can thiệp"
  holding_franchise_headquarters_ethics_effect:0 "\nNếu bá chủ có tư tưởng cực đoan, sức hút của tư tưởng đó sẽ tăng thêm §G+100%§!."
@@ -632,7 +632,7 @@
  # Proposal verification messages
  ACTION_RECIPIENT_MUST_HAVE_POSITIVE_LOYALTY:1 "Chỉ có thể đề xuất thỏa thuận khi tạo ra £loyalty£ mức độ trung thành mang giá trị dương"
  AGREEMENT_COOLDOWN_ACTIVE:2 "Chúng ta không thể đề xuất bất kỳ thay đổi nào cho thỏa thuận này trước $DATE$ ($MONTHS_LEFT$ tháng)."
- AGREEMENT_CAN_NOT_AFFORD_PROPOSE:1 "§RChúng ta không thể chi trả £influence£$COST|Y$ điểm ảnh hưởng!§!"
+ AGREEMENT_CAN_NOT_AFFORD_PROPOSE:1 "§RChúng ta không thể chi trả £influence£ $COST|Y$ điểm ảnh hưởng!§!"
  AGREEMENT_PROPOSE_COST:1 "Chi phí: $COST$"
  IS_SAME_AS_PREVIOUS_AGREEMENT:0 "§RThỏa thuận này hoàn toàn giống hệt với thỏa thuận hiện tại!§!"
 
@@ -651,12 +651,12 @@
  mod_shipclass_mining_station_build_cost_mult:0 "Chi phí xây trạm khai thác"
  mod_shipclass_mining_station_build_speed_mult:0 "Tốc độ xây trạm khai thác"
  holding_noble_vacation_home_modifier:0 "Quý tộc thoải mái"
- mod_planet_jobs_unity_upkeep_mult:0 "Phí bảo trì £unity£$unity$ cần cho công việc £job£"
+ mod_planet_jobs_unity_upkeep_mult:0 "Phí bảo trì £unity£ $unity$ cần cho công việc £job£"
  MOD_SUBJECT_TECH_COST_MULT:0 "Chi phí nghiên cứu công nghệ"
  divided_patronage:0 "Sự che chở bị chia nhỏ"
  divided_patronage_desc:0 "Sự chú ý của bá chủ đã bị phân tán cho quá nhiều thuộc quốc."
  feudal_lord:0 "Bá Chủ phong kiến"
- feudal_lord_desc:1 "Bá Chủ phong kiến đã vung tiền cho các bộ phận trong thuộc quốc để đổi lấy lòng trung thành của họ."
+ feudal_lord_desc:1 "Bá Chủ phong kiến trao cho chư hầu quyền tự chủ trên lãnh thổ của họ để đổi lấy lòng trung thành."
  corporate_franchise:0 "Nhượng quyền thương mại"
  corporate_franchise_desc:0 "Thương hiệu và thông điệp tiếp thị do bá chủ doanh nghiệp cung cấp hoàn toàn xứng đáng với từng đồng bỏ ra."
  overlord_ethics_compatibility:0 "Mức độ tương thích đạo đức với bá chủ"
@@ -751,7 +751,7 @@
  mod_job_overlord_propagandist_drone_add:0 "$mod_job_overlord_propagandist_add$"
  job_overlord_propagandist_desc:1 "Những người tuyên truyền làm việc cho các cơ quan chính phủ địa phương là chuyên gia trong việc thâm nhập và xoa dịu tình hình khu vực."
  job_overlord_propagandist_drone_desc:0 "Những cá thể được trang bị riêng cho mục đích ngoại giao, cực kỳ giỏi trong việc làm nhiễu loạn tư tưởng và ý chí của các thế lực nổi loạn."
- job_overlord_propagandist_effect_desc:1 "£job_overlord_propagandist£$job_overlord_propagandist_plural$ chuyển hóa $r_unity$ của thuộc quốc thành $r_influence$ cho bá chủ."
+ job_overlord_propagandist_effect_desc:1 "£job_overlord_propagandist£ $job_overlord_propagandist_plural$ chuyển hóa $r_unity$ của thuộc quốc thành $r_influence$ cho bá chủ."
  job_overlord_propagandist_drone_effect_desc:0 "$job_overlord_propagandist_effect_desc$"
 
  # Overlord Academic
@@ -761,9 +761,9 @@
  job_overlord_academic_drone_plural:0 "$job_overlord_academic_plural$"
  mod_job_overlord_academic_add:1 "Công việc $job_overlord_academic$"
  mod_job_overlord_academic_drone_add:0 "$mod_job_overlord_academic_add$"
- job_overlord_academic_desc:1 "Học giả làm việc chung với các chuyên gia đến từ nhiều đế chế khác nhau, tiến hành các thí nghiệm và nghiên cứu chuyên biệt vì lợi ích chung."
- job_overlord_academic_drone_desc:0 "Những cá thể chuyên biệt, có khả năng tổng hợp tài nguyên từ nhiều đế chế để tiến hành các thí nghiệm và nghiên cứu độc đáo."
- job_overlord_academic_effect_desc:1 "£job_overlord_academic£$job_overlord_academic_plural$ chuyển hóa [Root.SubjectResearcherUpkeep] của thuộc quốc thành $r_research$ cho cả bá chủ và thuộc quốc."
+ job_overlord_academic_desc:1 "Các học giả làm việc cùng chuyên gia đến từ nhiều đế chế, thực hiện những thí nghiệm và nghiên cứu chuyên biệt mang lại lợi ích cho tất cả."
+ job_overlord_academic_drone_desc:0 "Các drone được trang bị chuyên biệt, tận dụng tài nguyên từ nhiều đế chế để thực hiện các thí nghiệm và nghiên cứu độc đáo."
+ job_overlord_academic_effect_desc:1 "£job_overlord_academic£ $job_overlord_academic_plural$ chuyển hóa [Root.SubjectResearcherUpkeep] của thuộc quốc thành $r_research$ cho cả bá chủ và thuộc quốc."
  job_overlord_academic_drone_effect_desc:0 "$job_overlord_academic_effect_desc$"
 
  # Overlord Trader
@@ -775,7 +775,7 @@
  mod_job_overlord_trader_drone_add:0 "Công việc $job_overlord_trader_drone$"
  job_overlord_trader_desc:1 "Những thương nhân chuyên bán hàng hóa ngoại nhập vào thị trường nội địa."
  job_overlord_trader_drone_desc:0 "Một cá thể phân phối cực kỳ thành thạo trong việc điều phối lại hàng hóa ngoại nhập, đảm bảo đồng loại luôn duy trì hiệu suất hoạt động tối đa."
- job_overlord_trader_effect_desc:2 "£job_overlord_trader£$job_overlord_trader_plural$ chuyển $r_energy$ của thuộc quốc cho bá chủ để đổi lấy $r_amenities$."
+ job_overlord_trader_effect_desc:2 "£job_overlord_trader£ $job_overlord_trader_plural$ chuyển $r_energy$ của thuộc quốc cho bá chủ để đổi lấy $r_amenities$."
  job_overlord_trader_drone_effect_desc:0 "£job_overlord_trader£ $job_overlord_trader_drone_plural$ giao nộp $r_energy$ của thuộc quốc cho bá chủ để đổi lấy $r_amenities$."
 
  # Aid Worker
@@ -787,7 +787,7 @@
  mod_job_aid_worker_drone_add:0 "$mod_job_aid_worker_add$"
  job_aid_worker_desc:1 "Nhân viên cứu trợ mang kiến thức và vật tư từ nước ngoài đến để cải thiện đời sống người dân địa phương, đặc biệt là những khía cạnh bị chính quyền sở tại phớt lờ."
  job_aid_worker_drone_desc:0 "$job_aid_worker_desc$"
- job_aid_worker_effect_desc:1 "£job_aid_worker£$job_aid_worker_plural$ sản xuất $r_amenities$ cho thuộc quốc, và sản xuất $r_unity$ cho bá chủ."
+ job_aid_worker_effect_desc:1 "£job_aid_worker£ $job_aid_worker_plural$ sản xuất $r_amenities$ cho thuộc quốc, và sản xuất $r_unity$ cho bá chủ."
  job_aid_worker_drone_effect_desc:0 "$job_aid_worker_effect_desc$"
 
  # Overlord Breeder
@@ -798,8 +798,8 @@
  mod_job_overlord_breeder_add:1 "Công việc $job_overlord_breeder$"
  mod_job_overlord_breeder_drone_add:0 "$mod_job_overlord_breeder_add$"
  job_overlord_breeder_desc:2 "$job_overlord_offspring_drone_feeder_drone_desc$ Đây cũng là một công việc mang lại thu nhập khá hời."
- job_overlord_breeder_drone_desc:0 "Nuôi dưỡng những cá thể non nớt mới sinh là một chức năng rất quan trọng, đảm bảo lớp trẻ có thể lớn lên một cách chính xác, nhanh chóng và hiệu quả."
- job_overlord_breeder_effect_desc:2 "£job_overlord_breeder£ $job_overlord_breeder_plural$ chuyển hóa [Root.OverlordConsumes] của thuộc quốc thành §G2§!£pop£§Ylắp ráp dân cư§! tại thủ đô của bá chủ.\nTạo ra một vật cản §Y$d_spawning_complex_blocker$§! trên hành tinh, chiếm mất một khu vực."
+ job_overlord_breeder_drone_desc:0 "Chăm bón các drone mới sinh là khâu quan trọng đảm bảo lứa non phát triển chuẩn xác, nhanh chóng và hiệu quả."
+ job_overlord_breeder_effect_desc:2 "£job_overlord_breeder£ $job_overlord_breeder_plural$ chuyển hóa [Root.OverlordConsumes] của thuộc quốc thành §G2§! £pop£ §Ylắp ráp dân cư§! tại thủ đô của bá chủ.\nTạo ra một vật cản §Y$d_spawning_complex_blocker$§! trên hành tinh, chiếm mất một khu vực."
  job_overlord_breeder_drone_effect_desc:0 "$job_overlord_breeder_effect_desc$"
 
  # Mind Thrall
@@ -823,8 +823,8 @@
  mod_job_overlord_offspring_drone_feeder_drone_add:0 "$mod_job_overlord_offspring_drone_feeder_add$"
  job_overlord_offspring_drone_feeder_desc:2 "Bảo vệ và chăm lo cho thế hệ con cháu là một nhiệm vụ vinh quang và đáng tự hào, dù đôi khi trách nhiệm thực tế của họ chỉ là gom đồ ăn về để mớm cho chúng."
  job_overlord_offspring_drone_feeder_drone_desc:0 "Nuôi dạy thế hệ con cháu là một công việc cực kỳ hệ trọng, sự ổn định của cả hành tinh phụ thuộc vào điều này."
- job_overlord_offspring_drone_feeder_effect_desc:5 "£job_overlord_breeder£$job_overlord_offspring_drone_feeder$ tiêu tốn $r_food$ (hoặc $r_minerals$) để mở khóa §Y$offspring_defense_plural$§! và tăng £mod_planet_jobs_worker_produces_mult£§Y$mod_planet_jobs_worker_produces_mult$§!."
- job_overlord_offspring_drone_feeder_drone_effect_desc:4 "£job_overlord_breeder£$job_overlord_offspring_drone_feeder_plural$ tiêu tốn $r_food$ (hoặc $r_minerals$) để mở khóa §Y$offspring_defense_plural$§! và tăng £mod_planet_jobs_simple_drone_produces_mult£§Y$mod_planet_jobs_simple_drone_produces_mult$§!."
+ job_overlord_offspring_drone_feeder_effect_desc:5 "£job_overlord_breeder£ $job_overlord_offspring_drone_feeder$ tiêu tốn $r_food$ (hoặc $r_minerals$) để mở khóa §Y$offspring_defense_plural$§! và tăng £mod_planet_jobs_worker_produces_mult£ §Y$mod_planet_jobs_worker_produces_mult$§!."
+ job_overlord_offspring_drone_feeder_drone_effect_desc:4 "£job_overlord_breeder£ $job_overlord_offspring_drone_feeder_plural$ tiêu tốn $r_food$ (hoặc $r_minerals$) để mở khóa §Y$offspring_defense_plural$§! và tăng £mod_planet_jobs_simple_drone_produces_mult£ §Y$mod_planet_jobs_simple_drone_produces_mult$§!."
 
  # Overlord Metallurgist/Foundry Drone/Fabricator/Catalytic Technician/Catalytic Drone
  job_overlord_metallurgist:0 "Bá Chủ [foundry.GetName]"
@@ -847,8 +847,8 @@
  job_overlord_catalytic_drone_plural:0 "Bá Chủ $job_catalytic_drone_plural$"
  mod_job_overlord_catalytic_drone_add:0 "Công việc $job_overlord_catalytic_drone$"
  job_overlord_catalytic_drone_desc:0 "$job_catalytic_drone_desc$"
- job_overlord_alloy_producer_effect_desc:0 "[foundry.GetIcon] Bá Chủ [Root.AlloysProducer] chuyển hóa £minerals£§Y$minerals$§! của thuộc quốc thành £alloys£§Y$alloys$§! rồi giao nộp lại cho bá chủ."
- job_overlord_alloy_producer_catalytic_effect_desc:0 "[foundry.GetIcon] Bá Chủ [Root.AlloysProducer] chuyển hóa £food£§Y$food$§! của thuộc quốc thành £alloys£§Y$alloys$§! rồi giao nộp lại cho bá chủ."
+ job_overlord_alloy_producer_effect_desc:0 "[foundry.GetIcon] Bá Chủ [Root.AlloysProducer] chuyển hóa £minerals£ §Y$minerals$§! của thuộc quốc thành £alloys£ §Y$alloys$§! rồi giao nộp lại cho bá chủ."
+ job_overlord_alloy_producer_catalytic_effect_desc:0 "[foundry.GetIcon] Bá Chủ [Root.AlloysProducer] chuyển hóa £food£ §Y$food$§! của thuộc quốc thành £alloys£ §Y$alloys$§! rồi giao nộp lại cho bá chủ."
 
  # Overlord Beholders
  job_overlord_beholder:0 "Người giám sát của bá chủ"
@@ -859,7 +859,7 @@
  job_overlord_beholder_drone_plural:0 "$job_overlord_beholder_plural$"
  mod_job_overlord_beholder_drone_add:0 "$mod_job_overlord_beholder_add$"
  job_overlord_beholder_drone_desc:0 "Các cá thể quân sự hợp tác sâu sắc với một mạng lưới khớp thần kinh quy mô lớn, tính toán ra các phương án phòng thủ tối ưu nhất cho các đối tác."
- job_overlord_beholder_effect_desc:0 "£job_overlord_beholder£$job_overlord_beholder_plural$ có thể sử dụng £alloys£§Y$alloys$§! của thuộc quốc để tăng sức chứa nền tảng phòng thủ của bá chủ."
+ job_overlord_beholder_effect_desc:0 "£job_overlord_beholder£ $job_overlord_beholder_plural$ có thể sử dụng £alloys£ §Y$alloys$§! của thuộc quốc để tăng sức chứa nền tảng phòng thủ của bá chủ."
 
  # Overlord Necromancers
  job_overlord_necromancer:0 "Thầy chiêu hồn của bá chủ"
@@ -871,7 +871,7 @@
  job_overlord_necromancer_drone_plural:0 "Cá thể $job_overlord_necromancer$"
  mod_job_overlord_necromancer_drone_add:0 "Công việc $job_overlord_necromancer$"
  job_overlord_necromancer_drone_desc:0 "$job_overlord_necromancer_desc$"
- job_overlord_necromancer_effect_desc:1 "£job_necromancer£$job_overlord_necromancer_plural$ cung cấp §YĐội quân phòng thủ bất tử§! cho thuộc quốc, đồng thời đóng góp £physics£ £society£§YNghiên cứu§! cho bá chủ."
+ job_overlord_necromancer_effect_desc:1 "£job_necromancer£ $job_overlord_necromancer_plural$ cung cấp §YĐội quân phòng thủ bất tử§! cho thuộc quốc, đồng thời đóng góp £physics£ £society£ §YNghiên cứu§! cho bá chủ."
 
  # Overlord Reassigners
  job_overlord_reassigner:0 "Người tái bổ nhiệm của bá chủ"
@@ -883,7 +883,7 @@
  job_overlord_reassigner_drone_plural:0 "Cá thể $job_overlord_reassigner$"
  mod_job_overlord_reassigner_drone_add:0 "Công việc $job_overlord_reassigner$"
  job_overlord_reassigner_drone_desc:0 "$job_overlord_reassigner_desc$"
- job_overlord_reassigner_effect_desc:1 "£job_necromancer£$job_overlord_reassigner_plural$ cung cấp £pop£§HDân cư thây ma§! cho thuộc quốc."
+ job_overlord_reassigner_effect_desc:1 "£job_necromancer£ $job_overlord_reassigner_plural$ cung cấp £pop£ §HDân cư thây ma§! cho thuộc quốc."
 
 # Overlord Recruiters
  job_overlord_recruiter:0 "Sĩ quan tuyển quân của bá chủ"
@@ -895,7 +895,7 @@
  job_overlord_recruiter_drone_plural:0 "Cá thể $job_overlord_recruiter$"
  mod_job_overlord_recruiter_drone_add:0 "Công việc $job_overlord_recruiter$"
  job_overlord_recruiter_drone_desc:0 "$job_overlord_recruiter_desc$"
- job_overlord_recruiter_effect_desc:1 "[soldier.GetIcon]$job_overlord_recruiter_plural$ cung cấp £defense_army£§YĐội quân phòng thủ§! cho thuộc quốc, số lính này có tỉ lệ gia nhập đế chế của chúng ta sau khi hết hạn phục vụ."
+ job_overlord_recruiter_effect_desc:1 "[soldier.GetIcon]$job_overlord_recruiter_plural$ cung cấp £defense_army£ §YĐội quân phòng thủ§! cho thuộc quốc, số lính này có tỉ lệ gia nhập đế chế của chúng ta sau khi hết hạn phục vụ."
 
 # Overlord Rangers
  job_overlord_ranger:0 "Kiểm lâm của bá chủ"
@@ -907,7 +907,7 @@
  job_overlord_ranger_drone_plural:0 "Cá thể $job_overlord_ranger$"
  mod_job_overlord_ranger_drone_add:0 "Công việc $job_overlord_ranger$"
  job_overlord_ranger_drone_desc:0 "$job_overlord_ranger_desc$"
- job_overlord_ranger_effect_desc:1 "£job_ranger£$job_overlord_ranger_plural$ cung cấp mức giảm trừ £mod_consumer_goods_upkeep_add£§YPhí bảo trì hàng tiêu dùng§!, đồng thời sản xuất £unity£§YĐiểm đoàn kết§! cho bá chủ."
+ job_overlord_ranger_effect_desc:1 "£job_ranger£ $job_overlord_ranger_plural$ cung cấp mức giảm trừ £mod_consumer_goods_upkeep_add£ §YPhí bảo trì hàng tiêu dùng§!, đồng thời sản xuất £unity£ §YĐiểm đoàn kết§! cho bá chủ."
 
 # Overlord Arborists
  job_overlord_arborist:0 "Chuyên gia trồng cây của bá chủ"
@@ -930,7 +930,7 @@
  job_overlord_bio_trophy_drone_plural:0 "Cá thể $job_overlord_bio_trophy$"
  mod_job_overlord_bio_trophy_drone_add:0 "Công việc $job_overlord_bio_trophy$"
  job_overlord_bio_trophy_drone_desc:0 "Bá Chủ của chúng ta chỉ định các cá thể này di chuyển đến tòa nhà trên để 'thư giãn' và 'hưởng thụ'. Có lẽ bá chủ không hoàn toàn hiểu được bản tính của một cá thể tổ đàn, nhưng ít ra trải nghiệm này cũng khá mới mẻ."
- job_overlord_bio_trophy_effect_desc:1 "£job_bio_trophy£$job_overlord_bio_trophy_plural$ tăng £happiness£§YĐộ hạnh phúc§! cho thuộc quốc mà không tốn phí bảo trì, đồng thời sản xuất £unity£§YĐiểm đoàn kết§! cho cả bá chủ lẫn thuộc quốc."
+ job_overlord_bio_trophy_effect_desc:1 "£job_bio_trophy£ $job_overlord_bio_trophy_plural$ tăng £happiness£ §YĐộ hạnh phúc§! cho thuộc quốc mà không tốn phí bảo trì, đồng thời sản xuất £unity£ §YĐiểm đoàn kết§! cho cả bá chủ lẫn thuộc quốc."
 
 # Overlord Mortal Initiates
  job_overlord_mortal_initiate:0 "Người hiến tế của bá chủ"
@@ -942,7 +942,7 @@
  job_overlord_mortal_initiate_drone_plural:1 "Cá thể $job_overlord_mortal_initiate$"
  mod_job_overlord_mortal_initiate_drone_add:1 "Công việc $job_overlord_mortal_initiate$"
  job_overlord_mortal_initiate_drone_desc:0 "Phong tục tập quán của bá chủ chúng ta có thể trông kỳ lạ và thần bí, nhưng chúng ta là một phần của họ. Một phần nhỏ cá thể của chúng ta được phân công tham gia 'Nghiên cứu sự sống' của bá chủ, một cuộc nghiên cứu mà đích đến cuối cùng là sự tự nguyện hiến tế bản thân."
- job_overlord_mortal_initiate_effect_desc:0 "[mortal_initiate.GetIcon]$job_overlord_mortal_initiate_plural$ sản xuất £unity£§YĐiểm đoàn kết§!, £amenities£§Y$amenity$§! và £society£§YĐiểm nghiên cứu§! cho thuộc quốc. $job_overlord_mortal_initiate$ có thể được dùng để §YHiến tế§!."
+ job_overlord_mortal_initiate_effect_desc:0 "[mortal_initiate.GetIcon]$job_overlord_mortal_initiate_plural$ sản xuất £unity£ §YĐiểm đoàn kết§!, £amenities£ §Y$amenity$§! và £society£ §YĐiểm nghiên cứu§! cho thuộc quốc. $job_overlord_mortal_initiate$ có thể được dùng để §YHiến tế§!."
 
 # Overlord Managers
  job_overlord_manager:0 "Quản lý của bá chủ"
@@ -950,7 +950,7 @@
  job_overlord_manager_plural:0 "Quản lý của bá chủ"
  mod_job_overlord_manager_add:0 "Công việc $job_overlord_manager$"
  job_overlord_manager_desc:0 "Lực lượng quản lý cấp trung có khả năng tối ưu hóa hành vi của nhân viên văn phòng tại địa phương, tạo ra tác dụng đồng bộ với các kế hoạch kinh doanh dài hạn của bá chủ."
- job_overlord_manager_effect_desc:0 "£job_manager£$job_overlord_manager_plural$ chuyển hóa £consumer_goods£§Y$consumer_goods$§! thành £unity£§YĐiểm đoàn kết§! và $r_trade$ cho thuộc quốc, đồng thời nộp £unity£§YĐiểm đoàn kết§! về cho bá chủ."
+ job_overlord_manager_effect_desc:0 "£job_manager£ $job_overlord_manager_plural$ chuyển hóa £consumer_goods£ §Y$consumer_goods$§! thành £unity£ §YĐiểm đoàn kết§! và $r_trade$ cho thuộc quốc, đồng thời nộp £unity£ §YĐiểm đoàn kết§! về cho bá chủ."
 
  planet_holdings:0 "Bất động sản"
  planet_overlord_propagandists:0 "Người tuyên truyền của bá chủ"
@@ -982,8 +982,8 @@
  r_physics:0 "£physics£ §YNghiên cứu vật lý§!"
  r_society:0 "£society£ §YNghiên cứu xã hội học§!"
  r_engineering:0 "£engineering£ §YNghiên cứu kỹ thuật§!"
- r_amenities:2 "£mod_planet_amenities_add£§YĐộ tiện nghi§!"
- r_trade:2 "£trade£§YGiá trị thương mại§!"
+ r_amenities:2 "£mod_planet_amenities_add£ §YĐộ tiện nghi§!"
+ r_trade:2 "£trade£ §YGiá trị thương mại§!"
  r_loyalty:1 "£loyalty£ §YĐộ trung thành hàng tháng§!"
  r_rare_crystals:1 "£rare_crystals£ §Y$rare_crystals$§!"
  r_volatile_motes:1 "£volatile_motes£ §Y$volatile_motes$§!"
@@ -999,7 +999,7 @@
  r_strategic:0 "£rare_crystals£ £exotic_gases£ £volatile_motes£ §YTài nguyên chiến lược§!"
  r_strategic_plural:0 "£rare_crystals£ £exotic_gases£ £volatile_motes£ §YTài nguyên chiến lược§!"
  r_minor_artifacts: "£minor_artifacts£ §YDi vật hiếm§!"
- r_astral_threads: "£astral_threads£§Y$astral_threads$§!"
+ r_astral_threads: "£astral_threads£ §Y$astral_threads$§!"
 
  w_basic_plural: "£energy£ £minerals£ £food£ Tài nguyên cơ bản"
  w_advanced_plural: "£alloys£ £consumer_goods£ Tài nguyên cấp cao"
@@ -1022,7 +1022,7 @@
  pop_organic:0 "Hữu cơ"
 
  # Empire Parameters
- r_stability: "£stability£§YĐộ ổn định§!"
+ r_stability: "£stability£ §YĐộ ổn định§!"
  FOR_OVERLORD: "cho Bá Chủ"
  PRODUCTION_FOR_OVERLORD: "$PRODUCTION$ $FOR_OVERLORD$"
  MAINTENANCE_FOR_OVERLORD: "$MAINTENANCE$ $FOR_OVERLORD$"
@@ -1069,8 +1069,8 @@
 
  # Scholarium Planetary Sensors
  specialist.900.name:1 "Tín hiệu cảm biến kỳ lạ"
- specialist.900.desc:1 "Chúng tôi đã thu được một số tín hiệu kỳ lạ trên [From.GetName], rất có thể là dấu hiệu cho thấy có sự sống tồn tại trên đó. Vì những tín hiệu này khá yếu ớt và cũng chẳng có phản hồi gì khi chúng tôi cố gắng liên lạc, nên nếu muốn tìm hiểu rõ ngọn ngành, chúng ta cần cử một đội nghiên cứu xuống đó."
- specialist.900.desc.gestalt:0 "Chúng tôi đã thu được một số tín hiệu từ [From.GetName], ám chỉ có sự sống tồn tại ở đó. Chúng ta nên phái một vài [root.GetIndividualNamePlural] xuống để tìm hiểu xem cái gì đang phát ra tín hiệu."
+ specialist.900.desc:1 "Chúng ta đã thu được một số tín hiệu kỳ lạ từ [From.GetName], rất có thể là dấu hiệu cho thấy có sự sống tồn tại. Vì những tín hiệu này khá yếu và không nhận được phản hồi khi chúng ta cố liên lạc với các dạng sống đó, chúng ta phải cử một đội nghiên cứu nếu muốn tìm hiểu chuyện gì đã xảy ra."
+ specialist.900.desc.gestalt:0 "Chúng ta đã thu được một số tín hiệu từ [From.GetName], có thể cho thấy sự tồn tại của sự sống. Chúng ta nên cử một vài [root.GetIndividualNamePlural] tới điều tra xem thứ gì đang phát ra tín hiệu."
  specialist.900.A:0 "Thật thú vị."
 
  specialist.905.name:0 "Kho báu kỹ thuật"
@@ -1079,7 +1079,7 @@
 
  specialist.910.name:0 "Kho báu xã hội học"
  specialist.910.desc:0 "Con tàu được chúng ta cử đến [From.GetName] đã cập nhật tình hình. [Root.SensorReadings]\n\n[Root.SensorReadingsSociety]"
- specialist.910.desc.gestalt:0 "Chúng tôi đã nhận được báo cáo cập nhật tình hình trên [From.GetName]. [Root.SensorReadings]\n\n[Root.SensorReadingsSociety]"
+ specialist.910.desc.gestalt:0 "Chúng ta có bản cập nhật về tình hình trên [From.GetName]. [Root.SensorReadings]\n\n[Root.SensorReadingsSociety]"
 
  specialist.915.name:0 "Kho báu vật lý học"
  specialist.915.desc:0 "Các chuyên gia của chúng ta trên [From.GetName] đã gửi về thông điệp liên quan đến những gì họ vừa phát hiện. [Root.SensorReadings]\n\n[Root.SensorReadingsPhysics]"
@@ -1090,7 +1090,7 @@
  specialist.920.desc.gestalt:0 "Những khám phá mới nhất từ các [root.GetIndividualNamePlural] của chúng ta trên [From.GetName] đã mang lại tin tốt." # e.g. 'our symbionts' latest findings'
 
  SCHOLARIUM_PLANETARY_SENSORS:0 "Bất thường trên cảm biến học thuật"
- SCHOLARIUM_PLANETARY_SENSORS_DESC:1 "Chúng tôi thu được một tín hiệu bất thường trên [From.GetName], có vẻ như đang cố gắng liên lạc với chúng tôi. Tuy nhiên chúng ta vẫn chưa thể giao tiếp với nguồn phát tín hiệu này, nếu muốn biết thêm thông tin, chúng ta cần phái một con tàu đến để kiểm tra kỹ lưỡng."
+ SCHOLARIUM_PLANETARY_SENSORS_DESC:1 "Chúng ta đã thu được những tín hiệu bất thường phát ra từ [From.GetName], dường như đang cố gắng thiết lập liên lạc với chúng ta. Chúng ta chưa thể giao tiếp với bất kỳ ai hay thứ gì ở đó, và sẽ phải cử một con tàu đến kiểm tra kỹ hơn nếu muốn biết thêm về bản chất của nó."
 
  ## Scripted Loc for Planetary Sensors
  # First Part
@@ -1112,8 +1112,8 @@
  SensorReadingsPhysics2:0 "Đội của chúng ta đã tốn rất nhiều thời gian cố gắng phá vỡ hàng rào phòng thủ của cỗ máy vẫn đang hoạt động kia, kết quả lại phát hiện ra bên trong nó chẳng có thứ gì xài được. Dẫu vậy, bản thân cỗ máy đã gợi lên sự tò mò của họ, họ sẽ mang một vài bộ phận về."
  SensorReadingsPhysics2Gestalt:0 "Chúng ta đã tốn rất nhiều thời gian để phá vỡ cỗ máy phát ra tín hiệu đó, và giờ có thể chắc chắn rằng nó cất giấu một bí mật nào đó chưa từng được hé lộ. Bất luận chúng ta có thể thu hồi được bộ phận nào, chúng cũng sẽ được mang về ngay lập tức."
  SensorReadingsPhysics3:0 "Họ phát hiện ra một cỗ máy có khả năng đã tạo ra lớp màng chắn mỏng yếu bao quanh khu vực này - rất có thể đây là lý do duy nhất khiến ban đầu chúng ta tìm thấy những thứ này. Những thứ khác chẳng có giá trị gì, họ đã tốn chút thời gian tháo dỡ để hi vọng tìm ra điều gì đó."
- SensorReadingsPhysics4:0 "Mặc dù thiếu bảo dưỡng hay duy trì, nhưng dường như có một lò phản ứng nhiệt hạch từng được dùng để hỗ trợ các cơ sở tham gia ở đây vẫn đang tiếp tục hoạt động. Đội ngũ của chúng ta đặc biệt hứng thú với điều này và sẽ tiến hành điều tra chuyên sâu."
- SensorReadingsPhysics4Gestalt:0 "Mặc dù thiếu công đoạn bảo dưỡng cần thiết, nhưng một lò phản ứng nhiệt hạch từng được dùng để hỗ trợ các cơ sở tham gia ở đây vẫn đang tiếp tục hoạt động. Các cá thể kỹ thuật của chúng ta sẽ tiến hành điều tra chuyên sâu để hi vọng tìm ra điều gì đó."
+ SensorReadingsPhysics4:0 "Có vẻ một lò phản ứng nhiệt hạch vẫn giữ cho phần còn sót lại của nơi này vận hành dù thiếu bảo trì. Đội của ta đặc biệt chú ý tới nó và sẽ điều tra sâu hơn."
+ SensorReadingsPhysics4Gestalt:0 "Một lò phản ứng nhiệt hạch cũ vẫn giữ cho phần còn sót lại của nơi này vận hành dù thiếu bảo trì cần thiết. Các drone kỹ thuật sẽ điều tra sâu hơn xem có học hỏi được gì không."
 
  SensorReadingsEngineering1:0 "Khi các chuyên gia của chúng ta đang lục lọi trong đống đổ nát ở đây, họ đã tìm thấy một số bộ phận tàu gần như còn nguyên vẹn. Dù đã xuống cấp do năm tháng đằng đẵng, nhưng các kỹ sư của chúng ta tin rằng họ vẫn có thể chắt lọc được chút thông tin từ chúng."
  SensorReadingsEngineering1Gestalt:0 "Trong lúc bới móc đống đổ nát, các [root.GetIndividualNamePlural] của chúng ta đã phát hiện ra một số bộ phận tàu. Dù đã hư hỏng không thể sử dụng do xuống cấp trầm trọng, nhưng chúng ta tin rằng vẫn có thể chắt lọc được chút thông tin từ chúng."
@@ -1131,24 +1131,24 @@
  # Prospectorium Resource Discovery
  specialist.1150.title:0 "Phát hiện tài nguyên"
  specialist.1150.desc:0 "Trong lúc tìm kiếm các hệ sao dưới quyền kiểm soát của chúng ta, một thiết bị bay không người lái đã thu được vài tín hiệu rời rạc từ [prospectorium_discovery_target.System.GetName]. Hệ sao này có thể đang cất giấu thứ gì đó ngoài sức tưởng tượng của chúng ta.\n\nDù các tín hiệu bị lẫn lộn vào nhau, nhưng chúng có thể bắt nguồn từ vài nguồn khác nhau, và thiết bị của chúng ta khó lòng dò tìm tất cả cùng lúc. Chúng ta muốn tập trung điều tra:"
- specialist.1150.a:0 "Tín hiệu §YNăng lượng§!. Thứ đó đúng là buồn ngủ gặp chiếu manh với chúng ta."
- specialist.1150.a.tt:0 "Hoàn thành dự án đặc biệt sẽ tạo ra một mỏ £energy£§Y3-5 Năng lượng§!, và một kho dự trữ §Y500-1000 Năng lượng§! dùng một lần."
+ specialist.1150.a:0 "Tín hiệu §YNăng Lượng§!. Lựa chọn đó là lý tưởng nhất cho chúng ta."
+ specialist.1150.a.tt:0 "Hoàn thành dự án đặc biệt sẽ tạo một mỏ £energy£ §Y3-5 Năng Lượng§! và một kho dự trữ §Y500-1500 Năng Lượng§!."
  specialist.1150.b:0 "Thêm §YKhoáng vật§!."
- specialist.1150.b.tt:0 "Hoàn thành dự án đặc biệt sẽ tạo ra một mỏ £minerals£§Y3-5 Khoáng vật§!, và một kho dự trữ §Y500-1000 Khoáng vật§! dùng một lần."
+ specialist.1150.b.tt:0 "Hoàn thành dự án đặc biệt sẽ tạo một mỏ £minerals£ §Y3-5 Khoáng Sản§! và một kho dự trữ §Y500-1500 Khoáng Sản§!."
  specialist.1150.c:0 "§YHợp kim§!? Thật là thu hoạch ngoài mong đợi ở một nơi như thế này."
- specialist.1150.c.tt:0 "Hoàn thành dự án đặc biệt sẽ tạo ra một mỏ £alloys£§Y2-4 Hợp kim§!, và một kho dự trữ §Y150-450 Hợp kim§! dùng một lần."
+ specialist.1150.c.tt:0 "Hoàn thành dự án đặc biệt sẽ tạo ra một mỏ £alloys£ §Y2-4 Hợp kim§!, và một kho dự trữ §Y150-450 Hợp kim§! dùng một lần."
  specialist.1150.d:0 "Nếu ở đó có §YPha lê hiếm§!, chúng ta sẽ muốn tìm ra chúng."
- specialist.1150.d.tt:0 "Hoàn thành dự án đặc biệt sẽ tạo ra một mỏ £rare_crystals£§Y1-3 Pha lê hiếm§!, và một kho dự trữ §Y50-150 Pha lê hiếm§! dùng một lần."
+ specialist.1150.d.tt:0 "Hoàn thành dự án đặc biệt sẽ tạo ra một mỏ £rare_crystals£ §Y1-3 Pha lê hiếm§!, và một kho dự trữ §Y50-150 Pha lê hiếm§! dùng một lần."
  specialist.1150.e:0 "Hiếm khi chúng ta mới bắt được tín hiệu §YHạt dễ nổ§!."
- specialist.1150.e.tt:0 "Hoàn thành dự án đặc biệt sẽ tạo ra một mỏ £volatile_motes£§Y1-3 Hạt dễ nổ§!, và một kho dự trữ §Y50-150 Hạt dễ nổ§! dùng một lần."
+ specialist.1150.e.tt:0 "Hoàn thành dự án đặc biệt sẽ tạo ra một mỏ £volatile_motes£ §Y1-3 Hạt dễ nổ§!, và một kho dự trữ §Y50-150 Hạt dễ nổ§! dùng một lần."
  specialist.1150.f:0 "§YKhí ngoại lai§!. Thứ này chắc chắn vừa kỳ lạ vừa thú vị."
- specialist.1150.f.tt:0 "Hoàn thành dự án đặc biệt sẽ tạo ra một mỏ £exotic_gases£§Y1-3 Khí ngoại lai§!, và một kho dự trữ §Y50-150 Khí ngoại lai§! dùng một lần."
+ specialist.1150.f.tt:0 "Hoàn thành dự án đặc biệt sẽ tạo ra một mỏ £exotic_gases£ §Y1-3 Khí ngoại lai§!, và một kho dự trữ §Y50-150 Khí ngoại lai§! dùng một lần."
  specialist.1150.g:0 "Cứ bỏ mặc §YZro§! ở đó thì quá sức nguy hiểm."
- specialist.1150.g.tt:0 "Hoàn thành dự án đặc biệt sẽ tạo ra một mỏ £sr_zro£§Y1 Zro§!, và một kho dự trữ §Y25-75 Zro§! dùng một lần."
+ specialist.1150.g.tt:0 "Hoàn thành dự án đặc biệt sẽ tạo ra một mỏ £sr_zro£ §Y1 Zro§!, và một kho dự trữ §Y25-75 Zro§! dùng một lần."
  specialist.1150.h:0 "Tín hiệu §YVật chất tối§! đã thành công khơi dậy sự hứng thú của chúng ta."
- specialist.1150.h.tt:0 "Hoàn thành dự án đặc biệt sẽ tạo ra một mỏ £sr_dark_matter£§Y1 Vật chất tối§!, và một kho dự trữ §Y25-75 Vật chất tối§! dùng một lần."
+ specialist.1150.h.tt:0 "Hoàn thành dự án đặc biệt sẽ tạo ra một mỏ £sr_dark_matter£ §Y1 Vật chất tối§!, và một kho dự trữ §Y25-75 Vật chất tối§! dùng một lần."
  specialist.1150.i:0 "§YKim loại sống§!? Chúng ta không thể ngoảnh mặt làm ngơ trước một cơ hội thế này."
- specialist.1150.i.tt:0 "Hoàn thành dự án đặc biệt sẽ tạo ra một mỏ £sr_living_metal£§Y1 Kim loại sống§!, và một kho dự trữ §Y25-75 Kim loại sống§! dùng một lần."
+ specialist.1150.i.tt:0 "Hoàn thành dự án đặc biệt sẽ tạo ra một mỏ £sr_living_metal£ §Y1 Kim loại sống§!, và một kho dự trữ §Y25-75 Kim loại sống§! dùng một lần."
 
  specialist.1200.title:0 "Tín hiệu Năng lượng"
  specialist.1200.desc:0 "[prospectorium_discovery_target.ResourceDiscovery]\n\n[prospectorium_discovery_target.ResourceDiscoveryEnergy]"
@@ -1181,7 +1181,7 @@
  ResourceDiscovery1:0 "Nằm ngay dưới bề mặt của [FromFromFrom.GetName], chúng ta đã phát hiện một cấu trúc tàn tạ bị giấu kín bởi dòng chảy thời gian. Dù kết cấu của nó nhìn chung vẫn có thể coi là nguyên vẹn, nhưng bên trong chẳng còn lại thứ gì đáng để thu hồi. Dẫu vậy, chúng ta đã tìm thấy một lối đi dẫn sâu hơn xuống lòng đất."
  ResourceDiscovery2:0 "Chúng ta tìm thấy một nhóm cỗ máy nhỏ đang loay hoay trên [FromFromFrom.GetName], chúng vẫn đang cố gắng hoàn thành nhiệm vụ được cài đặt. Những cỗ máy này tụ tập tại một địa điểm bị bịt kín bởi các mảnh vỡ và thiết bị đã tháo rời. Trung tâm điều khiển chính đã ngắt kết nối và gần như vô dụng, nhưng có một tín hiệu liên tục phát ra theo chu kỳ, chỉ dẫn rõ ràng cho chúng ta tiếp tục khám phá xuống dưới lòng đất."
  ResourceDiscovery3:0 "Phân tích trước đây của chúng ta về [FromFromFrom.GetName] đã phát hiện một trung tâm nghiên cứu cơ bản nằm gần một hố sâu trên bề mặt, dẫn thẳng xuống một hang động khổng lồ dưới lòng đất. Trung tâm nghiên cứu cùng máy móc bên trong đã hỏng hóc không thể cứu vãn, nên chúng ta sẽ chuyển hướng sang lùng sục hang động."
- ResourceDiscovery4:0 "Sau khi khảo sát tường tận bề mặt của [FromFromFrom.GetName], chúng ta phát hiện một tàu dò đang tiến hành quét khu vực này với cường độ cao. Bất kể chúng ta làm gì hay cố gắng tương tác ra sao, chiếc tàu dò này chỉ quay lại đúng một vị trí và tiếp tục hành động ban đầu của nó. Dựa vào hành vi của nó, chúng ta bắt đầu quét khu vực dưới lòng đất."
+ ResourceDiscovery4:0 "Sau khi khảo sát kỹ bề mặt [FromFromFrom.GetName], ta phát hiện một tàu thăm dò đang quét cường độ cao khu vực này. Dù ta làm gì hay cố can thiệp ra sao, con tàu vẫn luôn quay về đúng một điểm để tiếp tục. Lần theo quy luật đó, ta bắt đầu khảo sát lòng đất bên dưới."
  ResourceDiscovery5:0 "Chúng ta đã tìm thấy tàn tích của một trạm khai thác hoặc trạm nghiên cứu cổ xưa trên [FromFromFrom.GetName]. Có vẻ như nó đã đâm xuống đây vào một thời điểm nào đó trong quá khứ. Đồng thời, trên đó còn có dấu vết bị tấn công. Dù hư hại nặng nề, trạm không gian này vẫn tiếp tục truyền tín hiệu xuống dưới lòng đất. Trước khi làm gì tiếp theo, chắc chắn chúng ta phải tìm hiểu kỹ càng chuyện này."
 
  # Second Half - Energy
@@ -1219,13 +1219,13 @@
  ResourceDiscoveryZro2:0 "Nó nối liền với một cơ sở đã ngừng hoạt động bị chôn vùi sâu dưới bề mặt. Bản thân cơ sở này có vẻ được lập ra với ý đồ điều tra một điểm va chạm của Zro. Dù bên trong trống hoác và hầu hết các chức năng đã ngắt, nhưng việc tái sử dụng nơi này để phục vụ mục đích của chúng ta vẫn hoàn toàn khả thi."
 
  # Second Half - Dark Matter
- ResourceDiscoveryDarkMatter1:0 "Thông qua một quy trình phức tạp nào đó, nó dường như đã kết nối với một thiết bị bay không người lái nghiên cứu. Thiết bị này đang bay quanh một lỗ đen siêu nhỏ chôn sâu dưới bề mặt hành tinh, có lẽ trong quá trình nghiên cứu, bằng một cách thần kỳ nào đó nó đã ổn định được điểm kỳ dị của lỗ đen. Dù chúng ta không thể tái hiện lại kỳ tích công nghệ này, nhưng chúng ta có thể tận dụng triệt để thiết bị bay này cho phe mình."
+ ResourceDiscoveryDarkMatter1:0 "Qua một quy trình phức tạp, nó dường như nối với một drone nghiên cứu. Bay quanh một hố đen siêu nhỏ nằm sâu dưới bề mặt hành tinh, drone này bằng cách nào đó đã ổn định được điểm kỳ dị, có lẽ nhằm nghiên cứu nó. Dù không thể tái tạo kỳ tích công nghệ này, ta vẫn có thể tận dụng con drone cho mục đích của mình."
 
  # Second Half - Living Metal
- ResourceDiscoveryLivingMetal1:0 "Chúng ta phát hiện nó dẫn tới một căn phòng nằm tít sâu dưới mặt đất. Ở đó, chúng ta nhìn thấy Kim loại sống và thứ gì đó mà ta cho rằng từng là sinh vật thân mềm trong quá khứ, đang kết tụ lại với nhau theo một cách ngoạn mục. Hai thứ này đã hòa làm một, chầm chậm vươn mình lan ra theo mạng lưới hang động ngầm. Chịu khó một chút, có thể chúng ta sẽ đục đẽo được vài mảnh kim loại vụn một cách cẩn thận mà không gây tổn thương quá nặng cho sinh vật này."
+ ResourceDiscoveryLivingMetal1:0 "Ta phát hiện nó dẫn xuống một căn phòng sâu hơn dưới lòng đất. Ở đó ta bắt gặp sự kết hợp kỳ thú giữa kim loại sống và thứ từng là một sinh vật thân mềm. Hai thứ đã hòa làm một, chậm rãi lan rộng qua mạng hang ngầm. Bỏ chút công sức, ta có thể đẽo bớt vài mảnh kim loại để dùng mà không làm tổn hại quá nhiều đến sinh vật này."
  ResourceDiscoveryLivingMetal2:0 "Không mất quá nhiều công sức, chúng ta đã phát hiện Kim loại sống tập trung trong một căn phòng nhân tạo chật hẹp. Nhờ việc nó có thể trượt đi và phản ứng lại khi bị chạm vào, chúng ta tin rằng mức độ sống của nó cao hơn nhiều so với dự đoán ban đầu. Nếu thu thập cẩn thận, chúng ta có thể khai thác nó tối đa mà không đoạt mạng sinh vật này."
 
- prospectorium_resource_discovery_desc:0 "Chúng ta đã bắt được một số tín hiệu cho thấy có thể còn những tài nguyên giá trị hơn đang chờ được khám phá tại [prospectorium_discovery_target.System.GetName]. Chúng ta đã phóng một vài đầu dò tiền trạm để rà soát toàn bộ khu vực này - để tới khi có thể phái một con tàu đến đó, chúng ta sẽ có đủ dữ liệu để tiến hành nghiên cứu chuyên sâu."
+ prospectorium_resource_discovery_desc:0 "Ta bắt được vài tín hiệu cho thấy có thể còn nhiều tài nguyên giá trị chờ khám phá tại [prospectorium_discovery_target.System.GetName]. Ta đã phái vài drone tiền trạm rà soát khu vực — để nơi đây sẵn sàng cho việc phân tích và khai thác sâu hơn khi ta cử tàu tới."
 
  PROSPECTORIUM_RESOURCE_DISCOVERY_ENERGY:0 "Phát hiện tài nguyên: Năng lượng"
  PROSPECTORIUM_RESOURCE_DISCOVERY_ENERGY_DESC:0 "$prospectorium_resource_discovery_desc$"
@@ -1265,7 +1265,7 @@
  trade_action_share_empire_data:0 "Chia sẻ dữ liệu đế chế"
  trade_action_share_empire_data_desc:0 "§LThú thực mà nói, thuộc quốc chẳng có lý do gì để giấu giếm bí mật với một bá chủ anh minh cả. Ngược lại cũng vậy, họ cũng không nên bị bịt mắt hoàn toàn!§!"
  trade_action_bulwark_prefabs:0 "Nhà lắp ghép phòng thủ"
- trade_action_bulwark_prefabs_desc:0 "§LHãy làm cho những chuyện này trở nên đơn giản hơn với chúng ta: xây dựng các công sự đồn lũy và vũ khí, bảo vệ tất cả những gì thuộc về chúng ta một cách hợp pháp.§!"
+ trade_action_bulwark_prefabs_desc:0 "§LHãy giúp việc xây dựng công sự và vũ khí bảo vệ những gì vốn thuộc về chúng ta trở nên dễ dàng hơn đôi chút.§!"
  trade_action_bulwark_technology:0 "Công nghệ phòng thủ"
  trade_action_bulwark_technology_desc:0 "§LĐừng coi hành động này là chúng ta đang trưng dụng công nghệ căn cứ không gian. Hãy nghĩ thế này, các người đang an tâm giao phó quyền kiểm soát cho một bộ máy quản lý khôn ngoan và học thức hơn.§!"
  bulwark_technology_physics_modifier:0 "Chia sẻ $trade_action_bulwark_technology$"
@@ -1277,7 +1277,7 @@
  trade_action_prospectorium_techniques:0 "Kỹ thuật khai khoáng"
  trade_action_prospectorium_techniques_desc:0 "§LChúng ta biết các chư hầu của mình đang xắn tay áo lên điên cuồng khai thác tài nguyên, vậy nên cứ để vị bá chủ với tầm nhìn xa trông rộng này quản lý chúng thật tốt.§!"
  trade_action_prospectorium_technology:0 "Công nghệ khai khoáng"
- trade_action_prospectorium_technology_desc:0 "§LChư hầu của chúng ta đúng là thông minh hết chỗ chê! Chúng đã hi sinh vô vàn chỉ để học hỏi kỹ thuật khai thác mỏ xịn sò hơn. Để tôn trọng những nỗ lực không mệt mỏi của chúng, chúng ta phải tận dụng tối đa công nghệ này mới được.§!"
+ trade_action_prospectorium_technology_desc:0 "§LCác chư hầu của chúng ta thật khéo léo! Họ đã hy sinh biết bao công sức để học hỏi kỹ thuật khai thác ưu việt hơn. Chúng ta rất vinh hạnh được hưởng thành quả từ công sức không mệt mỏi của họ.§!"
  prospectorium_technology_physics_modifier:0 "Chia sẻ $trade_action_prospectorium_technology$"
  prospectorium_technology_society_modifier:0 "$prospectorium_technology_physics_modifier$"
  prospectorium_technology_engineering_modifier:0 "$prospectorium_technology_physics_modifier$"
@@ -1292,7 +1292,7 @@
  leader_trait_prospectorium_extractor_tooltip:0 "$t$§L$leader_trait_prospectorium_extractor$§!\n$tt$$mod_planet_jobs_energy_produces_mult$: §G+20%§!\n$tt$$mod_planet_jobs_minerals_produces_mult$: §G+20%§!\n$tt$$mod_planet_jobs_alloys_produces_mult$: §G+20%§!"
  leader_trait_prospectorium_optimizer_tooltip:1 "$t$§L$leader_trait_prospectorium_optimizer$§!\n$tt$$mod_planet_jobs_upkeep_mult$: §G-15%§!"
  leader_trait_prospectorium_refiner_tooltip:1 "$t$§L$leader_trait_prospectorium_refiner$§!\n$tt$$mod_planet_chemists_volatile_motes_produces_mult$: §G+25%§!\n$tt$$mod_planet_refiners_exotic_gases_produces_mult$: §G+25%§!\n$tt$$mod_planet_translucers_rare_crystals_produces_mult$: §G+25%§!"
- bulwark_battlewright_tooltip:1 "$t$£construction_ship£ §LChiến tượng phòng thủ§!\n$tt$Mọi tàu đồng minh trong hệ sao:\n$ttt$$MOD_SHIP_HULL_REGEN_ADD_PERC$: §G+0.25%§!\n$tt$$MOD_SHIP_HULL_MULT$: §G+50%§!\n$tt$$MOD_SHIP_ARMOR_MULT$: §G+50%§!"
+ bulwark_battlewright_tooltip: "$t$£construction_ship£ §LChiến tượng phòng thủ§!\n$tt$Mọi tàu đồng minh trong hệ sao:\n$ttt$$MOD_SHIP_HULL_REGEN_ADD_PERC$: §G+5§!\n$tt$$MOD_SHIP_HULL_MULT$: §G+50%§!\n$tt$$MOD_SHIP_ARMOR_MULT$: §G+50%§!"
  scholarium_3_arctrellis_tooltip:1 "$t$£science_ship£ §LKiến trúc học thuật§!\n$tt$Bất kỳ con tàu nào do AI điều khiển trong hệ sao:\n$ttt$$MOD_SHIP_ACCURACY_MULT$: §R-25%§!\n$ttt$$MOD_SHIP_FIRE_RATE_MULT$: §R-25%§!\n$ttt$$MOD_SHIP_BASE_SPEED_MULT$: §R-25%§!"
 
  # Specialist Perks
@@ -1304,11 +1304,11 @@
  bulwark_1_bulwark_array:0 "$STARBASE_AURA_BULWARK_ARRAY$"
  bulwark_1_bulwark_array_desc:0 "§ETàu đồng minh nằm trong hệ sao phe ta:§!\n$t$$MOD_SHIP_SHIELD_MULT$: §G+100%§!"
  bulwark_1_bulwark_insight:0 "Kiến thức phòng thủ I"
- bulwark_1_bulwark_insight_desc:1 "§ENhận công nghệ:§!\n$t$£physics£ $tech_ftl_inhibitor$\n§EThêm vào công nghệ có thể nghiên cứu:§!\n$t$£engineering£ $tech_starbase_3$\n$t$£physics£$tech_planetary_shield_generator$"
+ bulwark_1_bulwark_insight_desc:1 "§ENhận công nghệ:§!\n$t$£physics£ $tech_ftl_inhibitor$\n§EThêm vào công nghệ có thể nghiên cứu:§!\n$t$£engineering£ $tech_starbase_3$\n$t$£physics£ $tech_planetary_shield_generator$"
  bulwark_2_modifier:0 "Thưởng phòng thủ II"
  bulwark_2_penalties:0 "Phạt phòng thủ II"
  bulwark_2_bulwark_insight:0 "Kiến thức phòng thủ II"
- bulwark_2_bulwark_insight_desc:1 "§EThêm vào công nghệ có thể nghiên cứu:§!\n$t$£engineering£$tech_modular_engineering$\n$t$£engineering£$tech_starbase_4$"
+ bulwark_2_bulwark_insight_desc:1 "§EThêm vào công nghệ có thể nghiên cứu:§!\n$t$£engineering£ $tech_modular_engineering$\n$t$£engineering£ $tech_starbase_4$"
  bulwark_2_leaders:0 "Chỉ huy phòng thủ"
  bulwark_2_leaders_desc:2 "§EChuyển giao lãnh đạo:§!\n$t$Có thể thuyên chuyển $commander_plural_with_icon$ sở hữu đặc điểm phòng thủ sang cho bá chủ."
  bulwark_2_traits:0 "Đặc điểm phòng thủ"
@@ -1320,7 +1320,7 @@
  bulwark_3_battlewright:0 "Chiến tượng phòng thủ"
  bulwark_3_battlewright_desc:0 "§EThêm vào thiết kế tàu:§!\n$bulwark_battlewright_tooltip$"
  bulwark_3_disintegrator_field:0 "Trường phân rã phòng thủ"
- bulwark_3_disintegrator_field_desc:0 "§ETàu địch nằm trong hệ sao phe ta:§!\n$t$$MOD_SHIP_HULL_REGEN_ADD_PERC$: §R-0.3%§!\n$t$Hoàn thành nhánh truyền thống §L$tradition_unyielding$§!:\n$tt$$MOD_SHIP_HULL_REGEN_ADD_PERC$ bổ sung: §R-0.2%§!"
+ bulwark_3_disintegrator_field_desc: "§ETàu địch nằm trong hệ sao phe ta:§!\n$t$$MOD_SHIP_HULL_REGEN_ADD_PERC$: §R-30§!\n$t$Hoàn thành nhánh truyền thống §L$tradition_unyielding$§!:\n$tt$$MOD_SHIP_HULL_REGEN_ADD_PERC$ bổ sung: §R-20§!"
  BULWARK_3_BATTLEWRIGHT: "$bulwark_3_battlewright$"
  scholarium_1_modifier:0 "Thưởng học thuật I"
  scholarium_1_modifier_desc:0 "Nghiên cứu khoa học mỗi tháng: §G+20%§!\n$MOD_COUNTRY_NUM_TECH_ALTERNATIVES_ADD$: §G+1§!"
@@ -1389,13 +1389,13 @@
  preset_vassal_desc:0 "Chư hầu là một loại thuộc quốc mà cả bá chủ và thuộc quốc đều có thể tự do thương lượng thỏa thuận quy phục, với nhiều hạng mục tùy chọn đa dạng."
  preset_protectorate_desc:0 "Quốc gia được bảo hộ là một loại thuộc quốc có nền công nghệ tụt hậu rõ rệt so với bá chủ. Họ sẽ nhận được lượng lớn lợi ích khi nghiên cứu những công nghệ mà bá chủ đã nghiên cứu xong."
  preset_subsidiary_desc:0 "Công ty con là một loại thuộc quốc đặc trưng của bá chủ Doanh nghiệp vũ trụ, được quy định trong thỏa thuận là phải có trách nhiệm nộp thuế tài nguyên cơ bản hàng tháng."
- preset_dominion_desc:0 "Lãnh địa thần thánh là một loại thuộc quốc đặc trưng của Đế chế sa ngã, có trách nhiệm nộp thuế tài nguyên cơ bản hàng tháng cho bá chủ cổ đại của mình."
- preset_satellite_desc:0 "Quốc gia vệ tinh là một loại thuộc quốc đặc trưng của Đế chế sa ngã, có trách nhiệm nộp thuế điểm nghiên cứu hàng tháng cho bá chủ cổ đại của mình."
- preset_signatory_desc:0 "Quốc gia hiệp ước là một loại thuộc quốc đặc trưng của Đế chế sa ngã, với nền ngoại giao hoàn toàn nằm dưới sự kiểm soát của bá chủ."
- preset_thrall_desc:0 "Quốc gia nô bộc là một loại thuộc quốc đặc trưng của Đế chế sa ngã, có trách nhiệm nộp thuế tài nguyên cơ bản hàng tháng cho bá chủ cổ đại của mình, và không có quyền mở rộng biên giới."
- preset_political_client_desc: "Quốc gia bù nhìn là một loại thuộc quốc đặc trưng của Đế chế sa ngã, bắt buộc phải ủng hộ mọi vấn đề chính trị của bá chủ cổ đại của mình."
- preset_herald_desc: "Chư hầu tiên phong là một loại thuộc quốc đặc trưng của Đế chế sa ngã, có trách nhiệm tham gia mọi cuộc chiến do bá chủ cổ đại của mình phát động."
- preset_scion_desc:1 "Hậu duệ tiền nhân là một loại thuộc quốc đặc biệt, sở hữu một bá chủ Đế chế sa ngã nắm rõ quá trình phát triển của họ."
+ preset_dominion_desc:0 "Lãnh Địa Thần Thánh là dạng chư hầu của Đế Chế Suy Tàn, có nghĩa vụ nộp thuế tài nguyên cơ bản hàng tháng cho Bá Chủ cổ đại của mình."
+ preset_satellite_desc:0 "Quốc Gia Vệ Tinh là dạng chư hầu của Đế Chế Suy Tàn, có nghĩa vụ nộp thuế nghiên cứu lớn hàng tháng cho Bá Chủ cổ đại của mình."
+ preset_signatory_desc:0 "Quốc Gia Hiệp Ước là dạng chư hầu của Đế Chế Suy Tàn, không có quyền ngoại giao độc lập khỏi Bá Chủ cổ đại của mình."
+ preset_thrall_desc:0 "Quốc Gia Nô Bộc là dạng chư hầu của Đế Chế Suy Tàn, có nghĩa vụ nộp thuế tài nguyên cơ bản hàng tháng cho Bá Chủ cổ đại và không thể mở rộng biên giới."
+ preset_political_client_desc: "Quốc Gia Phụ Thuộc Chính Trị là dạng chư hầu của Đế Chế Suy Tàn, buộc phải ủng hộ Bá Chủ cổ đại trong mọi vấn đề chính trị."
+ preset_herald_desc: "Chư Hầu Tiên Phong là dạng chư hầu của Đế Chế Suy Tàn, có nghĩa vụ tham gia mọi cuộc chiến mà Bá Chủ cổ đại phát động."
+ preset_scion_desc:1 "Hậu Duệ Được Bảo Hộ là dạng chư hầu từng được một Bá Chủ Đế Chế Suy Tàn dìu dắt suốt quá trình phát triển."
  preset_satrapy_desc:0 "Lãnh địa phong kiến là một loại thuộc quốc đặc trưng của Khả Hãn, có trách nhiệm cống nạp hạm đội và nộp thuế tài nguyên cơ bản hàng tháng cho vị bá chủ cuồng chiến của mình."
  preset_relic_satrapy_desc:1 "Lãnh địa phong kiến là một loại thuộc quốc tiếp nối truyền thống của Đại Khả Hãn, có trách nhiệm cung cấp tàu thuyền và tài nguyên hàng tháng cho bá chủ của mình."
 
@@ -1405,14 +1405,14 @@
  preset_prospectorium_flavor_desc:0 "Thuộc quốc này chuyên về vật chất và chế tạo. Trí tuệ ngập tràn nhiệt huyết giúp họ có khả năng khai thác những khoáng vật vô giá ở một số khu vực mà kẻ khác chỉ dám đứng nhìn từ xa. Họ sẽ cày xới cạn kiệt mọi tiểu hành tinh và vệ tinh lọt vào tầm mắt."
  preset_tributary_flavor_desc:0 "Quốc gia triều cống là một loại thuộc quốc được hưởng quyền tự trị độc lập khá lớn, có thể tự do lo liệu các vấn đề dân sinh và chính trị của riêng mình. Họ phải nộp một khoản cống nạp khổng lồ để đổi lấy sự bảo vệ từ bá chủ, và miễn là tiền vẫn chảy đều đều vào kho bạc của bá chủ, thì về cơ bản họ muốn làm gì cũng được."
  preset_vassal_flavor_desc:0 "Chư hầu là thuộc quốc của một đế chế khác, gần như không có quyền tự trị hoặc chỉ có quyền tự trị lẻ tẻ. Do đã ký hiệp ước với thế lực bên ngoài, sự tồn vong của họ phụ thuộc hoàn toàn vào lòng nhân từ hay sự tàn bạo của bá chủ, và buộc phải cúi đầu trước mọi quy tắc hay luật lệ mà bá chủ tùy ý đặt ra. Đối với một số quốc gia nhược tiểu, họ chỉ còn cách việc bị sáp nhập hoàn toàn vào tay bá chủ đúng một bước chân, và đây chính là ngõ cụt khi họ đặt bút ký vào những hiệp ước bán nước cầu vinh kia."
- preset_protectorate_flavor_desc:0 "Quốc gia được bảo hộ là thuộc quốc có thực lực yếu kém hơn bá chủ rất nhiều, việc họ đu bám được vào bá chủ thậm chí có thể coi là tổ tiên gánh còng lưng. Lãnh chúa của họ sẽ chăm sóc cho họ, cản bước vô vàn mối đe dọa từ nơi sâu thẳm trong hệ sao, trong thời gian đó họ có thể an tâm ổn định và cải thiện quê hương mình."
+ preset_protectorate_flavor_desc:0 "Quốc Gia Bảo Hộ là một chư hầu yếu hơn Bá Chủ rất nhiều, đến mức thân phận chư hầu lại trở thành phúc lành với họ. Được che chở khỏi những hiểm nguy ngoài thiên hà rộng lớn, họ có thể ổn định và phát triển quê hương dưới sự bảo bọc của Bá Chủ."
  preset_subsidiary_flavor_desc:0 "Công ty con là thuộc quốc có quyền tự trị khá lớn, có khả năng tự do quản lý các công việc của mình. Họ đã đánh đổi một phần độc lập thông qua hợp đồng, nhưng cả hai bên trong hợp đồng đều mong đợi sự hỗ trợ và viện trợ lẫn nhau."
  preset_dominion_flavor_desc:0 "Lãnh địa thần thánh là thuộc quốc của Đế chế thức tỉnh cổ đại. Những chiến hạm già cỗi mà hùng mạnh tràn qua biên giới, buộc họ phải dâng chủ quyền cho một bá chủ cuồng tín cai trị, kẻ đòi hỏi họ phải quy phục hoàn toàn, cả trên danh nghĩa lẫn tinh thần."
- preset_satellite_flavor_desc:0 "Quốc gia vệ tinh là thuộc quốc của Đế chế thức tỉnh cổ đại. Họ ký kết hiệp ước, bán rẻ quyền tự trị cho thế lực ngoại bang, do đó lãnh chúa sẽ liên tục áp đặt sự kiểm soát lên họ, sức mạnh mềm về văn hóa của họ - dù là công nghệ, nghệ thuật hay bất kỳ hình thức biểu đạt nào khác - đều sẽ bị cấp trên giám sát gắt gao."
- preset_signatory_flavor_desc:0 "Quốc gia hiệp ước là thuộc quốc của Đế chế thức tỉnh cổ đại. Dù chịu sự quản lý từ bề trên, nhưng trong nhiều khía cạnh họ vẫn được thả cửa tự quản lý công việc của mình. Nhờ việc không phải nộp cống phẩm, cũng chẳng bị gò bó bởi quá nhiều quy định, nên thường thì chính họ cũng lơ ngơ chẳng rõ lãnh chúa thực sự muốn gì."
+ preset_satellite_flavor_desc:0 "Quốc Gia Vệ Tinh phục vụ một đế chế cổ đại thức tỉnh. Sau khi đánh đổi quyền tự trị cho một thế lực ngoại bang, họ liên tục bị Bá Chủ kiểm soát: mọi yếu tố văn hóa — từ công nghệ, nghệ thuật đến mọi hình thức biểu đạt khác — đều bị giám sát chặt chẽ từ xa."
+ preset_signatory_flavor_desc:0 "Quốc Gia Hiệp Ước phục vụ một đế chế cổ đại thức tỉnh. Dù bị cai quản từ xa, trên nhiều phương diện họ vẫn được tự lo liệu việc của mình. Vì không phải nộp cống nạp hay chịu quá nhiều quy định, họ thường chẳng rõ mục tiêu thực sự của Bá Chủ là gì."
  preset_thrall_flavor_desc:0 "Quốc gia nô bộc là thuộc quốc của Đế chế thức tỉnh cổ đại. Họ phải chịu sự cai quản hà khắc từ bề trên, nộp lại lượng lớn của cải cho vị bá chủ đầy tham vọng, kẻ sẽ dùng chính tài sản của chư hầu để nuôi béo cỗ máy chiến tranh của hắn."
- preset_scion_flavor_desc:0 "Hậu duệ tiền nhân là thuộc quốc của Đế chế thức tỉnh cổ đại. Họ nhận được sự hỗ trợ dài hạn từ một đế chế ban ơn đầy bác ái nào đó, nhờ vậy được hưởng quyền tự trị trong mọi khía cạnh cai trị. Thỉnh thoảng họ còn nhận được quà tặng từ lãnh chúa, còn về lý do thì cả hệ sao này có vắt óc cũng chẳng hiểu nổi."
- preset_satrapy_flavor_desc:0 "Lãnh địa phong kiến là thuộc quốc cống hiến cho Đại Khả Hãn. Họ đã chọn cách quỳ gối trước sức mạnh quân sự của Hãn quốc đạo tặc, và được trao quyền nhân danh Đại Khả Hãn để cai trị một vùng không gian nào đó trong hệ sao. Chừng nào họ còn liên tục cống nạp tàu thuyền và tài nguyên để hỗ trợ các cuộc chinh phạt của Đại Khả Hãn, ngài sẽ không nhúng tay vào chuyện nội bộ của họ."
+ preset_scion_flavor_desc:0 "Hậu Duệ Được Bảo Hộ phục vụ một đế chế cổ đại thức tỉnh. Được một ân nhân cổ đại hào phóng chống lưng từ lâu, họ tự chủ trong hầu hết mọi mặt cai trị. Thỉnh thoảng họ nhận quà tặng hoặc viện trợ từ Bá Chủ vì những lý do mà phần còn lại của thiên hà không thể hiểu nổi."
+ preset_satrapy_flavor_desc:0 "Thái Ấp phục vụ Đại Khả Hãn. Sau khi khuất phục trước sức mạnh quân sự của quân đột kích, họ được trao quyền cai trị vùng thiên hà của mình nhân danh Đại Khả Hãn. Miễn là họ tiếp tục cung cấp tàu chiến và tài nguyên cho các cuộc chinh phạt của quân đột kích, họ được tự lo liệu chuyện nội bộ."
  preset_relic_satrapy_flavor_desc:0 "Lãnh địa phong kiến là loại thuộc quốc mà Đại Khả Hãn rất ưu ái, nay ngai vàng đã đổi chủ, việc vứt bỏ truyền thống này xem ra hơi phí. Để đổi lại việc liên tục cống nạp tàu thuyền và tài nguyên nhằm hỗ trợ các cuộc chinh phạt của bá chủ, bá chủ sẽ không nhúng tay vào chuyện nội bộ của họ."
 
 
@@ -1424,9 +1424,9 @@
  overlord_is_homicidal:0 "$TRIGGER_FAIL$§RBản tính tàn bạo, thích săn mồi của chúng ta không cho phép làm điều này.§!"
  overlord_is_xenophobe:0 "$TRIGGER_FAIL$§RĐế chế của chúng ta chấp nhận tư tưởng $ethic_xenophobe$.§!"
  overlord_has_technology: "$TRIGGER_FAIL$§R[owner.overlord.GetName] bắt buộc phải có công nghệ:§!"
- ove_requires_tech_mineral_purification_2:0 "$overlord_has_technology$£engineering£§Y$tech_mineral_purification_2$§!"
- ove_requires_tech_power_hub_2:0 "$overlord_has_technology$£physics£§Y$tech_power_hub_2$§!"
- ove_requires_tech_food_processing_2:1 "$overlord_has_technology$£society£§Y$tech_food_processing_2$§!"
+ ove_requires_tech_mineral_purification_2:0 "$overlord_has_technology$£engineering£ §Y$tech_mineral_purification_2$§!"
+ ove_requires_tech_power_hub_2:0 "$overlord_has_technology$£physics£ §Y$tech_power_hub_2$§!"
+ ove_requires_tech_food_processing_2:1 "$overlord_has_technology$£society£ §Y$tech_food_processing_2$§!"
 
  # Allegiance War
  casus_belli_cb_allegiance:0 "Lời thề trung thành bí mật của thuộc quốc"
@@ -1452,11 +1452,11 @@
  balanced_terms_name:1 "Chư hầu cân bằng"
  benevolent_terms_name:1 "Chư hầu được ban ơn"
  oppressive_terms:0 "$oppressive_terms_name$"
- oppressive_terms_desc:2 "Giá trị tồn tại duy nhất của lũ kiến hôi đang quỳ rạp dưới chân chúng ta là câm miệng lại, rồi giao nộp đống cống phẩm thảm hại của chúng.\n\n§EĐiều khoản thỏa thuận ban đầu của thuộc quốc\n$t$$subject_can_be_integrated$\n$t$$subject_can_not_do_diplomacy$\n$t$$subject_cannot_expand$\n$t$Tham gia chiến tranh của bá chủ: Tất cả\n$t$Tham gia chiến tranh của thuộc quốc: Phòng thủ\n$t$Giới Hạn Nhượng Địa Trên Thuộc Quốc: 1§!"
+ oppressive_terms_desc:2 "Những kẻ ta khuất phục đều thấp kém hơn ta; ta chỉ dung thứ cho chúng miễn là chúng giữ im lặng và dâng nộp đống cống phẩm thảm hại.\n\n§EĐiều khoản thỏa thuận Chư hầu ban đầu:\n$t$$subject_can_be_integrated$\n$t$$subject_can_not_do_diplomacy$\n$t$$subject_cannot_expand$\n$t$Tham gia chiến tranh của Bá Chủ: Tất cả\n$t$Tham gia chiến tranh của Chư hầu: Phòng thủ\n$t$Giới hạn Nhượng địa trên Chư hầu: 1§!"
  balanced_terms:0 "$balanced_terms_name$"
- balanced_terms_desc:2 "Chúng ta tin rằng, chỉ cần đối xử công bằng với các thuộc quốc, thì sớm muộn gì họ cũng sẽ tỉnh ngộ và thấu hiểu được sự sáng suốt trên con đường của chúng ta.\n\n§EĐiều khoản thỏa thuận ban đầu của thuộc quốc\n$t$$subject_can_not_be_integrated$\n$t$$subject_can_do_diplomacy_but_not_vote$\n$t$$subject_can_expand_with_tithe$\n$t$Tham gia chiến tranh của bá chủ: Phòng thủ\n$t$Tham gia chiến tranh của thuộc quốc: Phòng thủ\n$t$Giới Hạn Nhượng Địa Trên Thuộc Quốc: 1§!"
+ balanced_terms_desc:2 "Chúng ta tin vào việc đối xử công bằng với các chư hầu. Có lẽ theo thời gian, họ sẽ thấy sự sáng suốt trong con đường của ta và cái sai trong con đường của họ.\n\n§EĐiều khoản thỏa thuận Chư hầu ban đầu:\n$t$$subject_can_not_be_integrated$\n$t$$subject_can_do_diplomacy_but_not_vote$\n$t$$subject_can_expand_with_tithe$\n$t$Tham gia chiến tranh của Bá Chủ: Phòng thủ\n$t$Tham gia chiến tranh của Chư hầu: Phòng thủ\n$t$Giới hạn Nhượng địa trên Chư hầu: 1§!"
  benevolent_terms:0 "$benevolent_terms_name$"
- benevolent_terms_desc:2 "Thuộc quốc và chúng ta có mối quan hệ môi hở răng lạnh, thành công của họ cũng chính là thắng lợi của chúng ta, vì vậy chúng ta sẽ kề vai sát cánh cùng tiến bước.\n\n§EĐiều khoản thỏa thuận ban đầu của thuộc quốc\n$t$$subject_can_not_be_integrated$\n$t$$subject_can_do_diplomacy$\n$t$$subject_can_expand$\n$t$Tham gia chiến tranh của bá chủ: Phòng thủ\n$t$Tham gia chiến tranh của thuộc quốc: Phòng thủ\n$t$Giới Hạn Nhượng Địa Trên Thuộc Quốc: 1§!"
+ benevolent_terms_desc:2 "Các chư hầu là một phần của ta cũng như ta là một phần của họ; thành công của họ là thắng lợi của ta, và chúng ta sẽ cùng tiến bước như một khối thống nhất.\n\n§EĐiều khoản thỏa thuận Chư hầu ban đầu:\n$t$$subject_can_not_be_integrated$\n$t$$subject_can_do_diplomacy$\n$t$$subject_can_expand$\n$t$Tham gia chiến tranh của Bá Chủ: Phòng thủ\n$t$Tham gia chiến tranh của Chư hầu: Phòng thủ\n$t$Giới hạn Nhượng địa trên Chư hầu: 1§!"
 
  oppressive_corporate_terms_name:0 "Thâu tóm ác ý"
  oppressive_corporate_terms:0 "$oppressive_corporate_terms_name$"

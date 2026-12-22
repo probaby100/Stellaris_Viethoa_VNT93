@@ -14,7 +14,7 @@
  tech_cloaking_dark_matter:0 "Trường Tàng Hình Vật Chất Tối"
  tech_cloaking_dark_matter_desc:0 "Thiết bị này sử dụng vật chất tối để bóp méo không thời gian xung quanh con tàu, khiến nó cực kỳ khó bị phát hiện."
  tech_cloaking_psi:0 "Máy Phát Trường Pha Tâm Linh"
- tech_cloaking_psi_desc:0 "Máy phát trường pha tâm linh có thể tập trung tiềm năng tâm linh của phi hành đoàn, qua đó đưa một phần con tàu lặn vào Cõi Màn Sương. Điều này sẽ khiến con tàu chỉ có thể bị phát hiện bởi những mảng cảm biến tối tân nhất, mặc dù trong hoàn cảnh đó, tốt nhất là không nên nhắc đến những gì phi hành đoàn buộc phải đối mặt."
+ tech_cloaking_psi_desc:0 "Máy phát Trường Pha Tâm Linh tập trung tiềm năng tâm linh của phi hành đoàn để đưa một phần con tàu chuyển pha vào Tấm Màn. Nhờ vậy con tàu sẽ tránh được mọi hệ thống phát hiện trừ những dàn cảm biến tối tân nhất — dù rằng những gì phi hành đoàn có thể buộc phải chứng kiến thì tốt nhất đừng nên nhắc tới."
  tech_detection_array:0 "Mảng Phát Hiện"
  tech_detection_array_desc:0 "$sm_detection_array_desc$"
  tech_dark_matter_detection:0 "Phát Hiện Vật Chất Tối"
@@ -258,7 +258,7 @@
 
  tech_satisfying_insults:0 "Kỹ Năng Lăng Mạ Thỏa Mãn"
  tech_satisfying_insults_desc:0 "Không có gì mạnh mẽ hơn một lời lăng mạ đúng chỗ đúng lúc, giờ đây chúng ta đã biết cách dùng nhiều ngôn ngữ khác nhau để chửi rủa tổ tiên của một giống loài khác."
- tech_satisfying_insults_effect:0 "Mỗi §Ynăm năm§! nhận được lợi ích từ việc làm nhục một đế chế khác."
+ tech_satisfying_insults_effect:0 "Mỗi §Y5 năm§! nhận được lợi ích từ việc lăng mạ một đế chế khác."
  satisfying_insult_cooldown:1 "\n\nChúng ta sẽ không được hưởng những lợi ích từ việc §HLàm Nhục Thỏa Mãn§! cho đến khi hiệu ứng hiện tại hết hạn."
  gain_satisfying_insult_recently:0 "\n\nChúng ta sẽ nhận được hiệu ứng §HLàm Nhục Thỏa Mãn§!, kéo dài trong 5 năm, đồng thời nhận được §G50§! £influence£ Sức ảnh hưởng."
  MESSAGE_SATISFYING_INSULTS_TITLE:0 "Kỹ Năng Lăng Mạ Thỏa Mãn Đã Khả Dụng"

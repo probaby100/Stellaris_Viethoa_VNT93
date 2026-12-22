@@ -101,13 +101,13 @@
 
  # Xenopurger
  mandate.132.title:0 "Đã giữ đúng Lời hứa Thanh lọc Dị chủng"
- mandate.132.desc:1 "Đúng như lời [Root.GetRulerTitle] đã hứa, đám dân cư không phải là [Root.GetSpeciesAdj] trên thuộc địa [From.GetName] đã bị bốc hơi."
+ mandate.132.desc:1 "Theo cam kết của [Root.GetRulerTitle], thuộc địa trên [From.GetName] đã được thanh lọc sạch mọi thành phần không phải [Root.GetSpeciesName]."
 
  # Shipwright
  mandate.141.title:0 "Đã giữ đúng Lời hứa Đóng tàu"
  mandate.141.desc:2 "Đúng như lời [Root.GetRulerTitle] đã hứa, hiện tại chúng ta đang xài bét nhất là 75% sức chứa hạm đội."
  mandate.142.title:0 "Thất hứa"
- mandate.142.desc:1 "[Root.GetRulerTitle] của chúng ta đã không giữ lời hứa đúng hạn."
+ mandate.142.desc:1 "[Root.GetRulerTitle] của chúng ta đã không hoàn thành được các mục tiêu cam kết trong đúng thời hạn."
 
  # Emancipator 1
  mandate.150.title:0 "Đã giữ đúng Lời hứa Giải phóng Toàn diện"

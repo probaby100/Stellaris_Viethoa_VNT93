@@ -4,7 +4,7 @@
 # GUARDIANS & ENCLAVES (LEVIATHANS)
 ####################################
 
- LEVIATHANS_TITLE: "Gói Nội Dung Cốt Truyện Leviathans" # Do not translate
+ LEVIATHANS_TITLE: "Leviathans Story Pack" # Do not translate
  DLC_LEVIATHANS_RECOMMENDATION_DESC:0 "§SLeviathans§! là gói nội dung cốt truyện đưa vào thiên hà những chuyến phiêu lưu và thử thách mới cho các đế chế du hành không gian."
  DLC_LEVIATHANS_RECOMMENDATION_ROBOT_REC:1 "Chúng tôi khuyên dùng §SLeviathans§! vì cơ cấu của đế chế này phù hợp với cơ chế và nội dung của nó - cụ thể là khám phá không gian và đối đầu với các Quái Thú Không Gian khổng lồ."
 
@@ -32,12 +32,12 @@
  ancient_corvette:0 "Drone Chiến Đấu Cổ Đại"
  ancient_corvette_cap: "$ancient_corvette$"
  ancient_corvette_plural:0 "Drone Chiến Đấu Cổ Đại"
- ancient_destroyer:0 "Khu Trục Hạm Cổ Đại"
+ ancient_destroyer:0 "Tàu Khu Trục Cổ Đại"
  ancient_destroyer_cap: "$ancient_destroyer$"
- ancient_destroyer_plural:0 "Khu Trục Hạm Cổ Đại"
- pirate_cruiser:0 "Tuần Dương Hạm Hải Tặc"
+ ancient_destroyer_plural:0 "Tàu Khu Trục Cổ Đại"
+ pirate_cruiser:0 "Tàu Tuần Dương Hải Tặc"
  pirate_cruiser_cap: "$pirate_cruiser$"
- pirate_cruiser_plural:0 "Tuần Dương Hạm Hải Tặc"
+ pirate_cruiser_plural:0 "Tàu Tuần Dương Hải Tặc"
  homebase:0 "Căn Cứ Mẹ"
  homebase_cap: "$homebase$"
  homebase_plural:0 "Căn Cứ Mẹ"
@@ -339,7 +339,7 @@
  leviathans.150.b:1 "Tạm thời chúng tôi không cần khí của các vị nữa."
  leviathans.150.c:0 "Chúng tôi không đủ khả năng tài chính để tiếp tục thỏa thuận này."
  leviathans.151.desc:1 "Chúng ta đã đến ngày kết thúc thỏa thuận, [Root.GetSpeciesName]. Chúng tôi đã vận chuyển Bụi Bất Ổn đến các thế giới của quý vị suốt mười năm qua. Chúng ta có nên tiếp tục thêm mười năm nữa, hay quý vị muốn chấm dứt sự sắp xếp này?"
- leviathans.151.a:1 "Hãy tiếp tục. Dòng chảy hạt bụi không thể ngừng."
+ leviathans.151.a:1 "Cứ tiếp tục. Dòng hạt phải chảy mãi."
  leviathans.151.b:0 "Hiện tại chúng tôi không có nhu cầu về loại gia vị của các vị."
  leviathans.152.desc:1 "Thời gian thấm thoắt thoi đưa, phải không, [Root.GetSpeciesName]? Đã mười năm trôi qua kể từ khi chúng ta dàn xếp thỏa thuận thương mại Tinh Thể Hiếm. Quý vị có muốn gia hạn thỏa thuận thêm một thập kỷ nữa không?"
  leviathans.152.a:0 "Có. Hãy tiếp tục thỏa thuận này."
@@ -475,7 +475,7 @@
  leviathans.500.name:0 "Hội Giám Tuyển"
  leviathans.500a.desc:0 "Có lẽ quý vị đang tự hỏi về ý nghĩa của những hình thù quý vị nhìn thấy trên bức tranh tường phía sau tôi. Đó là một câu hỏi hay với một câu trả lời vô cùng thú vị! Chi phí cho thông tin này là 15 triệu tỷ năng lượng."
  leviathans.500b.desc:0 "Quý vị đã liên hệ với Hội Giám Tuyển. Chúng tôi có thể hỗ trợ gì cho quý vị?"
- leviathans.500c.desc:0 "Quý vị có biết rằng cuộc trò chuyện này đang được giám sát chặt chẽ bởi các thực thể từ bảy cõi không gian phụ khác nhau không? Than ôi, tôi e rằng công nghệ liên lạc với họ vượt quá xa khả năng hiện tại của nền văn minh các vị để có thể mang lại bất kỳ lợi ích nào."
+ leviathans.500c.desc:0 "Quý vị có biết cuộc trò chuyện này đang bị giám sát chặt chẽ bởi các thực thể từ bảy cõi không gian con khác nhau không? Than ôi, tôi e rằng công nghệ liên lạc với họ vượt quá xa năng lực hiện tại của nền văn minh quý vị nên chẳng giúp ích được gì."
  leviathans.500d.desc:0 "Đừng lo lắng. Chúng tôi đã cập nhật kho lưu trữ của mình với thông tin về [Root.GetName] cho các thế hệ tương lai. Quý vị sẽ được ghi nhớ rất lâu sau sự sụp đổ tất yếu của quốc gia sao của các vị."
  leviathans.500e.desc:0 "Có rất nhiều điều tôi ước mình có thể kể cho quý vị, nhưng tôi đơn giản là không thể làm điều đó miễn phí. Trạm không gian này cần rất nhiều năng lượng để vận hành... chúng tôi phải cân nhắc chi phí vận hành của mình."
  leviathans.500f.desc:0 "Kính chào quý vị thay mặt cho giáo đoàn Giám Tuyển. Có điều gì quý vị mong muốn không?"
@@ -579,7 +579,7 @@
  leviathans.555.bb:0 "Hãy nhắc lại cho chúng tôi về những nỗ lực liên lạc với nó."
 
  leviathans.556.name:0 "Thái Mẫu Tiyanki"
- leviathans.556.desc:0 "Thật tráng lệ, phải không? Một Thái Mẫu già nua nhăn nheo, lớp da bị tẩy trắng và chai cứng qua hàng niên kỷ, các xúc tu của bà có khả năng bẻ gãy thân các thiết giáp hạm như vỏ hàu. Nhiều thập kỷ trước, các nhà nghiên cứu của chúng tôi nghe đồn về một vị thuyền trưởng đã thề sẽ săn lùng Thái Mẫu đến tận cùng thiên hà. Tuy nhiên, xét đến sự tồn tại tiếp diễn của bà, chúng tôi không thể tưởng tượng rằng ông ta đã thành công."
+ leviathans.556.desc:0 "Thật tráng lệ, phải không? Một Thái Mẫu già nua đầy vết tích thời gian, lớp da bạc trắng chai cứng qua bao thiên niên kỷ, xúc tu đủ sức bẻ gãy thân các tàu thiết giáp như bẻ vỏ hàu. Nhiều thập kỷ trước, các nhà nghiên cứu của chúng tôi nghe đồn về một vị thuyền trưởng thề săn lùng Thái Mẫu tới tận cùng thiên hà. Nhưng thấy bà vẫn còn đây, chắc chắn ông ta đã chẳng thành công."
  leviathans.556.a:0 "Tại sao Thái Mẫu lại to lớn hơn nhiều so với các Tiyanki khác?"
  leviathans.556.a.reply:0 "Kích thước khó tin của bà là một điều dị thường, chắc chắn là vậy. Chúng tôi tin rằng Thái Mẫu là một kẻ lang thang từ một thiên hà khác trong không gian sâu thẳm, nơi một loài Tiyanki có kích thước và sức mạnh lớn hơn nhiều đã phân kỳ tiến hóa so với loài Tiyanki được tìm thấy trong thiên hà của chúng ta.\n\nĐương nhiên, cũng có thể Thái Mẫu chỉ đơn giản là mắc một dạng bệnh khổng lồ tiến triển - dù điều này không thể giải thích được tuổi thọ kéo dài của bà."
  leviathans.556.b:0 "Các vị biết gì về vị thuyền trưởng săn lùng Thái Mẫu?"
@@ -607,7 +607,7 @@
  leviathans.559.b: "Chúng tôi muốn không nói về điều đó."
  leviathans.559.b.reply: "Hoàn toàn có thể hiểu được. Chúng tôi chỉ tò mò thôi.\n\nTôi có thể giúp gì khác cho các vị không?"
  leviathans.559.c: "Chúng tôi có thể tìm thấy thực thể này ở đâu?"
- leviathans.559.c.reply: "Xét thấy các vị là một trong những khách hàng đáng tin cậy hơn của chúng tôi... Tôi có thể nói cho các vị biết $NAME_Opus_Sentinel$ được nhìn thấy lần cuối khi đang canh gác hệ sao §Y[origin_unplugged_machine_legacy_core.GetName]§!.\n\nVới việc chúng ta vẫn còn biết rất ít về chiến hạm gặp nhiều rắc rối dữ dội này, hãy yên tâm: chúng tôi sẽ quan sát các chi tiết cụ thể về cuộc chạm trán của các vị với sự quan tâm sâu sắc!"
+ leviathans.559.c.reply: "Xét thấy quý vị là một trong những khách hàng đáng tin cậy hơn... tôi có thể tiết lộ rằng $NAME_Opus_Sentinel$ được nhìn thấy lần cuối khi canh gác hệ sao §Y[origin_unplugged_machine_legacy_core.GetName]§!.\n\nVì ta vẫn biết rất ít về con chiến hạm hung hãn đầy bất ổn này, hãy yên tâm: chúng tôi sẽ theo dõi sát sao từng chi tiết trong cuộc chạm trán của quý vị!"
  unplugged_curator_poi_opus_sentinel_desc: "Chúng ta đã mua các tọa độ này từ Hội Giám Tuyển, những người báo cáo rằng $NAME_Opus_Sentinel$ được nhìn thấy lần cuối trong khu vực này."
 
 
@@ -632,7 +632,7 @@
  leviathans.599.yes.reply:0 "Tuyệt vời. Thông tin sẽ được chuyển tới quý vị ngay lập tức qua đường truyền dữ liệu liên sao an toàn nhất thiên hà."
 
  leviathans.600.name:0 "$clues$"
- leviathans.600.desc:0 "Các $lgates$? Vâng, giống như các Cổng Không Gian khác, chúng thậm chí xuất hiện trước cả $gov_stagnant_ascendancy$ cổ xưa nhất, nhưng chúng tôi chắc chắn rằng các vị đã nhận ra điều đó rồi.\n\nTại sao chúng lại khác biệt? Chúng dẫn đến đâu? Chúng tôi đã chọn không đào sâu quá nhiều vào những bí ẩn đặc thù đó - \"ba lần nếm đắng, mười bảy phần e dè\", các vị biết chuyện đó diễn ra thế nào rồi đấy - nhưng chúng tôi sẵn lòng chia sẻ một số phát hiện gần đây có thể liên quan.\n\nVới một mức giá hợp lý."
+ leviathans.600.desc:0 "$lgates$? Vâng, giống như các Cổng Không Gian khác, chúng thậm chí xuất hiện trước cả $gov_stagnant_ascendancy$ cổ xưa nhất, nhưng chúng tôi chắc chắn rằng các vị đã nhận ra điều đó rồi.\n\nTại sao chúng lại khác biệt? Chúng dẫn đến đâu? Chúng tôi đã chọn không đào sâu quá nhiều vào những bí ẩn đặc thù đó - \"ba lần nếm đắng, mười bảy phần e dè\", các vị biết chuyện đó diễn ra thế nào rồi đấy - nhưng chúng tôi sẵn lòng chia sẻ một số phát hiện gần đây có thể liên quan.\n\nVới một mức giá hợp lý."
  leviathans.600.a:0 "Xin hãy chia sẻ."
 
  leviathans.596.desc:1 "Có vẻ như chúng tôi đã đánh giá quá cao khả năng hành xử như một quốc gia văn minh của các vị. Thật kỳ lạ... Chúng tôi thường có thể nhận diện những kẻ bạo lực ngay từ giai đoạn đầu.\n\nĐương nhiên, chúng tôi đã cắt đứt quyền truy cập của các vị vào ngân hàng dữ liệu của mình."
@@ -955,8 +955,8 @@
  leviathans.3102.a:0 "Con tàu đó sẽ lại dong buồm giữa các vì sao dưới lá cờ của chúng ta!"
  leviathans.3102.b:0 "Đó sẽ là một sự lãng phí tài nguyên. Hãy tháo dỡ nó để lấy linh kiện."
  leviathans.3103:0 "Thiết Giáp Hạm Đã Được Sửa Chữa"
- leviathans.3103.desc:0 "Đây là một ngày trọng đại! Các đội sửa chữa và kỹ sư lành nghề của chúng ta đã hoàn thành công việc trên thiết giáp hạm cổ xưa mà chúng ta đã vô hiệu hóa trong hệ sao [guardians_dreadnought_system.GetName]. Chiến hạm khổng lồ đã tiếp nhận đầy đủ biên chế thủy thủ đoàn và được tuyên bố sẵn sàng phục vụ sau khi tiến hành các cuộc thử nghiệm trong không gian."
- leviathans.3103.desc.mach:0 "Đây là một ngày có ý nghĩa quan trọng! Các robot sửa chữa và đơn vị kỹ thuật lành nghề của chúng ta đã hoàn thành công việc trên thiết giáp hạm cổ xưa mà chúng ta đã vô hiệu hóa trong hệ sao [guardians_dreadnought_system.GetName]. Chiến hạm khổng lồ đã tiếp nhận đầy đủ biên chế và được tuyên bố sẵn sàng phục vụ sau khi tiến hành các cuộc thử nghiệm trong không gian."
+ leviathans.3103.desc:0 "Thật là một ngày trọng đại! Các đội sửa chữa và kỹ sư lành nghề của chúng ta đã hoàn tất công việc trên Thiết Giáp Hạm cổ xưa ta vô hiệu hóa tại hệ sao [guardians_dreadnought_system.GetName]. Chiến hạm đồ sộ này đã tiếp nhận đầy đủ thủy thủ đoàn và sẵn sàng phục vụ sau các đợt bay thử nghiệm ngoài không gian."
+ leviathans.3103.desc.mach:0 "Thật là một ngày đầy ý nghĩa! Các robot sửa chữa và đơn vị kỹ thuật lành nghề của chúng ta đã hoàn tất công việc trên Thiết Giáp Hạm cổ xưa ta vô hiệu hóa tại hệ sao [guardians_dreadnought_system.GetName]. Chiến hạm đồ sộ này đã tiếp nhận đầy đủ thủy thủ đoàn và sẵn sàng phục vụ sau các đợt bay thử nghiệm ngoài không gian."
  leviathans.3103.a:0 "Một sự bổ sung đầy uy lực cho hạm đội của chúng ta."
 
  ### HIVER
@@ -1027,9 +1027,9 @@ leviathans.3230.desc: "Những cư dân của hệ sao [from.solar_system.GetNam
  stellarite_object_desc:0 "Một xác chết ấm áp, phát ra các đợt sóng nhiệt vào vũ trụ lạnh giá từ ngôi sao mà nó từng nuốt chửng."
  stellarite_object_tooltip:0 "$stellarite_object_desc$"
  STELLARITE_BEAM:0 "Chùm Tia Nuốt Chửng"
- STELLARITE_MISSILE:0 "Ngư Lôi Tinh Cầu"
- STELLARITE_PLASMA:0 "Plasma Tinh Cầu"
- STELLARITE_LASER:0 "Laser Tinh Cầu"
+ STELLARITE_MISSILE:0 "Ngư Lôi Hằng Tinh"
+ STELLARITE_PLASMA:0 "Plasma Hằng Tinh"
+ STELLARITE_LASER:0 "Laser Hằng Tinh"
  BIO_DRIVE:0 "Động Cơ Sinh Học"
  BIO_PROPULSION:0 "Hệ Đẩy Sinh Học"
  BIO_SENSORS:0 "Cảm Biến Sinh Học"
@@ -1122,7 +1122,7 @@ leviathans.3230.desc: "Những cư dân của hệ sao [from.solar_system.GetNam
  technosphere_chain_title:0 "Khối Cầu Công Nghệ"
  technosphere_chain_desc:0 "Một khối cầu kim loại lấp lánh ngự bên §YHố Đen Gargantua§!. Hiện tại nó đang im lặng, nhưng liệu nó có mãi mãi như vậy không?"
 
- STELLARITE_LARGE_MISSILE:0 "Tên Lửa Tinh Cầu Cỡ Lớn"
+ STELLARITE_LARGE_MISSILE:0 "Tên Lửa Stellarite Cỡ Lớn"
  HIVE_STRIKE_CRAFT:1 "Tàu Xung Kích Bầy Đàn"
 
  country_resource_sr_riggan_add:0 "Gia Vị Riggan"

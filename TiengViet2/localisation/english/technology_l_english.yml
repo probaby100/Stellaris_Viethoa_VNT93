@@ -20,7 +20,7 @@
  particles_desc:0 "Cô lập và ứng dụng vật chất cùng các hiện tượng dạng hạt."
  computing:0 "Kỹ Thuật Điện Toán"
  computing_desc:0 "Khoa học về các thuật toán ứng dụng."
- metaphysics:0 "Hình Nhi Thượng Học"
+ metaphysics:0 "Siêu Hình Học"
  metaphysics_desc:0 "Vượt xa mọi giới hạn nhận thức."
  statecraft:0 "Nghệ Thuật Trị Quốc"
  statecraft_desc:0 "Nghệ thuật xây dựng một xã hội thịnh vượng và vững mạnh."
@@ -28,7 +28,7 @@
  biology_desc:0 "Khoa học về sự sống, trong muôn vàn hình thái và sự phức tạp khôn lường."
  military_theory:0 "Lý Luận Quân Sự"
  military_theory_desc:0 "Nghệ thuật chiến tranh và những khía cạnh trọng yếu liên quan."
- new_worlds:0 "Lý Thuyết Khai Khẩn"
+ new_worlds:0 "Khai Phá Thế Giới Mới"
  new_worlds_desc:0 "Các giao thức thuộc địa hóa và quy trình huấn luyện đội ngũ tiên phong."
  psionics:0 "Lý Thuyết Tâm Linh"
  psionics_desc:0 "Tâm thức ngự trị trên vật chất."
@@ -141,9 +141,9 @@
  tech_strike_craft_1:0 "Tác Chiến Tàu Sân Bay"
  tech_strike_craft_1_desc:0 "Những phi thuyền đột kích có người lái này được phóng từ tàu mẹ, dựa vào tốc độ và kích thước nhỏ bé để sống sót đủ lâu nhằm xuyên thủng hàng phòng thủ đối phương."
  tech_strike_craft_2:0 "Phi Đội Đột Kích Cải Tiến"
- tech_strike_craft_2_desc:0 "Thế hệ tàu đột kích tiếp theo sở hữu động cơ mạnh mẽ hơn và vỏ ngoài kiên cố hơn."
+ tech_strike_craft_2_desc:0 "Thế hệ phi cơ tiêm kích tiếp theo, sở hữu hệ thống điện tử hàng không cải tiến, khả năng cơ động tốt hơn và hỏa lực mạnh mẽ hơn."
  tech_strike_craft_3:0 "Phi Đội Đột Kích Tiên Tiến"
- tech_strike_craft_3_desc:0 "Những phi cơ tiêm kích-ném bom tiên tiến có khả năng chiến đấu trên quỹ đạo vượt trội."
+ tech_strike_craft_3_desc:0 "Một bước hoàn thiện hơn nữa trong thiết kế phi cơ tiêm kích, những phi cơ tiêm kích tiên tiến này là niềm mơ ước của mọi phi công. Hiệu năng của chúng vượt xa các mẫu trước đây."
 
  # Armies and Attachments - Engineering
  tech_planetary_defenses:0 "Phòng Thủ Hành Tinh"
@@ -182,7 +182,7 @@
  tech_thrusters_1:0 "Động Cơ Đẩy Hóa Học"
  tech_thrusters_1_desc:0 "Động cơ đẩy hóa học đơn giản nhưng tương đối hiệu quả, vận hành dựa trên chất đẩy dễ cháy."
  tech_thrusters_2:0 "Động Cơ Đẩy Ion"
- tech_thrusters_2_desc:0 "Các động cơ điện này sử dụng các chùm ion để tạo ra lực đẩy mà không cần đến nhiên liệu hóa thạch truyền thống."
+ tech_thrusters_2_desc:0 "Các động cơ điện này sử dụng chùm ion để tạo lực đẩy mà không cần đến chất đẩy truyền thống."
  tech_thrusters_3:0 "Động Cơ Đẩy Plasma"
  tech_thrusters_3_desc:0 "Là một hình thái đẩy điện lực tiên tiến, động cơ plasma mang lại cho phi thuyền vận tốc dưới ánh sáng nhanh hơn và khả năng cơ động linh hoạt hơn."
  tech_thrusters_4:0 "Động Cơ Đẩy Xung Lực"
@@ -270,7 +270,7 @@
  tech_robomodding_points_1_desc:0 "Cải tiến quy trình sản xuất cho phép cải biến sâu hơn đối với người máy mà không ảnh hưởng đến chức năng cốt lõi."
  #tech_robomodding_points_1_modifier_desc: "$species_trait_points_add$: $POINTS|0=+$"
  # TEMP
- tech_robomodding_points_2:0 "Mạch Tương Hỗ Đổi Lẫn"
+ tech_robomodding_points_2:0 "Mạch Điện Hoán Đổi Linh Hoạt"
  tech_robomodding_points_2_desc:0 "Cải tiến quy trình sản xuất cho phép thực hiện những thay đổi căn bản trên người máy mà không tổn hại đến chức năng cốt lõi."
  #tech_robomodding_points_2_modifier_desc: "$species_trait_points_add$: $POINTS|0=+$"
  # TEMP
@@ -308,7 +308,7 @@
  # Aura Components
  tech_aura_nanobot:0 "Máy Lắp Ráp Nanobot"
  #tech_aura_nanobot_desc:0 ""
- tech_aura_minefield:0 "Địa Lôi Cảm Ứng"
+ tech_aura_minefield:0 "Mìn Không Gian Cảm Ứng"
  #tech_aura_minefield_desc:0 ""
 
  # Megastructures
@@ -342,7 +342,7 @@
  # Auto-Cannon Branch
  tech_autocannons_1:0 "Pháo Tự Động"
  tech_autocannons_1_desc:0 "Vũ khí đạn đạo cỡ nòng lớn bắn các viên đạn nổ có vỏ. Ưu điểm chính của các khẩu pháo này là tốc độ bắn cực nhanh."
- tech_autocannons_2:0 "Pháo Tự Động Xé Xác (Ripper)"
+ tech_autocannons_2:0 "Pháo Xé Giáp (Ripper)"
  tech_autocannons_2_desc:0 "Các khẩu pháo tự động nòng xoay nâng cấp này có hệ thống theo dõi và kiểm soát hỏa lực cải tiến, cho phép duy trì tốc độ bắn cao hơn nữa."
  tech_autocannons_3:0 "Pháo Bão Lửa (Stormfire)"
  tech_autocannons_3_desc:1 "Pháo tự động nòng xoay tiên tiến có khả năng trút cả một cơn mưa đạn nổ mạnh vào mục tiêu."
@@ -445,7 +445,7 @@
  tech_neuro_quantum_links:0 "Liên Kết Thần Kinh Lượng Tử"
  tech_neuro_quantum_links_desc:0 "Cấy ghép thần kinh tiên tiến kết nối với các cụm máy tính lượng tử cho phép xử lý tư duy đa luồng."
  tech_cryostasis_1:0 "Tàu Thuộc Địa Tự Động Hóa"
- tech_cryostasis_1_desc:1 "Bằng cách giao quyền kiểm soát tàu thuộc địa cho máy tính trên tàu, phi hành đoàn và dân định cư có thể được đưa vào trạng thái ngủ đông lơ lửng."
+ tech_cryostasis_1_desc:1 "Bằng cách giao quyền điều khiển tàu thuộc địa cho máy tính trên tàu, phi hành đoàn và người định cư có thể được đưa vào trạng thái ngủ đông tạm ngưng sinh học."
  tech_cryostasis_1_wilderness: "Ủ Mầm Non"
  tech_cryostasis_1_wilderness_desc: "Bằng cách ươm các mầm non mới trong lớp đất bản địa của các thuộc địa mới, chúng ta có thể đẩy nhanh quá trình thích nghi môi trường."
  tech_cryostasis_1_machine_intelligence:0 "Drone Kiến Thiết Thuộc Địa"
@@ -522,7 +522,7 @@
  tech_psionic_shield_desc: "$tech_psionic_shield_desc.1$ $INDIVIDUAL_PSIONIC_SPECIALISTS$$tech_psionic_shield_desc.2$"
  tech_psionic_shield_desc.1: "Những lá chắn cực kỳ hùng mạnh này được tạo ra từ năng lượng tâm linh thuần khiết bởi một đội ngũ"
  tech_psionic_shield_desc.2: ". Sức mạnh của họ còn được khuếch đại hơn nữa bằng các mảng thiết bị phát sóng tâm linh quy mô lớn."
- tech_psionic_shield_desc.shroud_forged.shared: "đã được vật chất hóa thông qua việc dẫn truyền năng lượng tâm linh thuần khiết từ Cõi Màn Sương"
+ tech_psionic_shield_desc.shroud_forged.shared: "đã được vật chất hóa thông qua việc dẫn truyền năng lượng tâm linh thuần khiết từ Tấm Màn"
  tech_psionic_shield_gestalt: "$tech_psionic_shield$"
  tech_psionic_shield_gestalt_desc: "$tech_psionic_shield_desc.1$ $GESTALT_PSIONIC_SPECIALISTS$$tech_psionic_shield_desc.2$"
  tech_psionic_shield_shroud_forged: "$tech_psionic_shield$"
@@ -628,7 +628,7 @@
  tech_lasers_2:0 "Laser Xanh Lam"
  tech_lasers_2_desc:0 "Mạnh mẽ hơn laser đỏ, các biến thể màu xanh này phát ra bức xạ điện từ ở bước sóng có màu lam hoặc tím đối với hầu hết sinh vật hữu cơ."
  tech_lasers_3:0 "Laser Tử Ngoại (UV)"
- tech_lasers_3_desc:0 "Laser tử ngoại là phiên bản cập nhật và uy lực hơn của tiền bối laser xanh. Chính xác và có tính hủy diệt, loại vũ khí này có khả năng gây ra thiệt hại nặng nề."
+ tech_lasers_3_desc:0 "Laser tử ngoại là phiên bản nâng cấp và uy lực hơn so với thế hệ laser xanh trước đó. Chính xác và có sức công phá cao, loại vũ khí này có thể gây ra thiệt hại nặng nề."
  tech_lasers_4:0 "Laser Tia X"
  tech_lasers_4_desc:0 "Những tia laser này có bước sóng ngắn hơn vũ khí laser tử ngoại, nhưng mang sức tàn phá khủng khiếp hơn."
  tech_lasers_5:0 "Laser Tia Gamma"
@@ -636,9 +636,9 @@
  tech_energy_lance_1:0 "Thương Hạt (Particle Lance)"
  tech_energy_lance_1_desc:1 "Những vũ khí năng lượng hạng nặng này bắn các chùm hạt hội tụ gây sát thương cực lớn. Kích thước mảng phát sóng giới hạn việc sử dụng chúng trên thiết giáp hạm và tàu titan."
  tech_energy_lance_2:0 "Thương Tachyon (Tachyon Lance)"
- tech_energy_lance_2_desc:1 "Phiên bản uy lực hơn của thương hạt, vũ khí này bắn ra một chùm tia tachyon mang năng lượng khổng lồ. Tương tự tiền nhiệm, phạm vi trang bị bị giới hạn ở thiết giáp hạm và tàu titan."
+ tech_energy_lance_2_desc:1 "Phiên bản uy lực hơn của thương hạt, vũ khí này bắn ra một chùm tia tachyon mang năng lượng khổng lồ. Tương tự tiền nhiệm, việc trang bị loại vũ khí này chỉ giới hạn cho thiết giáp hạm và tàu titan."
  tech_perdition_beam:0 "Chùm Tia Đoạt Mệnh (Perdition Beam)"
- tech_perdition_beam_desc:0 "Một mảng đồ sộ gồm các ống dẫn khuếch đại năng lượng liên kết bắn ra chùm tia có hỏa lực vô tiền khoáng hậu. Kích thước khổng lồ khiến nó chỉ có thể lắp đặt trên chiến hạm lớp Titan."
+ tech_perdition_beam_desc:0 "Một hệ thống đồ sộ gồm các ống dẫn khuếch đại năng lượng liên kết, bắn ra chùm tia có hỏa lực chưa từng có. Do kích thước khổng lồ, vũ khí này chỉ có thể lắp đặt trên chiến hạm lớp Titan."
 
  # Plasma Weapons
  tech_plasma_1:0 "Súng Phun Plasma"
@@ -709,10 +709,10 @@
  tech_pitharan_dust_desc:3 "Loại bụi mịn này là chất kích thích tự nhiên có trên một số thế giới. Nó có tác dụng an thần đối với hầu hết sinh vật và có thể dùng như một biện pháp phi bạo lực để xoa dịu những cá thể thù địch."
  tech_mine_zro:0 "Chưng Cất Bụi Zro"
  tech_mine_zro_desc:3 "$tech_mine_zro_desc.1$ $ORGANIC_INGESTED$ $tech_mine_zro_desc.2$ $individuals_key$$tech_mine_zro_desc.3$ $ORGANIC_DRUG$ $tech_mine_zro_desc.4$"
- tech_mine_zro_desc.1: "Một loại sol khí cực kỳ quý hiếm chứa các hạt ngoại lai. Nó lắng đọng trên một số thế giới qua các vụ va chạm thiên thạch, nhưng nguồn gốc thực sự vẫn là một bí ẩn. Nếu"
- tech_mine_zro_desc.2: "bởi những người có thiên phú tâm linh"
- tech_mine_zro_desc.3: ", Bụi Zro đóng vai trò như một chất tăng cường cực mạnh (và gây nghiện)"
- tech_mine_zro_desc.4: "giúp khuếch đại các năng lực tâm linh."
+ tech_mine_zro_desc.1: "Một loại sol khí cực hiếm chứa các hạt ngoại lai, lắng đọng trên một số hành tinh qua các vụ va chạm thiên thạch nhưng nguồn gốc thật sự vẫn là bí ẩn. Nếu được"
+ tech_mine_zro_desc.2: "bởi các"
+ tech_mine_zro_desc.3: " có thiên phú tâm linh, Bụi Zro hoạt động như một loại"
+ tech_mine_zro_desc.4: "cực mạnh (và gây nghiện), giúp khuếch đại năng lực tâm linh."
  tech_mine_zro_machine_gestalt:0 "$tech_mine_zro$"
  tech_mine_zro_machine_gestalt_desc:3 "$tech_mine_zro_desc.1$ $MACHINE_INGESTED$ $tech_mine_zro_desc.2$ $units_key$$tech_mine_zro_desc.3$ $MACHINE_DRUG$ $tech_mine_zro_desc.4$"
  tech_mine_zro_machine_non_gestalt:0 "$tech_mine_zro$"
@@ -805,8 +805,8 @@
  tech_intelligent_factories_desc:1 "$tech_frontier_hospital_desc_machine_intelligence$"
  tech_mountain_range:0 "Tái Tạo Bề Mặt Hành Tinh"
  tech_mountain_range_desc:1 "Với sự ra đời của năng lượng nhiệt hạch sạch, tự động hóa và công nghệ nén vật chất, việc chuyển từ san phẳng đỉnh núi sang san phẳng toàn bộ dãy núi chỉ là vấn đề thời gian."
- tech_volcano:0 "Kỹ Thuật Địa Thấu Sâu"
- tech_volcano_desc:1 "Những tiến bộ trong công nghệ vật liệu và kỹ thuật khai thác giếng sâu cho phép tiến hành kỹ thuật địa chất ở độ sâu và nhiệt độ trước đây không tưởng. Các điểm nóng magma giờ đây có thể được khai thác, dập tắt hoặc thậm chí di dời."
+ tech_volcano:0 "Kỹ Thuật Địa Tầng Sâu"
+ tech_volcano_desc:1 "Những tiến bộ trong công nghệ vật liệu và kỹ thuật khai thác giếng sâu cho phép triển khai kỹ thuật địa chất ở độ sâu và nhiệt độ trước đây không tưởng. Các điểm nóng magma giờ đây có thể được khai thác, dập tắt hoặc thậm chí di dời."
  tech_dangerous_wildlife:0 "Loại Bỏ Động Vật Hoang Dã Nguy Hiểm"
  tech_dangerous_wildlife_desc:1 "Phá vỡ môi trường sống tự nhiên theo chiến thuật kết hợp với các mũi tuần tra tìm-diệt có thể loại bỏ hiệu quả các loài động vật hoang dã nguy hiểm trong thời gian rất ngắn."
  tech_dense_jungle:0 "Chất Làm Rụng Lá Chọn Lọc"
@@ -814,7 +814,7 @@
  tech_quicksand_basin:0 "Phục Hồi Thổ Nhưỡng"
  tech_quicksand_basin_desc:1 "Quá trình bồi tụ đất tự nhiên thường mất hàng triệu năm. Với kỹ thuật thủy lực cắt phá tiên tiến, hóa kỹ nghệ và quản lý thủy lực, ngay cả lớp nền nghèo nàn nhất cũng có thể biến thành tầng đất mặt màu mỡ."
  tech_noxious_swamp:0 "Làm Chủ Thủy Lực Ngoại Tinh"
- tech_noxious_swamp_desc:1 "Các chủng tộc có tri giác đã khai hoang đầm lầy suốt hàng nghìn năm. Một hệ thống phối hợp gồm các máng dẫn nước mô-đun, trạm bơm, xe xích xử lý hóa chất và máy đầm đất tự động có thể khai hoang đất đai với tốc độ vô tiền khoáng hậu."
+ tech_noxious_swamp_desc:1 "Các chủng tộc có tri giác đã khai hoang đầm lầy suốt hàng nghìn năm. Một hệ thống đồng bộ gồm các kênh dẫn nước mô-đun, trạm bơm, xe xích xử lý hóa chất và máy đầm đất tự động giúp khai hoang đất đai với tốc độ chưa từng có."
  tech_massive_glacier:0 "Mạng Lưới Kiểm Soát Khí Hậu"
  tech_massive_glacier_desc:1 "Hệ thống gương phản xạ và tấm che trên quỹ đạo có thể tạo ra những thay đổi ngoạn mục đối với khí hậu hành tinh khi được quản lý đúng cách."
  tech_toxic_kelp:0 "Quản Lý Sinh Thái Đại Dương"
@@ -827,25 +827,25 @@
  tech_space_trading_desc:1 "Thương mại xuyên khoảng cách liên sao đặt ra một loạt thách thức mới cần phải vượt qua. Điều tối quan trọng là phải vận chuyển hàng hóa từ hệ sao này sang hệ sao khác một cách kịp thời và trên hết là tiết kiệm chi phí."
 
  # Terraforming
- tech_terrestrial_sculpting:0 "Điêu Khắc Địa Cầu"
+ tech_terrestrial_sculpting:0 "Điêu Khắc Hành Tinh"
  tech_terrestrial_sculpting_desc:1 "Không có giải pháp đơn giản nào cho bài toán tái định hình vỏ hành tinh ở quy mô vĩ mô — chỉ có những chiếc xẻng lớn hơn và các mũi khoan được triển khai từ quỹ đạo."
  tech_atmospheric_manipulation:0 "Thao Túng Khí Quyển"
  tech_atmospheric_manipulation_desc:1 "Bộ điều hòa độ ẩm và các thiết bị phát tán hóa chất là bước đầu tiên hướng tới việc thay đổi căn bản bầu khí quyển."
  tech_ecological_adaptation:0 "Thích Ứng Sinh Thái"
- tech_ecological_adaptation_desc:0 "Bằng cách thích nghi hóa hệ sinh thái hành tinh trước những biến đổi môi trường quy mô lớn, chúng ta có thể biến quá trình cải tạo địa cầu thành một tiến trình ít xáo trộn hơn."
+ tech_ecological_adaptation_desc:0 "Bằng cách giúp hệ sinh thái hành tinh thích nghi trước những biến đổi môi trường quy mô lớn, chúng ta có thể khiến quá trình cải tạo hành tinh trở nên ít xáo trộn hơn."
  tech_climate_restoration:2 "Phục Hồi Khí Hậu"
  tech_climate_restoration_desc:1 "Bằng cách nâng cao hiểu biết về chuyển hóa khí quyển, chúng ta sẽ có thể cải tạo ngay cả những thế giới bị tàn phá sinh thái nặng nề nhất."
- tech_volcanic_terraforming: "Cải Tạo Địa Hình Núi Lửa"
- tech_volcanic_terraforming_desc: "Những tiến bộ trong công nghệ vật liệu và kỹ thuật khai thác giếng sâu cho phép tiến hành kỹ thuật địa chất ở độ sâu và nhiệt độ trước đây không tưởng. Chúng ta có thể cải tạo một Thế Giới Núi Lửa thành một hành tinh ôn đới."
+ tech_volcanic_terraforming: "Cải Tạo Hành Tinh Núi Lửa"
+ tech_volcanic_terraforming_desc: "Những tiến bộ trong công nghệ vật liệu và kỹ thuật khai thác giếng sâu cho phép triển khai kỹ thuật địa chất ở độ sâu và nhiệt độ trước đây không tưởng. Chúng ta có thể cải tạo một Thế Giới Núi Lửa thành một hành tinh ôn đới."
  tech_gaia_creation:0 "Kiến Tạo Thế Giới Gaia"
- tech_gaia_creation_desc:0 "Việc kiến tạo các hành tinh Gaia — những thế giới hoàn hảo cho hầu hết mọi dạng sống — là minh chứng tối thượng cho sự tinh thông của một giống loài trong nghệ thuật cải tạo địa cầu."
+ tech_gaia_creation_desc:0 "Việc kiến tạo các hành tinh Gaia — những thế giới lý tưởng cho hầu hết mọi dạng sống — là minh chứng tối thượng cho trình độ bậc thầy của một giống loài trong nghệ thuật cải tạo hành tinh."
 
  # Genetics
  tech_genome_mapping:0 "Lập Bản Đồ Hệ Gen"
  tech_genome_mapping_desc:1 "Lập bản đồ hệ gen của một cá thể thông qua giải trình tự DNA mở ra cơ hội cho các liệu pháp và phương pháp điều trị y tế được cá nhân hóa."
- tech_epigenetic_triggers:0 "Cò Kích Hoạt Biểu Sinh"
+ tech_epigenetic_triggers:0 "Tác Nhân Kích Hoạt Biểu Sinh"
  tech_epigenetic_triggers_desc:1 "Kỹ thuật methyl hóa DNA tiên tiến cho phép thực hiện những thay đổi có ý nghĩa chức năng đối với bất kỳ hệ gen nào."
- TECH_UNLOCK_EPIGENETICS_TITLE:0 "§HMở khóa Tính năng:§! Cò Kích Hoạt Biểu Sinh"
+ TECH_UNLOCK_EPIGENETICS_TITLE:0 "§HMở khóa Tính năng:§! Tác Nhân Kích Hoạt Biểu Sinh"
  TECH_UNLOCK_EPIGENETICS_DESC:0 "Cho phép chúng ta loại bỏ Đặc Tính Tiền Tri Giác khỏi Chủng Tộc Sinh Học thông qua Biến Đổi Chủng Tộc."
  tech_cloning:0 "Nhân Bản Vô Tính"
  tech_cloning_desc:1 "Những đột phá trong kỹ thuật loại bỏ nhân tế bào và công nghệ tử cung nhân tạo cho phép sản xuất hàng loạt các cá thể dựa trên một bản mẫu di truyền chung."
@@ -970,7 +970,7 @@
  tech_galactic_campaigns:0 "Chiến Dịch Thiên Hà"
  tech_galactic_campaigns_desc:0 "Những cải tiến hơn nữa đối với bộ máy hành chính mang lại khả năng phô diễn quyền lực rộng lớn xuyên qua các vì sao, cùng tầm ảnh hưởng quân sự cần thiết để thực thi các yêu sách của chúng ta."
  tech_existential_campaigns: "Chiến Dịch Tồn Vong"
- tech_existential_campaigns_desc: "Khi chính sự tồn vong bị đe dọa, khái niệm chiến tranh mất đi ý nghĩa thông thường. Những chiến dịch này được tiến hành không phải để tranh giành quyền thống trị, mà là để bảo đảm sự tồn tại tiếp diễn của nền văn minh chúng ta."
+ tech_existential_campaigns_desc: "Khi chính sự tồn vong bị đe dọa, khái niệm chiến tranh mất đi ý nghĩa thông thường. Những chiến dịch này nổ ra không phải để tranh giành quyền thống trị, mà là để bảo đảm sự tồn tại tiếp diễn của nền văn minh chúng ta."
  tech_existential_campaigns_effect: "§HMở khóa Lý do Chiến tranh (Casus Belli):§! Trục Xuất Tồn Vong"
 
  # Empire Management
@@ -993,14 +993,15 @@
  tech_adaptive_bureaucracy_desc_machine_intelligence:0 "CPU điện tử dương vừa rẻ hơn vừa sản xuất nhanh hơn các mẫu trước đó, cho phép chúng ta đưa thêm các đơn vị lãnh đạo vào vận hành."
  tech_effective_bureaucracy:0 "Hành Chính Hiệu Quả"
  tech_effective_bureaucracy_desc:0 "Các thuật toán cải tiến để xử lý và sắp xếp lượng lớn dữ liệu đã tinh giản quá trình ra quyết định và chia sẻ thông tin trong toàn đế chế."
- tech_colonial_bureaucracy:0 "Quan Liêu Thuộc Địa"
+ tech_colonial_bureaucracy:0 "Bộ Máy Hành Chính Thuộc Địa"
  tech_colonial_bureaucracy_desc:0 "Những phát triển hành chính địa phương cho phép giám sát chặt chẽ hơn các vấn đề thuộc địa mà không tạo gánh nặng quá mức lên cơ quan ra quyết định trung ương."
- tech_galactic_bureaucracy:0 "Quan Liêu Thiên Hà"
- tech_galactic_bureaucracy_desc:0 "Nhiều tầng nấc hành chính nổi lên một cách hiệu quả chỉ truyền tải những thông tin trọng yếu nhất lên các cấp chính quyền cao nhất."
+ tech_galactic_bureaucracy:0 "Bộ Máy Hành Chính Thiên Hà"
+ tech_galactic_bureaucracy_desc:0 "Nhiều tầng nấc hành chính phối hợp hiệu quả để lọc và chỉ đưa những thông tin quan trọng nhất lên các cấp chính quyền cao nhất."
  tech_colonial_centralization:0 "Tập Quyền Thuộc Địa"
  tech_colonial_centralization_desc:1 "Các khuôn khổ quản trị địa phương vững chắc được xây dựng theo từng trường hợp cụ thể nhằm đáp ứng nhu cầu của từng thuộc địa."
  tech_galactic_administration:0 "Quản Trị Thiên Hà"
  tech_galactic_administration_desc:1 "Nhu cầu hành chính của một đế chế liên sao vừa đông đảo vừa phức tạp. Chúng ta sẽ vươn lên đáp ứng thách thức thời đại."
+ tech_galactic_administration_effect: "$MOD_COUNTRY_GOVERNMENT_CIVIC_POINTS_ADD$: §G+1§!\nSố Ghế Hội Đồng Tối Đa: §G+1§!"
  tech_living_state:0 "Nhà Nước Sống"
  tech_living_state_desc:1 "Đế chế sống, Đế chế thở. Chúng ta có thể cấu thành nên thân thể nó, nhưng tay trái không nhất thiết phải biết tay phải đang làm gì." # Our Empire is a living thing, all of us vital organs in its future well-being. OR At some point the system took on a purpose of its own.
  tech_autonomous_agents:0 "Đặc Vụ Tự Trị"
@@ -1040,7 +1041,7 @@
  tech_synthetic_thought_patterns:0 "Khuôn Mẫu Tư Duy Tổng Hợp"
  tech_synthetic_thought_patterns_desc:2 "Nghĩ vượt ra ngoài khuôn khổ chỉ đơn thuần đưa bạn vào một cái khuôn khác lớn hơn một chút."
  # There is really no such thing as thinking outside the box OR Thinking outside the box is merely thinking inside another, bigger, box.
- edict_will_to_power:1 "$unity_ambition$ Ý Chí Quyền Lực"
+ edict_will_to_power:1 "$unity_ambition$Ý Chí Quyền Lực"
  edict_will_to_power_desc:1 "Vì quyền lực đơn giản là khả năng áp đặt ý chí của mình lên kẻ khác, nên ý chí quyền lực là một lời tiên tri tự ứng nghiệm."
  # Seeking control over ones environment is inherent in all beings. We have simply mastered it/we are simply the most effective.
  tech_unity_of_purpose:0 "Thống Nhất Mục Tiêu"
@@ -1052,7 +1053,7 @@
  tech_resource_processing_algorithms_desc:0 "Hiệu quả trong mọi việc."
 
  #Other
- tech_xeno_integration:0 "Hội Nhập Dị Tộc"
+ tech_xeno_integration:0 "Hội Nhập Ngoại Tinh"
  tech_xeno_integration_desc:1 "Từ những thành phần riêng rẽ, chúng ta xây dựng nên một chỉnh thể vĩ đại hơn tổng hòa các bộ phận cấu thành."
  # A whole that is/can be greater than the sum of its parts.
 
@@ -1082,7 +1083,7 @@
  tech_transcendent_faith:0 "Đức Tin Siêu Nhận Thức"
  tech_transcendent_faith_desc:0 "Rời khỏi chiếc nôi hành tinh đã mở ra cho chúng ta một cách hiểu mới về đức tin và vị thế của nó trong một bối cảnh rộng lớn hơn."
  tech_alien_sanctuary:0 "Nhập Tịch Ngoại Tinh"
- tech_alien_sanctuary_desc:0 "Việc giới thiệu các trung tâm nhập tịch tiên tiến sẽ đảm bảo rằng bất kỳ người mới nào đến đế chế chúng ta đều được trang bị đầy đủ để hòa nhập vào xã hội mới, đồng thời vẫn bảo tồn được những truyền thống độc đáo của riêng họ."
+ tech_alien_sanctuary_desc:0 "Việc đưa vào vận hành các trung tâm nhập tịch tiên tiến sẽ giúp mọi cư dân mới đến đế chế nhanh chóng hòa nhập vào xã hội mới, đồng thời vẫn giữ gìn được những thế mạnh bản địa của họ."
 
 
  # ###################################
@@ -1093,10 +1094,10 @@
  tech_amoeba_strike_craft_1_desc:2 "Bằng cách điều chỉnh quy trình nhân giống Amip Không Gian, chúng ta có thể lập trình các roi trùng cộng sinh của chúng hoạt động như các phi thuyền đột kích hữu cơ cho hải quân."
  tech_swarm_strike_craft_1:0 "Bể Sản Sinh Bầy Đàn"
  tech_swarm_strike_craft_1_desc:1 "Thu thập mẫu vật từ Prethoryn bị đánh bại cho phép chúng ta nhân bản và lập trình di truyền một lứa chiến binh bầy đàn của riêng mình."
- tech_scourge_missile_1:0 "Bọ Đột Kích Bầy Đàn"
- tech_scourge_missile_1_desc:1 "Chúng ta có thể phóng thích một bầy sinh vật đột kích nhỏ từ phi thuyền mẹ để tấn công các mục tiêu của đối phương."
- tech_space_whale_weapon_1:0 "Ống Cắt Xuyên Siphon"
- tech_space_whale_weapon_1_desc:1 "Khai thác công nghệ sinh học từ cơ quan ống hút năng lượng của Tiyanki cho phép tàu chiến của chúng ta tước đoạt lá chắn và giáp của đối phương."
+ tech_scourge_missile_1:0 "Tên Lửa Tai Ương"
+ tech_scourge_missile_1_desc:1 "Bằng cách phân tích vũ khí sinh học của Bầy Đàn, chúng ta có thể chế tạo các đầu đạn tự hành mang sức hủy diệt khủng khiếp tương tự."
+ tech_space_whale_weapon_1:0 "Tinh Chỉnh Tần Số"
+ tech_space_whale_weapon_1_desc:1 "Ứng dụng cách loài Tiyanki hút năng lượng từ vật chất dạng khí, chúng ta có thể chế tạo loại vũ khí hút cạn năng lượng của tàu địch."
 
  # ###################################
  # Repeatable techs
@@ -1159,14 +1160,14 @@
  tech_repeatable_improved_edict_length_desc:1 "Các chiến dịch thông tin chủ động hơn giúp nâng cao khả năng tiếp nhận Sắc Lệnh của quần chúng."
  tech_repeatable_improved_army_damage:0 "Huấn Luyện Khắc Nghiệt"
  tech_repeatable_improved_army_damage_desc:1 "Cải tiến liên tục chế độ rèn luyện thể lực tiêu chuẩn cho bộ binh đã chứng minh giúp họ tác chiến hiệu quả hơn trong đối đầu trực diện."
- tech_repeatable_improved_army_health:0 "Liệu Pháp Tăng Sinh Tế Bào"
- tech_repeatable_improved_army_health_desc:1 "Áp dụng định kỳ các phương pháp điều trị kích thích sinh học liều lượng nhẹ giúp bộ binh duy trì thể trạng đỉnh cao ngay cả trong những chiến dịch kéo dài."
- tech_repeatable_improved_leader_life_span:0 "Liệu Pháp Hồi Sinh"
- tech_repeatable_improved_leader_life_span_desc:1 "Các phương pháp điều trị tái tạo tế bào tiên tiến có thể kéo dài đáng kể tuổi thọ tự nhiên của các cá thể."
- tech_repeatable_improved_starbase_capacity:0 "Khuôn Khổ Hậu Cần Không Gian"
- tech_repeatable_improved_starbase_capacity_desc:1 "Hệ thống liên lạc tự trị được tối ưu hóa giữa các căn cứ sao giúp giảm tải áp lực điều phối trung tâm."
- tech_repeatable_improved_slave_mineral_output:0 "Ý Thức Tuân Lệnh"
- tech_repeatable_improved_slave_mineral_output_desc:1 "Áp dụng các kỹ thuật kỷ luật và điều hòa hành vi nghiêm ngặt giúp nâng cao năng suất của lao động nô lệ."
+ tech_repeatable_improved_army_health:0 "Bộ Giảm Đau Thần Kinh"
+ tech_repeatable_improved_army_health_desc:1 "Việc hiệu chỉnh cẩn thận các thụ thể cảm nhận đau giúp binh sĩ tiếp tục chiến đấu bất chấp những vết thương mà trước đây có thể khiến họ gục ngã."
+ tech_repeatable_improved_leader_life_span:0 "Tái Tạo Tế Bào"
+ tech_repeatable_improved_leader_life_span_desc:1 "Các liệu trình tái tạo tế bào định kỳ giúp tầng lớp lãnh đạo luôn minh mẫn và năng động vượt xa tuổi thọ thông thường."
+ tech_repeatable_improved_starbase_capacity:0 "Mở Rộng Liên Sao"
+ tech_repeatable_improved_starbase_capacity_desc:1 "Các mạng lưới hỗ trợ hậu cần đồ sộ cần thiết để duy trì một Căn Cứ Sao đã nâng cấp có thể được cải thiện hơn nữa, cho phép chúng ta duy trì thêm nhiều trạm loại này."
+ tech_repeatable_improved_slave_mineral_output:0 "Chế Độ Ăn Kích Thích"
+ tech_repeatable_improved_slave_mineral_output_desc:1 "Tối ưu hóa khẩu phần ăn bằng hóa chất cho lao động nô lệ giúp họ đạt năng suất vượt trên mức dự kiến."
  tech_repeatable_naval_cap:0 "Quy Trình Quản Lý Hạm Đội"
  tech_repeatable_naval_cap_desc:0 "Các quy trình quản lý hạm đội cải tiến sẽ giải phóng các nguồn tài nguyên cần thiết để duy trì một hạm đội lớn hơn."
  tech_repeatable_command_limit:0 "Bộ Tham Mưu Đô Đốc"
@@ -1232,8 +1233,8 @@
  #####################################
  # Enclave Techs
  #####################################
- tech_curator_lab:0 "Phòng Thí Nghiệm Giám Tuyển"
- tech_curator_lab_desc:1 "Các cơ sở nghiên cứu kết hợp phương pháp luận tiên tiến của Hội Giám Tuyển giúp tăng tốc đáng kể các đột phá khoa học."
+ tech_curator_lab:0 "Phòng Thí Nghiệm Thám Hiểm Giám Tuyển"
+ tech_curator_lab_desc:1 "Các phòng thí nghiệm lắp trên tàu này tích hợp công nghệ tiên tiến từ Hội Giám Tuyển cổ đại, giúp tăng mạnh tốc độ khảo sát."
  tech_archeology_lab:0 "Phòng Thí Nghiệm Khảo Cổ Giám Tuyển"
  tech_archeology_lab_desc:1 "Phòng thí nghiệm trên tàu trang bị dụng cụ khảo cổ tiên tiến, bao gồm một cơ sở dữ liệu khổng lồ do Hội Giám Tuyển cung cấp, nơi các phát hiện mới có thể dễ dàng được tra cứu đối chiếu."
  tech_archeology_lab_ancrel:0 "$tech_archeology_lab$"

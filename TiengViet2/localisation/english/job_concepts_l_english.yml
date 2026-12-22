@@ -77,7 +77,7 @@
  concept_politician_desc: "$job_politician_plural$ chuyển hóa $i_consumer_goods$ thành $i_unity$ và $i_amenities$.\n\n§L$job_politician_desc$§!"
 
  concept_colonist: "$job_colonist_plural$"
- concept_colonist_desc: "$job_colonist_plural$ sản xuất một lượng nhỏ $i_food$ (hoặc $i_minerals$) và $i_amenities$, đồng thời tạo ra £defense_army£§Ylực lượng phòng thủ§!.\n\n§L$job_colonist_desc$§!"
+ concept_colonist_desc: "$job_colonist_plural$ sản xuất một lượng nhỏ $i_food$ (hoặc $i_minerals$) và $i_amenities$, đồng thời tạo ra £defense_army£ §Ylực lượng phòng thủ§!.\n\n§L$job_colonist_desc$§!"
 
  concept_overlord_arborist: "$job_overlord_arborist_plural$"
  concept_overlord_arborist_desc: "$job_overlord_arborist_plural$ chuyển hóa $i_food$ của nước chư hầu thành $i_food$ của quốc gia bá chủ.\n\n§L$job_overlord_arborist_desc$§!"
@@ -86,16 +86,16 @@
  concept_replicator_desc: "$job_replicator_plural$ chuyển hóa $i_alloys$ thành £pop£ §Idân cư máy móc§! mới.\n\n§L$job_replicator_desc$§!"
 
  concept_spawning_drone: "$job_spawning_drone_plural$"
- concept_spawning_drone_desc: "$job_spawning_drone_plural$ chuyển hóa $i_food$ (hoặc tài nguyên tương đương) thành £mod_planet_amenities_no_happiness_add£§I$PLANET_AMENITIES_TITLE$§! và £mod_planet_pop_assembly_mult£§I$MOD_BONUS_POP_GROWTH$§!.\n\n§L$job_spawning_drone_desc$§!"
+ concept_spawning_drone_desc: "$job_spawning_drone_plural$ chuyển hóa $i_food$ (hoặc tài nguyên tương đương) thành £mod_planet_amenities_no_happiness_add£ §I$PLANET_AMENITIES_TITLE$§! và £mod_planet_pop_assembly_mult£ §I$MOD_BONUS_POP_GROWTH$§!.\n\n§L$job_spawning_drone_desc$§!"
 
  concept_offspring_drone: "$job_offspring_drone_plural$"
- concept_offspring_drone_desc: "$job_offspring_drone_plural$ chuyển hóa $i_food$ (hoặc tài nguyên tương đương) thành £mod_planet_amenities_no_happiness_add£§I$PLANET_AMENITIES_TITLE$§! và £mod_planet_pop_assembly_mult£§I$MOD_BONUS_POP_GROWTH$§!, tạo ra §I$offspring_defense_plural$§!, và cung cấp lợi ích £mod_planet_jobs_simple_drone_produces_mult£§G+10%§! cho §Isản lượng của $pop_cat_simple_drone$§!.\n\n§L$job_offspring_drone_desc$§!"
+ concept_offspring_drone_desc: "$job_offspring_drone_plural$ chuyển hóa $i_food$ (hoặc tài nguyên tương đương) thành £mod_planet_amenities_no_happiness_add£ §I$PLANET_AMENITIES_TITLE$§! và £mod_planet_pop_assembly_mult£ §I$MOD_BONUS_POP_GROWTH$§!, tạo ra §I$offspring_defense_plural$§!, và cung cấp lợi ích £mod_planet_jobs_simple_drone_produces_mult£ §G+10%§! cho §Isản lượng của $pop_cat_simple_drone$§!.\n\n§L$job_offspring_drone_desc$§!"
 
  concept_offspring_feeder: "$job_overlord_offspring_drone_feeder_plural$"
- concept_offspring_feeder_desc: "$job_overlord_offspring_drone_feeder_plural$ tiêu thụ $i_food$ (hoặc $i_minerals$) để cung cấp §I$offspring_defense_plural$§! và tăng £mod_planet_jobs_worker_produces_mult£§Isản lượng tài nguyên của dân số lao động§!.\n\n§L$job_overlord_offspring_drone_feeder_desc$§!"
+ concept_offspring_feeder_desc: "$job_overlord_offspring_drone_feeder_plural$ tiêu thụ $i_food$ (hoặc $i_minerals$) để cung cấp §I$offspring_defense_plural$§! và tăng £mod_planet_jobs_worker_produces_mult£ §Isản lượng tài nguyên của dân số lao động§!.\n\n§L$job_overlord_offspring_drone_feeder_desc$§!"
 
  concept_squire: "$job_squire_plural$"
- concept_squire_desc: "$job_squire_plural$ cung cấp $i_amenities$ và tăng cường §Isản lượng§! của các công việc £job_knight_commander£§I$job_knight_commander$§! và £job_knight£§I$job_knight$§!.\n\n§L$job_squire_desc$§!"
+ concept_squire_desc: "$job_squire_plural$ cung cấp $i_amenities$ và tăng cường §Isản lượng§! của các công việc £job_knight_commander£ §I$job_knight_commander$§! và £job_knight£ §I$job_knight$§!.\n\n§L$job_squire_desc$§!"
 
  concept_knight: "$job_knight_plural$"
  concept_knight_desc: "$job_knight_plural$ chuyển hóa $i_alloys$ thành $i_unity$ và $i_research$, tăng cường $i_naval_capacity$ và tạo ra $i_defense_armies$.\nHoàn thành §YThử thách Lời thề Hiệp sĩ§! sẽ giúp tăng thêm sản lượng của họ.\n\n§L$job_knight_desc$§!"
@@ -104,10 +104,10 @@
  concept_knight_commander_desc: "$job_knight_commander_plural$ chuyển hóa $i_alloys$ thành $i_unity$ và $i_amenities$, và tăng cường $i_naval_capacity$.\nHoàn thành §YThử thách Lời thề Hiệp sĩ§! sẽ giúp tăng thêm sản lượng của họ.\n\n§L$job_knight_commander_desc$§!"
 
  concept_overlord_knight: "$job_overlord_knight_plural$"
- concept_overlord_knight_desc: "£job_knight£$job_overlord_knight_plural$ chuyển hóa $i_alloys$ thành $i_stability$ và tạo ra $i_defense_armies$ cho nước chư hầu, cũng như sản xuất $i_unity$ và $i_research$ cho quốc gia bá chủ.\nHoàn thành §YThử thách Lời thề Hiệp sĩ§! sẽ giúp tăng thêm sản lượng của họ.\n\n§L$job_overlord_knight_desc$§!"
+ concept_overlord_knight_desc: "£job_knight£ $job_overlord_knight_plural$ chuyển hóa $i_alloys$ thành $i_stability$ và tạo ra $i_defense_armies$ cho nước chư hầu, cũng như sản xuất $i_unity$ và $i_research$ cho quốc gia bá chủ.\nHoàn thành §YThử thách Lời thề Hiệp sĩ§! sẽ giúp tăng thêm sản lượng của họ.\n\n§L$job_overlord_knight_desc$§!"
 
  concept_healthcare: "$job_healthcare_plural$"
- concept_healthcare_desc: "$job_healthcare_plural$ chuyển hóa $i_consumer_goods$ thành $i_amenities$, £mod_logistic_growth_mult£§I$MOD_LOGISTIC_GROWTH_MULT$§!, £mod_planet_pop_assembly_organic_mult£§I$MOD_PLANET_POP_ASSEMBLY_ORGANIC_MULT$§!, và nâng cao £mod_pop_environment_tolerance£§Ikhả năng cư trú trên hành tinh§!.\n\n§L$job_healthcare_desc$§!"
+ concept_healthcare_desc: "$job_healthcare_plural$ chuyển hóa $i_consumer_goods$ thành $i_amenities$, £mod_logistic_growth_mult£ §I$MOD_LOGISTIC_GROWTH_MULT$§!, £mod_planet_pop_assembly_organic_mult£ §I$MOD_PLANET_POP_ASSEMBLY_ORGANIC_MULT$§!, và nâng cao £mod_pop_environment_tolerance£ §Ikhả năng cư trú trên hành tinh§!.\n\n§L$job_healthcare_desc$§!"
 
  concept_bureaucrat: "$job_bureaucrat_plural$"
  concept_bureaucrat_desc: "$job_bureaucrat_plural$ chuyển hóa $i_consumer_goods$ thành $i_unity$.\n\n§L$job_bureaucrat_desc$§!"
@@ -143,7 +143,7 @@
  concept_low_tech_bureaucrat_desc: "$job_low_tech_bureaucrat_plural$ chuyển hóa $i_consumer_goods$ thành $i_unity$\n\n§L$job_low_tech_bureaucrat_desc$§!"
 
  concept_low_tech_warrior: "$job_low_tech_warrior_plural$"
- concept_low_tech_warrior_desc: "$job_low_tech_warrior_plural$ giảm bớt £crime£§I$PLANET_CRIME_TITLE$§!, đồng thời tạo ra £defense_army£§Ilực lượng phòng thủ§!.\n\n§L$job_low_tech_warrior_desc$§!"
+ concept_low_tech_warrior_desc: "$job_low_tech_warrior_plural$ giảm bớt £crime£ §I$PLANET_CRIME_TITLE$§!, đồng thời tạo ra £defense_army£ §Ilực lượng phòng thủ§!.\n\n§L$job_low_tech_warrior_desc$§!"
 
  concept_entertainer: "$job_entertainer_plural$"
  concept_entertainer_desc: "$job_entertainer_plural$ chuyển hóa $i_consumer_goods$ thành $i_unity$ và $i_amenities$.\n\n§L$job_entertainer_desc$§!"

@@ -1388,7 +1388,7 @@
     "termEnZh": "Embracing the End / 拥抱终末",
     "translationVi": "Đón Nhận Tận Thế",
     "category": "Chính quyền & Chính thể",
-    "description": "Quốc sách đặc biệt nhận được sau khi ký Covenant với Sự Kết Thúc Của Chu Kỳ, tăng Ship Speed và Fire Rate trong phạm vi Tâm linh Aura. Đại diện cho việc chấp nhận sứ mệnh hủy diệt vũ trụ.",
+    "description": "Quốc sách đặc biệt nhận được sau khi ký Covenant với Sự Kết Thúc Của Chu Kỳ, tăng Ship Speed và Fire Rate trong phạm vi Hào quang Tâm linh (Psionic Aura). Đại diện cho việc chấp nhận sứ mệnh hủy diệt vũ trụ.",
     "addedAt": "Thư Viện Chuẩn"
   },
   {
@@ -4716,7 +4716,7 @@
     "termEnZh": "Psionic Pops / 灵能人口",
     "translationVi": "Dân Số Tâm Linh",
     "category": "Xã hội & Chủng tộc",
-    "description": "Đơn vị dân số đã thức tỉnh năng lực Tâm linh, thường có chỉ số cộng thêm sản xuất đặc biệt hoặc được hưởng lợi từ các công nghệ, công việc và tòa nhà liên quan đến Tâm linh. Đạt được thông qua Tâm linh Con Đường Thăng Hoa.",
+    "description": "Đơn vị dân số đã thức tỉnh năng lực Tâm linh, thường có chỉ số cộng thêm sản xuất đặc biệt hoặc được hưởng lợi từ các công nghệ, công việc và tòa nhà liên quan đến Tâm linh. Đạt được thông qua Con đường Thăng hoa Tâm linh (Psionic Ascension).",
     "addedAt": "Thư Viện Chuẩn"
   },
   {
@@ -6284,7 +6284,7 @@
     "termEnZh": "Entertainment Megaplex / 娱乐大剧院",
     "translationVi": "Siêu Khu Giải Trí",
     "category": "Hệ sao & Hành tinh",
-    "description": "Công trình hành tinh dạng quần thể giải trí khổng lồ dưới vòm cao và ánh đèn chói lọi. Mọi hình thức vui chơi đều có sẵn không giới hạn, hoạt động không ngừng nghỉ. Yêu cầu khu vực tiện nghi (Tiện Nghi Sinh Hoạt Zone) để xây dựng.",
+    "description": "Công trình hành tinh dạng quần thể giải trí khổng lồ dưới vòm cao và ánh đèn chói lọi. Mọi hình thức vui chơi đều có sẵn không giới hạn, hoạt động không ngừng nghỉ. Yêu cầu khu vực tiện nghi (Khu vực Tiện nghi / Amenities Zone) để xây dựng.",
     "addedAt": "Thư Viện Chuẩn"
   },
   {
@@ -6460,7 +6460,7 @@
     "termEnZh": "Frozen World / 冰封星球",
     "translationVi": "Hành Tinh Đóng Băng",
     "category": "Hệ sao & Hành tinh",
-    "description": "Loại hành tinh bị băng bao phủ hoàn toàn, có lớp băng đủ dày để khai thác tối đa 3 lần qua Ice Trạm Khai Mỏ Không Gian. Khi đạt công nghệ Climate Restoration và chọn Đặc Quyền Thăng Hoa Hydrocentric, có thể cải tạo (cải tạo môi trường hành tinh) thành Hành Tinh Đại Dương lý tưởng. Trong Ocean Paradise Nguồn gốc xuất phát, hai hành tinh bảo đảm đều là Hành Tinh Đóng Băng thay vì Continental thông thường.",
+    "description": "Loại hành tinh bị băng bao phủ hoàn toàn, có lớp băng đủ dày để khai thác tối đa 3 lần qua Trạm Khai thác Băng (Ice Mining Station). Khi đạt công nghệ Climate Restoration và chọn Đặc Quyền Thăng Hoa Hydrocentric, có thể cải tạo (Terraforming) thành Hành Tinh Đại Dương lý tưởng. Trong Nguồn gốc Thiên Đường Đại Dương (Ocean Paradise), hai hành tinh bảo đảm đều là Hành Tinh Đóng Băng thay vì Continental thông thường.",
     "addedAt": "Thư Viện Chuẩn"
   },
   {
@@ -6548,7 +6548,7 @@
     "termEnZh": "Grand Hunting Park / 大狩猎公园",
     "translationVi": "Công Viên Săn Bắn",
     "category": "Hệ sao & Hành tinh",
-    "description": "Công trình hành tinh dạng khu bảo tồn rộng lớn chiếm phần lớn bề mặt. Du khách đến đây để trải nghiệm săn bắt có tổ chức với những loài động vật hùng vĩ và nguy hiểm nhất dải thiên hà. Yêu cầu khu vực tiện nghi (Tiện Nghi Sinh Hoạt Zone).",
+    "description": "Công trình hành tinh dạng khu bảo tồn rộng lớn chiếm phần lớn bề mặt. Du khách đến đây để trải nghiệm săn bắt có tổ chức với những loài động vật hùng vĩ và nguy hiểm nhất dải thiên hà. Yêu cầu khu vực tiện nghi (Khu vực Tiện nghi / Amenities Zone).",
     "addedAt": "Thư Viện Chuẩn"
   },
   {
@@ -7308,7 +7308,7 @@
     "termEnZh": "Red Giant System / 红巨星恒星系",
     "translationVi": "Hệ Sao Khổng Lồ Đỏ",
     "category": "Hệ sao & Hành tinh",
-    "description": "Hệ sao khởi đầu đảm bảo cho Nguồn gốc xuất phát Sao Khổng Lồ Đỏ. Ngôi sao trung tâm là Sao Khổng Lồ Đỏ đang trải qua quá trình tiến hóa bất thường, phát nhiệt mạnh dần khiến hành tinh mẹ biến thành Volcanic World, buộc nền văn minh phải thích nghi hoặc khai thác nguồn nhiệt này.",
+    "description": "Hệ sao khởi đầu đảm bảo cho Nguồn gốc Sao Khổng Lồ Đỏ. Ngôi sao trung tâm là Sao Khổng Lồ Đỏ đang trải qua quá trình tiến hóa bất thường, phát nhiệt mạnh dần khiến hành tinh mẹ biến thành Volcanic World, buộc nền văn minh phải thích nghi hoặc khai thác nguồn nhiệt này.",
     "addedAt": "Thư Viện Chuẩn"
   },
   {
@@ -7332,7 +7332,7 @@
     "termEnZh": "Restoration Enclave / 恢复太空城邦",
     "translationVi": "Khu Phục Hồi",
     "category": "Hệ sao & Hành tinh",
-    "description": "Công trình hành tinh dạng trung tâm chữa lành, kết hợp y học tiên tiến với thiết kế kiến trúc mang lại sự an tâm. Không gian yên tĩnh chuyên biệt cho quá trình hồi phục thể chất và tinh thần. Yêu cầu khu vực tiện nghi (Tiện Nghi Sinh Hoạt Zone).",
+    "description": "Công trình hành tinh dạng trung tâm chữa lành, kết hợp y học tiên tiến với thiết kế kiến trúc mang lại sự an tâm. Không gian yên tĩnh chuyên biệt cho quá trình hồi phục thể chất và tinh thần. Yêu cầu khu vực tiện nghi (Khu vực Tiện nghi / Amenities Zone).",
     "addedAt": "Thư Viện Chuẩn"
   },
   {
@@ -10892,7 +10892,7 @@
     "termEnZh": "Planetary Germination / 行星萌芽",
     "translationVi": "Nảy Mầm Hành Tinh",
     "category": "Công nghệ & Truyền thống",
-    "description": "Công nghệ/truyền thống mở khóa khả năng địa khai hóa (cải tạo môi trường hành tinh) mọi loại hành tinh tiêu chuẩn, được xem là bước chuẩn bị 'sửa soạn đất đai' cần thiết trước khi mở rộng hệ rễ cộng sinh sang các thế giới mới để đảm bảo thuộc địa phát triển tốt.",
+    "description": "Công nghệ/truyền thống mở khóa khả năng địa khai hóa (Terraforming) mọi loại hành tinh tiêu chuẩn, được xem là bước chuẩn bị 'sửa soạn đất đai' cần thiết trước khi mở rộng hệ rễ cộng sinh sang các thế giới mới để đảm bảo thuộc địa phát triển tốt.",
     "addedAt": "Thư Viện Chuẩn"
   },
   {
@@ -11060,7 +11060,7 @@
     "termEnZh": "Psionic Traditions / 灵能传统",
     "translationVi": "Truyền Thống Tâm Linh",
     "category": "Công nghệ & Truyền thống",
-    "description": "Nhánh truyền thống (Tradition tree) chuyên về năng lực tâm linh, mở khóa khả năng tâm thuật, tiên tri, và các công nghệ liên quan đến Shroud (Cõi Tâm Linh). Là điều kiện tiên quyết để đi theo con đường Tâm linh Ascension.",
+    "description": "Nhánh truyền thống (Tradition tree) chuyên về năng lực tâm linh, mở khóa khả năng tâm thuật, tiên tri, và các công nghệ liên quan đến Shroud (Cõi Tâm Linh). Là điều kiện tiên quyết để đi theo con đường Thăng hoa Tâm linh (Psionic Ascension).",
     "addedAt": "Thư Viện Chuẩn"
   },
   {

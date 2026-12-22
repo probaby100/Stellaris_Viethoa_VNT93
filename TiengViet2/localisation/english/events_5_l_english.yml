@@ -10,7 +10,7 @@
  sol_system_void_dweller_system_NAME:0 "Kẻ Trú Ngụ Hư Không (Sol)"
  sol_system_void_dweller_system_DESC:0 "Hệ sao khởi đầu tùy chọn cho loài Người khi chọn Nguồn Gốc Kẻ Trú Ngụ Hư Không."
  anomaly.186.name:0 "Lằn ranh Sinh tử"
- anomaly.186.desc.v1:0 "Hóa ra hầm trú ẩn này là một lăng mộ khổng lồ của một chủng tộc từng khao khát sự bất tử.\n\nSĩ quan khoa học [Root.GetLeaderName] xác định rằng các khối dữ liệu mã tam phân khổng lồ trong những chiếc rương này thực chất là các bản chiếu mạng thần kinh và dữ liệu quét não bộ. Rõ ràng, chủng tộc ngoại lai trên [From.From.GetName] tin rằng đây là cách duy nhất để họ sống sót trước khi hành tinh bị hủy diệt. Dù không thể tự cứu mình, họ vẫn nuôi hy vọng một ngày nào đó, một chủng tộc khác sẽ dùng dữ liệu này để hồi sinh họ."
+ anomaly.186.desc.v1:0 "Hóa ra hầm trú ẩn này là một lăng mộ của những kẻ từng ôm mộng bất tử.\n\nSĩ quan Khoa học [Root.GetLeaderName] khẳng định các khối mã tam phân khổng lồ trong kho dữ liệu thực chất là bản ảnh thần kinh — tức dữ liệu quét não số hóa. Rõ ràng, chủng tộc ngoại lai trên [From.From.GetName] coi đây là cơ hội sống sót duy nhất sau thảm họa giáng xuống hành tinh họ. Không đủ khả năng tự hồi sinh, họ đành đánh cược vào tia hy vọng mong manh rằng một ngày nào đó, sẽ có kẻ khác đủ khả năng làm điều ấy."
  anomaly.186.desc.v2:1 "Hóa ra hầm trú ẩn này là một lăng mộ khổng lồ của một chủng tộc từng khao khát sự bất tử.\n\nNhững khối mã tam phân khổng lồ trong cơ sở dữ liệu thực chất là các bản chiếu mạng thần kinh và dữ liệu quét não bộ. Rõ ràng, chủng tộc ngoại lai trên [From.From.GetName] tin rằng đây là cách duy nhất để họ sống sót trước khi hành tinh bị hủy diệt. Dù không có công nghệ để tự hồi sinh, họ vẫn ôm hy vọng mong manh rằng một nền văn minh khác sẽ giúp họ làm điều đó.\n\nVới công nghệ người máy hiện có, chúng ta có thể tải các dữ liệu quét não này vào các vỏ bọc robot. Tuy nhiên, vẫn chưa rõ liệu độ tinh vi của robot chúng ta có đủ để chứa đựng những trí tuệ cấp cao như vậy hay không."
  anomaly.186.desc.v3:0 "Hóa ra hầm trú ẩn này là một lăng mộ khổng lồ của một chủng tộc từng khao khát sự bất tử.\n\nNhững khối mã tam phân khổng lồ trong cơ sở dữ liệu thực chất là các bản chiếu mạng thần kinh và dữ liệu quét não bộ. Rõ ràng, chủng tộc ngoại lai trên [From.From.GetName] tin rằng đây là cách duy nhất để họ sống sót trước khi hành tinh bị hủy diệt. Dù không có công nghệ để tự hồi sinh, họ vẫn ôm hy vọng mong manh rằng một nền văn minh khác sẽ giúp họ làm điều đó.\n\nNhờ công nghệ người máy cực kỳ phát triển, các nhà nghiên cứu tin chắc rằng robot của chúng ta đủ tinh vi để làm vật chứa cho những trí tuệ cấp cao này."
  anomaly.186.desc.v4: "Hóa ra hầm trú ẩn này là một lăng mộ khổng lồ của một chủng tộc từng khao khát sự bất tử.\n\nCác cơ sở dữ liệu này chứa đầy những đoạn mã tam phân dài dằng dặc, lưu trữ các đơn vị xử lý trung tâm sinh học của họ. Chủng tộc ngoại lai trên [From.From.GetName] dường như tin rằng đây là cách duy nhất để tồn tại. Dù không thể tự cứu mình, họ vẫn hy vọng một chủng tộc khác có thể làm được điều đó.\n\nChúng ta có thể chuyển dữ liệu quét thần kinh này vào các thân xác robot, nhưng kết quả của một thí nghiệm như vậy là rất khó lường."
@@ -19,7 +19,7 @@
  anomaly.186.b:1 "Tải các mô thức thần kinh vào cơ sở dữ liệu của chúng ta."
  anomaly.186.b.tooltip:0 "Lưu giữ các mô thức thần kinh trong cơ sở dữ liệu."
  anomaly.186.c:1 "Tải lên các mô thức thần kinh."
- anomaly.186.d:0 "Dù vậy, hãy cứ tải các mô thức thần kinh của họ xuống."
+ anomaly.186.d:0 "Không, nhưng hãy tải các mô thức thần kinh của họ xuống để lưu giữ."
  anomaly.186.e: "Tải các mô thức thần kinh của họ vào $building_identity_repository$."
  anomaly.186.e.tt: "§Y500§! nhân cách mới sẽ được thêm vào §Y$building_identity_repository$§!."
  anomaly.187.name:0 "Lằn ranh Sinh tử: Khởi đầu Mới"
@@ -59,7 +59,7 @@
  anomaly.1199.desc:0 "Sau nhiều nỗ lực, bộ phận kỹ thuật cuối cùng đã tải được dữ liệu quét thần kinh của chủng tộc ngoại lai đã tuyệt chủng vào các robot, và kết quả thật đáng kinh ngạc. Những người cổ đại đã khôi phục hoàn toàn ý thức và bày tỏ ý định tái thiết đế chế của riêng họ."
  anomaly.1199.a:0 "Chúng ta sẽ không ngăn cản."
 
- anomaly.1200.desc: "Sau nhiều nỗ lực, các kỹ sư của chúng ta cuối cùng đã tải kết quả quét thần kinh của chủng tộc ngoại lai đã tuyệt chủng vào các người máy, đem lại kết quả vô cùng bất ngờ. Chủng tộc cổ đại này đã hoàn toàn khôi phục ý thức và bày tỏ nguyện vọng muốn tái thiết đế chế của mình. Mạng lưới trạm tiếp vận của chúng ta đã đánh dấu một hành tinh có thể dùng làm quê hương mới cho họ."
+ anomaly.1200.desc: "Sau nhiều lần thử nghiệm, các kỹ sư của chúng ta cuối cùng đã nạp được dữ liệu quét thần kinh của chủng tộc ngoại lai đã tuyệt chủng vào các thân xác robot, và kết quả thật đáng phấn khích. Chủng tộc cổ đại này đã hoàn toàn khôi phục ý thức và bày tỏ nguyện vọng tự lập để tái thiết đế chế của riêng mình. Mạng lưới trạm tiếp vận của chúng ta đã xác định một hành tinh có thể làm quê hương mới cho họ."
  anomaly.1200.a: "Hãy hướng dẫn họ đến một thế giới gần các Trạm Tiếp Vận của chúng ta."
 
  #action.7000.name: "Robotic Workforce Operational"

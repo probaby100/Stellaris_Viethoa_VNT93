@@ -66,9 +66,9 @@
 # MPerks Level 2
  menp_hyperthermia_conc_entropy: "Entropy Đậm Đặc"
  menp_hyperthermia_conc_entropy_desc: "$entropy_conduit_plural$ đóng vai trò sống còn trong việc mở rộng sức mạnh của chúng ta ở giai đoạn này. Việc gia tăng sản lượng của Lò Nấu sẽ đẩy nhanh bước tiến của chúng ta hướng tới một tương lai rực cháy và huy hoàng."
- unlocks_conduit_spawn: "§H$UNLOCKS_SHIP_TYPE$:§! $entropy_conduit$ \n- §Y$entropy_conduit_plural$§! được tạo tự động bởi §Y$galactic_crucible_4$§! và sẽ di chuyển đến các hệ sao lân cận. \n- Các thuộc địa trong hệ sao mục tiêu nhận được hiệu ứng tăng cường. \n- Được trang bị vũ khí £ship_xl_slot£ §Y$LENS_FLARE_BEAM$§!, làm vô hiệu hóa kẻ thù khi bắn trúng trong vài ngày. \n\n"
+ unlocks_conduit_spawn: "§H$UNLOCKS_SHIP_TYPE$:§! $entropy_conduit$ \n- §Y$entropy_conduit_plural$§! do §Y$galactic_crucible_4$§! tự động tạo ra và di chuyển tới các hệ sao lân cận. \n- Các thuộc địa trong hệ sao mục tiêu nhận được hiệu ứng tăng cường. \n- Được trang bị vũ khí £ship_xl_slot£ §Y$LENS_FLARE_BEAM$§!, làm tê liệt kẻ địch trong vài ngày khi trúng đòn. \n\n"
  menp_hyperthermia_radiant: "Tham Vọng Rạng Rỡ"
- menp_hyperthermia_radiant_desc: "Trở thành tia lửa châm ngòi cả thiên hà đồng nghĩa với việc không có chỗ cho sự do dự hay thói quan liêu. Chúng ta không thể lãng phí thời gian cải tạo vô số hệ sao một cách chậm chạp. Để đạt được mục tiêu, chúng ta phải tăng vọt năng lực xây dựng của mình."
+ menp_hyperthermia_radiant_desc: "Trở thành tia lửa châm ngòi cả thiên hà nghĩa là không còn chỗ cho do dự hay quan liêu. Chúng ta không thể phí thời gian cải tạo chậm chạp từng hệ sao. Để đạt mục tiêu, ta phải đẩy vọt năng lực xây dựng."
  menp_hyperthermia_ignition: "Cưỡng Chế Kích Hỏa"
  menp_hyperthermia_ignition_desc: "Đôi khi chỉ nỗ lực thôi là chưa đủ. Chúng ta cần đưa công nghệ của mình lên tầm cao mới và khai thác triệt để tiềm năng của nó. Đã đến lúc tối thiểu hóa các cơ chế bảo an và tối đa hóa sản lượng."
  unlocks_crucible_overclocking: "Kích hoạt khả năng 'ép xung' cho §HMô Kết Cấu§! §Y$galactic_crucible_1$§!."
@@ -79,7 +79,7 @@
  unlocks_ember_cruiser: "§H$UNLOCKS_SHIP_TYPE$:§! $ember_cruiser$"
  menp_hyperthermia_flames: "Ngọn Lửa Nhấn Chìm"
  menp_hyperthermia_flames_desc: "Xã hội không tưởng mà chúng ta hình dung không có chỗ cho bất kỳ ai cản đường. Bất cứ kẻ nào dám chống lại sẽ sớm nhận ra rằng sự kháng cự chỉ mang đến một cơn mưa lửa trút xuống quê nhà của chúng."
- unlocks_firestorm_stance: "§HMở Khóa Địa Hóa:§! $pc_volcanic$ \n§HMở Khóa Tư Thế Oanh Tạc:§! $bombardment_firestorm$\n\n"
+ unlocks_firestorm_stance: "§HMở Khóa Cải Tạo Hành Tinh:§! $pc_volcanic$ \n§HMở Khóa Tư Thế Oanh Tạc:§! $bombardment_firestorm$\n\n"
  menp_hyperthermia_coronal: "Xả Khí Vành Nhật Hoa"
  menp_hyperthermia_coronal_desc: "Các $entropy_conduit_plural$ của chúng ta hiện đang tiêu tán một lượng nhiệt khổng lồ để duy trì sự ổn định. Bằng cách xả lượng nhiệt đó ra không gian xung quanh, chúng ta có thể biến $entropy_conduit_plural$ thành những vũ khí tàn khốc chống lại kẻ thù."
  unlocks_conduit_damage: "§Y$entropy_conduit_plural$§! gây sát thương bị động lên tàu và trạm không gian của kẻ thù. \n\n"
@@ -88,7 +88,7 @@
  menp_hyperthermia_reactors: "Lò Phản Ứng Nhật Hạch"
  menp_hyperthermia_reactors_desc: "Khai thác §Y$entropy_crystals$§! vào công nghệ quân sự sẽ mở khóa các hệ thống động cơ đẩy với sức mạnh vô song. Chiến hạm của chúng ta sẽ xé toạc không gian như những vệt lửa rực rỡ chưa từng có."
  menp_hyperthermia_solarflare: "Bão Nhật Hoa Nhân Tạo"
- menp_hyperthermia_solarflare_desc: "Từng có thời điểm một phần thiên hà nằm ngoài tầm với của chúng ta. Ảo tưởng đó sắp kết thúc rồi. Sớm thôi, các bầy $entropy_conduit_plural$ sẽ phủ kín khắp các vì sao, mang đến sự hủy diệt chính xác cho mọi kẻ dám cản đường."
+ menp_hyperthermia_solarflare_desc: "Từng có thời điểm một phần thiên hà nằm ngoài tầm với của chúng ta. Ảo tưởng đó sắp kết thúc rồi. Sớm thôi, các $entropy_conduit_plural$ sẽ phủ kín khắp các vì sao, mang đến sự hủy diệt chính xác cho mọi kẻ dám cản đường."
  unlocks_conduit_borders: "§Y$entropy_conduit_plural$§! sẽ tự động vượt biên giới tiến vào lãnh thổ của kẻ thù. \n\n"
  menp_hyperthermia_armada: "Hạm Đội Rực Lửa"
  menp_hyperthermia_armada_desc: "Khi thiên hà bắt đầu hợp lực chống lại chúng ta, việc tổng động viên là điều tối cần thiết. Mọi công dân lúc này phải góp sức duy trì mặt trận năng lượng, thổi bùng ngọn lửa trỗi dậy của chúng ta."
@@ -140,7 +140,7 @@
  requires_multiple_stars_or_or_bh: "§RYêu cầu một hệ sao §Yđa sao§! hoặc một §Y$pc_black_hole$§!.§!"
 
 # Conduit Starforming
- crisis_conduit_buff: "Giám Sát Tinh Cầu"
+ crisis_conduit_buff: "Giám Sát Hằng Tinh"
  crisis_conduit_buff_desc: "Bầu khí quyển của ngôi sao địa phương đang trải qua những biến động nhanh chóng, gây ra một đợt bão nhật hoa rực lửa quét qua toàn hệ sao. Dù đây là thảm họa với những kẻ khác, nhưng lại là điều kiện hoàn hảo để chúng ta sinh sôi thịnh vượng."
  TERRAFORM_ORDER: "Cải Tạo Sao"
  TERRAFORM_ORDER_DESC: "Sẽ từ từ biến ngôi sao mục tiêu thành một §Y$pc_m_giant_star$§!.\n\n$TERRAFORM_ORDER_CLICK_DESC$"
@@ -158,11 +158,11 @@
  crisobj_own_volcanics_name: "Sở Hữu Thế Giới Núi Lửa"
  crisobj_own_volcanics_desc: "Nhiệt lượng hệ sao gia tăng thúc đẩy hoạt động núi lửa bùng nổ, rất lý tưởng để đẩy mạnh sứ mệnh rực lửa của chúng ta. Chúng ta nên ưu tiên thuộc địa hóa các §YThế Giới Núi Lửa§! để dẫn đầu.\n\nCung cấp thu nhập §Y$entropy_crystals$§! thụ động mỗi năm, tăng dần theo số lượng thuộc địa §Y$pc_volcanic$§!."
  crisobj_create_volcanics_name: "Tạo Ra Thế Giới Núi Lửa"
- crisobj_create_volcanics_desc: "Lan tỏa hoạt động núi lửa hành tinh khắp thiên hà sẽ tiếp thêm nhiên liệu cho nền kinh tế Tinh Thể Entropy. Với các kỹ thuật địa hóa chuẩn xác, chúng ta có thể kích hoạt hoạt động núi lửa bền vững ở bất kỳ nơi nào ta chọn.\n\nĐịa hóa một hành tinh thành §Y$pc_volcanic$§!"
+ crisobj_create_volcanics_desc: "Lan tỏa hoạt động núi lửa khắp thiên hà sẽ tiếp nhiên liệu cho nền kinh tế Tinh Thể Entropy. Với kỹ thuật cải tạo hành tinh chuẩn xác, chúng ta có thể kích hoạt núi lửa bền vững ở bất kỳ nơi nào ta chọn.\n\nCải tạo một hành tinh thành §Y$pc_volcanic$§!"
  crisobj_own_red_stars_name: "Sở Hữu Sao Đỏ"
  crisobj_own_red_stars_desc: "Chúng ta nên ưu tiên hoạt động trong các hệ sao quanh những ngôi sao đỏ. Bề mặt phát xạ rộng lớn của chúng là môi trường lý tưởng để thu hoạch nhiệt năng.\n\nCung cấp thu nhập §Y$entropy_crystals$§! thụ động mỗi tháng, tăng dần theo mỗi §Y$pc_m_star$§! hoặc §Y$pc_m_giant_star$§! trong các hệ sao ta kiểm soát."
  crisobj_create_red_stars_name: "Tạo Ra Sao Đỏ"
- crisobj_create_red_stars_desc: "Bằng cách dẫn truyền Tinh Thể Entropy, chúng ta có thể thổi phồng các ngôi sao thành Sao Khổng Lồ Đỏ, tiếp thêm sức mạnh cho sự trỗi dậy của đế chế rực lửa mới.\n\nCác ngôi sao được cải tạo bởi §Y$entropy_conduit_plural$§! sẽ trở thành §Y$pc_m_giant_star$§!"
+ crisobj_create_red_stars_desc: "Bằng cách dẫn truyền Tinh Thể Entropy, chúng ta có thể làm các ngôi sao phình to thành Sao Khổng Lồ Đỏ, tiếp sức cho sự trỗi dậy của đế chế rực lửa mới.\n\nCác ngôi sao do §Y$entropy_conduit_plural$§! cải tạo sẽ trở thành §Y$pc_m_giant_star$§!"
  crisobj_planet_firestorm_name: "Hỏa Hoạn Hành Tinh"
  crisobj_planet_firestorm_desc: "Đã đến lúc dạy cho các đối thủ bài học về ý nghĩa thực sự của quyền tối thượng, bằng một trận oanh tạc bão lửa sẽ biến thế giới của chúng thành tro tàn vụn vỡ.\n\nOanh tạc một thuộc địa bằng §Y$bombardment_firestorm$§! để gây ra §R100% tàn phá§!"
  crisobj_lens_beam_impact_name: "Gây Nhiễu Loạn Chiến Hạm"
@@ -224,7 +224,7 @@
  galactic_crucible_0_DESC: "Khung kết cấu nền tảng của một $galactic_crucible_4$, được xây dựng để nâng đỡ và định hướng phần còn lại của quá trình xây dựng trạm."
  galactic_crucible_0_MEGASTRUCTURE_DETAILS: "Trạm khổng lồ này hút năng lượng từ ngôi sao chủ, cung cấp năng lượng cho các xưởng đóng tàu tự động sản xuất §Y$entropy_conduit_plural$§!; những con tàu có khả năng tái định hình vận mệnh của các vì sao."
  galactic_crucible_1: "Khung Thân $galactic_crucible_4$"
- galactic_crucible_1_DESC: "Với cơ sở hạ tầng cốt lõi đã hoàn thành, $galactic_crucible_4$ giờ đây đã là một trạm không gian hoạt động được. Việc xây dựng các hệ thống kết tinh entropy đang được tiến hành."
+ galactic_crucible_1_DESC: "Với hạ tầng cốt lõi đã hoàn tất, $galactic_crucible_4$ giờ đã là một trạm không gian vận hành được. Công tác xây dựng hệ thống kết tinh entropy đang được triển khai."
  galactic_crucible_2: "Lõi $galactic_crucible_4$"
  galactic_crucible_2_DESC: "$galactic_crucible_4$ hiện đã hoạt động toàn diện và sẵn sàng mở rộng triển khai §Y$entropy_crystals$§!. Mọi nâng cấp trong tương lai sẽ phụ thuộc vào nền tảng này.\n§HHoàn thành Dự Án Đặc Biệt để mở khóa giai đoạn tiếp theo.§!"
  galactic_crucible_3: "Trung Tâm $galactic_crucible_4$"
@@ -235,7 +235,7 @@
  galactic_crucible_5_DESC: "$galactic_crucible_4$ đã được tái cấu trúc không thể đảo ngược để ngăn chặn sản lượng năng lượng cao nguy hiểm. Nó sẽ duy trì như một nguồn thịnh vượng ổn định và an toàn cho đế chế."
  galactic_crucible_ruined: "$galactic_crucible_4$ Đổ Nát"
  galactic_crucible_ruined_DESC: "Một xưởng đóng tàu đổ nát, từng được tôi rèn để phục vụ tham vọng rực lửa của một đế chế đã sụp đổ."
- galactic_crucible_ruined_MEGASTRUCTURE_DETAILS: "Tàn tích rộng lớn này vẫn phát ra những túi nhiệt nhấp nháy, đập liên hồi một cách khó lường khắp các mảnh vỡ hoang tàn."
+ galactic_crucible_ruined_MEGASTRUCTURE_DETAILS: "Tàn tích rộng lớn này vẫn tỏa ra những túi nhiệt chập chờn, phập phồng khó lường giữa đống đổ nát hoang tàn."
  SPAWN_CONDUITS: "$entropy_conduit_plural$"
  SPAWN_CONDUITS_DESC: "$galactic_crucible_4$ tự động chế tạo $entropy_conduit_plural$. Chúng sẽ tự tìm đường đến một ngôi sao có thể biến đổi thành §Y$pc_m_giant_star$§!."
  overclock_gc_default: "$overclock_mode$ §HMặc Định§!"
@@ -249,7 +249,7 @@
 
 # Event Chain
  galactic_hyperthermia_chain_title: "$ap_galactic_hyperthermia$"
- galactic_hyperthermia_chain_desc: "Chúng ta đã quyết định rằng tương lai được bao bọc trong biển lửa, và đang tiến hành thiêu cháy toàn bộ thiên hà."
+ galactic_hyperthermia_chain_desc: "Chúng ta đã quyết định rằng tương lai phải rực trong biển lửa, và đang bắt tay thiêu cháy cả thiên hà."
 
 # Special Projects
  INF_CRISIS_ENTROPY: "Nguồn Năng Lượng Mới"
@@ -294,10 +294,10 @@
 # NOTE: Remove most #comments below after texts are done
  infernals.1000.name: "Một Sức Mạnh Mới"
  infernals.1000.desc: "[GetHyperthermiaIntroIfRedGiant]"
- infernals.1000.descNormal: "Các [GetScientistPlural] của chúng ta báo cáo về một phương pháp hoàn toàn mới để thu hoạch và lưu trữ entropy bằng cách liên kết nó vào một ma trận tinh thể năng lượng cao. Loại §Y$entropy_crystals$§! này có thể lưu trữ và vận chuyển nhiệt năng khổng lồ, ứng dụng rộng rãi trong các hoạt động công nghiệp, kinh tế và liên sao.\n\nMô hình mô phỏng cho thấy nó có thể được dùng để địa hóa các hành tinh thành khí hậu nóng hơn, hoặc thậm chí đẩy nhanh sự tiến hóa của sao thành các sao khổng lồ đỏ. Về nguyên tắc, lượng entropy trôi nổi khắp thiên hà có thể được thu hồi và chuyển hóa thành nhiệt năng hữu ích, thúc đẩy sự giãn nở nhiệt cộng hưởng trên quy mô toàn thiên hà.\n\n§HBan Hành Dự Án Đặc Biệt:§! §Y$INF_CRISIS_ENTROPY$§!"
+ infernals.1000.descNormal: "Các [GetScientistPlural] của chúng ta báo cáo về một phương pháp hoàn toàn mới để thu hoạch và lưu trữ entropy bằng cách khóa nó vào ma trận tinh thể năng lượng cao. Loại §Y$entropy_crystals$§! này có thể lưu trữ và vận chuyển lượng nhiệt năng khổng lồ, ứng dụng rộng rãi trong công nghiệp, kinh tế và các hoạt động liên sao.\n\nMô phỏng cho thấy nó có thể dùng để cải tạo hành tinh sang khí hậu nóng hơn, thậm chí đẩy nhanh quá trình sao tiến hóa thành sao khổng lồ đỏ. Về nguyên tắc, lượng entropy dư thừa khắp thiên hà có thể được thu hồi và chuyển hóa thành nhiệt hữu ích, tạo ra đợt giãn nở nhiệt dây chuyền ở quy mô toàn thiên hà.\n\n§HMở Dự Án Đặc Biệt:§! §Y$INF_CRISIS_ENTROPY$§!"
  infernals.1000.descRedGiant: "Các [GetScientistPlural] của chúng ta đã phân tích §Y$entropy_crystals$§! từng được dùng để kích nổ một Sao Khổng Lồ Đỏ — hành động suýt chút nữa đã chấm dứt nền văn minh của chúng ta ngay từ thuở sơ khai. Giờ đây chúng ta có thể tái thiết kế vật chất bất ổn này để giam giữ và vận chuyển nguồn nhiệt năng khổng lồ phục vụ công nghiệp, kinh tế và các công trình quy mô hằng tinh.\n\nCác mô phỏng cho thấy nó có thể hỗ trợ cải tạo hành tinh sang khí hậu nóng hơn hoặc kích thích sao tiến hóa thành sao khổng lồ đỏ. Về mặt lý thuyết, entropy môi trường trong thiên hà có thể được thu hồi và chuyển hóa thành nhiệt lượng, thúc đẩy sự giãn nở nhiệt trên toàn hệ sao.\n\n§HMở Dự Án Đặc Biệt:§! §Y$INF_CRISIS_ENTROPY$§!" # Intro if you've learned about entropy from the Red Giant Miners
 
- infernals.1005.name: "Đạt Được Sự Kết Tinh"
+ infernals.1005.name: "Kết Tinh Thành Công"
  infernals.1005.desc1: "Chúng ta đã hoàn thiện cơ sở hạ tầng vận hành đầu tiên giúp thu hoạch năng lượng và chuyển hóa thành §Y$entropy_crystals$§!. Những tinh thể này tích trữ nguồn nhiệt năng khổng lồ và đã giúp nền công nghiệp của chúng ta lưu trữ, truyền tải năng lượng hiệu quả vượt xa các phương thức truyền thống.\n\nCác Sao Khổng Lồ Đỏ, nhờ bề mặt bức xạ mênh mông và sản lượng nhiệt dồi dào, là nơi lý tưởng nhất cho quy trình này, và chúng ta đã sẵn sàng triển khai công nghệ tại bất kỳ hệ sao nào thuộc quyền kiểm soát.\n\nĐội ngũ kỹ thuật viên cũng đã bắt đầu điều chỉnh quy trình cho sản xuất công nghiệp, thử nghiệm tổng hợp $entropy_crystals$ bằng cách khai thác entropy môi trường. Khi nền kinh tế mới này bùng cháy, của cải và sức mạnh chắc chắn sẽ theo sau. Các [GetScientistPlural] của chúng ta đã bắt tay vào nghiên cứu cách mở rộng quy mô sản xuất hơn nữa.\n\n§H$UNLOCKS_MEGASTRUCTURE$:§! §Y$galactic_crucible_0$§!" # Reaching lv1
  infernals.1005.desc2: "Với các mẫu §Y$entropy_crystals$§! hiện có, chúng ta có thể thu hoạch và tổng hợp chúng mà không gây nguy hiểm cho ngôi sao quê hương. Những tinh thể này tích trữ nguồn nhiệt năng khổng lồ, cho phép nền công nghiệp của chúng ta lưu trữ và truyền tải năng lượng hiệu quả vượt xa các phương thức truyền thống.\n\nCác Sao Khổng Lồ Đỏ, nhờ bề mặt bức xạ mênh mông và sản lượng nhiệt dồi dào, là nơi lý tưởng nhất cho quy trình này, và chúng ta đã sẵn sàng triển khai công nghệ tại bất kỳ hệ sao nào thuộc quyền kiểm soát.\n\nĐội ngũ kỹ thuật viên cũng đã bắt đầu điều chỉnh quy trình cho sản xuất công nghiệp, thử nghiệm tổng hợp $entropy_crystals$ bằng cách khai thác entropy môi trường. Khi nền kinh tế mới này bùng cháy, của cải và sức mạnh chắc chắn sẽ theo sau. Các [GetScientistPlural] của chúng ta đã bắt tay vào nghiên cứu cách mở rộng quy mô sản xuất hơn nữa.\n\n§H$UNLOCKS_MEGASTRUCTURE$:§! §Y$galactic_crucible_0$§!" # Reaching lv1
  infernals.1005.a: "Chúng ta phải bắt đầu công cuộc xây dựng."
@@ -397,7 +397,7 @@
  infernals.1052.b.tt: "Biến §Y$galactic_crucible_4$§! thành một §Y$galactic_crucible_5$§! để sản xuất $r_alloys$."
 
  infernals.1053.name: "Đã Chiếm Đoạt $galactic_crucible_4$"
- infernals.1053.desc: "Việc đánh chiếm hệ sao §H[crucible_system.GetName]§! đã phơi bày những toan tính thâm độc của §H[crucible_builders.GetName]§!, bao gồm sự hủy diệt hoàn toàn toàn bộ thiên hà bằng một cơn bão lửa chưa từng có tiền lệ. \n\nHiện tại, cỗ máy chứa đựng hiểm họa gây ra sự kiện đại tuyệt chủng hàng loạt đã bị đình chỉ. Ngay khi chiến tranh kết thúc, chúng ta nên dùng các nguồn lực và sức mạnh còn lại để vô hiệu hóa siêu kết cấu khổng lồ này một lần và mãi mãi."
+ infernals.1053.desc: "Việc chiếm hệ sao §H[crucible_system.GetName]§! đã phơi bày âm mưu thâm độc của §H[crucible_builders.GetName]§!, kể cả kế hoạch hủy diệt toàn bộ thiên hà bằng cơn bão lửa chưa từng có tiền lệ. \n\nHiện tại, cỗ máy mang nguy cơ gây đại tuyệt chủng này đã tạm ngưng hoạt động. Ngay khi chiến tranh kết thúc, chúng ta nên dồn tài nguyên và sức mạnh còn lại để vô hiệu hóa vĩnh viễn siêu cấu trúc khổng lồ này."
  infernals.1053.a: "Chúng ta phải kết thúc cuộc chiến này thật nhanh!"
  infernals.1053.b: "Một công trình kiến trúc thật kỳ vĩ."
 
@@ -409,7 +409,7 @@
 
 # Relic
  r_crystallized_singularity: "Điểm Kỳ Dị Kết Tinh"
- r_crystallized_singularity_desc: "Bị bẻ cong bởi một thiên hà rực cháy, điểm kỳ dị này lách tách phát ra sức nóng đầy mê hoặc. Trừ khi được phong ấn cẩn thận, nó sẽ thu hút người hành hương một cách khó lý giải, ngay cả đến những thế giới hoang tàn nhất. Những ai đứng trước nó đều cảm thấy bị thôi thúc đón nhận một cuộc sống giản đơn hơn... gần hơn với ngọn lửa."
+ r_crystallized_singularity_desc: "Bị thiên hà rực lửa làm biến dạng, điểm kỳ dị này lách tách tỏa ra hơi nóng đầy mê hoặc. Nếu không phong ấn cẩn thận, nó sẽ thu hút người hành hương một cách khó lý giải, ngay cả đến những thế giới hoang tàn nhất. Những ai đứng trước nó đều bị thôi thúc tìm về cuộc sống giản đơn hơn... gần hơn với ngọn lửa."
  r_crystallized_singularity_effect_tt: "\n- §G10%§! thu nhập £physics_research£ §Y$physics_research$§! của chúng ta cũng sẽ tạo ra $r_energy$."
  r_crystallized_singularity_ls_effect_tt: "- Mở khóa quyết sách §Y$decision_gh_life_seeding$§! trên các thế giới có thể thuộc địa hóa để tạo ra một nền văn minh nguyên thủy mới."
  crystallized_singularity_mod: "$r_crystallized_singularity$"

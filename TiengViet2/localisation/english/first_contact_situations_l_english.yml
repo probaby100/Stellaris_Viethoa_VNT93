@@ -257,7 +257,7 @@
  singularity_situation_06:0 "Bùng Nổ Nghiên Cứu"
  singularity_situation_06_desc:0 "Nhờ các cỗ máy tư duy mới được phát hiện, các nhà nghiên cứu đang đạt được những bước tiến phi thường."
  singularity_situation_07:0 "Nô Lệ Của Cỗ Máy"
- singularity_situation_07_desc:0 "Kỳ Dị Hữu Cơ đã nắm quyền kiểm soát tuyệt đối đối với toàn bộ dân số."
+ singularity_situation_07_desc:0 "Điểm Kỳ Dị Hữu Cơ đã nắm quyền kiểm soát tuyệt đối lên toàn bộ dân số."
 
  ### New World Order Situation
 
@@ -303,7 +303,7 @@
  preftl.2175.b:0 "Tăng cường hỗ trợ cho lực lượng ủng hộ thống nhất."
 
  preftl.2180.name:0 "No Nê và Thỏa Mãn"
- preftl.2180.a.desc:0 "Khi cuộc nội chiến tiếp tục hoành hành trên [Target.GetName], lực lượng ủng hộ thống nhất đang trên bờ vực của chiến thắng.\n\nTuy nhiên, cách xa chiến tuyến, các quan chức địa phương đang tận dụng mọi cơ hội để vơ vét làm giàu cho bản thân. Hiện tại, những lời chỉ trích vẫn bị bóp nghẹt, nhưng sự thối nát tham nhũng đã không thoát khỏi tai mắt của người dân địa phương."
+ preftl.2180.a.desc:0 "Khi cuộc nội chiến tiếp tục hoành hành trên [Target.GetName], lực lượng ủng hộ thống nhất đang trên bờ vực chiến thắng.\n\nTuy nhiên, xa khỏi tiền tuyến, các quan chức địa phương đang tận dụng mọi cơ hội để vơ vét làm giàu. Hiện tại những lời chỉ trích vẫn bị đè nén, nhưng nạn tham nhũng không qua nổi mắt người dân địa phương."
  preftl.2180.b.desc:0 "Trên [Target.GetName], cuộc chiến giữa phe ủng hộ thống nhất và phiến quân đã biến thành một cỗ máy xay thịt giằng co đẫm máu. Với chiến tuyến cố thủ vững chắc, các lãnh chúa địa phương ở cả hai bên đang vơ vét làm giàu thông qua tham nhũng và hối lộ. Điều này sẽ tác động ra sao đến cục diện chiến sự vẫn còn phải chờ xem."
  preftl.2180.a:0 "Kích động sự bất mãn của công chúng."
  preftl.2180.b:0 "Cho điệp viên của chúng ta hợp thức hóa tính chính danh của chế độ."

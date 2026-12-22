@@ -313,7 +313,7 @@
 
 # Fleet names
  NAME_Chosen_of_the_Great_Khan:0 "Người Được chọn của Đại Hãn"
- NAME_Horde_Auxiliary_Fleet:0 "Hạm đội Phụ trợ Horda của [satrapy_species.GetName]"
+ NAME_Horde_Auxiliary_Fleet:0 "Hạm Đội Phụ Trợ Đại Quân [satrapy_species.GetName]"
 
 ###########################
 # LEVIATHANS & SPACE FAUNA
@@ -368,7 +368,7 @@
  NAME_Drone_7731_A:0 "Drone 7731-A"
  NAME_Effluvial_Offspring:0 "Mầm mống Uế khí" ##void cloud
  NAME_Ether_Hatchling:0 "Rồng Không gian con" ##ether drake
- NAME_Shard_Dragon:0 "$NAME_Grand_Dragon$" ##ether drake
+ NAME_Shard_Dragon:0 "Đại Long Tối Thượng" ##ether drake
  NAME_KASH:0 "KASH" ##void cloud
  NAME_Life_Tree_Protector:1 "Người bảo vệ Cây Sự sống"
  NAME_Mining_Drone_C_Class:0 "Drone Khai thác Lớp C"
@@ -561,7 +561,7 @@
 
 # Leader names
  NAME_Sobak:0 "Sobak"
- Sobak_Background: "Một cá nhân kiệt xuất đã vươn lên từ một hành tinh không thể khơi dậy hết trí thông minh của anh ta."
+ Sobak_Background: "Một trí tuệ kiệt xuất bị bắt cóc khỏi một hành tinh không đủ sức khơi dậy thiên tài của họ."
 
 ###################
 # RADICAL CULTISTS

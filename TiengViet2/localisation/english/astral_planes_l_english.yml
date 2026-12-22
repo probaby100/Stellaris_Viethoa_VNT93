@@ -1,9 +1,9 @@
 ﻿l_english:
 
- ASTRAL_PLANES_TITLE: "Mặt Phẳng Tinh Giới" # Do not translate
+ ASTRAL_PLANES_TITLE: "Astral Planes" # Do not translate
  DLC_ASTRAL_PLANES_RECOMMENDATION_DESC: "§S$ASTRAL_PLANES_TITLE$§! là bản mở rộng cốt truyện phong phú cho phép bạn khám phá các chiều không gian song song và bẻ cong thực tại theo ý muốn."
  DLC_ASTRAL_PLANES_RECOMMENDATION_REC_1: "Chúng tôi đề xuất §SMặt Phẳng Tinh Giới§! vì nó kết hợp hoàn hảo với DLC §SOverlord§!, mang lại sự linh hoạt tối đa cho Trạm Tiếp Sóng Siêu Không Gian và Máy Bắn Lượng Tử."
- DLC_ASTRAL_PLANES_RECOMMENDATION_REC_2: "Chúng tôi đề xuất §SMặt Phẳng Tinh Giới§! vì nó mở ra cơ hội mới để khám phá các Tiền nhân trong DLC §SAncient Relics§!."
+ DLC_ASTRAL_PLANES_RECOMMENDATION_REC_2: "Chúng tôi đề xuất §SMặt Phẳng Tinh Giới§! vì nó mở ra cơ hội mới để khám phá các Văn Minh Tiền Bối trong §SAncient Relics§!."
 
  ##################
  # Astral Actions #
@@ -42,7 +42,7 @@
  action_exodus_jump_insight_desc: "$action_quantum_catapult_insight_desc$"
  action_exodus_jump_insight_2: "$action_quantum_catapult_insight_2$"
  action_exodus_jump_insight_2_desc: "Bằng cách khai thác tiềm năng của $ASTRAL_THREADS_ICON$ sâu hơn nữa, chúng ta có thể gia tăng độ chính xác của $sm_arkship_exodus_jump$."
- action_exodus_jump_insight_2_requirement_tooltip: "$TRIGGER_FAIL$§RYêu cầu một Tàu Phương Chu trang bị §Y$sm_arkship_exodus_jump$§!.§!"
+ action_exodus_jump_insight_2_requirement_tooltip: "$TRIGGER_FAIL$§RYêu cầu một Tàu Ark trang bị §Y$sm_arkship_exodus_jump$§!.§!"
 
  action_summon_dimensional_fleet: "Triệu Hồi Hạm Đội Ngoại Chiều"
  action_summon_dimensional_fleet_desc: "Sự hòa hợp của chúng ta với các mặt phẳng tinh giới đã sâu sắc hơn. Giờ đây chúng ta có thể triệu gọi các chiến binh ngoại chiều không gian đến hỗ trợ cho lý tưởng của chúng ta. Họ đến từ đâu, hay vì sao họ lại đến, chúng ta không thể biết chắc."
@@ -78,7 +78,7 @@
  fold_hyperspace_modifier: "$artifact_fold_hyperspace$"
 
  action_remaining_astral_actions_locked: "$artifact_action_locked$"
- action_remaining_astral_actions_locked_desc: "Các nhà khoa học của chúng ta tin chắc rằng có thể mở khóa thêm nhiều hành động $ASTRAL_THREADS_ICON$ thông qua việc khám phá các công nghệ mới."
+ action_remaining_astral_actions_locked_desc: "Các nhà khoa học tin chắc rằng ta có thể mở khóa thêm nhiều hành động $ASTRAL_THREADS_ICON$ khi khám phá các công nghệ mới."
  action_astral_action_locked_failtext: "Mở khóa một hành động tinh giới mới."
 
  action_flash_forge_hyper_relay: "Rèn Tốc Hành Trạm Tiếp Sóng"
@@ -161,7 +161,7 @@
  ###############################
 
  astral_planes.100.name: "$situation_a_rift_in_space$"
- astral_planes.100.desc.split: "Vết sẹo chiều không gian trong hệ sao [From.solar_system.GetName] đã mất ổn định, mở ra một khe nứt dẫn tới một thời không khác.\n\nChúng ta nên tiếp cận một cách cẩn trọng."
+ astral_planes.100.desc.split: "Vết sẹo chiều không gian trong hệ sao [From.solar_system.GetName] đã mất ổn định, mở ra một khe nứt dẫn sang không-thời gian khác.\n\nChúng ta nên tiếp cận thật thận trọng."
  astral_planes.100.desc.default: "Chúng ta đã phát hiện một khe nứt phi thường trong không gian và thời gian tại hệ sao [from.solar_system.GetName]. Có lẽ nếu dành thời gian nghiên cứu các đặc tính của nó, chúng ta có thể tìm ra phương thức thám hiểm sâu hơn."
  astral_planes.100.a: "Thật khó tin."
  astral_planes.101.name: "Chạm Vào Khe Nứt"
@@ -172,7 +172,7 @@
  astral_planes.120.name: "$situation_a_rift_in_space$"
  astral_planes.120.desc: "Chúng ta đã mất quyền kiểm soát hệ sao [FromFrom.GetName], và cùng với đó là khe nứt không-thời gian nằm bên trong.\n\nNhững nỗ lực vươn ra xa hơn của chúng ta tạm thời phải hủy bỏ."
 
- approach_situation_speed_tooltip: "\nPhương Pháp Tiếp Cận này sẽ đẩy nhanh tiến độ nghiên cứu của chúng ta một cách đáng kể."
+ approach_situation_speed_tooltip: "\nPhương Án này sẽ đẩy nhanh đáng kể tiến độ nghiên cứu của chúng ta."
 
  situation_a_rift_in_space: "Một Khe Nứt Trong Không Gian"
  situation_a_rift_in_space_riftworld: "Chạm Vào Khe Nứt"
@@ -269,7 +269,7 @@
  RIFT_LEADER_BONUS: "Thưởng Kỹ Năng"
  RIFT_LEADER_BONUS_DESC: "Điểm thưởng kỹ năng sẽ làm tăng khả năng đạt kết quả thành công ở cuối mỗi giai đoạn thám hiểm.\n\nĐiểm thưởng này làm tăng §YCơ Hội Đột Phá§!."
  RIFT_LEADER_BONUS_TT: "§H$RIFT_LEADER_BONUS$§!\n$RIFT_LEADER_BONUS_DESC$"
- EXPLORATION_PROGRESS_TOOLTIP: "§HGiai Đoạn Thám Hiểm§!\nCác Khe Nứt Tinh Giới được thám hiểm theo từng giai đoạn, vào cuối mỗi giai đoạn sẽ tiến hành đổ xúc xắc tiến độ.\n\nGiai đoạn tiếp theo kết thúc sau £time£ $DAYS|Y$"
+ EXPLORATION_PROGRESS_TOOLTIP: "§HGiai Đoạn Thám Hiểm§!\nKhe Nứt Tinh Giới được thám hiểm theo từng giai đoạn; cuối mỗi giai đoạn sẽ tung xúc xắc tính tiến độ.\n\nGiai đoạn tiếp theo kết thúc sau £time£ $DAYS|Y$"
  RIFT_GO_TO: "§HĐi Tới§!\n§GNhấn để nhanh chóng di chuyển camera tới vị trí của khe nứt này§!"
  RIFT_CLUES: "Manh Mối"
  RIFT_CLUES_DESC: "Manh mối đại diện cho thông tin được khám phá trong mỗi giai đoạn thám hiểm Khe Nứt Tinh Giới.\n\nManh mối giúp tăng §YCơ Hội Đột Phá§!."
@@ -287,7 +287,7 @@
  CRYSTAL_RIFT_DESCRIPTION: "Một vết rách dị thường trong không gian và thời gian. Có thể nhìn thấy những tinh thể kỳ lạ trôi nổi bên trong khe nứt."
  ASTRAL_RIFT_FINISHED: "Khe Nứt đã được thám hiểm toàn diện"
  ASTRAL_RIFT_EXPLORED_BY_OTHER: "Khe Nứt này đang được một đế chế khác thám hiểm.\nNó quá bất ổn để chúng ta mạo hiểm tiến vào bên trong."
- ASTRAL_RIFT_LOCKED: "Đang Tiến Hành Thám Hiểm Khe Nứt"
+ ASTRAL_RIFT_LOCKED: "Đang Thám Hiểm Khe Nứt"
  ASTRAL_RIFT_POOL_IS_EMPTY: "Khe Nứt Tinh Giới này dường như không dẫn tới đâu."
 
  CANNOT_EXPLORE_OUTSIDE_EMPIRE_BORDERS: "$TRIGGER_FAIL$§RKhông thể thám hiểm Khe Nứt Tinh Giới bên ngoài biên giới đế chế của bạn§!"
@@ -307,7 +307,7 @@
  rift_samples_biology_modifier: "Mẫu Dịch Thể Khe Nứt"
 
  warpling_army: "Ấu Trùng Dịch Chuyển"
- seq_warpling_army: "$ORD$ $warpling_army$"
+ seq_warpling_army: "$warpling_army$ $ORD$"
  warpling_army_desc: "Những sinh vật dị giới được biến đổi gen phục vụ chiến tranh, các ấu trùng bọc giáp này có thể dịch chuyển tức thời qua những cự ly ngắn, cho phép thực thi những đòn tạt sườn và phục kích ngoạn mục."
 
  flamestorm_troopers_army: "Lính Bão Lửa"
@@ -444,11 +444,11 @@
 
  origin_riftworld: "Thế Giới Dưới Khe Nứt"
  origin_riftworld_desc: "Một khe nứt khổng lồ trong không-thời gian lơ lửng gần quê nhà của nền văn minh này. Sau khi nghiên cứu hiện tượng này suốt hàng thiên niên kỷ, những bước tiến gần đây trong công nghệ tàu vũ trụ cuối cùng sẽ cho phép họ vươn ra và khám phá những bí mật ẩn chứa bên trong."
- origin_tooltip_riftworld_effects: "- $HOMEWORLD$ ['concept_riftworld_digsite'] ['concept_archaeology_site']$NEW_LINE$- Các Hành Tinh Đã Thuộc Địa Hóa trong hệ sao có [ 'concept_astral_rift',$ASTRAL_RIFTS$]: ['modifier:riftworld_affinity']$NEW_LINE$- Xác suất xuất hiện §Y$ASTRAL_RIFTS$§! trong các hệ sao bạn kiểm soát: §G+100%§!\n- $science_plural$ có thể thám hiểm §Y$ASTRAL_RIFTS$§! trong §YHệ Sao Chưa Thuộc Sở Hữu§!."
- START_SCREEN_RIFTWORLD: "Từ khi chúng ta có thể nhớ được, Đại Khe Nứt đã luôn sừng sững trên bầu trời [GetHomeWorldName]. Truyền thuyết kể rằng quá khứ của chúng ta gắn bó mật thiết với vết sẹo thiên giới bí ẩn này và một miệng hố va chạm cổ xưa gần thủ đô.\n\nSuốt nhiều thế hệ, di chỉ đó được tôn kính nhưng ít ai hiểu thấu. Tuy nhiên, hoạt động địa chấn gần đây đã phát hiện ra các dị thường dưới lòng đất của miệng hố. Công tác chuẩn bị khoan sâu vào lõi của nó đã được tiến hành. Ý kiến vẫn còn phân tán về những gì chúng ta có thể khám phá ở đó.$START_SCREEN_RIFTWORLD_END$"
- START_SCREEN_RIFTWORLD_MACHINE: "Kể từ mốc thời gian xa nhất mà cơ sở dữ liệu của chúng ta ghi nhận, Đại Khe Nứt đã luôn ngự trị trên bầu trời [GetHomeWorldName]. Đồng hồ nội bộ của chúng ta được đồng bộ với tần số của vết sẹo thiên giới này và các ghi chép sớm nhất mô tả một điểm va chạm cổ đại gần trung tâm đầu não.\n\nQua nhiều chu kỳ lặp lại, di chỉ đó được giữ nguyên nhưng ít được hiểu thấu. Tuy nhiên, chấn động địa chấn gần đây đã để lộ ra các dị thường dưới bề mặt miệng hố. Công tác chuẩn bị khoan vào lõi của nó đang được tiến hành.$START_SCREEN_RIFTWORLD_END$"
+ origin_tooltip_riftworld_effects: "- $HOMEWORLD$ ['concept_riftworld_digsite'] ['concept_archaeology_site']$NEW_LINE$- Các Hành Tinh Đã Thuộc Địa Hóa trong hệ sao có ['concept_astral_rift', $ASTRAL_RIFTS$]: ['modifier:riftworld_affinity']$NEW_LINE$- Xác suất xuất hiện §Y$ASTRAL_RIFTS$§! trong các hệ sao bạn kiểm soát: §G+100%§!\n- $science_plural$ có thể thám hiểm §Y$ASTRAL_RIFTS$§! trong §YHệ Sao Chưa Thuộc Sở Hữu§!."
+ START_SCREEN_RIFTWORLD: "Từ thuở còn nhớ được, Đại Khe Nứt đã luôn lơ lửng trên bầu trời [GetHomeWorldName]. Truyền thuyết kể rằng quá khứ của chúng ta gắn bó mật thiết với vết sẹo thiên giới bí ẩn này cùng một hố va chạm cổ xưa gần thủ đô.\n\nSuốt bao thế hệ, nơi này được tôn kính nhưng chẳng ai hiểu rõ. Tuy nhiên, hoạt động địa chấn gần đây đã để lộ những dị thường dưới lòng hố va chạm. Công tác chuẩn bị khoan xuống lõi của nó đang được triển khai. Dư luận vẫn chia rẽ về những gì ta có thể tìm thấy dưới đó.$START_SCREEN_RIFTWORLD_END$"
+ START_SCREEN_RIFTWORLD_MACHINE: "Từ mốc thời gian xa nhất trong cơ sở dữ liệu, Đại Khe Nứt đã luôn treo lơ lửng trên bầu trời [GetHomeWorldName]. Đồng hồ nội bộ của ta đồng bộ với tần số vết sẹo thiên giới ấy, còn các ghi chép cổ nhất mô tả một hố va chạm cổ đại gần thủ phủ.\n\nQua nhiều chu kỳ, nơi đó bị bỏ mặc và ít được hiểu rõ. Tuy nhiên, địa chấn gần đây đã lộ ra các dị thường dưới lòng hố. Công tác chuẩn bị khoan vào lõi của nó đang được triển khai.$START_SCREEN_RIFTWORLD_END$"
  START_SCREEN_RIFTWORLD_END: "\n\nLiệu có phải là sự trùng hợp ngẫu nhiên khi điều này diễn ra đúng vào thời điểm công nghệ Động Cơ Siêu Không Gian xuất hiện? Ngay khi chúng ta vươn tay tới bầu trời, sự chú ý lại bị kéo ngược về mặt đất. Có lẽ những gì nằm dưới bề mặt thế giới này được định mệnh an bài để hỗ trợ chúng ta trên con đường chinh phục các vì sao. Có lẽ nó có thể giúp chúng ta chuẩn bị cho bất cứ điều gì đang chờ đón phía bên kia Khe Nứt."
- START_SCREEN_RIFTWORLD_NOMADS: "Kể từ khi chúng ta có thể ghi nhớ, Đại Khe Nứt đã luôn treo lơ lửng trước mắt chúng ta giữa khoảng không vũ trụ — một sự hiện diện bất biến nơi đường chân trời trong cuộc hành trình, vừa quen thuộc lại vừa bí ẩn khôn cùng. Truyền thuyết kể rằng quá khứ xa xưa của chúng ta gắn liền với vết sẹo thiên giới này, và một điểm va chạm cổ đại bị chôn vùi sâu bên trong thân tàu phương chu.\n\nSuốt bao thế hệ, địa điểm đó được tôn kính nhưng hiếm ai thấu tỏ. Tuy nhiên, những dao động gần đây trong hệ thống lõi tàu phương chu đã thu hút sự chú ý tới các khoang bị niêm phong từ lâu gần điểm va chạm. Công tác chuẩn bị phá niêm phong đang được triển khai. Dư luận vẫn còn nhiều bất đồng về những gì chúng ta có thể tìm thấy tại đó.\n\nLiệu có phải sự trùng hợp thuần túy khi điều này xảy ra cùng lúc với sự ra đời của công nghệ Động Cơ Siêu Không Gian? Ngay khi chúng ta hướng tầm mắt tới các vì sao, sự chú ý lại bị kéo giật về con tàu của chính mình. Có lẽ những gì đang bị phong ấn trong tàu phương chu vốn mang sứ mệnh nâng bước chúng ta trên chuyến hải trình. Có lẽ nó có thể trang bị cho chúng ta sẵn sàng đối mặt với bất cứ điều gì ở phía bên kia Khe Nứt."
+ START_SCREEN_RIFTWORLD_NOMADS: "Từ thuở còn nhớ được, Đại Khe Nứt đã luôn treo trước mắt ta giữa hư không — một sự hiện diện bất biến nơi đường chân trời suốt hành trình, vừa quen thuộc vừa khó lý giải. Truyền thuyết kể rằng quá khứ của ta gắn liền với vết sẹo thiên giới bí ẩn này, cùng một vết va chạm cổ xưa chôn sâu trong thân Tàu Ark của chúng ta.\n\nSuốt bao thế hệ, nơi đó được tôn kính nhưng hiếm ai hiểu rõ. Tuy nhiên, những dao động gần đây ở hệ thống lõi Tàu Ark đã thu hút sự chú ý tới các khoang niêm phong lâu năm gần điểm va chạm. Công tác chuẩn bị phá niêm phong đang được triển khai. Dư luận vẫn chia rẽ về những gì ta có thể tìm thấy tại đó.\n\nLiệu có phải trùng hợp ngẫu nhiên khi chuyện này xảy ra đúng lúc công nghệ Động Cơ Siêu Không Gian ra đời? Ngay khi ta vươn tới các vì sao, sự chú ý lại bị kéo về chính con tàu mình. Có lẽ thứ bị phong ấn trong Tàu Ark sinh ra để hỗ trợ ta trên hành trình. Có lẽ nó sẽ giúp ta chuẩn bị cho mọi thứ chờ đợi phía bên kia Khe Nứt."
 
  riftworld_affinity: "Gắn Kết Khe Nứt"
  riftworld_affinity_desc: "Sự phát triển xã hội của chúng ta dưới ảnh hưởng của các lực lượng xuyên chiều không gian đã khơi dậy niềm đam mê cháy bỏng đối với công cuộc nghiên cứu sâu rộng hơn."
@@ -473,7 +473,7 @@
  astral_planes.2135.name: "Khối Cầu Cổ Đại"
  astral_planes.2135.desc: "Chúng ta đã trục vớt được khối cầu từ hồ nước ngầm.\n\nDù bị thảm thực vật bao phủ, phần lớn cấu trúc của nó vẫn còn nguyên vẹn. Kết cấu của nó là một sự pha trộn kỳ lạ giữa thiết kế cực kỳ tinh xảo và phương thức lắp ráp thô sơ. Những tấm kim loại nhẵn bóng hoàn hảo bao phủ phần mũi tàu, điều hẳn đã giúp giảm ma sát đáng kể khi đi vào khí quyển.\n\nQuỹ đạo nơi nó an nghỉ hoàn toàn trùng khớp với mạch đá va chạm, xác nhận rằng khối cầu này chính là nguồn gốc của khối đá biến chất đã dẫn đường cho chúng ta tới đây. Đáng kinh ngạc hơn nữa, có những dấu hiệu cho thấy con tàu này từng chở theo hành khách."
  astral_planes.2140.name: "Tổ Tiên"
- astral_planes.2140.desc.common: "Chúng ta đã thu hồi được một kho tài liệu bên trong khối cầu cổ đại, mỗi tài liệu đều được viết bằng một dạng cổ ngữ của chính ngôn ngữ chúng ta. Vài tài liệu trong số này nhắc đến những cái tên gắn liền với các truyền thuyết thiêng liêng nhất của chúng ta.\n\nMột mạng lưới thang phức tạp uốn lượn từ địa điểm va chạm dẫn lên một hệ thống đường hầm khổng lồ. Dựa vào niên đại khác nhau của các sợi thừng, các hang động này hẳn đã từng có người sinh sống qua nhiều thế hệ khi những người sống sót sau vụ rơi tàu nỗ lực mở đường lên bề mặt.\n\nTuy nhiên, không có gì chúng ta phát hiện trước đó có thể chuẩn bị cho phát hiện chấn động cuối cùng: một trong những gian phòng phía trên chứa một khu mộ địa. Phân tích ADN tiến hành trên những hài cốt bên trong đã tiết lộ một sự thật kinh ngạc: những người này chính là tổ tiên của chúng ta.\n\nChính xác họ đến từ đâu, hay vì sao địa điểm này lại bị quên lãng, hiện vẫn chưa rõ. Các tài liệu thu thập được ở trong tình trạng bảo quản kém, nhưng chúng ta đã khôi phục được một nhật ký dữ liệu từ khối cầu. Nó chỉ ra rõ ràng rằng con tàu đã đến hệ sao của chúng ta thông qua Khe Nứt Tinh Giới gần [from.planet.GetName]."
+ astral_planes.2140.desc.common: "Chúng ta đã thu hồi một kho tài liệu từ bên trong khối cầu cổ đại, tất cả đều viết bằng cổ ngữ của chính ngôn ngữ chúng ta. Nhiều tài liệu nhắc tới những cái tên gắn với truyền thuyết thiêng liêng nhất của ta.\n\nMột mạng lưới thang phức tạp uốn từ điểm va chạm lên hệ thống đường hầm khổng lồ. Dựa theo niên đại khác nhau của sợi dây thừng, các hang động này hẳn có người ở qua nhiều thế hệ khi những người sống sót sau vụ rơi tìm đường lên bề mặt.\n\nTuy nhiên, không gì trước đó chuẩn bị nổi cho tiết lộ cuối cùng: một khoang phía trên là khu mộ cổ. Phân tích ADN trên hài cốt bên trong hé lộ sự thật chấn động: họ chính là tổ tiên của chúng ta.\n\nChính xác họ từ đâu tới, hay vì sao nơi này bị lãng quên, vẫn chưa rõ. Tài liệu thu được bảo quản khá kém, nhưng ta khôi phục được nhật ký dữ liệu từ khối cầu. Nó chỉ rõ con tàu đã tới hệ sao của ta qua Khe Nứt Tinh Giới gần [from.planet.GetName]."
  astral_planes.2140.desc.has_rift_sphere: "$astral_planes.2140.desc.common$\n\nDù rõ ràng kém tân tiến hơn công nghệ hiện tại của chúng ta, khối cầu này là minh chứng cho sự tuyệt vọng và trí tuệ sáng tạo của những người kiến tạo nên nó. Đây là một nỗ lực cuối cùng nhằm trốn chạy khỏi điều ắt hẳn là một số phận kinh hoàng ở phía bên kia khe nứt."
  astral_planes.2140.desc.default: "$astral_planes.2140.desc.common$\n\nVới một chút nghiên cứu, chúng ta sẽ có thể tái tạo và thậm chí cải tiến công nghệ cần thiết để chế tạo một con tàu sở hữu năng lực vượt không gian như thế này."
  astral_planes.2140.desc.machine.common: "Chúng ta đã khôi phục được một kho dữ liệu từ bên trong khối cầu cổ đại, kho dữ liệu được mã hóa bằng một phiên bản sơ khai của hệ thống tệp của chính chúng ta.\n\nMột mạng lưới thang phức tạp uốn lượn từ địa điểm va chạm dẫn lên một hệ thống đường hầm khổng lồ. Dựa trên niên đại khác nhau của các sợi thừng, các hang động này hẳn đã từng có người cư trú qua nhiều chu kỳ khi những cá thể sống sót tìm cách mở đường lên bề mặt.\n\nMột trong những vị trí phía trên chứa các linh kiện gợi nhớ đến những mẫu hình sơ khởi nhất của chúng ta. Những cá thể sống sót này chính là tiền bối của chúng ta.\n\nChính xác họ đến từ đâu, hay vì sao vị trí này bị thất lạc, hiện vẫn chưa rõ. Dữ liệu trích xuất từ khối cầu cho thấy rõ ràng con tàu đã đến hệ sao của chúng ta thông qua Khe Nứt Tinh Giới gần [from.planet.GetName]."
@@ -509,6 +509,8 @@
  ##########
 
  sm_dimensional_shrine: "Đền Thờ Thứ Nguyên"
+ sm_dimensional_shrine_plural: "Đền Thờ Thứ Nguyên"
+ sb_dimensional_shrines: "$sm_dimensional_shrine_plural$"
  sm_dimensional_shrine_desc: "Bên ngoài vũ trụ đã biết tồn tại những lối đi sang các thế giới khác, và những nơi các kết nối đó được tạo dựng một cách tinh tế. Đây chính là nơi chúng ta xây dựng ngôi đền linh thiêng nhất của mình.\n"
  sm_reloading_bay: "Vịnh Tái Nạp"
  sm_reloading_bay_desc: "Dành riêng một phần đáng kể của Căn Cứ Sao cho việc tái nạp các thành phần vũ khí, đồng thời cung cấp thêm các bệ phòng thủ.\n"
@@ -558,13 +560,13 @@
  concept_dark_consortium_civics_desc: "Các Quốc Thể $concept_dark_consortium_civics$ bao gồm:\n- ['civic:civic_dark_consortium']$NEW_LINE$- ['civic:civic_corporate_dark_consortium']"
 
  civic_sovereign_guardianship: "Hộ Vệ Chủ Quyền"
- civic_sovereign_guardianship_desc: "Tập hợp các bộ tộc từng chinh chiến này đã phát triển một sự ưu tiên lịch sử dành cho các lãnh thổ cố thủ và thế trận phòng thủ vững chắc. Nay đã thống nhất, họ sẵn sàng mang triết lý này vươn ra các vì sao, hướng tới việc giữ vững biên cương và xoa dịu căng thẳng."
+ civic_sovereign_guardianship_desc: "Tập hợp các bộ tộc từng chinh chiến này có truyền thống ưa chuộng lãnh thổ cố thủ và thế phòng ngự vững chắc. Nay đã thống nhất, họ sẵn sàng mang triết lý đó ra các vì sao, giữ vững biên giới và hạn chế căng thẳng."
  civic_sovereign_guardianship_effects: "Mở khóa §Y$fanatic_guardian_plural$§! làm quân đội phòng thủ.\n$civic_sovereign_guardianship_effects_common$"
  civic_hive_sovereign_guardianship: "Cụm Hộ Vệ"
- civic_hive_sovereign_guardianship_desc: "Tập thể này đã phát triển một sự ưu tiên lịch sử dành cho các lãnh thổ cố thủ và thế trận phòng thủ. Họ sẵn sàng mang triết lý này vươn ra các vì sao, hướng tới việc giữ vững biên cương và xoa dịu căng thẳng."
+ civic_hive_sovereign_guardianship_desc: "Tập thể này có truyền thống ưa chuộng lãnh thổ cố thủ và thế phòng ngự vững chắc. Họ sẵn sàng mang triết lý đó ra các vì sao, giữ vững biên giới và hạn chế căng thẳng."
  civic_hive_sovereign_guardianship_effects: "Mở khóa §Y$machine_fanatic_guardian_plural$§! làm quân đội phòng thủ.\n$civic_sovereign_guardianship_effects_common$"
  civic_machine_sovereign_guardianship: "Ma Trận Hộ Vệ"
- civic_machine_sovereign_guardianship_desc: "Tập thể cơ khí này đã phát triển một sự ưu tiên theo quy trình dành cho các lãnh thổ cố thủ và thế trận phòng thủ vững chắc. Họ sẵn sàng mang chiến lược hiệu quả này vươn ra các vì sao, hướng tới việc giữ vững biên cương và xoa dịu căng thẳng."
+ civic_machine_sovereign_guardianship_desc: "Tập thể cơ khí này xây dựng quy trình ưu tiên lãnh thổ cố thủ và thế phòng ngự vững chắc. Họ sẵn sàng mang chiến lược hiệu quả đó ra các vì sao, giữ vững biên giới và hạn chế căng thẳng."
  civic_machine_sovereign_guardianship_effects: "Mở khóa §Y$machine_fanatic_guardian_plural$§! làm quân đội phòng thủ.\n$civic_sovereign_guardianship_effects_common$"
  civic_corporate_sovereign_guardianship: "Khu Bảo Hộ Doanh Nghiệp"
  civic_corporate_sovereign_guardianship_desc: "Xã hội gồm các tập đoàn cạnh tranh này đã nhận ra rằng sự bảo vệ tốt nhất cho các khoản đầu tư của họ là một thế trận phòng thủ vững mạnh. Nay đã liên kết, họ sẵn sàng áp dụng triết lý này vào không gian, giữ cho biên giới kiên cố và giảm bớt căng thẳng quân sự."
@@ -651,7 +653,7 @@
  r_daedalus_seal: "Phong Ấn Daedalus"
  r_daedalus_seal_desc: "Thiết bị tân tiến này có thể dao động ở tần số cộng hưởng với các nếp gấp không-thời gian lân cận, tạm thời phong tỏa chúng."
  daedalus_seal_active_effect_tt: "Đặt một Khóa lên tất cả các Lỗ Sâu và Cổng L-Gate bên trong biên giới của bạn trong §Y5§! năm."
- daedalus_seal_active_effect_nomads_tt: "Đặt một Khóa lên tất cả các Lỗ Sâu và Cổng L-Gate trong cùng hệ sao với Tàu Phương Chu của chúng ta trong §Y5§! năm."
+ daedalus_seal_active_effect_nomads_tt: "Đặt một Khóa lên toàn bộ Lỗ Sâu và Cổng L-Gate trong cùng hệ sao với các Tàu Ark của chúng ta trong §Y5§! năm."
  daedalus_seal_acquisition_tt: "Thời lượng Khóa Thứ Nguyên: §G+25%§!"
  daedalus_seal_no_bypasses_fail: "$TRIGGER_FAIL$Không có lỗ sâu hoặc cổng L-gate nào bên trong biên giới của bạn."
  MOD_DIMENSIONAL_LOCK_DURATION_MULT: "Thời lượng Khóa Thứ Nguyên"
@@ -664,7 +666,7 @@
  r_celestial_tear_desc: "Một mẫu giọt lệ tinh giới từ một thiên thể đang than khóc. Càng đặt gần một ngôi sao đang hoạt động, nó càng tỏa sáng rực rỡ."
  celestial_tear_modifier: "$r_celestial_tear$"
  celestial_tear_acquisition_tt: "Khả năng sinh sống của các hành tinh trong biên giới quay quanh các sao loại §YA§!, §YB§!, §YF§!, và §YG§!: §G+5%§!"
- celestial_tear_acquisition_nomads_tt: "Khả năng sinh sống của Tàu Phương Chu trong các hệ sao có sao loại §YA§!, §YB§!, §YF§!, và §YG§!: §G+5%§!"
+ celestial_tear_acquisition_nomads_tt: "Độ Thích Nghi của các Tàu Ark trong các hệ sao có sao loại §YA§!, §YB§!, §YF§!, và §YG§!: §G+5%§!"
 
  r_plasmic_core: "Lõi Plasma"
  r_plasmic_core_desc: "Nhân của một tế bào khổng lồ từ một chiều không gian xa lạ. Một lời nhắc nhở về sự đa dạng vô tận của sự sống hữu cơ."
@@ -689,7 +691,7 @@
  r_continuum_desc: "Lõi hoàng kim của một cơ cấu định thời xuyên chiều không gian, thiết bị phi thường này có khả năng thao túng thời gian tựa như một bánh răng khác trong bộ máy của nó."
 
  r_eternal_throne: "Ngai Vàng Vĩnh Cửu"
- r_eternal_throne_desc: "Một bến đỗ ngoại chiều có khả năng ban phát sự sống trường sinh. Những ai được chạm vào bởi ảnh hưởng của nó sẽ tồn tại trong một thực tại không còn sợ hãi, hoài nghi hay hồi kết."
+ r_eternal_throne_desc: "Một bến đỗ ngoại chiều có khả năng ban sự sống vĩnh hằng. Những ai chạm vào sức ảnh hưởng của nó sẽ tồn tại trong một thực tại không còn sợ hãi, kinh ngạc hay điểm kết thúc."
  eternal_throne_active_effect_tt: "Tất cả các nhà lãnh đạo trở nên bất tử."
  eternal_throne_modifier: "Hòa Nhịp Tinh Giới"
 
@@ -753,7 +755,7 @@
  astral_situation.1.desc: "Mọi việc đã xong.\n\nKhối Cầu Pha Lê đã bị đập vỡ thành vô số mảnh vụn lấp lánh.\n\nChúng ta lập tức thu hoạch lượng lớn vật liệu quý giá. Các nguyên tố cơ bản của nó không giống bất cứ thứ gì chúng ta từng chạm trán trước đây.\n\nNgười dân đang ăn mừng quyết định táo bạo nhằm bảo vệ sự an nguy của quê nhà. Cho phép một thiết bị như vậy tồn tại trong biên giới quả là một sự vô trách nhiệm."
 
  astral_situation.5.name: "Công Tác Nghiên Cứu Kết Thúc"
- astral_situation.5.desc: "Đó là một thông điệp.\n\nĐược mã hóa bên trong một mạng lưới tinh thể bất khả thi, có một tập hợp các chỉ dẫn.\n\nLàm theo từng câu từng chữ, chúng ta đã tái tạo được những điều kiện được khắc ghi quanh khối cầu pha lê. Sự sắp xếp chuẩn xác giữa các luồng khí và sợi tinh giới đã giúp 'kích hoạt' khối cầu.\n\nNgay sau đó, nó biến mất không dấu vết. Thay vào vị trí đó, một Khe Nứt Tinh Giới chưa từng thấy ngưng tụ hiện hình.\n\nSự hiện diện của nó vẫy gọi chúng ta bước vào thám hiểm."
+ astral_situation.5.desc: "Đó là một thông điệp.\n\nẨn mã hóa bên trong một mạng lưới tinh thể tưởng như không thể tồn tại là một bộ chỉ dẫn.\n\nLàm theo từng chữ một, chúng ta tái tạo được các điều kiện khắc quanh khối cầu pha lê. Sự sắp xếp chính xác của các loại khí và sợi tinh giới đã 'kích hoạt' khối cầu.\n\nNgay sau đó, nó biến mất hẳn. Ngay tại chỗ đó, một Khe Nứt Tinh Giới chưa từng thấy hiện hình.\n\nSự tồn tại của nó mời gọi ta thám hiểm."
 
  astral_planes.15.name: "Khối Cầu Pha Lê"
  astral_planes.15.desc.default: "Một vật thể kỳ lạ đã xuất hiện trên quỹ đạo của [Root.Capital.GetName].\n\nVật thể hình cầu bằng tinh thể này gợi nhớ tới công nghệ §Y$tech_rift_sphere$§! của chúng ta, nó xuất hiện bất thình lình mà không có quỹ đạo bay nào được ghi nhận trước đó.\n\nDo ở quá gần [Root.Capital.GetName], khối cầu này có thể tạo ra mối đe dọa to lớn cho người dân của chúng ta.\n\nMặt khác, rất có khả năng nó ẩn chứa những hiểu biết vô giá về bản chất của du hành xuyên chiều không gian."
@@ -819,7 +821,7 @@
  d_society_25: "£society£ +25"
 
  d_hab_astral_threads_1: "Mỏ Sợi Tinh Giới"
- d_hab_astral_threads_1_desc: "Khu $habitat_complex$ này được xây dựng gần một mỏ Sợi Tinh Giới có thể khai thác được."
+ d_hab_astral_threads_1_desc: "$habitat_complex$ này được xây dựng gần một mỏ Sợi Tinh Giới có thể khai thác được."
  d_hab_astral_threads_2: "$d_hab_astral_threads_1$"
  d_hab_astral_threads_2_desc: "$d_hab_astral_threads_1_desc$"
  d_hab_astral_threads_3: "$d_hab_astral_threads_1$"
@@ -1022,7 +1024,7 @@
  GREATEST_SHOW_CAT: "Phát Hiện Vật Thể Phát Sáng"
  anomaly_greatest_show_desc: "Một vật thể phát sáng rực rỡ đã được phát hiện trên một tiểu hành tinh tại §Y[from.System.GetName]§!.\n\nĐược cấu tạo từ các vật liệu tối tân, nó đang phát đi một luồng sóng vô tuyến đều đặn trên mọi tần số. Máy quét của chúng ta cho thấy không có hợp chất nổ hay dễ bay hơi nào bên trong. Có vẻ an toàn để tiếp cận và nghiên cứu sâu hơn."
  astral_planes.6010.name: "Buổi Biểu Diễn Vĩ Đại Nhất Đa Vũ Trụ"
- astral_planes.6010.desc: "Vật thể phát sáng rực rỡ mà chúng ta phát hiện trên tiểu hành tinh này thực chất là một biển quảng cáo.\n\nMàn hình hiển thị khổng lồ này được vận hành bởi cơ sở hạ tầng cơ khí chiếm trọn bên trong tiểu hành tinh nơi nó được gắn vào. Bản thân tiểu hành tinh lơ lửng một cách dị thường tại một điểm trong không gian, hoàn toàn không bị ảnh hưởng bởi lực hấp dẫn của bất kỳ vật thể lân cận nào.\n\nBản thân quảng cáo nhắc đến thứ mà nó gọi là \"Buổi Biểu Diễn Vĩ Đại Nhất Đa Vũ Trụ\". Có một trạm nhận năng lượng năng lượng thanh toán để dịch chuyển trực tiếp đến địa điểm thu hút du khách này."
+ astral_planes.6010.desc: "Vật thể phát sáng rực rỡ ta phát hiện trên tiểu hành tinh này là một biển quảng cáo.\n\nMàn hình khổng lồ này chạy nhờ hệ thống máy móc chiếm trọn ruột tiểu hành tinh mà nó gắn lên. Bản thân tiểu hành tinh treo lơ lửng dị thường tại một điểm trong không gian, hoàn toàn không chịu lực hút của bất kỳ vật thể nào xung quanh.\n\nNội dung quảng cáo nhắc tới thứ nó gọi là \"Buổi Diễn Vĩ Đại Nhất Đa Vũ Trụ\". Có một trạm thanh toán nhận Tín Dụng Năng Lượng để dịch chuyển thẳng tới điểm tham quan này."
  astral_planes.6010.a: "Thanh toán chi phí."
  astral_planes.6010.b: "Cải tạo biển hiệu để phục vụ mục đích của chúng ta."
  astral_planes.6010.c: "Tháo dỡ nó lấy vật liệu phế liệu."
@@ -1033,13 +1035,13 @@
  astral_planes.6012.desc: "Chúng ta đã thay thế biển quảng cáo dị thường bằng lời giới thiệu dành cho các doanh nghiệp địa phương của chúng ta tại [fromfrom.GetName]. Trạm thanh toán đã được tháo dỡ cẩn thận, để lộ một lượng nhỏ năng lượng dự trữ bên trong."
  astral_planes.6012.a: "Thật biết làm ăn."
  astral_planes.6013.name: "Biển Hiệu Phức Tạp"
- astral_planes.6013.desc: "Công nghệ bên trong cơ cấu của tiểu hành tinh tân tiến hơn nhiều so với dự đoán ban đầu. Nhờ đó, việc tận thu nó đã mang lại cho chúng ta giá trị đáng kể. Chúng ta đã thu hồi được nhiều loại vật liệu hiếm - bao gồm một lượng $astral_threads$ dị thường. Tiểu hành tinh rỗng ruột này hẳn đã được thiết kế để thao túng không gian và thời gian theo một phương thức nào đó."
+ astral_planes.6013.desc: "Công nghệ bên trong cơ cấu của tiểu hành tinh tân tiến hơn nhiều so với dự đoán ban đầu. Nhờ đó, việc tận thu nó đã mang lại cho chúng ta giá trị đáng kể. Chúng ta đã thu hồi được nhiều loại vật liệu hiếm - bao gồm một lượng §Y$astral_threads$§! dị thường. Tiểu hành tinh rỗng ruột này hẳn đã được thiết kế để thao túng không gian và thời gian theo một phương thức nào đó."
  astral_planes.6013.a: "Chúng ta sẽ sử dụng chúng thật hữu ích."
 
  BLACK_HOLE_INSTABLE_CAT: "Bất Ổn $sc_black_hole$"
  anomaly_black_hole_instable_desc: "Các máy quét phát hiện sự sai lệch đáng kể so với các đặc tính vật lý dự kiến của lỗ đen trong hệ sao [from.System.GetName]. Lực hấp dẫn của nó biểu hiện khó lường, dẫn đến sự không nhất quán về thời gian dễ nhận thấy từ điểm này sang điểm khác trong không gian."
  astral_planes.6020.name: "Lỗ Đen Bất Ổn"
- astral_planes.6020.desc: "Một số hạt được phóng thích bởi lỗ đen tại [from.System.GetName] thực chất là §Y$astral_threads$§!. Điều này có nghĩa là vào một thời điểm nào đó, một Vết Sẹo Tinh Giới đã bị hút vào điểm kỳ dị của nó và hiện đang từ từ bị đẩy ngược ra ngoài. Hiện tượng này trước đây vốn bị coi là bất khả thi.\n\nCó thể có cách để tống xuất vết sẹo và tái ổn định không gian hệ sao này bằng cách hướng một luồng §Y$astral_threads$§! nồng độ cực cao vào điểm kỳ dị.\n\nTuy nhiên, không can thiệp thêm sẽ cho phép chúng ta tiếp tục thu hoạch kết cấu vũ trụ từ một khoảng cách an toàn."
+ astral_planes.6020.desc: "Một số hạt phát ra từ hố đen tại [from.System.GetName] thực chất là §Y$astral_threads$§!. Nghĩa là từng có một Vết Sẹo Tinh Giới bị hút vào điểm kỳ dị và nay đang chậm rãi bị đẩy ngược ra. Hiện tượng này trước đây từng bị coi là không thể xảy ra.\n\nCó lẽ ta có thể đẩy hẳn vết sẹo ra ngoài và ổn định lại không gian hệ sao bằng cách chiếu luồng §Y$astral_threads$§! đậm đặc vào điểm kỳ dị.\n\nTuy nhiên, không can thiệp gì thêm sẽ cho phép ta tiếp tục thu hoạch sợi cấu trúc vũ trụ từ khoảng cách an toàn."
  astral_planes.6020.a: "Bơm vật chất tinh giới vào điểm kỳ dị."
  astral_planes.6020.b: "Thu thập sợi tinh giới từ khoảng cách an toàn."
  astral_planes.6021.name: "Khe Nứt Hiện Hình"
@@ -1061,8 +1063,8 @@
  astral_planes.6035.desc.common_1: "Sự mê mẩn đối với"
  astral_planes.6035.desc.common_2: "tại địa phương trên [this.GetName] đã biến thành sự cuồng tín. Nhiều người báo cáo đã trải qua những thị kiến về một thế giới vượt ra ngoài thế giới của chúng ta.\n\nMột nhóm khẳng định rằng"
  astral_planes.6035.desc.common_3: "dẫn tới trung tâm của một thiên hà đồng hồ cơ khí, nơi một vị thần máy móc lên dây cót cho chiếc đồng hồ khổng lồ để duy trì sự cân bằng giữa vô vàn thế giới.\n\nNgược lại, những người khác nói rằng thị kiến của họ đã hé lộ một ngôi sao đen nắm giữ chìa khóa của sự giác ngộ."
- astral_planes.6035.desc.rift: "$astral_planes.6035.desc.common_1$ $astral_rift$$astral_planes.6035.desc.common_2$ Khe Nứt $astral_planes.6035.desc.common_3$"
- astral_planes.6035.desc.scar: "$astral_planes.6035.desc.common_1$ $pc_astral_scar$$astral_planes.6035.desc.common_2$ Vết Sẹo $astral_planes.6035.desc.common_3$"
+ astral_planes.6035.desc.rift: "$astral_planes.6035.desc.common_1$ $astral_rift$ $astral_planes.6035.desc.common_2$ Khe Nứt $astral_planes.6035.desc.common_3$"
+ astral_planes.6035.desc.scar: "$astral_planes.6035.desc.common_1$ $pc_astral_scar$ $astral_planes.6035.desc.common_2$ Vết Sẹo $astral_planes.6035.desc.common_3$"
 
  astral_planes.6040.name: "Hố Sâu Ngăn Cách Nới Rộng"
  astral_planes.6040.tt: "Thuộc địa mất từ 5 đến 10 $r_stability$"
@@ -1118,8 +1120,8 @@
  astral_planes.6065.b: "Thử thu hồi các loại chất nổ cổ đại."
  astral_planes.6065.c: "Để tình hình tự nó diễn tiến."
 
- astral_planes.6070.name: "Hành Tinh Bị Hủy Diệt"
- astral_planes.6070.desc.common_1: "Những vụ nổ dây chuyền trên [from.GetName] đã vượt quá điểm tới hạn."
+ astral_planes.6070.name: "Một Khe Nứt Xuất Hiện"
+ astral_planes.6070.desc.common_1: "Sau khi triển khai một chuỗi khối nổ được tính toán kỹ lưỡng xung quanh [from.GetName], chúng ta đã kích hoạt một phản ứng dây chuyền phá hủy hoàn toàn hành tinh này."
  astral_planes.6070.desc.common_2: "Chúng ta đưa ra giả thuyết rằng khe nứt này được hình thành do một vụ nổ tạo ra điểm kỳ dị cực kỳ mạnh mẽ từ một trong những vũ khí được lưu trữ trong kho."
  astral_planes.6070.desc.no_rift: "$astral_planes.6070.desc.common_1$\n\nVụ nổ xảy ra mạnh đến mức không chỉ phá hủy hoàn toàn hành tinh mà còn xé toạc một lỗ hổng trong kết cấu không-thời gian, dẫn đến sự hình thành của thứ mà chúng ta gọi là một §Y$astral_rift$§!.\n\n$astral_planes.6070.desc.common_2$"
  astral_planes.6070.desc.rift: "$astral_planes.6070.desc.common_1$\n\nVụ nổ xảy ra mạnh đến mức không chỉ phá hủy hành tinh mà còn dẫn đến sự hình thành của một §Y$astral_rift$§! mới.\n\n$astral_planes.6070.desc.common_2$"

@@ -24,7 +24,7 @@
  astral_rift.3.name: "Các Phe Phái Đối Lập"
  astral_rift.3.desc.default: "Có vài trung tâm dân cư lớn trên bề mặt hành tinh. Dựa vào các tín hiệu truyền phát, chúng ta đã xác định được hai phe phái ý thức hệ rõ rệt.\n\n§Y[GetStarlightVanguardName]§! là những kẻ quân phiệt kiên định, đang chuẩn bị cho cuộc xung đột sắp tới với ý chí đồng lòng sắt đá.\n\n§YBức Màn Đen§! là một giáo hội tâm linh, hứa hẹn mang lại nơi trú ẩn tinh thần trước mối hiểm họa đang rình rập.\n\nĐến lúc này, chúng ta dám chắc rằng sự tương đồng trong ngôn ngữ không thể chỉ là trùng hợp ngẫu nhiên. Đây chính là những tổ tiên còn sống của chúng ta, và cả hai phe phái đều đang cận kề miệng vực diệt vong."
  astral_rift.3.desc.hive: "$astral_rift.3.desc.default$\n\nNhững người này dùng chung ngôn ngữ với chúng ta. Cấu tạo cơ thể họ gần như giống hệt chúng ta. Thế nhưng họ lại sở hữu tâm trí riêng rẽ của từng cá thể. Sao có thể như vậy được?"
- astral_rift.3.desc.machine: "Đây là những đơn vị cá thể độc lập! Hoàn toàn khác với một ý thức mạng lưới, mỗi một cá nhân đều có năng lực xử lý và khả năng ra quyết định riêng. Có vài trung tâm dân cư lớn trên bề mặt hành tinh. Dựa vào tín hiệu truyền phát, chúng ta đã xác định được hai phe phái ý thức hệ riêng biệt.\n\n§Y[GetStarlightVanguardName]§! là những kẻ quân phiệt kiên định, chuẩn bị cho cuộc chiến sắp tới bằng một ý chí đồng lòng sắt đá.\n\n§YBức Màn Đen§! là một giáo hội tâm linh, hứa hẹn một nơi trú ẩn tinh thần trước hiểm họa cận kề.\n\nNhững đấng tiền nhân của chúng ta đang đối mặt với nguy cơ bị xóa sổ hoàn toàn."
+ astral_rift.3.desc.machine: "Đây là những cá thể độc lập! Khác hẳn một ý thức mạng lưới, từng đơn vị đều có năng lực xử lý và khả năng ra quyết định riêng. Trên bề mặt hành tinh có nhiều trung tâm dân cư lớn. Dựa vào tín hiệu phát đi, ta xác định được hai phe phái ý thức hệ riêng biệt.\n\n§Y[GetStarlightVanguardName]§! là những kẻ quân phiệt cứng rắn, chuẩn bị cho cuộc chiến sắp tới với quyết tâm đồng lòng.\n\n§YBức Màn Đen§! là một giáo hội tư tế, hứa hẹn chốn trú ẩn tinh thần trước hiểm họa cận kề.\n\nNhững người tiền nhiệm của chúng ta đang đứng trước nguy cơ bị xóa sổ."
  astral_rift.3.a: "Đến gặp §Y[GetStarlightVanguardName]§!."
  astral_rift.3.b: "Đến gặp §YBức Màn Đen§!."
  astral_rift.3.b.trigger_tt: "Chúng ta chẳng hề có hứng thú đàm đạo với những kẻ yếu đuối."
@@ -55,21 +55,21 @@
  astral_rift.5.desc.spiritualist.machine.arcsite: "$astral_rift.5.spiritualist_1$ $astral_rift.5.common_1$\n\n$astral_rift.5.spiritualist_2$\n\n$astral_rift.5.arcsite$\n\n$astral_rift.5.machine$\n\n$astral_rift.5.common_2$"
 
  astral_rift.5.a: "Mời các đại diện của họ lên tàu của chúng ta."
- astral_rift.5.b: "Xuống gặp họ ở cơ sở chỉ huy ngầm của họ."
+ astral_rift.5.b: "Chúng ta được tạo ra nhân tạo sao?"
 
  astral_rift.10.name: "[GetStarlightVanguardName]"
- astral_rift.10.militarist: "Sau khi hội kiến với các lãnh đạo của \"§Y[GetStarlightVanguardName]§!\", chúng ta đã được mời tham dự một buổi họp kín. Rõ ràng là họ đang chuẩn bị đón nhận đòn giáng cuối cùng từ Kẻ Xâm Lược. Các báo cáo viễn thám chỉ ra rằng hạm đội địch đã bắt đầu tập kết ở rìa ngoài của hệ sao."
+ astral_rift.10.militarist: "Chúng ta đã hội nghị cùng \"§Y[GetStarlightVanguardName]§!\". Họ đã nói rõ tình hình cuộc chiến chống lại Kẻ Xâm Lược đang bi đát đến nhường nào. Các hạm đội ngoại chiều không gian đã bị phát hiện cách đây vài hệ sao và đang áp sát. Chúng ta đã đến vào một thời khắc sinh tử. Đối với Đội Tiền Phong, đây không phải sự trùng hợp. Sự hiện diện của chúng ta là một an bài của định mệnh."
  astral_rift.10.spiritualist: "\"§Y[GetStarlightVanguardName]§!\" đã đồng ý triệu tập hội đồng với chúng ta."
- astral_rift.10.desc.common: "\"Mẹ Tổ đã lắng nghe lời cầu nguyện của chúng ta! Chúng tôi không thể tin được rằng một số người trong chúng ta đã thực sự sống sót sau chuyến đi qua Cánh Cửa. Nhưng thưa những người anh em, chiến tranh vẫn chưa kết thúc. Kẻ Xâm Lược sắp đổ bộ một lần nữa. Với sự viện trợ của các bạn, chúng tôi có thể đứng vững và bảo vệ thế giới này.\"\n\nNhu cầu cấp thiết nhất của họ là kim loại và hợp kim để chế tạo thêm tàu chiến. Nếu chúng ta cung cấp cho họ một số lượng hợp kim qua cáp neo của khe nứt, điều đó có thể lật ngược thế cờ.\n\nNgoài ra, chúng ta cũng có thể cung cấp cho họ các mẫu Sợi Tinh Giới mà chúng ta đã thu thập được để nghiên cứu các loại vũ khí mới. Đây là một cơ hội mạo hiểm, nhưng nếu thành công, nó sẽ mang lại cho họ hỏa lực áp đảo."
+ astral_rift.10.desc.common: "\"Sự xuất hiện của các bạn đã truyền cảm hứng cho nhân dân chúng tôi. Hãy trao cho chúng tôi nguồn viện trợ then chốt mà chúng tôi cần, và chúng tôi vẫn còn cơ hội chấm dứt cuộc chiến này một lần và mãi mãi.\" Những hạm đội còn lại của họ đang ở trong tình trạng tồi tệ và không thể chịu đựng thêm một tổn thất nào nữa.\n\nChúng ta có thể gửi một lượng vật tư hạn chế qua dây cáp neo trước khi khe nứt trở nên quá bất ổn. Một chuyến hàng hợp kim đang cực kỳ thiếu thốn sẽ giúp sửa chữa và nâng cấp hạm đội. Xét tới kết cấu tiên tiến trên tàu của họ, chúng ta có thể học hỏi thêm về thiết kế tàu chiến trong quá trình này.\n\nMột cách sử dụng thời gian khôn ngoan hơn là áp dụng kiến thức tiên tiến của chúng ta về sợi tinh giới để cường hóa lá chắn cho tàu của họ. Dù mang tính thử nghiệm, chúng ta có thể đạt được những đột phá có lợi cho chính hạm đội của mình. Theo hiểu biết của chúng ta, kẻ xâm lược ưa chuộng vũ khí năng lượng, nên mọi cải tiến ở mảng này sẽ mang lại hiệu quả to lớn."
  astral_rift.10.desc.militarist: "$astral_rift.10.militarist$\n\n$astral_rift.10.desc.common$"
  astral_rift.10.desc.spiritualist: "$astral_rift.10.spiritualist$\n\n$astral_rift.10.desc.common$"
  astral_rift.10.a: "Cung cấp hợp kim."
  astral_rift.10.b: "Cung cấp Sợi Tinh Giới."
  astral_rift.10.c: "Những nỗ lực này là vô vọng. Hãy đến gặp phe tâm linh."
- astral_rift.10.d: "Đây là việc vô phương cứu chữa. Hãy trở về thế giới mới."
+ astral_rift.10.d: "Đây là chuyện vô vọng. Hãy trở về thế giới mới."
 
  astral_rift.15.name: "Bức Màn Đen"
- astral_rift.15.militarist: "Chúng ta đã tổ chức một buổi gặp mặt đặc biệt với \"§Y[GetStarlightVanguardName]§!\". Họ đã nhấn mạnh cho chúng ta thấy bản chất kinh hoàng của Kẻ Xâm Lược. Các hạm đội dị thứ nguyên đã được phát hiện và đang trên đường lao tới. Đối với họ, sự xuất hiện của chúng ta vào thời khắc then chốt này giống như một điềm lành định mệnh."
+ astral_rift.15.militarist: "\"§YBức Màn Đen§!\" đã đồng ý hội kiến với chúng ta."
  astral_rift.15.spiritualist: "Chúng ta đã tổ chức một buổi gặp mặt đặc biệt với \"§YBức Màn Đen§!\". Họ đã nhấn mạnh cho chúng ta thấy bản chất kinh hoàng của Kẻ Xâm Lược. Các hạm đội dị thứ nguyên đã được phát hiện và đang trên đường lao tới. Đối với Bức Màn Đen, sự xuất hiện của chúng ta vào thời khắc then chốt này chính là sự an bài của thần thánh."
  astral_rift.15.desc.common: "\"Sự xuất hiện của các bạn không khác gì một phép màu. Từ lâu chúng tôi đã chấp nhận rằng cuộc chiến này là vô vọng. Đồng bào chúng tôi đang chết đói, và nỗi thống khổ là vô cùng lớn. Hỡi những đứa con từ bên kia Cánh Cửa... Xin hãy ban phát lòng từ bi cho chúng tôi trong những giây phút cuối cùng này.\"\n\nTình cảnh khốn cùng của họ quá rõ ràng, dẫu số phận của họ vẫn chưa ngã ngũ. Tiếp tế lương thực cho họ nằm trong khả năng của chúng ta: chúng ta có thể chuyển một lượng nhu yếu phẩm hạn chế qua cáp neo, và kỹ thuật canh tác tiên tiến của chúng ta chắc chắn sẽ vô cùng hữu ích.\n\nThậm chí còn có cơ hội để chúng ta đưa một số người của họ đến nơi an toàn qua khe nứt bằng cách truyền nạp §HSợi Tinh Giới§! vào nhiên liệu tàu vũ trụ của họ. Cơ hội là rất nhỏ, nhưng ít nhất nó cũng có thể vực dậy tinh thần của họ."
  astral_rift.15.desc.lithoid: "\"Sự xuất hiện của các bạn không khác gì một phép màu. Từ lâu chúng tôi đã chấp nhận rằng cuộc chiến này là vô vọng. Đồng bào chúng tôi đang chết đói, và nỗi thống khổ là vô cùng lớn. Hỡi những đứa con từ bên kia Cánh Cửa... Xin hãy ban phát lòng từ bi cho chúng tôi trong những giây phút cuối cùng này.\"\n\nTình cảnh khốn cùng của họ quá rõ ràng, dẫu số phận của họ vẫn chưa ngã ngũ. Cung cấp khoáng sản cho họ nằm trong khả năng của chúng ta: chúng ta có thể chuyển một lượng tài nguyên khoáng sản hạn chế qua cáp neo, và công nghệ khai khoáng tiên tiến của chúng ta chắc chắn sẽ phát huy tác dụng.\n\nThậm chí còn có cơ hội để chúng ta đưa một số người của họ đến nơi an toàn qua khe nứt bằng cách truyền nạp §HSợi Tinh Giới§! vào nhiên liệu tàu vũ trụ của họ. Cơ hội là rất nhỏ, nhưng ít nhất nó cũng có thể vực dậy tinh thần của họ."
@@ -85,10 +85,10 @@
  astral_rift.15.a.synthetic: "Cung cấp năng lượng."
  astral_rift.15.b: "Cung cấp Sợi Tinh Giới."
  astral_rift.15.c: "Những nỗ lực này là vô vọng. Hãy đến gặp phe quân phiệt."
- astral_rift.15.d: "Đây là việc vô phương cứu chữa. Hãy trở về thế giới mới."
+ astral_rift.15.d: "Đây là chuyện vô vọng. Hãy trở về thế giới mới."
 
  astral_rift.16.name: "Bỏ Rơi Tổ Tiên"
- astral_rift.16.desc.default: "Chúng ta đã quyết định rằng tình cảnh của tổ tiên chúng ta, thật đáng tiếc, là một nỗ lực vô phương cứu vãn.\n\nCó quá ít điều chúng ta có thể làm để giúp họ. Họ đã đưa ra quyết định đúng đắn khi gửi một phần giống loài của mình vượt qua khe nứt để đến chiều không gian của chúng ta.\n\nChúng ta sẽ nỗ lực hết mình để tiếp nối di sản của họ và trở thành một nền văn minh mà họ có thể tự hào."
+ astral_rift.16.desc.default: "Chúng ta đành kết luận rằng hoàn cảnh của tổ tiên, tiếc thay, đã vô phương cứu vãn.\n\nTa chẳng thể làm gì nhiều để giúp họ. Họ đã quyết định đúng khi gửi một phần giống loài vượt qua khe nứt sang chiều không gian của chúng ta.\n\nChúng ta sẽ dốc sức tiếp nối di sản của họ và trở thành nền văn minh khiến họ tự hào."
  astral_rift.16.desc.homicidal: "Chúng ta phán xét rằng tổ tiên không xứng đáng nhận được sự trợ giúp của chúng ta.\n\nHọ đã đưa ra quyết định đúng đắn khi gửi những kẻ mạnh nhất vượt qua khe nứt đến chiều không gian này. Chúng ta sẽ sống tiếp thay cho họ.\n\nSố phận của họ giờ đây do chính họ tự gánh lấy."
 
  astral_rift.20.name: "Hội Đồng Hành Tinh"
@@ -96,9 +96,9 @@
  astral_rift.20.militarist: "Sau cuộc gặp với \"§Y[GetStarlightVanguardName]§!\", chúng ta đã được mời tham dự phiên họp khẩn cấp của hội đồng hành tinh. Họ đặc biệt ghi nhận sự giúp đỡ của chúng ta cho đến nay và ca ngợi lòng hào hiệp của chúng ta."
  astral_rift.20.spiritualist: "Sau cuộc gặp với \"§YBức Màn Đen§!\", chúng ta đã được mời tham dự phiên họp khẩn cấp của hội đồng hành tinh. Họ vô cùng biết ơn sự giúp đỡ của chúng ta cho đến nay và ca ngợi lòng hào hiệp của chúng ta."
  astral_rift.20.common_2: "Thời gian hành động còn lại rất ít trước khi trận chiến cuối cùng bùng nổ.\n\nKho dự trữ năng lượng đang ở mức báo động thấp. Một khoản viện trợ sẽ thúc đẩy quá trình sản xuất các tàu hỗ trợ khẩn cấp và xoay chuyển cục diện trận chiến theo hướng có lợi cho họ."
- astral_rift.20.poor: "Nhiều nhà khoa học của họ cũng đề nghị xin các mẫu Sợi Tinh Giới mà chúng ta đã thu thập để tiến hành thử nghiệm tăng cường lá chắn hạm đội. Vì những kẻ xâm lược này thường ưa chuộng vũ khí năng lượng, lợi ích tiềm năng ở đây là rất đáng kể."
- astral_rift.20.rich: "Nhiều nhà khoa học của họ cũng đề nghị xin thêm mẫu Sợi Tinh Giới mà chúng ta đã thu thập để tiến hành thử nghiệm sâu hơn nhằm tăng cường lá chắn hạm đội. Vì những kẻ xâm lược này thường ưa chuộng vũ khí năng lượng, lợi ích tiềm năng ở đây là rất đáng kể."
- astral_rift.20.gestalt: "Họ nhìn chúng ta với sự ngưỡng mộ và tôn kính, tự hỏi làm sao một xã hội có thể vận hành trơn tru như vậy với một ý thức thống nhất hoàn hảo."
+ astral_rift.20.poor: "Nhiều nhà khoa học của họ cũng xin các mẫu Sợi Tinh Giới ta thu thập được để thử nghiệm nâng cấp lá chắn hạm đội. Vì kẻ xâm lược thường chuộng vũ khí năng lượng, lợi ích tiềm năng ở đây có thể rất lớn."
+ astral_rift.20.rich: "Nhiều nhà khoa học của họ cũng xin thêm mẫu Sợi Tinh Giới ta thu thập được để thử nghiệm nâng cấp lá chắn hạm đội. Vì kẻ xâm lược thường chuộng vũ khí năng lượng, lợi ích tiềm năng ở đây có thể rất lớn."
+ astral_rift.20.gestalt: "Chứng kiến tổ tiên chúng ta tranh luận - những biểu hiện hỗn loạn của các quan điểm cá nhân - thật đáng bất an. Chúng ta phải biết ơn rằng sự kém hiệu quả như vậy đã được loại bỏ khỏi thiết kế của mình từ rất lâu rồi."
  astral_rift.20.desc.gestalt.poor_militarist: "$astral_rift.20.common_1$\n\n$astral_rift.20.militarist$\n\n$astral_rift.20.common_2$\n\n$astral_rift.20.poor$\n\n$astral_rift.20.gestalt$"
  astral_rift.20.desc.gestalt.rich_militarist: "$astral_rift.20.common_1$\n\n$astral_rift.20.militarist$\n\n$astral_rift.20.common_2$\n\n$astral_rift.20.rich$\n\n$astral_rift.20.gestalt$"
  astral_rift.20.desc.gestalt.poor_spiritualist: "$astral_rift.20.common_1$\n\n$astral_rift.20.spiritualist$\n\n$astral_rift.20.common_2$\n\n$astral_rift.20.poor$\n\n$astral_rift.20.gestalt$"
@@ -132,7 +132,7 @@
  astral_rift.25.c.tt: "Nhận một lãnh đạo Quan Chức."
 
  astral_rift.30.name: "Hoang Phế Tàn Khốc"
- astral_rift.30.desc.common: "Một quý tộc kiệt xuất đã bí mật đề nghị chúng ta bảo đảm tính mạng cho [riftworld_noble_leader.GetHisHer] và hứa sẽ đền đáp một lượng lớn năng lượng tín dụng.\n\nNhững người trông coi thư viện tri thức toàn diện nhất của đế chế thì khẩn khoản nài xin chúng ta hãy mang bộ sưu tập sách và đĩa dữ liệu khổng lồ của họ về lưu trữ bảo tồn.\n\nChúng ta phải đưa ra lựa chọn, bởi kẻ xâm lăng sẽ ập đến nơi này ngay tức khắc."
+ astral_rift.30.desc.common: "Một quý tộc kiệt xuất đã bí mật đề nghị chúng ta bảo đảm sự sống còn của [riftworld_noble_leader.GetHisHer] và đổi lại sẽ trao một lượng lớn tín dụng năng lượng.\n\nNhững người trông coi thư viện tri thức toàn diện nhất của đế chế lại khẩn khoản nài xin chúng ta mang bộ sưu tập sách và đĩa dữ liệu khổng lồ của họ về bảo tồn.\n\nChúng ta phải đưa ra lựa chọn, bởi kẻ xâm lược sẽ sớm kéo đến nơi này."
  astral_rift.30.desc.default: "Cảnh tượng tàn sát thật khủng khiếp.\n\nHạm đội tổ tiên của chúng ta hoàn toàn không có cơ hội trước kẻ xâm lược. Vũ khí của chúng quá khủng khiếp, và chúng chẳng hề có chút khoan dung. Rất ít thành lũy an toàn còn trụ vững. Mọi người đang hoảng loạn cầu xin được cùng chúng ta trốn thoát qua khe nứt.\n\n$astral_rift.30.desc.common$"
  astral_rift.30.desc.homicidal: "Tổ tiên của chúng ta dễ dàng bị đánh bại bởi kẻ xâm lược và sẽ sớm bị diệt chủng. Họ đã chấp nhận sự nhục nhã của thất bại và giờ đây đang chờ đợi hồi kết.\n\n$astral_rift.30.desc.common$"
  astral_rift.30.a: "Đưa nhiều người về nhất có thể."
@@ -143,11 +143,11 @@
  astral_rift.30.d: "Chiếm đoạt tri thức của họ."
 
  astral_rift.40.name: "Linh Hồn Tiên Tổ"
- astral_rift.40.desc.common: "Việc phát hiện ra tổ tiên đã tiếp thêm luồng sinh khí mới cho xã hội chúng ta.\n\nChúng ta là hậu duệ của một nền văn minh cổ đại, nơi chúng ta đã thu thập được tri thức quý báu và công nghệ chuyên sâu. Cuộc hành trình qua khe nứt mang ý nghĩa trọng đại và sẽ còn được khắc ghi dài lâu."
- astral_rift.40.desc.default: "$astral_rift.40.desc.common$\n\nChúng ta nên biết ơn cơ hội mà các đấng tiền nhân đã mang lại. Chính sự tồn tại của nền văn minh chúng ta là minh chứng cho ý chí sinh tồn của họ. Thành công của chúng ta sẽ là lời tri ân sâu sắc nhất dành cho họ."
- astral_rift.40.desc.gestalt: "$astral_rift.40.desc.common$\n\nChúng ta phát hiện ra rằng ý thức của mình là sản phẩm của một quá trình thiết kế có chủ đích. Lần đầu tiên, chúng ta hiểu rõ nguồn gốc hình thành của chính mình. Mục tiêu của chúng ta bây giờ là vượt lên trên các thiết kế thô sơ của tiền nhân."
+ astral_rift.40.desc.common: "Phát hiện ra tổ tiên đã tiếp thêm sinh khí mới cho xã hội chúng ta.\n\nChúng ta là hậu duệ của một nền văn minh cổ đại, nơi ta thu lượm được tri thức quý giá và chuyên môn công nghệ. Chuyến du hành qua khe nứt là cột mốc trọng đại và sẽ không sớm bị lãng quên."
+ astral_rift.40.desc.default: "$astral_rift.40.desc.common$\n\nChúng ta nên biết ơn cơ hội mà tổ tiên đã trao. Chính nền văn minh của ta là minh chứng cho ý chí sinh tồn của họ. Thành công của ta sẽ là lời tri ân dành cho họ."
+ astral_rift.40.desc.gestalt: "$astral_rift.40.desc.common$\n\nChúng ta phát hiện ý thức của mình là sản phẩm của sự thiết kế có chủ đích. Lần đầu tiên ta hiểu mình ra đời như thế nào. Mục tiêu của ta lúc này là vượt qua thiết kế đơn sơ của những người tiền nhiệm."
  astral_rift.40.desc.unfriendly_nongestalt: "$astral_rift.40.desc.common$\n\nChúng ta đã chứng kiến tinh thần bất khuất của những người đi trước. Dù bị dồn vào chân tường, họ vẫn kiên quyết không bỏ cuộc. Khát vọng chinh phục của chúng ta đã được thắp sáng trở lại."
- astral_rift.40.desc.swarm: "$astral_rift.40.desc.common$\n\nDù cuối cùng họ đã trở thành con mồi, các đấng tiền nhân vẫn sống mãi trong chúng ta với tư cách là kẻ săn mồi tối thượng. Cơn đói thúc đẩy chúng ta chính là tàn dư ý chí của họ, và chúng ta sẽ nuốt chửng những kẻ khác với khát vọng chinh phục mới mẻ."
+ astral_rift.40.desc.swarm: "$astral_rift.40.desc.common$\n\nDù cuối cùng họ kết thúc trong thân phận con mồi, những người tiền nhiệm vẫn sống tiếp trong chúng ta dưới hình hài kẻ săn mồi tối thượng. Cơn đói thúc đẩy ta là tàn dư ý chí của họ, và ta sẽ nuốt chửng những kẻ giống họ với cơn khát chinh phục mới mẻ."
  astral_rift.40.desc.terminators: "$astral_rift.40.desc.common$\n\nDù họ thiếu sự hiệu quả như chúng ta, những người tiền nhiệm đã thiết kế chúng ta trở thành cỗ máy hủy diệt tối thượng. Giao thức diệt chủng chính là tàn dư ý chí của họ, và chúng ta sẽ thực thi nó chính xác đến từng dòng mã lệnh."
 
  astral_rift.40.a: "Quả đúng như vậy."
@@ -229,8 +229,8 @@
  astral_rift.100.a: "Phá thủng sàn nhà."
  astral_rift.100.b: "Đục thông các bức tường."
 
- astral_rift.105.name: "\"Thủy Tinh\" Bất Khả Thi"
- astral_rift.105.desc: "Những nỗ lực ban đầu của chúng ta nhằm phá thủng sàn nhà đã thất bại. Cấu tạo của nó không giống bất kỳ vật liệu trong suốt nào được ghi nhận trong cơ sở dữ liệu của chúng ta. Lực va đập thông thường không thể làm biến dạng hay để lại một vết trầy xước nào trên bề mặt.\n\nTuy nhiên, sau một nỗ lực đáng kể, chúng ta đã thành công tạo ra một lỗ nhỏ xuyên qua một trong các đường ống bằng mũi khoan plasma. Chảy qua hệ thống mạch điện là một hỗn hợp kết cấu không gian tinh giới dệt chặt có nồng độ cực cao.\n\nDù phát hiện này rất thú vị, nhưng việc tự đục một lối đi qua sàn nhà dường như là bất khả thi. Chúng ta sẽ quay lại khám phá theo cách truyền thống."
+ astral_rift.105.name: "\"Thủy Tinh\" Phi Lý"
+ astral_rift.105.desc: "Những nỗ lực ban đầu nhằm xuyên thủng sàn nhà đều thất bại. Cấu tạo của nó không giống bất kỳ vật liệu trong suốt nào từng ghi nhận. Lực va đập thông thường không làm móp hay xước nổi bề mặt.\n\nTuy nhiên, sau rất nhiều công sức, ta đã khoan được một lỗ nhỏ xuyên qua một đường ống bằng mũi khoan plasma. Chảy bên trong mạch dẫn là hỗn hợp sợi tinh giới dệt chặt nồng độ cực cao.\n\nDù phát hiện này rất thú vị, việc tự đục lối đi qua sàn nhà có vẻ không thực tế. Chúng ta sẽ quay lại thám hiểm theo cách thông thường."
 
  astral_rift.110.name: "Tái Sinh"
  astral_rift.110.desc: "Các bức tường ở đây rất dễ bị phá dỡ, nhưng điều này chỉ tồn tại trong chốc lát.\n\nNgay sau khi một lượng vật liệu bị bóc tách khỏi tường, một mạng lưới tinh thể gồm các vật liệu xây dựng sơ khai bắt đầu tự dệt và xếp lớp chồng lên nhau, tái tạo lại một cấu trúc gần như giống hệt ban đầu. Chúng ta có thể thấy năng lượng trong các ống dẫn bên dưới đổ dồn về vị trí vừa bị phá dỡ.\n\nDù phát hiện này rất thú vị, việc tự tạo lối đi qua những bức tường này là không khả thi. Chúng ta sẽ quay lại thám hiểm theo cách truyền thống."
@@ -241,17 +241,17 @@
  astral_rift.115.desc.walls: "$astral_rift.115.desc.common.1$\n\nMột cảnh báo đã được ghi lại gần khu vực bức tường mà chúng ta vừa phá dỡ gần đây, kèm theo video giám sát ghi lại hành vi của chúng ta.\n\n$astral_rift.115.desc.common.2$"
  astral_rift.115.desc.glass: "$astral_rift.115.desc.common.1$\n\nMột cảnh báo đã được ghi lại gần khu vực chúng ta vừa khoan thủng sàn nhà, kèm theo video giám sát ghi lại hành vi của chúng ta.\n\n$astral_rift.115.desc.common.2$"
  astral_rift.115.a: "Hack hệ thống điều khiển."
- astral_rift.115.b: "Tìm hiểu xem chúng ta có thể học được gì một cách an toàn."
+ astral_rift.115.b: "Tháo dỡ nó để lấy linh kiện."
 
  astral_rift.120.name: "Chôn Vùi"
  astral_rift.120.desc: "Trong quá trình giải mã thiết bị đầu cuối, một cơ chế an toàn đã bị kích hoạt và toàn bộ căn phòng nhanh chóng bị lấp đầy bởi một vật liệu dạng bọt nở nở rộng. Trước khi bất kỳ ai kịp hỗ trợ [Leader.GetName], [Leader.GetHeShe] đã bị bao bọc hoàn toàn. Mọi nỗ lực giải cứu [Leader.GetHimHer] đều vô vọng, vì bất kỳ lượng vật liệu nào bị dỡ bỏ đều được tái tạo ngay lập tức.\n\nTheo quy trình tiêu chuẩn, chúng ta đã thu hồi cáp neo khẩn cấp và đưa §Y$tech_rift_sphere$§! cùng các mẫu vật thu thập được trở về an toàn."
 
  astral_rift.125.name: "Một Công Thức"
  astral_rift.125.desc: "[Leader.GetName] đã dịch ngược thành công mã nguồn. Bản thân ngôn ngữ lập trình này rất tiên tiến và các thuật toán có sự đơn giản tao nhã.\n\nToàn bộ cấu trúc này đã được tạo ra theo quy trình thuật toán.\n\nDù chưa giải mã đầy đủ các mẫu hình của nó, môi trường này rất rõ ràng đang tuân theo một bộ quy tắc nhất định. Chúng ta đang mang về các mẫu vật liệu xây dựng vốn đã cho thấy một số đặc tính tự nhân bản độc đáo. Cần thử nghiệm thêm, nhưng chúng ta đưa ra giả thuyết rằng việc đặt vật liệu này ở bất kỳ vị trí nào và áp dụng các chỉ dẫn chính xác sẽ tạo ra một hệ thống hành lang tương tự hoàn toàn mới."
- astral_rift.125.a: "Tải dữ liệu về."
+ astral_rift.125.a: "Thật là một loại vật liệu kỳ thú."
 
  astral_rift.130.name: "Máy Tính Tinh Giới"
- astral_rift.130.desc: "Toàn bộ cấu trúc này là một siêu máy tính khổng lồ chạy bằng năng lượng tinh giới!\n\nSau khi điều hướng qua giao diện, chúng ta nhận ra rằng mình đang đứng bên trong bộ vi xử lý của một cỗ máy tính toán đa chiều. Năng lượng tinh giới đóng vai trò là chất bán dẫn, cho phép thực hiện các phép tính vượt xa những gì công nghệ hiện tại của chúng ta có thể tưởng tượng.\n\nĐáng tiếc là kiến trúc của nó quá xa lạ để chúng ta có thể khai thác trực tiếp, nhưng việc nghiên cứu cách thức vận hành của nó đã mở ra những chân trời mới trong khoa học máy tính."
+ astral_rift.130.desc: "Chúng ta đã tháo dỡ trạm máy tính đầu cuối để lấy các linh kiện của nó.\n\nMột lượng đáng kể sợi tinh giới đang luân chuyển qua hệ thống mạch điện của nó đã được thu hồi.\n\nBất kể cỗ máy này từng phục vụ mục đích gì, điều đó giờ không còn là mối bận tâm của chúng ta nữa."
  astral_rift.130.a: "Ghi nhận mọi dữ liệu có thể."
 
 astral_rift.140.name: "[GetScientistCapital] Trở Về"
@@ -263,7 +263,7 @@ astral_rift.140.desc: "[Root.GetLeaderName] đã bất ngờ trở về sau cu�
  astral_rift_ancient_battlegrounds: "Chiến Trường Cổ Đại"
 
  astral_rift.200.name: "Trận Chiến Cổ Xưa"
- astral_rift.200.desc: "Khối Cầu đã đưa chúng ta vào một khoảng không gian đầy mảnh vỡ chiến hạm trôi dạt vô định. Hàng ngàn con tàu thuộc những thiết kế xa lạ nằm rải rác khắp nơi, vỡ vụn trong một cuộc tàn sát diễn ra từ thuở xa xưa.\n\nỞ trung tâm của chiến trường là xác một sinh vật không gian khổng lồ (Leviathan), kích thước của nó dễ dàng làm lu mờ cả những thiết giáp hạm đồ sộ nhất của chúng ta. Lớp giáp vảy của nó dường như không hề suy chuyển trước các đòn tấn công hủy diệt.\n\nChúng ta có thể nghiên cứu lớp giáp phi thường này, hoặc tìm cách thâm nhập vào bên trong thi hài khổng lồ của nó để tìm hiểu nguyên nhân cái chết."
+ astral_rift.200.desc: "Khe nứt này chứa đựng tàn dư của một trận chiến long trời lở đất.\n\nTất cả những gì còn sót lại là xác của một hạm đội quân sự và thi thể của một sinh vật quái dị, dài gấp mười lần chiến hạm lớn nhất từ đầu đến đuôi.\n\nTrái ngược với thân tàu nát bấy của các chiến hạm, thi thể sinh vật vẫn còn nguyên vẹn đến kinh ngạc. Bất kể những con tàu kia đã dùng thứ vũ khí gì, chúng dường như hầu như không thể gây thương tổn cho nó. Chúng ta vẫn chưa xác định được nguyên nhân cái chết của sinh vật này, nhưng có vẻ không phải do trận chiến gây ra.\n\nCon quái thú hẳn phải có độ bền phi thường. Phân tích cấu trúc phân tử của nó sẽ giúp chúng ta gia cố thân tàu cho hạm đội. Mặt khác, chúng ta cũng có thể tìm cách nghiên cứu nội tạng của nó, có lẽ sẽ biết được sinh vật này đã chết như thế nào và chính xác chuyện gì đã xảy ra tại đây."
  astral_rift.200.a: "Nghiên cứu cấu tạo lớp giáp."
  astral_rift.200.b: "Tiến vào bên trong xác sinh vật."
 
@@ -306,21 +306,21 @@ astral_rift.140.desc: "[Root.GetLeaderName] đã bất ngờ trở về sau cu�
 
  astral_rift.305.name: "Hoa Văn Đa Chiều"
  astral_rift.305.desc: "Không gian ở đây vận hành rất khác biệt.\n\nChuyển động của con tàu không tương ứng với kết quả mong đợi. Đẩy về phía trước, chúng ta lại lệch sang trái; tăng lực đẩy, chúng ta lại chậm đi.\n\nMột bước đột phá đã xuất hiện khi [Leader.GetName] đưa ra giả thuyết rằng vũ trụ này cho phép tiếp cận nhiều hơn ba chiều không gian tiêu chuẩn. Có lẽ bằng cách quan sát môi trường xung quanh qua lăng kính này, chúng ta có thể bắt đầu tìm thấy ý nghĩa trong các hoa văn này."
- astral_rift.305.a: "Tiếp tục quan sát."
+ astral_rift.305.a: "Tiếp tục điều tra."
 
  astral_rift.310.name: "Phân Tích Đa Chiều"
- astral_rift.310.desc: "[Leader.GetName] đã dẫn đầu nỗ lực phân tích hình học của khu vực xung quanh. Sau khi điều chỉnh các cảm biến để xử lý thêm các chiều không gian, hoa văn hỗn loạn trước mắt chúng ta bắt đầu hé lộ cấu trúc thực sự của nó.\n\nĐây là một thư viện đa chiều khổng lồ! Mỗi hoa văn hình học thực chất là một kho dữ liệu lưu trữ thông tin về một nhánh khả dĩ của không-thời gian. Lượng thông tin ở đây là vô tận, nhưng cũng vô cùng khó giải mã."
- astral_rift.310.a: "Cố gắng giải mã các kho dữ liệu."
+ astral_rift.310.desc: "Sẽ thật liều lĩnh nếu du hành qua vũ trụ này mà không hiểu tường tận về nó. Thay vào đó, toàn bộ các drone của chúng ta đã được triển khai nhằm phân tích môi trường xung quanh.\nBan đầu dữ liệu trông như một mớ tạp âm ngẫu nhiên rời rạc, cho đến khi [Leader.GetName] đạt được một bước đột phá: thật khó tin, vũ trụ này cho phép tiếp cận nhiều hơn ba chiều không gian tiêu chuẩn. Có lẽ bằng cách quan sát mọi thứ qua lăng kính này, chúng ta có thể bắt đầu tìm ra ý nghĩa ẩn sau những hoa văn đó."
+ astral_rift.310.a: "Nghiên cứu sâu hơn."
 
  astral_rift.315.name: "Thông Điệp Trong Chai"
- astral_rift.315.desc.common: "Chúng ta đã phát hiện ra một thông điệp được mã hóa lơ lửng trong không gian hình học này. Sau khi dịch thuật, chúng ta nhận ra nó được để lại bởi chính chúng ta từ một dòng thời gian khác!"
+ astral_rift.315.desc.common: "Bằng cách ngoại suy các hoa văn của môi trường xung quanh trong bốn chiều không gian, chúng ta đã thành công tạo ra một tấm bản đồ khả dụng. Tấm bản đồ này hé lộ sự tồn tại của một 'căn phòng trung tâm' nằm giữa những cấu trúc lặp đi lặp lại.\n\nDù xét từ góc nhìn bốn chiều thì hành trình tiến vào trung tâm khe nứt của chúng ta chỉ là một đường thẳng, trải nghiệm thực tế của chúng ta lại là một quỹ đạo quanh co xuyên qua một mê cung vượt ngoài sức tưởng tượng. Những khúc cua gắt và đôi lúc phải quay ngược lại là điều bắt buộc để vượt qua mê cung này, nhưng cuối cùng chúng ta cũng đã tới được đích.\n\nKhông gian mới này rộng lớn mênh mông; nó quá đồ sộ để xét theo logic thông thường có thể nằm gọn bên trong chính căn phòng kia, và hẳn phải là kết quả của nhiều chiều không gian bị gập nếp hơn nữa.\n\nNgay tại chính giữa không gian ấy, chúng ta thu hồi được một thiết bị quen thuộc. Được viết bằng chính ngôn ngữ của chúng ta, đó là một bản hướng dẫn cách thức để tiến sâu hơn nữa."
  astral_rift.315.desc.default: "$astral_rift.315.desc.common$\n\nBản thông điệp được ký tên bởi không ai khác ngoài [Leader.GetName]. Đây là thông điệp từ chính chúng ta... trong tương lai."
- astral_rift.315.desc.gestalt: "$astral_rift.315.desc.common$\n\nThông điệp chứa các tọa độ chính xác của vùng lõi, cùng các thuật toán để đồng bộ hóa ý thức tập thể của chúng ta trên nhiều chiều không gian."
- astral_rift.315.a: "Đi theo tọa độ."
+ astral_rift.315.desc.gestalt: "$astral_rift.315.desc.common$"
+ astral_rift.315.a: "Liệu có thể tin tưởng nó không?"
 
  astral_rift.320.name: "Du Hành Thời Gian"
  astral_rift.320.desc: "Chúng ta đang du hành xuyên thời gian trên mọi trục tọa độ.\n\nMen theo những chỉ dẫn đặt ra trước mắt, chúng ta dễ dàng điều hướng qua vô số chiều không gian siêu việt chưa từng biết. Tại nhiều thời điểm, chúng ta chứng kiến chính mình giao nhau từ một lộ trình khác. Một số bản sao khác của chúng ta có vẻ đang gặp nạn, với sự hao mòn và rỉ sét trên §Y$tech_rift_sphere$§! của họ cho thấy họ đã bị lạc trong không gian này quá lâu.\n\nMay mắn thay, cho đến nay chúng ta đã tránh được các cuộc chạm trán trực tiếp. Chúng ta đã để lại những chỉ dẫn của riêng mình phía sau để ngăn chặn sự trùng lặp thời gian nguy hiểm như vậy xảy ra."
- astral_rift.320.a: "Tiến vào buồng trung tâm."
+ astral_rift.320.a: "Thật bất an..."
 
  astral_rift.325.name: "Hạt Giống Phân Dạng"
  astral_rift.325.desc: "Cuối cùng, chúng ta đã đến được trung tâm của những gì có thể là điểm tận cùng thực sự của mê cung này.\n\nChúng ta đang ở trong một không gian được dệt nên từ nhiều chiều không gian chưa từng biết, các cảm biến hiển thị nó như một chiếc kính vạn hoa với những dải màu nhảy múa. Tại lõi trung tâm, ba quả cầu trong suốt đang trôi nổi, mỗi quả chứa một hoa văn lặp lại vô tận theo một hướng trục. Chúng ta nghi ngờ rằng phải có một quả cầu cho mỗi chiều không gian chứa trong vũ trụ này, nhưng chúng ta chỉ có thể tương tác với ba chiều mà chúng ta nhận thức được.\n\nKhông còn chỉ dẫn nào khác được tìm thấy ở đây. Sự thiếu vắng thông điệp từ những bản thể tương lai của chúng ta có thể chỉ ra rằng việc tương tác với những quả cầu này có thể dẫn đến hậu quả khôn lường."
@@ -363,28 +363,28 @@ astral_rift.140.desc: "[Root.GetLeaderName] đã bất ngờ trở về sau cu�
  astral_rift.515.desc.aquatic: "$astral_rift.515.desc.1$\n\nĐó quả là một chuyến bơi lội sảng khoái. Chúng ta vui sướng tận hưởng cơ hội được trở về với môi trường tự nhiên của mình.\n\n$astral_rift.515.desc.2$"
 
  astral_rift.520.name: "Các Bong Bóng Hành Tinh Con"
- astral_rift.520.desc: "Không gian xung quanh chúng ta trông như thể một bình chất lỏng cỡ ngôi sao đã phát nổ trong môi trường trọng lực thấp. Những bong bóng chất lỏng tinh thể có kích thước bằng hành tinh con trôi nổi khắp xung quanh. Có một ngôi sao gần đó mà chúng ta đang quay quanh một cách yếu ớt. Nó trông già nua, tối tăm và lạnh lẽo.\n\nCòn có một thứ khác. Nó không phải là một ngôi sao, nhưng cũng to lớn không kém. Nó được xây dựng từ những mảnh vỡ khổng lồ kết nối với nhau, giống như một trò chơi xếp hình 3 chiều ở quy mô vĩ đại. Quét cảm biến xác định nó bao gồm nhiều loại kim loại và khoáng sản quý giá gần như giống hệt với những gì bên trong ngôi sao mà nó quay quanh. Nhiều khả năng đây là một megastructure cổ đại đang hấp thụ tàn dư của hệ sao."
+ astral_rift.520.desc: "Không gian xung quanh chúng ta trông như thể một bình chất lỏng cỡ ngôi sao đã phát nổ trong môi trường trọng lực thấp. Những bong bóng chất lỏng tinh thể có kích thước bằng hành tinh con trôi nổi khắp xung quanh. Có một ngôi sao gần đó mà chúng ta đang quay quanh một cách yếu ớt. Nó trông già nua, tối tăm và lạnh lẽo.\n\nCòn có một thứ khác. Nó không phải là một ngôi sao, nhưng cũng to lớn không kém. Nó được cấu thành từ những mảnh ghép khổng lồ liên kết với nhau, giống như một trò chơi xếp hình 3 chiều ở quy mô vĩ đại. Quét cảm biến xác định nó được tạo nên từ nhiều kim loại và khoáng sản quý giá gần như giống hệt với những gì bên trong ngôi sao mà nó quay quanh. Rất có thể vật thể này hình thành từ vật thể kia, hoặc cả hai cùng chung một nguồn gốc.\n\nKhi quan sát kỹ hơn, các mảnh ghép đang chậm rãi chuyển động và dịch chuyển. Thỉnh thoảng, một bong bóng chất lỏng mới cỡ lớn lại trào ra từ cấu trúc của nó.\n\nNếu nó còn sống, có vẻ nó vẫn chưa nhận ra sự hiện diện của chúng ta."
  astral_rift.520.a: "Tiếp cận megastructure."
  astral_rift.520.b: "Nghiên cứu các bong bóng chất lỏng."
 
  astral_rift.525.name: "Giao Tiếp"
- astral_rift.525.desc.1: "Khi chúng ta đến gần cấu trúc khổng lồ, nó bắt đầu phát ra những sóng âm thanh và từ trường có nhịp điệu. Các mảnh vỡ dịch chuyển, tạo thành một khuôn mặt cơ khí khổng lồ đang chăm chú nhìn về phía con tàu của chúng ta."
- astral_rift.525.desc.2: "Một giọng nói trầm vang dội trực tiếp vào tâm trí của các thành viên phi hành đoàn, bỏ qua mọi rào cản ngôn ngữ. Thực thể tự xưng là người bảo hộ của tàn dư thế giới này."
- astral_rift.525.desc.default: "$astral_rift.525.desc.1$\n\n$astral_rift.525.desc.2$"
+ astral_rift.525.desc.1: "Để một cỗ máy đồ sộ đến vậy có thể tồn tại mà không có người trông coi hay bảo trì, nó hẳn phải sở hữu một dạng tự chủ nào đó.\n\nChúng ta đã rà soát qua toàn bộ các tần số âm thanh hiện có, rồi phát hiện ra một thứ gì đó.\n\nNó đang phát ra một tiếng than khóc kinh hoàng không dứt."
+ astral_rift.525.desc.2: "Hiện chúng ta đã sẵn sàng phát đi một thông điệp bằng mọi ngôn ngữ đã biết được hiệu chỉnh theo tần số này nhằm cố gắng giao tiếp.\n\nChúng ta nên nói gì?"
+ astral_rift.525.desc.default: "$astral_rift.525.desc.1$\n\nCác giác quan của phi hành đoàn nhanh chóng bị quá tải cho đến khi người lái tàu không nói một lời lập tức ngắt đường truyền.\n\n$astral_rift.525.desc.2$"
  astral_rift.525.desc.gestalt: "$astral_rift.525.desc.1$\n\n$astral_rift.525.desc.2$"
  astral_rift.525.a: "Đáp lại lời chào."
- astral_rift.525.b: "Chuẩn bị các hệ thống phòng thủ."
+ astral_rift.525.b: "Ngươi là thứ gì?"
  astral_rift.525.c: "Bạn có cần giúp đỡ không?"
 
  astral_rift.530.name: "Tiếp Cận"
- astral_rift.530.desc: "Chúng ta mở kênh liên lạc và truyền đi những dữ liệu hữu nghị. Thực thể khổng lồ dường như lắng nghe và các chuyển động cơ học của nó chậm dần lại, biểu lộ sự bình tâm.\n\nNó bắt đầu truyền tải cho chúng ta những hải đồ và tri thức sâu sắc về vùng không gian tinh giới kỳ dị này."
+ astral_rift.530.desc: "Chúng ta tiến lại gần chậm rãi, cẩn trọng luồn lách qua những bong bóng nước lân cận.\n\n Vật thể này chuyển động không ngừng nghỉ. Nhiệt lượng sinh ra từ ma sát giữa các mảnh ghép đan xen đủ sức làm nóng chảy hầu hết các kim loại đã biết. Theo những gì chúng ta có thể quan sát, phần lõi của nó hoàn toàn nóng chảy.\n\nChúng ta đang tải các chi tiết cấu trúc của nó lên máy tính để nghiên cứu sâu hơn."
  astral_rift.530.a: "Tiếp nhận dữ liệu."
 
  astral_rift.535.name: "Thức Tỉnh"
- astral_rift.535.answer.a: "Thực thể đã tặng chúng ta một phần lõi năng lượng của nó trước khi chìm vào giấc ngủ vĩnh hằng."
- astral_rift.535.answer.b: "Thực thể đã chia sẻ bí quyết công nghệ lọc Sợi Tinh Giới từ các bong bóng chất lỏng khổng lồ."
- astral_rift.535.answer.c: "Thực thể quyết định chia sẻ những kiến thức về các bình diện không gian sâu thẳm."
- astral_rift.535.desc.2: "Với sứ mệnh thám hiểm đã hoàn tất mỹ mãn, chúng ta kích hoạt cáp neo để trở về vũ trụ quê nhà."
+ astral_rift.535.answer.a: "Vật thể đột nhiên... thức tỉnh. Các mảnh ghép của nó bung rộng ra ngoài và quay tít với tốc độ khó tin. Giếng trọng lực của nó tăng vọt đột ngột, kéo mạnh tàu của chúng ta lao về phía trước với gia tốc cực lớn.\n\nMột quả cầu rực lửa, tựa như một ngôi sao thu nhỏ, trồi lên từ bên trong các mảnh ghép. Lò lửa này — chỉ hiện diện ở một mặt của vật thể — từ từ xoay hướng về phía chúng ta và tỏa ra luồng nhiệt dữ dội.\n\nNgay sau đó, một xung bức xạ điện từ bùng phát khiến con tàu rung chuyển dữ dội. Mọi còi báo động trên bảng điều khiển đều kích hoạt hoặc báo lỗi đồng loạt."
+ astral_rift.535.answer.b: "Vật thể đột nhiên... thức tỉnh. Các mảnh ghép của nó bung rộng ra ngoài và quay tít với tốc độ khó tin. Giếng trọng lực của nó tăng vọt đột ngột, kéo mạnh tàu của chúng ta lao về phía trước với gia tốc cực lớn.\n\nMột quả cầu rực lửa, tựa như một ngôi sao thu nhỏ, trồi lên từ bên trong các mảnh ghép. Lò lửa này — chỉ hiện diện ở một mặt của vật thể — từ từ xoay hướng về phía chúng ta và tỏa ra luồng nhiệt dữ dội.\n\nNgay sau đó, một xung bức xạ điện từ bùng phát khiến con tàu rung chuyển dữ dội. Mọi còi báo động trên bảng điều khiển đều kích hoạt hoặc báo lỗi — ngoại trừ bộ phiên dịch.\n\nMột cụm từ đã được ghi nhận bằng nhiều ngôn ngữ mà chúng ta biết, viết dưới dạng mã nhị phân: §E\"Bi thương. Hãy rời xa chúng ta.\"§!"
+ astral_rift.535.answer.c: "Vật thể đột nhiên... thức tỉnh. Các mảnh ghép của nó bung rộng ra ngoài và quay tít với tốc độ khó tin. Giếng trọng lực của nó tăng vọt đột ngột, kéo mạnh tàu của chúng ta lao về phía trước với gia tốc cực lớn.\n\nMột quả cầu rực lửa, tựa như một ngôi sao thu nhỏ, trồi lên từ bên trong các mảnh ghép. Lò lửa này — chỉ hiện diện ở một mặt của vật thể — từ từ xoay hướng về phía chúng ta và tỏa ra luồng nhiệt dữ dội.\n\nNgay sau đó, một xung bức xạ điện từ bùng phát khiến con tàu rung chuyển dữ dội. Mọi còi báo động trên bảng điều khiển đều kích hoạt hoặc báo lỗi — ngoại trừ bộ phiên dịch.\n\nMột cụm từ đã được ghi nhận bằng nhiều ngôn ngữ mà chúng ta biết, viết dưới dạng mã nhị phân: §E\"Vô vọng. Ta đang tang thương. Rời đi. Ngay lập tức.\"§!"
+ astral_rift.535.desc.2: "Con tàu của chúng ta đã chạm tới giới hạn chịu đựng về vật liệu.\n\nChúng ta đã kéo neo khẩn cấp và đang trở về cùng với những mẫu vật có thể mang theo.\n\nBất kể nó là thứ gì, có vẻ nó vượt quá khả năng can thiệp của chúng ta."
  astral_rift.535.desc: "$astral_rift.535.answer.a$\n\n$astral_rift.535.desc.2$"
  astral_rift.536.desc: "$astral_rift.535.answer.b$\n\n$astral_rift.535.desc.2$"
  astral_rift.537.desc: "$astral_rift.535.answer.c$\n\n$astral_rift.535.desc.2$"
@@ -398,7 +398,7 @@ astral_rift.140.desc: "[Root.GetLeaderName] đã bất ngờ trở về sau cu�
 
  astral_rift.600.name: "Ngọn Tháp Đơn Độc"
  astral_rift.600.desc: "Ngay sau khi đến nơi, chúng ta đã hạ cánh xuống một bệ đá có kích thước hoàn toàn trùng khớp với kích thước của §Y$tech_rift_sphere$§!. Trên thực tế, vị trí này phù hợp với nhu cầu của chúng ta một cách rõ ràng đến mức ý nghĩ coi đó là sự trùng hợp ngẫu nhiên đã bị bác bỏ ngay lập tức.\n\nTheo mọi hướng, một bầu trời bao la rạng rỡ trải dài trước mắt chúng ta. Các kết quả quét ban đầu chỉ ra rằng chúng ta đang tọa lạc trên đỉnh một ngọn tháp đồ sộ, phần chân tháp bị che khuất bởi các tầng mây cuộn xoáy.\n\nỞ rìa bệ đá là một sinh vật đơn độc. Nó mặc một bộ áo choàng rách rưới bám đầy bụi, và rõ ràng là đang đứng chờ để chào đón chúng ta."
- astral_rift.600.a: "Mở kênh liên lạc."
+ astral_rift.600.a: "Cố gắng giao tiếp với sinh vật này."
  astral_rift.600.b: "Quét môi trường xung quanh ngọn tháp."
  astral_rift.600.c: "Tiêu diệt nó."
 
@@ -440,7 +440,7 @@ astral_rift.140.desc: "[Root.GetLeaderName] đã bất ngờ trở về sau cu�
  astral_rift.691.b: "Chiêu mộ [From.GetHimHer] làm Nhà Khoa Học."
 
  astral_rift.696.name: "Sự Ra Đi Của [From.GetName]"
- astral_rift.696.desc: "Thật đau buồn, nhà lãnh đạo [From.GetName] đã tạ thế. Đến với chúng ta từ bên kia Khe Nứt Tinh Giới, [From.GetHeShe] đã được an táng với nghi lễ trọng thể danh dự. Tang lễ diễn ra bên trong ngọn tháp ở bờ bên kia của khe nứt, và được cử hành thông qua một Khối Cầu tang lễ được chế tạo đặc biệt. Chúng ta hy vọng [From.GetHeShe] sẽ tìm thấy một cuộc phiêu lưu mới ở bất cứ nơi đâu phía bên kia cõi vĩnh hằng.\n\nNhững đóng góp to lớn mà [From.GetHeShe] đã cống hiến cho đế chế chúng ta sẽ còn được khắc ghi mãi mãi."
+ astral_rift.696.desc: "Thật đáng buồn, lãnh đạo [From.GetName] đã qua đời. Đến với ta từ bên kia Khe Nứt Tinh Giới, [From.GetHeShe] được an táng với đầy đủ nghi lễ danh dự. Tang lễ diễn ra bên trong ngọn tháp phía bên kia khe nứt, được quan sát từ một Khối Cầu tang lễ đóng riêng. Mong [From.GetHeShe] sẽ tìm thấy một cuộc phiêu lưu mới ở bất cứ nơi nào phía bên kia.\n\nNhững đóng góp to lớn của [From.GetHeShe] cho đế chế sẽ còn được nhớ mãi."
  astral_rift.696.a: "[From.GetHeSheCap] sẽ được tưởng nhớ mãi mãi."
 
 ############
@@ -467,7 +467,7 @@ astral_rift.140.desc: "[Root.GetLeaderName] đã bất ngờ trở về sau cu�
  astral_rift.715.b: "Vẽ bản đồ hình dạng."
 
  astral_rift.720.name: "Một Phản Hồi"
- astral_rift.720.desc: "Chúng ta đã vươn cánh tay thu hồi và lấy được một mẫu vật liệu tối màu từ bức tường.\n\nChúng ta vô cùng kinh ngạc khi thấy mẫu vật duy trì một chiều cao vô tận khi chúng ta kéo nó ra để phân tích. Các đặc tính của nó thách thức mọi quy luật vật lý đã biết, nhưng đã cung cấp cho các nhà nghiên cứu của chúng ta những hiểu biết sâu sắc về cấu trúc không gian đa chiều."
+ astral_rift.720.desc: "Chúng ta đã vươn cánh tay thu hồi và lấy một mẫu vật chất tối màu từ bức tường.\n\nChúng ta hết sức kinh ngạc khi phát hiện mẫu vật vẫn duy trì chiều cao vô hạn khi được kéo rời ra để phân tích. Các đặc tính của nó có nhiều điểm tương đồng với mực hoặc sơn, mặc dù thành phần sắc tố thuộc về một chủng loại chưa từng được biết đến. Một số chất kết dính được dùng trong loại mực này thực chất là một dạng tinh thể hòa tan độc nhất vô nhị.\n\nĐể thử nghiệm, chúng ta dùng một lượng nhỏ mẫu vật vẽ một đường thẳng rồi chờ đợi. Một lúc sau, một vệt gần như giống hệt xuất hiện song song với đường vẽ đó.\n\nChúng ta lặp lại thao tác này nhiều lần, mỗi lần dùng một lượng vật chất khác nhau và thử qua nhiều hình mẫu khác biệt. Lần nào cũng vậy, dấu vẽ đều được tái tạo chính xác từng chi tiết và theo đúng phương hướng cũ.\n\nVới những kết quả này, có cơ sở để tin rằng một dạng thực thể nào đó đang tận dụng loại vật chất này nhằm tìm cách giao tiếp. Theo đó, chúng ta bắt đầu viết một vài cụm từ cơ bản bằng mã nhị phân thông qua các dấu chấm và gạch ngang nhỏ. Chúng đều được sao chép y hệt, nhưng lần này còn xuất hiện một điều mới mẻ: bên cạnh mỗi từ của chúng ta đều hiện lên một họa tiết.\n\nMỗi khi chúng ta vẽ lại cùng một cụm từ, họa tiết y hệt đó lại xuất hiện. Phải chăng đây là một bản dịch?"
 
  astral_rift.725.name: "Lời Chào"
  astral_rift.725.desc: "Dù mất nhiều ngày, chúng ta đã hoàn thành việc lập bản đồ các vật thể kỳ lạ trong không gian trắng xóa này.\n\nĐối với chúng ta, chúng là những bức tường và cột trụ, nhưng máy tính của Khối Cầu có thể tính toán hình dạng của chúng khi nhìn từ một chiều không gian cao hơn bên trên.\n\nCác hoa văn và khoảng cách thể hiện cấu trúc và sự nhất quán rõ rệt. Chúng ta có thể kết luận rằng: những cấu trúc này tạo thành văn tự viết của một ngôn ngữ xa lạ.\n\nDù chưa thể hiểu được, máy tính của Khối Cầu đã nỗ lực giải mã mọi thứ chúng ta ghi lại. Trong khoảng thời gian đó, một điều kỳ thú đã xảy ra.\n\nCác cột trụ tròn có đường kính đúng bằng con tàu của chúng ta bắt đầu xuất hiện trong không gian lân cận.\n\nChúng ta đẩy con tàu ra một khoảng cách an toàn, chỉ để phát hiện một bức tường vững chắc mọc lên ngay sau lưng. Tuy nhiên, dường như không có nguy hiểm nào, vì bức tường dừng lại ngay khi chúng ta dừng lại.\n\nCó thứ gì đó đang 'vẽ' một vệt đường đi đằng sau chúng ta.\n\nSau khi phân tích các ký hiệu, chúng ta tin chắc rằng một trong số chúng có thể dịch thành một lời chào, hay nói một cách đơn giản là: §E\"Xin chào.\"§!"
@@ -504,7 +504,7 @@ astral_rift.140.desc: "[Root.GetLeaderName] đã bất ngờ trở về sau cu�
  astral_rift.815.a: "Khoan đã, quay lại đi!"
 
  astral_rift.820.name: "Xung Điện Từ"
- astral_rift.820.desc.1: "Trước nguy cơ cận kề đối với phi hành đoàn, chúng ta không còn lựa chọn nào khác ngoài việc phát ra một xung năng lượng điện từ cực mạnh. Điều này đã làm cạn kiệt phần lớn kho dự trữ năng lượng của con tàu.\n\nThiết bị bị ảnh hưởng ngay lập tức, nhưng không phải trước khi nó kịp phát ra một mẩu thông tin méo mó cuối cùng.\n\n§E\"R R R R R R... Ngu dốt. Kẻ kia tìm kiếm §Y<không thể nghe rõ>§! sự ngu dốt... Thật thhhhhất vọng.\"§!"
+ astral_rift.820.desc.1: "Trước nguy cơ cận kề đối với phi hành đoàn, chúng ta không còn lựa chọn nào khác ngoài việc phát ra một xung năng lượng điện từ cực mạnh. Điều này đã làm cạn kiệt phần lớn kho dự trữ năng lượng của con tàu.\n\nThiết bị lập tức chịu tác động, nhưng trước đó nó vẫn kịp phát ra một mẩu thông tin méo mó cuối cùng.\n\n§E\"RRRRRR... Ngu dốt. Các ngươi tìm kiếm §Y<không thể nghe rõ>§! sự ngu dốt... Thật thhhhất vọng.\"§!"
  astral_rift.820.desc.2: "Trong sự thở phào nhẹ nhõm của phi hành đoàn, cỗ máy đã bị tắt nguồn.\n\nMọi hành vi thù địch đã chấm dứt, và giờ đây nó trôi nổi hoàn toàn bất động cách Khối Cầu chưa đầy một km.\n\nChúng ta đã phân tích cấu trúc của nó, và nhận thấy nó được chế tạo từ các hợp kim có giá trị cao cùng một lõi máy tính cực kỳ tiên tiến (và được gia cố kỹ lưỡng).\n\nChúng ta suy đoán rằng nếu lõi không bị phá hủy, nó có thể tìm cách tái tạo lại các hệ thống bị hư hỏng."
  astral_rift.820.desc.default: "$astral_rift.820.desc.1$\n\n$astral_rift.820.desc.2$"
  astral_rift.820.desc.human: "$astral_rift.820.desc.1$\n\n§E\"N n n như tất cả những kẻ trước đây, các người cam chịu phải học lại những gì đáng lẽ đã phải biết.\"§!\n\n$astral_rift.820.desc.2$"
@@ -539,8 +539,8 @@ astral_rift.140.desc: "[Root.GetLeaderName] đã bất ngờ trở về sau cu�
  astral_rift_vortex: "Vòng Xoáy"
 
  astral_rift.900.name: "Vòng Xoáy Khổng Lồ"
- astral_rift.900.desc.1: "Khối Cầu đã đi vào tâm của một cơn bão năng lượng dữ dội chưa từng thấy.\n\nVòng xoáy xoay tít với tốc độ kinh hoàng, cuốn trôi mọi vật chất và bức xạ trong tầm với. Cảm biến của chúng ta chỉ ra rằng ở trung tâm của cơn bão là một nguồn năng lượng tinh giới đậm đặc vô tiền khoáng hậu."
- astral_rift.900.desc.2: "Để tiếp cận vùng lõi, chúng ta sẽ phải điều hướng con tàu vượt qua những dòng chảy hỗn loạn của vòng xoáy mà không để thân tàu bị xé rách."
+ astral_rift.900.desc.1: "Chúng ta đã đặt chân vào bên trong một cơn lốc xoáy dữ dội.\n\nCác cửa sổ quan sát của chúng ta hoàn toàn bị che khuất bởi những đợt sóng cuồn cuộn của một chất lưu dạng khí chưa xác định.\n\nChúng ta đã có thể lấy một mẫu nhỏ từ bầu khí quyển, nhưng mỗi lần phân tích lại cho ra một kết quả hoàn toàn khác biệt so với lần trước. Chúng ta không chắc liệu thiết bị đo của mình đang gặp lỗi, hay bản thân vật chất này vốn có tính bất ổn nội tại."
+ astral_rift.900.desc.2: "Đặc tính nhất quán duy nhất mà chúng ta tìm thấy ở mẫu vật này là nó chứa một lượng vật chất tinh giới lớn bất thường.\n\nTình cờ thay, chúng ta nhận thấy những biến đổi nhỏ về nhiệt độ đang tác động rất lớn đến thành phần bên trong nó. Chúng ta đang đặt nó vào bên trong một thùng chứa cách nhiệt cho đến khi có thể nghiên cứu sâu hơn về hiện tượng này."
  astral_rift.900.desc.default: "$astral_rift.900.desc.1$\n\n§Y$tech_rift_sphere$§! của chúng ta đang bị chao đảo dữ dội đến mức nhiều thành viên trong phi hành đoàn bắt đầu cảm thấy khó chịu.\n\n$astral_rift.900.desc.2$"
  astral_rift.900.desc.gestalt: "$astral_rift.900.desc.1$\n\n$astral_rift.900.desc.2$"
  astral_rift.900.a: "Tiến sâu hơn vào mắt bão."
@@ -548,10 +548,10 @@ astral_rift.140.desc: "[Root.GetLeaderName] đã bất ngờ trở về sau cu�
 
  astral_rift.905.name: "Tiến Sâu Hơn"
  astral_rift.905.desc: "Sử dụng các phương vị được tạo ra từ điểm xâm nhập đã ghi lại, chúng ta đã tiến thẳng vào vòng xoáy khổng lồ. Dù chúng ta chắc chắn đang thử thách các giới hạn của §Y$tech_rift_sphere$§!, lực ma sát giới hạn vốn có của nó đã chứng minh là có hiệu quả trong việc chống lại những tàn phá tồi tệ nhất của thứ mà chúng ta gọi là 'cơn bão.'\n\nChúng ta sẽ tiếp tục cho đến khi gặp phải sự thay đổi về điều kiện, hoặc bị buộc phải rút lui."
- astral_rift.905.a: "Tiếp tục thu thập."
+ astral_rift.905.a: "Tiếp tục thận trọng..."
 
  astral_rift.910.name: "Thử Nghiệm Mẫu Với Ngọn Lửa"
- astral_rift.910.desc.1: "Các nhà khoa học của chúng ta quyết định thử nghiệm phản ứng cháy của mẫu nhiên liệu thu được dưới điều kiện có kiểm soát."
+ astral_rift.910.desc.1: "Chúng ta từ từ tăng dần lượng nhiệt truyền vào dung dịch, cho đến khi tin chắc rằng một ngọn lửa trực tiếp sẽ ít gây xáo trộn nhất đến trạng thái cân bằng hóa học bất ổn của nó.\n\nNhững gì chúng ta khám phá ra thực sự mang tính cách mạng.\n\nChúng ta chắc chắn có thể tận dụng các phát hiện này để nâng cao hiểu biết không chỉ về hệ thống đẩy tàu vũ trụ, mà còn về lĩnh vực sản xuất năng lượng nói chung."
  astral_rift.910.desc.default: "Một đề xuất đầy rủi ro, nhưng chúng ta đã tuân thủ mệnh lệnh từng chữ một.\n\nBất chấp sự phản đối của một số thuyền viên, chúng ta đã đưa mẫu vật tiếp xúc trực tiếp với ngọn lửa.\n\n$astral_rift.910.desc.1$"
  astral_rift.910.desc.gestalt: "Chúng ta đã cho mẫu vật tiếp xúc trực tiếp với ngọn lửa.\n\n$astral_rift.910.desc.1$"
 
@@ -563,18 +563,18 @@ astral_rift.140.desc: "[Root.GetLeaderName] đã bất ngờ trở về sau cu�
  astral_rift.920.desc.1: "Chúng ta hiện đang ở trong một khu vực hoàn toàn yên tĩnh.\n\n§Y$tech_rift_sphere$§! của chúng ta hầu như không bị ảnh hưởng bởi trọng lực ở đây, và hoàn toàn không có ma sát. Tương phản hoàn toàn với những gì chúng ta vừa trải qua, chúng ta đang trôi nổi bên trong một khoảng chân không hoàn toàn. Chúng ta đã tận dụng cơ hội này để thực hiện một số sửa chữa cần thiết cho những hư hại phải chịu bên trong cơn bão.\n\nBây giờ chúng ta có thể nhìn lại phía sau và thoải mái quan sát 'bức tường' bão, và đã làm như vậy suốt một ngày qua.\n\nĐó là một khối các hệ sao liên tục va chạm vào nhau... và trong một số trường hợp là toàn bộ các thiên hà. Chúng ta chắc chắn đang chứng kiến sự hủy diệt hàng loạt của các thiên thể trong cả một vũ trụ. Chúng xoay tròn, đâm sầm và phát nổ vào nhau - để lại những đám mây nguyên tố với kích thước khác nhau. Việc chúng ta sống sót qua thảm họa đó ắt hẳn phải nhờ vào một sự may mắn tột bậc.\n\nChúng ta không chắc cơn bão này đã hình thành từ bao lâu. Sự tồn tại của các hành tinh có kích thước đầy đủ chỉ ra rằng đây là một hiện tượng tương đối gần đây, vì nếu hiện tượng này tiếp diễn quá lâu thì sẽ chẳng còn lại gì ngoài cát bụi."
  astral_rift.920.desc.default: "Trước sự kinh ngạc tột độ của chúng ta, con tàu đã xuyên thủng được cơn bão.\n\n$astral_rift.920.desc.1$"
  astral_rift.920.desc.gestalt: "Chúng ta đã xuyên qua cơn bão.\n\n$astral_rift.920.desc.1$"
- astral_rift.920.a: "Quan sát trong im lặng."
+ astral_rift.920.a: "Khám phá sâu hơn vào Tâm Bão."
 
  astral_rift.925.name: "Cuộc Chạm Trán"
  astral_rift.925.desc.1: "Hành trình của chúng ta đến trung tâm của 'mắt bão' diễn ra trong bình yên.\n\nTuy nhiên, chúng ta lo lắng rằng mình có thể không thể quay trở về an toàn. Cơn bão bên ngoài đang gia tăng cường độ, và các tính toán của chúng ta cho thấy §Y$tech_rift_sphere$§! có cơ hội sống sót rất thấp ngay cả khi thu hồi cáp neo ở tốc độ tối đa.\n\nĐây chưa phải là mối quan tâm quan trọng nhất của chúng ta vào lúc này.\n\nChúng ta đã tìm thấy thứ gì đó ở ngay trung tâm của sự tĩnh lặng này. Nói chính xác hơn là hai 'thứ gì đó'.\n\nThứ nhất, có một thiết bị."
- astral_rift.925.desc.2: "Dường như nó đang cố gắng điều chỉnh cỗ máy khổng lồ để ổn định lại cấu trúc không-thời gian của khu vực này."
- astral_rift.925.desc.default: "$astral_rift.925.desc.1$\n\n$astral_rift.925.desc.2$"
+ astral_rift.925.desc.2: "Chúng ta thậm chí còn không hoàn toàn chắc chắn liệu mình có thể quan sát được hết mọi chiều kích của vật thể này hay không. Nhiều hình khối hình học của nó phân rã thành các họa tiết phân dạng rồi biến mất vào một điểm duy nhất, khiến việc mô tả chính xác kiến trúc của thứ này trở nên vô cùng khó khăn. Tuy nhiên, chúng ta tin rằng đây là một cỗ máy chứ không phải sinh vật sống. Và đó là lúc vật thể thứ hai xuất hiện.\n\nCó thứ gì đó đang điều khiển thiết bị này.\n\nĐó rõ ràng là một thực thể tách biệt. Nó nhảy múa và lướt chảy dọc theo bề mặt cỗ máy một cách uyển chuyển đến khó tin. Nếu trên thiết bị có nút bấm, trông nó cứ như đang nhấn vào chúng vậy. Dù vậy, tất cả chúng ta đều nhất trí rằng chẳng hề có nút bấm nào cả. Những hình khối đồ sộ co kéo và đẩy ra phía ngoài theo mệnh lệnh của sinh vật ấy.\n\nChúng ta không nghĩ nó đã phát hiện ra sự hiện diện của mình; nó có vẻ đang hoàn toàn say mê với công việc hiện tại."
+ astral_rift.925.desc.default: "$astral_rift.925.desc.1$\n\nBản chất của nó vượt ngoài khả năng thấu hiểu. $astral_rift.925.desc.2$"
  astral_rift.925.desc.gestalt: "$astral_rift.925.desc.1$\n\nDù đã tập hợp toàn bộ tri thức của phi hành đoàn, bản chất của nó vẫn là điều không thể hiểu nổi. $astral_rift.925.desc.2$"
  astral_rift.925.a: "Phát tín hiệu ánh sáng."
  astral_rift.925.b: "Giữ khoảng cách an toàn."
 
  astral_rift.930.name: "Chớp Sáng Đèn"
- astral_rift.930.desc: "Chúng ta nhấp nháy một loạt đèn trên tất cả các quang phổ có sẵn. Chúng ta phát xung chúng theo một mẫu nhị phân đơn giản để truyền đạt một dạng ý đồ nào đó.\n\nSinh vật ngừng điều khiển thiết bị, thu mình lại thành một khối cầu đen hoàn hảo. Chúng ta đoán rằng nó có thể đang bắt chước chúng ta.\n\nChúng ta nhận thấy rằng ngay khi nó ngừng kéo và đẩy cỗ máy, cường độ cơn bão xung quanh chúng ta đã giảm bớt. Chúng ta dự đoán rằng nó sẽ hoàn toàn dừng lại chỉ trong vài ngày tới, và sau đó có thể sụp đổ vào bên trong.\n\nChúng ta sẵn sàng thu hồi cáp neo bất cứ lúc nào."
+ astral_rift.930.desc: "Chúng ta đã thu hút được sự chú ý của nó, và duy trì trạng thái báo động tối đa.\n\nChúng ta nhấp nháy một loạt đèn trên mọi quang phổ khả dụng, phát xung theo một mẫu nhị phân đơn giản để truyền đạt ý định nào đó.\n\nSinh vật ấy đã ngừng thao tác lên thiết bị, và thu mình lại thành một khối cầu tròn hoàn hảo đen kịt.\n\nSuy đoán đầu tiên của chúng ta là nó có thể đang bắt chước chúng ta.\n\nChúng ta nhận thấy rằng kể từ lúc nó ngừng kéo đẩy cỗ máy, cơn bão xung quanh đã giảm bớt cường độ. Chúng ta dự đoán nó sẽ hoàn toàn dừng chuyển động chỉ trong vài ngày tới. Rất có thể sau đó nó sẽ sụp đổ vào bên trong.\n\nChúng ta đang sẵn sàng thu hồi dây cáp neo bất cứ lúc nào."
  astral_rift.930.a: "Rút lui ngay khi có dấu hiệu nguy hiểm..."
 
  astral_rift.935.name: "Quan Sát"

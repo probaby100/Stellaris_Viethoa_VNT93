@@ -4,6 +4,7 @@
 #######################
 
 ##Defenders of the Galaxy
+ requires_not_emperor: "$TRIGGER_FAIL$§RĐế Chế Thiên Hà đã được tuyên bố thành lập§!"
  crisis_defender_level_1: "§AChí Sĩ§!"
  crisis_defender_level_1_desc: "Cấp Độ Tham Vọng 1"
  crisis_defender_level_2: "§AVệ Sĩ§!"
@@ -18,8 +19,8 @@
  defender_level_2_req_tooltip: "$TRIGGER_FAIL$Đã hoàn thành Dự Án Đặc Biệt §H$DEFENDER_CRISIS_SPECIAL_PROJECT_1$§!"
  defender_level_3_req_clear_tooltip: "$TRIGGER_PASS$Đã hoàn thành Dự Án Đặc Biệt §H$DEFENDER_CRISIS_SPECIAL_PROJECT_2$§!"
  defender_level_3_req_tooltip: "$TRIGGER_FAIL$Đã hoàn thành Dự Án Đặc Biệt §H$DEFENDER_CRISIS_SPECIAL_PROJECT_2$§!"
- defender_level_4_req_clear_tooltip: "$TRIGGER_PASS$Đã được bầu làm §HNgười Quản Thủ§! của §YCộng Đồng Thiên Hà§!"
- defender_level_4_req_tooltip: "$TRIGGER_FAIL$Đã được bầu làm §HNgười Quản Thủ§! của §YCộng Đồng Thiên Hà§!"
+ defender_level_4_req_clear_tooltip: "$TRIGGER_PASS$Đã được bầu làm §HNgười Giám Hộ§! của §YCộng Đồng Thiên Hà§!"
+ defender_level_4_req_tooltip: "$TRIGGER_FAIL$Đã được bầu làm §HNgười Giám Hộ§! của §YCộng Đồng Thiên Hà§!"
  defender_level_5_req_clear_tooltip: "$TRIGGER_PASS$Thiên hà đang đối mặt với một cuộc khủng hoảng mang tính §HTồn Vong§!."
  defender_level_5_req_tooltip: "$TRIGGER_FAIL$Thiên hà đang đối mặt với một cuộc khủng hoảng mang tính §HTồn Vong§!."
 
@@ -100,8 +101,8 @@
  menp_defender_opinion_3_desc: "Chúng ta đã chứng minh được mình trước con mắt của thiên hà. Cư dân trên vô số thế giới khắc sâu trong tim rằng chúng ta sẽ chiến đấu đến hơi thở cuối cùng để bảo vệ họ."
  unlocks_defender_opinion_3: "Tăng £opinion£ §YĐánh Giá§! của các đế chế có khả năng ngoại giao thông thường lên tổng cộng §G+200§!\nMở khóa các nghị quyết §YHiệp Sĩ Paladin§! mới trong Cộng Đồng Thiên Hà."
  menp_defender_custodian: "Trọng Trách Tối Cao"
- menp_defender_custodian_desc: "Quyền năng phi thường đi kèm với trách nhiệm phi thường. Áo choàng của Người Quản Thủ là gánh nặng được mang vì lợi ích chung. Những quyền hạn này tuyệt đối không bao giờ được sử dụng cho tham vọng cá nhân, mà là để khơi dậy những lý tưởng cao đẹp nhất của thiên hà."
- unlocks_defender_custodian: "Mở khóa 4 §YNghị Quyết§! Quản Thủ đặc biệt trong §Y[GetGalCommunityOrGalImperium]§!."
+ menp_defender_custodian_desc: "Quyền năng phi thường đi kèm trách nhiệm phi thường. Trọng trách Người Giám Hộ là gánh nặng mang vác vì lợi ích chung. Quyền hạn này tuyệt đối không bao giờ được dùng cho tham vọng cá nhân, mà để khơi dậy những lý tưởng cao đẹp nhất của thiên hà."
+ unlocks_defender_custodian: "Mở khóa 4 §YNghị Quyết§! Người Giám Hộ đặc biệt trong §Y[GetGalCommunityOrGalImperium]§!."
  menp_defender_defense_2: "Quyết Tâm Sắt Đá"
  menp_defender_defense_2_desc: "Đứng trước sự hủy diệt chắc chắn, chúng ta không đứng vững vì chúng ta mạnh mẽ hơn. Chúng ta đứng vững vì chúng ta bắt buộc phải làm vậy."
  menp_defender_crisis_damage_4: "Bằng Mọi Giá"
@@ -151,7 +152,7 @@
  resolution_category_crisis_analysis: "$crisis_analysis$"
  crisis_analysis: "Phân Tích Khủng Hoảng"
  crisis_analysis_upkeep_modifier: "Chi Phí Duy Trì $crisis_analysis$"
- crisis_analysis_khan_modifier: "Can Thiệp GalCom"
+ crisis_analysis_khan_modifier: "Can Thiệp Từ Cộng Đồng Thiên Hà"
  crisis_analysis_tempest_modifier: "$crisis_analysis_khan_modifier$"
  crisis_analysis_voidworms_modifier: "$crisis_analysis_khan_modifier$"
  crisis_analysis_cetana_modifier: "$crisis_analysis_khan_modifier$"
@@ -159,17 +160,17 @@
  crisis_analysis_contingency_modifier: "$crisis_analysis_khan_modifier$"
  crisis_analysis_unbidden_modifier: "$crisis_analysis_khan_modifier$"
  resolution_custodian_democratic_proceedings: "Thủ Tục Dân Chủ"
- resolution_custodian_democratic_proceedings_desc: "Bằng cách chia sẻ một phần quyền hạn của Người Quản Thủ với các thành viên hội đồng, chúng ta có thể ủy thác các nhiệm vụ hành chính và tin tưởng họ sẽ tinh giản các quy trình của viện nguyên lão."
+ resolution_custodian_democratic_proceedings_desc: "Bằng cách chia sẻ một phần quyền hạn của Người Giám Hộ với các thành viên hội đồng, chúng ta có thể phân bổ công việc hành chính và tin tưởng họ tinh giản các quy trình của nghị viện."
  resolution_custodian_repeal_democratic_proceedings: "Bãi Bỏ Thủ Tục Dân Chủ"
  resolution_custodian_repeal_democratic_proceedings_desc: "Đôi khi nhanh hơn không phải lúc nào cũng tốt hơn, và có những giá trị dân chủ được tìm thấy trong các phiên họp nguyên lão kéo dài hơn, mang lại nhiều không gian tranh luận hơn."
- resolution_crisis_analysis_khan: "$crisis_analysis$: Đại Khả Hãn"
- resolution_crisis_analysis_khan_desc: "Khả Hãn là một nhà lãnh đạo quân sự đáng sợ, nhưng quân đội của hắn vẫn chỉ là một đám ô hợp, chỉ bù đắp cho sự thiếu kỷ luật bằng sự tàn bạo thuần túy."
+ resolution_crisis_analysis_khan: "$crisis_analysis$: Đại Hãn"
+ resolution_crisis_analysis_khan_desc: "Đại Hãn là một thủ lĩnh quân sự đáng sợ, nhưng quân đội của hắn vẫn chỉ là một đám ô hợp, bù đắp sự thiếu kỷ luật bằng sự tàn bạo thuần túy."
  resolution_crisis_analysis_tempest: "$crisis_analysis$: Bão Xám"
  resolution_crisis_analysis_tempest_desc: "Những đám mây nanite của Bão Xám rất đáng sợ, nhưng tuân theo một lập trình cụ thể. Nếu chúng ta có thể bẻ khóa các thuật toán của chúng, chúng ta có thể đánh bại chúng."
  resolution_crisis_analysis_voidworms: "$crisis_analysis$: Trùng Hư Không"
  resolution_crisis_analysis_voidworms_desc: "Lũ trùng hư không gớm ghiếc chẳng qua chỉ là dã thú. Sẽ không mất nhiều công sức để đưa ra một chiến lược đối phó hiệu quả."
- resolution_crisis_analysis_cetana: "$crisis_analysis$: Nữ Hoàng Người Máy"
- resolution_crisis_analysis_cetana_desc: "Cetana là một kẻ thù xảo quyệt, nhưng đằng sau nụ cười bí ẩn của bà ta là những dòng mã lạnh như băng. Nữ Hoàng Người Máy có thể không đổ máu, nhưng chúng ta hoàn toàn có thể đánh bại bà ta."
+ resolution_crisis_analysis_cetana: "$crisis_analysis$: Nữ Hoàng Nhân Tạo"
+ resolution_crisis_analysis_cetana_desc: "Cetana là một kẻ thù xảo quyệt, nhưng sau nụ cười bí ẩn ấy là những dòng mã lạnh như băng. Nữ Hoàng Nhân Tạo có thể không đổ máu, nhưng chúng ta hoàn toàn có thể đánh bại bà ta."
  resolution_crisis_analysis_prethoryn: "$crisis_analysis$: Bầy Đàn Prethoryn"
  resolution_crisis_analysis_prethoryn_desc: "Theo một nghĩa nào đó, cơn đói khát không bao giờ nguôi thúc đẩy loài Prethoryn khiến chúng trở nên dễ đoán. Chúng hung dữ, nhưng không phải là bất khả chiến bại."
  resolution_crisis_analysis_contingency: "$crisis_analysis$: Giao Thức Dự Phòng (The Contingency)"
@@ -182,7 +183,7 @@
  ongoing_crisis: "Đang có một cuộc khủng hoảng diễn ra"
  no_current_crisis: "Cuộc khủng hoảng này đã kết thúc"
  anti_crisis_reprio: "Một cuộc khủng hoảng mới cần sự chú ý của chúng ta"
- resolution_crisis_analysis_khan_tt: "§HĐại Khả Hãn:§!\n$mod_weapon_type_kinetic_weapon_damage_mult$: §R-15%§!\n$MOD_SHIP_SPEED_MULT$: §R-10%§!"
+ resolution_crisis_analysis_khan_tt: "§HĐại Hãn:§!\n$mod_weapon_type_kinetic_weapon_damage_mult$: §R-15%§!\n$MOD_SHIP_SPEED_MULT$: §R-10%§!"
  resolution_crisis_analysis_tempest_tt: "§HBão Xám:§!\n$MOD_STRIKE_CRAFT_ARMOR_MULT$: §R-50%§!\n$MOD_SHIP_ARMOR_MULT$: §R-15%§!"
  resolution_crisis_analysis_voidworms_tt: "§HTrùng Hư Không:§!\n$mod_weapon_type_explosive_weapon_damage_mult$: §R-20%§!\n$MOD_SHIP_SPEED_MULT$: §R-10%§!"
  resolution_crisis_analysis_cetana_tt: "§HCetana:§!\n$MOD_SHIP_WEAPON_RANGE_MULT$: §R-40%§!\n$MOD_SHIP_ACCURACY_MULT$: §R-20%§!"
@@ -198,7 +199,7 @@
  resolution_paladin_focus_leadership_desc: "Các Paladin không chỉ là những chỉ huy. Họ là những tấm gương mẫu mực dẫn dắt bằng mưu lược và lòng quả cảm sắt đá, tập hợp đồng minh và đứng vững ở nơi hiểm nguy nhất."
  resolution_paladin_focus_leadership_tt: "$only_one_paladin_focus$\n\nMở khóa hành động tàu §H$paladin_leadership$§! cho §YPaladin§!:\n\n$paladin_leadership_ship_button$"
  resolution_paladin_focus_last_resort: "Trọng Tâm Paladin: Thử Nghiệm Thực Địa"
- resolution_paladin_focus_last_resort_desc: "Những vũ khí được giao phó cho các Paladin của chúng ta chưa qua thử nghiệm, đầy hiểm nguy và quá có sức hủy diệt để triển khai rộng rãi. Chúng ta triển khai chúng lúc này vì tình thế không còn lựa chọn nào khác, tin tưởng các Paladin của chúng ta sẽ sử dụng chúng một cách đầy danh dự."
+ resolution_paladin_focus_last_resort_desc: "Những vũ khí giao phó cho các Paladin chưa qua thử nghiệm, đầy hiểm nguy và có sức hủy diệt quá lớn để dùng rộng rãi. Chúng ta buộc phải triển khai chúng lúc này vì tình thế không còn lựa chọn nào khác, tin rằng các Paladin sẽ sử dụng chúng với tất cả danh dự."
  resolution_paladin_focus_last_resort_tt: "$only_one_paladin_focus$\n\nMở khóa hành động tàu §H$paladin_field_testing$§! cho §YPaladin§!:\n\n$paladin_field_testing_ship_button$"
  only_one_paladin_focus: "§RChỉ có thể thông qua một Nghị Quyết §YTrọng Tâm§! Paladin.§!"
  resolution_paladin_training_teamwork: "Huấn Luyện Paladin: Hiệp Đồng"
@@ -206,16 +207,16 @@
  resolution_paladin_training_teamwork_tt: "$only_one_paladin_training$\n\nCác §YPaladin§! trong cùng một hệ sao trao cho nhau hiệu ứng bổ trợ sau:\n- $MOD_SHIP_DAMAGE_REDUCTION_MULT$: §G2.5%§!\n- $MOD_SHIP_FIRE_RATE_MULT$: §G2.5%§!"
  resolution_paladin_training_defense: "Huấn Luyện Paladin: Phòng Thủ"
  resolution_paladin_training_defense_desc: "Một Paladin ngã xuống có thể truyền cảm hứng, nhưng một Paladin còn sống sẽ bảo vệ muôn loài. Sự sinh tồn của họ không phải là vấn đề cảm xúc, mà là chiến lược. Chúng ta sẽ dành mọi nguồn lực cần thiết để giữ họ trên tiền tuyến."
- resolution_paladin_training_defense_tt: "$only_one_paladin_training$\n\nĐặc tính Lãnh đạo §YPaladin§! nay tăng thêm:\n$MOD_SHIP_EVASION_MULT$: §G25%§!\n$MOD_SHIP_SHIELD_REGEN_ADD_PERC$: §G20%§!"
+ resolution_paladin_training_defense_tt: "$only_one_paladin_training$\n\nĐặc tính Lãnh đạo §YPaladin§! nay tăng thêm:\n$MOD_SHIP_EVASION_MULT$: §G25%§!\n$MOD_SHIP_SHIELD_REGEN_ADD_PERC$: §G+20§!"
  resolution_paladin_training_offense: "Huấn Luyện Paladin: Tấn Công"
  resolution_paladin_training_offense_desc: "Hòa bình đôi khi đòi hỏi sức mạnh vượt ngoài sự kiềm chế. Các Paladin tấn công không phải trong sự giận dữ, mà để gìn giữ những gì bắt buộc phải trường tồn."
  resolution_paladin_training_offense_tt: "$only_one_paladin_training$\n\nĐặc tính Lãnh đạo §YPaladin§! nay tăng thêm:\n$MOD_SHIP_WEAPON_DAMAGE$: §G30%§!\n$MOD_SHIP_WEAPON_RANGE_MULT$: §G25%§!"
  only_one_paladin_training: "§RChỉ có thể thông qua một Nghị Quyết §YHuấn Luyện§! Paladin.§!"
  resolution_paladin_direct_command: "Chỉ Huy Trực Tiếp"
- resolution_paladin_direct_command_desc: "Mối hiểm họa đe dọa chúng ta đòi hỏi những biện pháp phi thường. Chúng ta phải tập hợp các Paladin dưới quyền chỉ huy của Người Quản Thủ."
+ resolution_paladin_direct_command_desc: "Mối hiểm họa trước mắt đòi hỏi những biện pháp phi thường. Chúng ta phải tập hợp các Paladin dưới quyền chỉ huy của Người Giám Hộ."
  resolution_repeal_paladin_direct_command: "Bãi Bỏ Chỉ Huy Trực Tiếp"
  resolution_repeal_paladin_direct_command_desc: "Thời khắc khủng hoảng đã qua đi, và cùng với đó, nhu cầu về một quyền chỉ huy phi thường cũng chấm dứt. Các Paladin giờ đây sẽ trở lại chuỗi quyền lực tiêu chuẩn, trọng trách của họ đã hoàn thành."
- resolution_paladin_direct_command_tooltip: "Toàn bộ §YPaladin§! sẽ được điều khiển trực tiếp bởi Người Quản Thủ"
+ resolution_paladin_direct_command_tooltip: "Toàn bộ §YPaladin§! sẽ chịu sự điều khiển trực tiếp của Người Giám Hộ"
 
  gal_com_too_early: "Còn quá sớm để thảo luận điều này."
 
@@ -226,7 +227,7 @@
  ambition_level_reached: "Đã Đạt Cấp Độ Tham Vọng"
 
  defender_of_the_galaxy_ending_chain_title: "Đòn Phủ Đầu"
- defender_of_the_galaxy_ending_chain_desc: "Chúng ta sẽ thật ngu ngốc nếu phớt lờ những dấu hiệu. Có những thế lực tà ác trong thiên hà này muốn phá hủy tất cả những gì chúng ta nỗ lực bảo vệ. Chúng ta không thể ngồi chờ cơn bão ập đến. Chúng ta phải sẵn sàng hành động.\n\nHãy để những kẻ đe dọa thiên hà này biết rằng: chúng ta sẽ tìm ra chúng.\n\n§HMỤC TIÊU§!:\n- Tiêu diệt toàn bộ Đế Chế Khủng Hoảng\n- Đánh bại hai đợt Khủng Hoảng Cuối Game\n- Sau đó Chấm dứt Quyền Quản Thủ của bạn"
+ defender_of_the_galaxy_ending_chain_desc: "Chúng ta sẽ thật ngu ngốc nếu phớt lờ những dấu hiệu. Có những thế lực tà ác trong thiên hà này muốn hủy diệt tất cả những gì ta nỗ lực bảo vệ. Chúng ta không thể ngồi chờ cơn bão ập đến. Chúng ta phải sẵn sàng hành động.\n\nHãy để những kẻ đe dọa thiên hà biết rằng: chúng ta sẽ tìm ra chúng.\n\n§HMỤC TIÊU§!:\n- Tiêu diệt toàn bộ Đế Chế Khủng Hoảng\n- Đánh bại hai đợt Khủng Hoảng Cuối Game\n- Sau đó Chấm dứt Quyền Giám Hộ của bạn"
  crisis_defeated: "Khủng Hoảng Bị Đánh Bại"
 
  DEFENDER_CRISIS_SPECIAL_PROJECT_1: "Ngoại Giao Tinh Tế"
@@ -248,9 +249,9 @@
  MISSION_BE_ON_GALACTIC_COUNCIL: "Nghị Viên Thiên Hà"
  BE_ON_GALACTIC_COUNCIL: "Có Chỗ Trong Hội Đồng Thiên Hà"
  MISSION_BE_ON_GALACTIC_COUNCIL_DESC: "Việc thành lập một hội đồng thiên hà là bước đi cần thiết để thiết lập các quy trình vì an ninh thiên hà.\n\nĐể được bầu làm §HThành Viên Hội Đồng§!, chúng ta phải:$TABBED_NEW_LINE$- Thông qua Nghị Quyết $resolution_galacticreforms_form_council$ trong §HCộng Đồng Thiên Hà§!$TABBED_NEW_LINE$- Đảm bảo rằng chúng ta nằm trong số ba đế chế hàng đầu trong cộng đồng, xếp hạng theo §HTrọng Lượng Ngoại Giao§!"
- MISSION_BE_CUSTODIAN: "Đứng Đầu Trong Hàng Đồng Nhiêu"
- BE_CUSTODIAN: "Được Bầu Làm Người Quản Thủ Thiên Hà"
- MISSION_BE_CUSTODIAN_DESC: "Trách nhiệm Quản Thủ là một gánh nặng. Một gánh nặng mà chúng ta sẽ gánh vác để phục vụ Thiên Hà.\n\nĐể trở thành §HNgười Quản Thủ§!, chúng ta phải:$TABBED_NEW_LINE$- Thông qua Nghị Quyết §H$resolution_galacticreforms_nominate_custodian$: [Root.GetName]§! trong §HCộng Đồng Thiên Hà§!"
+ MISSION_BE_CUSTODIAN: "Người Đứng Đầu Giữa Các Đế Chế"
+ BE_CUSTODIAN: "Được Bầu Làm Người Giám Hộ Thiên Hà"
+ MISSION_BE_CUSTODIAN_DESC: "Quyền Giám Hộ là một gánh nặng. Một gánh nặng mà chúng ta sẵn sàng gánh vác vì Thiên Hà.\n\nĐể trở thành §HNgười Giám Hộ§!, chúng ta phải:$TABBED_NEW_LINE$- Thông qua Nghị Quyết §H$resolution_galacticreforms_nominate_custodian$: [Root.GetName]§! trong §HCộng Đồng Thiên Hà§!"
 
 
 #Events
@@ -268,11 +269,11 @@
  ambition.110.a: "Họ sẽ là ánh sáng dẫn đường cho thiên hà."
 
  ambition.115.name: "Những Người Bảo Vệ Mang Lời Thề"
- ambition.115.desc: "Thiên hà đã cất lời, không phải trong sợ hãi, mà trong sự tin tưởng. Chúng ta đã được chọn làm Người Quản Thủ và được trao cho những quyền hạn vượt ra ngoài ranh giới của sự ủy quyền thông thường. Những đặc quyền phi thường này, dẫu sinh ra từ sự bức thiết, không phải là danh dự mà chúng ta mưu cầu. Chúng là những gánh nặng mà chúng ta chấp nhận, vì lợi ích của tất cả.\n\nChúng ta không sử dụng quyền uy này để ra lệnh, mà để phụng sự. Cho đến khi hòa bình không còn chỉ là một khoảng lặng giữa các cuộc chiến tranh, cho đến khi hiểm họa không còn rình rập ngoài các vì sao, chúng ta sẽ giữ trọn lời thề. Sẽ đến lúc phải từ bỏ những quyền lực này. Nhưng cho đến lúc đó, chúng ta sẽ sử dụng chúng với sự kiềm chế, mục đích rõ ràng và lòng quyết tâm kiên định."
+ ambition.115.desc: "Thiên hà đã lên tiếng, không phải trong sợ hãi, mà bằng sự tin tưởng. Chúng ta đã được chọn làm Người Giám Hộ và trao những quyền hạn vượt ngoài khuôn khổ ủy nhiệm thông thường. Những đặc quyền phi thường này, sinh ra từ hoàn cảnh bức thiết, không phải vinh dự mà chúng ta mưu cầu. Chúng là gánh nặng ta chấp nhận vì lợi ích chung.\n\nChúng ta không dùng quyền uy này để sai khiến, mà để phụng sự. Cho đến khi hòa bình không còn chỉ là khoảng lặng giữa các cuộc chiến, cho đến khi hiểm họa không còn rình rập ngoài các vì sao, chúng ta sẽ giữ trọn lời thề. Rồi sẽ đến lúc trả lại những quyền lực này. Nhưng từ nay tới lúc đó, ta sẽ sử dụng chúng với sự kiềm chế, mục đích rõ ràng và quyết tâm kiên định."
  ambition.115.a: "Chúng ta xin thề điều này."
 
  ambition.120.name: "Những Người Hộ Vệ Thiên Hà"
- ambition.120.desc: "Chúng ta biết ngày này rồi sẽ đến. Bất chấp mọi nỗ lực hợp nhất và nâng tầm, thiên hà giờ đây phải đối mặt với một cuộc thanh toán mang tính sống còn. Kẻ thù này không hề biết đến khoan nhượng, không có thỏa hiệp. Nó đe dọa tất cả, và do đó chúng ta phải đứng lên vì tất cả.\n\nTừng liên minh được trui rèn và từng gian khổ trải qua đã đưa chúng ta đến khoảnh khắc này. Chúng ta không đứng trên thiên hà; chúng ta đứng lên vì thiên hà. Chống lại sự diệt vong, chống lại sự tuyệt vọng, chúng ta vươn mình. Không phải như những kẻ chinh phục, mà như những người hộ vệ.\n\nHôm nay, trong tất cả những ngày, chúng ta tuyệt đối không được chùn bước."
+ ambition.120.desc: "Chúng ta biết ngày này rồi sẽ tới. Bất chấp mọi nỗ lực gắn kết và nâng đỡ, thiên hà giờ đây phải đối mặt với thời khắc phán quyết sống còn. Kẻ thù này không biết thương xót, không thỏa hiệp. Nó đe dọa tất cả, nên chúng ta phải đứng lên vì tất cả.\n\nTừng liên minh được gây dựng và từng gian khổ đã qua đều dẫn ta đến giây phút này. Chúng ta không đứng trên thiên hà; chúng ta đứng lên vì thiên hà. Trước sự hủy diệt, trước tuyệt vọng, ta đứng dậy — không phải như kẻ chinh phục, mà như những người hộ vệ.\n\nHôm nay, hơn bao giờ hết, chúng ta tuyệt đối không được chùn bước."
  ambition.120.a: "Vì Thiên Hà!"
 
  ambition.125.name: "Không Thể Chê Trách"
@@ -314,13 +315,13 @@
  ambition.225.desc: "Khi các mối đe dọa trước mắt đối với sự ổn định của thiên hà đã được kiềm chế và nhiệm vụ đã hoàn thành, sáng kiến Paladin đã đi đến hồi kết tự nhiên của nó. Theo các điều khoản được ủy nhiệm, đơn vị sẽ giải ngũ. Các chiến hạm của họ sẽ ngừng hoạt động, cơ cấu chỉ huy của họ sẽ giải thể.\n\nCác Paladin chỉ để lại ký ức về sự phụng sự dâng hiến trong giờ khắc hiểm nghèo của thiên hà. Hành động của họ đã giành được sự kính trọng vượt qua mọi biên giới, và việc giải tán họ không phải là sự phản ánh của thất bại, mà là của thành công. Hòa bình, rốt cuộc, không cần đến những dũng sĩ tiên phong."
  ambition.225.a: "Vinh danh những bậc quả cảm."
  ambition.230.name: "Kiểm Soát Trực Tiếp"
- ambition.230.desc: "Trước tình hình chiến sự leo thang và nhu cầu phối hợp quân sự thống nhất ngày càng gia tăng, Tiên Phong Paladin đã chính thức được đặt dưới quyền chỉ huy của Người Quản Thủ. Dẫu nhiệm vụ ban đầu của họ nhấn mạnh tính độc lập và sự hợp tác sâu rộng, hoàn cảnh hiện tại đòi hỏi một chuỗi thẩm quyền trực tiếp hơn.\n\nQuyết định này không được đưa ra một cách xem nhẹ. Các Paladin vẫn là những nhân vật được kính trọng, nhưng giờ đây họ phục vụ trong hệ thống thứ bậc đã được thiết lập của lực lượng chiến lược của chúng ta. Khi chúng ta cần họ hơn bao giờ hết, các chiến dịch của họ sẽ tiếp tục nhưng như một lực lượng phối hợp thay vì các đặc vụ tự hành. Sứ mệnh không hề thay đổi."
+ ambition.230.desc: "Trước tình hình chiến sự leo thang và nhu cầu phối hợp quân sự thống nhất ngày càng cấp thiết, Đội Tiên Phong Paladin đã chính thức đặt dưới quyền chỉ huy của Người Giám Hộ. Dù nhiệm vụ ban đầu đề cao tính độc lập và hợp tác rộng rãi, hoàn cảnh hiện tại đòi hỏi hệ thống chỉ huy trực tiếp hơn.\n\nQuyết định này không hề được đưa ra dễ dàng. Các Paladin vẫn là những nhân vật được kính trọng, nhưng giờ họ hoạt động trong cơ cấu chỉ huy sẵn có của lực lượng chiến lược. Giữa lúc cần họ hơn bao giờ hết, các chiến dịch của họ vẫn tiếp tục — chỉ là dưới dạng lực lượng phối hợp thay vì hoạt động độc lập. Sứ mệnh không hề thay đổi."
  ambition.230.a: "Một sự cần thiết đáng tiếc."
  ambition.235.name: "Từ Bỏ Quyền Kiểm Soát"
- ambition.235.desc: "Khi cuộc khủng hoảng trước mắt đã lắng xuống và quyền chỉ huy tập trung không còn được coi là cần thiết, quyền kiểm soát hoạt động của Tiên Phong Paladin đã được trả lại về khuôn khổ ban đầu. Sự giám sát trực tiếp của Người Quản Thủ đã kết thúc, và các Paladin sẽ một lần nữa hành động dưới quyền của các thành viên Hội Đồng Thiên Hà.\n\nSự khôi phục quyền tự chủ này tái khẳng định cam kết của chúng ta về tính minh bạch và lòng tin đa phương. Các Paladin vẫn là biểu tượng của sự đoàn kết, không phải sự phục tùng. Họ không được phục vụ bất kỳ một thế lực đơn lẻ nào, mà là ý chí tập thể."
+ ambition.235.desc: "Khi khủng hoảng trước mắt đã lắng xuống và quyền chỉ huy tập trung không còn cần thiết, quyền điều hành Đội Tiên Phong Paladin đã được trả về khuôn khổ ban đầu. Sự giám sát trực tiếp của Người Giám Hộ khép lại, và các Paladin một lần nữa hoạt động dưới quyền các thành viên Hội Đồng Thiên Hà.\n\nViệc khôi phục quyền tự chủ này tái khẳng định cam kết của chúng ta về tính minh bạch và lòng tin đa phương. Các Paladin mãi là biểu tượng của đoàn kết chứ không phải phục tùng. Họ không phụng sự riêng một thế lực nào, mà phụng sự ý chí chung."
  ambition.235.a: "Vạn tuế các Paladin!"
  ambition.325.name: "Hòa Bình Rốt Cuộc Đã Tới"
- ambition.325.desc: "Các mối đe dọa đã qua đi. Thiên hà, từng đứng bên bờ vực thẳm, nay đang bước vào thời kỳ hồi sinh trong sự thận trọng. Không còn trọng trách nào cần hoàn thành, chúng ta đã thực hiện bước đi cuối cùng: quyền lực của Người Quản Thủ đã được giao nộp lại. Những gì bắt đầu như một phản ứng trước khủng hoảng đã kết thúc như một hành động của lòng tin.\n\nCác liên minh chúng ta đã xây dựng, tấm gương chúng ta đã nêu lên. Đó sẽ là di sản của chúng ta. Khi lựa chọn dẫn dắt mà không cai trị, chở che mà không chiếm hữu, chúng ta đã giữ vững các nguyên tắc của mình. Các vì sao đã an toàn, vào lúc này, và điều đó là quá đủ."
+ ambition.325.desc: "Các mối đe dọa đã qua đi. Thiên hà, từng đứng bên bờ vực thẳm, nay bước vào thời kỳ hồi sinh đầy thận trọng. Không còn trọng trách nào cần thực hiện, chúng ta đã đi bước cuối cùng: trao trả quyền lực Người Giám Hộ. Những gì khởi đầu để ứng phó khủng hoảng nay khép lại như một hành động của lòng tin.\n\nCác liên minh ta gây dựng, tấm gương ta đã nêu — đó sẽ là di sản của chúng ta. Khi chọn dẫn dắt mà không cai trị, che chở mà không chiếm hữu, chúng ta đã giữ vững nguyên tắc của mình. Các vì sao đã bình yên, ít nhất là lúc này, và thế là đủ."
  ambition.325.a: "Chúng ta có thể nghỉ ngơi được rồi."
 
 # Modifiers
@@ -369,12 +370,12 @@
 
 # Paladin Traits
 
- leader_trait_paladin: "Hiệp Sĩ Thánh Chiến"
+ leader_trait_paladin: "Hiệp Sĩ Paladin"
  leader_trait_paladin_desc: "Nhà lãnh đạo này gánh vác trọng trách của Paladin. Qua lời nói và hành động, họ hiện thân cho chính lòng can trường, là những dũng sĩ tiên phong của một thiên hà tự do."
  leader_trait_paladin_effect: "Nhà lãnh đạo này không tốn §YPhí Duy Trì§! và không chiếm dụng §YGiới Hạn Lãnh Đạo§!"
 
- leader_trait_paladin_ace: "Phi Công Át Chủ"
- leader_trait_paladin_ace_desc: "Với những quyết định chớp nhoáng và phản xạ xuất thần, Paladin này là chuyên gia luồn kim để giáng đòn chí mạng vào trái tim kẻ thù."
+ leader_trait_paladin_ace: "Phi Công Át Chủ Bài"
+ leader_trait_paladin_ace_desc: "Với những quyết định chớp nhoáng và phản xạ xuất thần, Paladin này là bậc thầy lách qua kẽ hở hẹp nhất để giáng thẳng vào trái tim kẻ thù."
  leader_trait_paladin_strategist: "Bậc Thầy Chiến Lược"
  leader_trait_paladin_strategist_desc: "Điềm tĩnh và sâu sát, Paladin giỏi tính toán này là chuyên gia vạch ra các kế hoạch phát huy tối đa thế mạnh của các đồng đội."
  leader_trait_paladin_strategist_tt: "Hạm đội trong hệ sao:$TABBED_NEW_LINE$- Tốc độ bắn của tàu: §G+30%§!"
@@ -410,7 +411,7 @@
 
 # Paladin Abilities
  paladin_super_shield: "Khiên Thần Paladin"
- paladin_super_shield_ship_button: "\nTrong §Y£time£3 Tháng§!, Chiến Hạm này nhận:\n- §G+1000%§! $MOD_SHIP_SHIELD_MULT$\n- §G+75%§! $MOD_SHIP_SHIELD_REGEN_ADD_PERC$\n- §G+15%§! $MOD_SHIP_SHIELD_HARDENING_ADD$"
+ paladin_super_shield_ship_button: "\nTrong §Y£time£3 Tháng§!, Chiến Hạm này nhận:\n- §G+1000%§! $MOD_SHIP_SHIELD_MULT$\n- §G+75§! $MOD_SHIP_SHIELD_REGEN_ADD_PERC$\n- §G+15%§! $MOD_SHIP_SHIELD_HARDENING_ADD$"
  paladin_super_shield_activity_key: "$paladin_super_shield$"
  paladin_super_shield_menu_title: "$paladin_super_shield$"
  paladin_super_shield_progress_activity_key: "$paladin_super_shield$"
@@ -457,7 +458,7 @@
  paladin_sudden_strike_menu_title: "$paladin_sudden_strike$"
  paladin_sudden_strike_progress_activity_key: "$paladin_sudden_strike$"
  paladin_field_repairs: "Sửa Chữa Chiến Trường"
- paladin_field_repairs_ship_button: "\nTrong §Y£time£3 Tháng§!, mọi Tàu Thân Thiện trong Hệ Sao này nhận:\n- §G+10%§! $MOD_SHIP_HULL_REGEN_ADD_PERC$\n- §G+10%§! $MOD_SHIP_ARMOR_REGEN_ADD_PERC$\n- §G+10%§! $MOD_SHIP_ARMOR_HARDENING_ADD$"
+ paladin_field_repairs_ship_button: "\nTrong §Y£time£3 Tháng§!, mọi Tàu Thân Thiện trong Hệ Sao này nhận:\n- §G+10§! $MOD_SHIP_HULL_REGEN_ADD_PERC$\n- §G+10§! $MOD_SHIP_ARMOR_REGEN_ADD_PERC$\n- §G+15%§! $MOD_SHIP_ARMOR_HARDENING_ADD$"
  paladin_field_repairs_activity_key: "$paladin_field_repairs$"
  paladin_field_repairs_menu_title: "$paladin_field_repairs$"
  paladin_field_repairs_progress_activity_key: "$paladin_field_repairs$"

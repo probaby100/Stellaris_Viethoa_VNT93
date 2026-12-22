@@ -11,11 +11,11 @@
 
  ### Veteran Classes
  veteran_class:0 "Lớp Cựu binh"
- general_subclass:2 "£general£§v$veteran_class$§!"
- commander_subclass: "£commander£§v$veteran_class$§!"
- governor_subclass:2 "£official£§v$veteran_class$§!"
- official_subclass: "£official£§v$veteran_class$§!"
- scientist_subclass:2 "£scientist£§v$veteran_class$§!"
+ general_subclass:2 "£general£ §v$veteran_class$§!"
+ commander_subclass: "£commander£ §v$veteran_class$§!"
+ governor_subclass:2 "£official£ §v$veteran_class$§!"
+ official_subclass: "£official£ §v$veteran_class$§!"
+ scientist_subclass:2 "£scientist£ §v$veteran_class$§!"
  councilor_subclass_base:0 "[Root.GetClass]"
 
  councilor_subclass_commander: "$commander_subclass$ (£council£)"
@@ -27,7 +27,8 @@
 
  admiral_subclass_tt: "§GMột Lãnh đạo Cựu binh chuyên Chỉ huy Hạm đội§!"
  general_subclass_tt: "§GMột Lãnh đạo Cựu binh chuyên Chỉ huy Quân đội§!"
- delegate_subclass_tt: "§GMột Lãnh đạo Cựu binh đại diện cho quốc gia chúng ta trong các Liên bang và [GetGalCommunityOrGalImperium]§!"
+ delegate_subclass_base_tt: "§GLớp Cựu binh chuyên về các Liên bang và [GetGalCommunityOrGalImperium]§!"
+ delegate_subclass_tt: "[GetDelegateSubclassSubtitle]"
  explorer_subclass_tt:0 "§GMột Lãnh đạo Cựu binh chuyên Khám phá và Khảo sát§!"
  scholar_subclass_tt: "§GMột Lãnh đạo Cựu binh chuyên Khảo sát Dị thường và Khai quật Khảo cổ học§!"
  governor_subclass_tt: "§GMột Lãnh đạo Cựu binh chuyên về các kỹ năng Thống đốc§!"
@@ -58,7 +59,7 @@
  subclass_commander_governor_machine_desc: "$subclass_commander_governor_desc$"
 
  subclass_commander_councilor:0 "Chiến lược gia"
- subclass_commander_councilor_desc:0 "Chiến lược gia có cái nhìn tổng quan ưu việt. Hơn là chiến đấu ở tiền tuyến, họ giỏi hơn trong việc duy trì sự đoàn kết của toàn quân và vạch ra các kế hoạch chiến tranh quy mô thiên hà."
+ subclass_commander_councilor_desc:0 "Chiến lược gia chú trọng vào bức tranh toàn cảnh. Thay vì trực tiếp chỉ huy ngoài tiền tuyến, họ ưu tiên giữ vững sự gắn kết trong quân đội và vạch ra các kế hoạch chiến tranh quy mô thiên hà."
  subclass_commander_councilor_hive:0 "$subclass_commander_councilor$"
  subclass_commander_councilor_hive_desc:0 "$subclass_commander_councilor_desc$"
  subclass_commander_councilor_machine:0 "$subclass_commander_councilor$"
@@ -97,9 +98,9 @@
  subclass_scientist_explorer:0 "Người Khám phá"
  subclass_scientist_explorer_desc:1 "Khám phá các hành tinh mới, đăng ký các loài mới, chạm trán với các nền văn minh mới: Lãnh đạo này là người thực hành phương châm này."
  subclass_scientist_explorer_hive:0 "Người Khám phá"
- subclass_scientist_explorer_hive_desc:1 "Khám phá các hành tinh mới, đăng ký các loài mới, chạm trán với các nền văn minh mới: Đây là động lực thúc đẩy chủ đạo của [owner.GetIndividualName] dũng cảm này."
+ subclass_scientist_explorer_hive_desc:1 "Khám phá những thế giới chưa biết, lập danh mục các loài mới và chạm trán những nền văn minh mới: đó là xung lực dẫn dắt [owner.GetIndividualName] dũng cảm này."
  subclass_scientist_explorer_machine:0 "Người Khám phá"
- subclass_scientist_explorer_machine_desc:1 "Khám phá các hành tinh mới, đăng ký các loài mới, chạm trán với các nền văn minh mới: Đây là động lực thúc đẩy chủ đạo của đơn vị dũng cảm này."
+ subclass_scientist_explorer_machine_desc:1 "Khám phá những thế giới chưa biết, lập danh mục các loài mới và chạm trán những nền văn minh mới: đó là chương trình dẫn dắt đơn vị dũng cảm này."
 
  subclass_scientist_scholar: "Học giả Tiền phong"
  subclass_scientist_scholar_desc: "Thiên hà đầy rẫy những bí ẩn chưa được biết đến, và Học giả Tiền phong chính là người đến để vén bức màn bí ẩn của chúng. Những nhà nghiên cứu mang tinh thần phiêu lưu này chuyên khai quật các Di tích, khảo sát các Dị thường và các bí mật khác."
@@ -158,15 +159,15 @@
  leader_trait_speed_chaser_desc: "Cuộc đời của Lãnh đạo này mãnh liệt và ngắn ngủi như pháo hoa, đốt cháy bản thân để soi đường cho thế hệ sau tiến bước."
 
  leader_trait_destructive: "Kẻ Hủy diệt Thiết bị"
- leader_trait_destructive_desc: "Lãnh đạo này thiếu sự cẩn thận đối với du hành vũ trụ và máy móc, dẫn đến việc cần phải sửa chữa thường xuyên và bảo trì liên tục để hoạt động bình thường."
+ leader_trait_destructive_desc: "Lãnh đạo này lơ là việc bảo dưỡng phi thuyền và máy móc, khiến chúng phải sửa chữa thường xuyên và bảo trì liên tục để duy trì hoạt động."
 
  leader_trait_collective_wisdom:1 "Tỉ mỉ Chu đáo"
  leader_trait_collective_wisdom_desc:2 "Học giả tỉ mỉ này tiến triển công việc chậm chạp, nhưng có thể tạo ra một lượng lớn kết quả nghiên cứu."
- leader_trait_collective_wisdom_effect:2 "Trong quá trình khai quật các Di tích Khảo cổ học nhận được §G+$@trait_collective_wisdom_soc_amt|0$§!$mod_leader_scientists_society_research_produces_add$"
- leader_trait_collective_wisdom_ancrel_effect:1 "Trong quá trình khai quật các Di tích Khảo cổ học nhận được §G+$@trait_collective_wisdom_soc_amt|0$§!$mod_leader_scientists_society_research_produces_add$ và §G+$@trait_collective_wisdom_ma_amt|0$§!£minor_artifacts£$MINOR_ARTIFACTS$"
+ leader_trait_collective_wisdom_effect:2 "Trong quá trình khai quật các Di tích Khảo cổ học nhận được §G+$@trait_collective_wisdom_soc_amt|0$§! $mod_leader_scientists_society_research_produces_add$"
+ leader_trait_collective_wisdom_ancrel_effect:1 "Trong quá trình khai quật các Di tích Khảo cổ học nhận được §G+$@trait_collective_wisdom_soc_amt|0$§! $mod_leader_scientists_society_research_produces_add$ và §G+$@trait_collective_wisdom_ma_amt|0$§! £minor_artifacts£ $MINOR_ARTIFACTS$"
  leader_trait_collective_wisdom_2:0 "$leader_trait_collective_wisdom$ II"
  leader_trait_collective_wisdom_2_desc:0 "$leader_trait_collective_wisdom_desc$"
- leader_trait_collective_wisdom_2_effect:1 "Khi khai quật Di tích +20£society£§Y$society_research$§!."
+ leader_trait_collective_wisdom_2_effect:1 "Khi khai quật Di tích +20 £society£ §Y$society_research$§!."
 
  leader_trait_observant: "Quan sát Nhạy bén"
  leader_trait_observant_desc:2 "Một bộ máy quét mạnh mẽ tự chế, có thể cho phép Lãnh đạo này nhìn xa hơn, lập kế hoạch xa hơn."
@@ -182,9 +183,9 @@
 
  leader_trait_resolution_category_focus_favor_intro: "Khi bạn ủng hộ một Nghị quyết thuộc danh mục này:\n$tt$"
  leader_trait_resolution_category_focus_favor_outro: "Tỉ lệ nhận được 1 §YỦng hộ Ngoại giao§! từ người đề xuất:"
- leader_trait_resolution_category_focus_1_favor_tt: "$leader_trait_resolution_category_focus_favor_intro$$leader_trait_resolution_category_focus_favor_outro$§G+$@resolution_focus_amt_1|0$%§!"
- leader_trait_resolution_category_focus_2_favor_tt: "$leader_trait_resolution_category_focus_favor_intro$$leader_trait_resolution_category_focus_favor_outro$§G+$@resolution_focus_amt_2|0$%§!"
- leader_trait_resolution_category_focus_3_favor_tt: "$leader_trait_resolution_category_focus_favor_intro$$leader_trait_resolution_category_focus_favor_outro$§G+$@resolution_focus_amt_3|0$%§!"
+ leader_trait_resolution_category_focus_1_favor_tt: "$leader_trait_resolution_category_focus_favor_intro$$leader_trait_resolution_category_focus_favor_outro$ §G+$@resolution_focus_amt_1|0$%§!"
+ leader_trait_resolution_category_focus_2_favor_tt: "$leader_trait_resolution_category_focus_favor_intro$$leader_trait_resolution_category_focus_favor_outro$ §G+$@resolution_focus_amt_2|0$%§!"
+ leader_trait_resolution_category_focus_3_favor_tt: "$leader_trait_resolution_category_focus_favor_intro$$leader_trait_resolution_category_focus_favor_outro$ §G+$@resolution_focus_amt_3|0$%§!"
 
  leader_trait_resolution_category_commerce_focus: "Chuyên môn: Thương mại Thiên hà"
  leader_trait_resolution_category_commerce_focus_desc: "Đại diện này tỏ ra đặc biệt quan tâm đến tất cả các vấn đề liên quan đến thương mại giữa các vì sao."
@@ -196,8 +197,8 @@
  leader_trait_resolution_category_politics_traditions_focus_desc: "Đại diện này tỏ ra đặc biệt quan tâm đến tất cả các vấn đề liên quan đến truyền thống chính trị."
  leader_trait_resolution_category_politics_traditions_focus_tt: "$GALCOM_EFFECTS_TXT$$TABBED_NEW_LINE$—Trọng số bỏ phiếu của Nghị quyết §YTruyền thống Quyền thuật§!:"
  leader_trait_resolution_category_politics_traditions_focus_1_tt: "$leader_trait_resolution_category_politics_traditions_focus_tt$§G+5%§!\n$leader_trait_resolution_category_focus_1_favor_tt$"
- leader_trait_resolution_category_politics_traditions_focus_2_tt: "$leader_trait_resolution_category_politics_traditions_focus_tt$§G+15%§!\n$leader_trait_resolution_category_focus_2_favor_tt$"
- leader_trait_resolution_category_politics_traditions_focus_3_tt: "$leader_trait_resolution_category_politics_traditions_focus_tt$§G+25%§!\n$leader_trait_resolution_category_focus_3_favor_tt$"
+ leader_trait_resolution_category_politics_traditions_focus_2_tt: "$leader_trait_resolution_category_politics_traditions_focus_tt$ §G+15%§!\n$leader_trait_resolution_category_focus_2_favor_tt$"
+ leader_trait_resolution_category_politics_traditions_focus_3_tt: "$leader_trait_resolution_category_politics_traditions_focus_tt$ §G+25%§!\n$leader_trait_resolution_category_focus_3_favor_tt$"
 
  leader_trait_resolution_category_greatergood_focus: "Chuyên môn: Thượng Thiện Đạo"
  leader_trait_resolution_category_greatergood_focus_desc: "Đại diện này tỏ ra đặc biệt quan tâm đến tất cả các vấn đề liên quan đến Thượng Thiện Đạo."
@@ -236,12 +237,12 @@
  leader_trait_resolution_category_sanctions_focus_desc: "Đại diện này tỏ ra đặc biệt quan tâm đến tất cả các vấn đề liên quan đến các biện pháp trừng phạt giữa các vì sao."
  leader_trait_resolution_category_sanctions_focus_tt: "$GALCOM_EFFECTS_TXT$$TABBED_NEW_LINE$—Trọng số bỏ phiếu của Nghị quyết §YTrừng phạt Liên tinh tú§!:"
  leader_trait_resolution_category_sanctions_focus_1_tt: "$leader_trait_resolution_category_sanctions_focus_tt$§G+100%§!\n$leader_trait_resolution_category_focus_1_favor_tt$"
- leader_trait_resolution_category_sanctions_focus_2_tt: "$leader_trait_resolution_category_sanctions_focus_tt$§G+200%§!\n$leader_trait_resolution_category_focus_2_favor_tt$"
- leader_trait_resolution_category_sanctions_focus_3_tt: "$leader_trait_resolution_category_sanctions_focus_tt$§G+500%§!\n$leader_trait_resolution_category_focus_3_favor_tt$"
+ leader_trait_resolution_category_sanctions_focus_2_tt: "$leader_trait_resolution_category_sanctions_focus_tt$ §G+200%§!\n$leader_trait_resolution_category_focus_2_favor_tt$"
+ leader_trait_resolution_category_sanctions_focus_3_tt: "$leader_trait_resolution_category_sanctions_focus_tt$ §G+500%§!\n$leader_trait_resolution_category_focus_3_favor_tt$"
 
  leader_trait_supporting_voter: "Hỗ trợ Lẫn nhau"
  leader_trait_supporting_voter_desc: "Lãnh đạo này luôn khao khát được nhiệt liệt hoan nghênh thành công của người khác."
- leader_trait_supporting_voter_tt: "£diplo_weight£§Y[GetGalCommunityOrGalImperium]§!§EHiệu ứng§!: $TABBED_NEW_LINE$—Khi ủng hộ Nghị quyết được thông qua, nhận được 1 §YỦng hộ Ngoại giao§! và 5 §YĐộ tin cậy§! từ quốc gia đề xuất"
+ leader_trait_supporting_voter_tt: "£diplo_weight£ §Y[GetGalCommunityOrGalImperium]§!§EHiệu ứng§!: $TABBED_NEW_LINE$—Khi ủng hộ Nghị quyết được thông qua, nhận được 1 §YỦng hộ Ngoại giao§! và 5 §YĐộ tin cậy§! từ quốc gia đề xuất"
 
  MESSAGE_SUPPORTING_VOTER: "Nhận được Ủng hộ Ngoại giao"
  MESSAGE_FAVOR_SUPPORTING_VOTER_DESC: "Nhờ kỹ năng của $LEADER$ của chúng ta, chúng ta đã giành được một Ủng hộ Ngoại giao và 5 Độ tin cậy của $WHO|Y$."
@@ -251,30 +252,30 @@
  leader_trait_diplo_weight_desc: "Cách cư xử của Lãnh đạo này có một... thứ gì đó đặc biệt có thể giành được sự tôn trọng. Khi đại diện này phát biểu, mọi người sẽ dừng lại để lắng nghe."
 
  leader_trait_federal_negotiator: "Tình Bằng hữu"
- leader_trait_federal_negotiator_desc: "Lãnh đạo này vững tin vào sức mạnh đoàn kết của Liên bang. Sự cống hiến của [Root.GetHisHer] là nguồn cảm hứng cho tất cả chúng ta."
+ leader_trait_federal_negotiator_desc: "Lãnh đạo này vững tin vào sức mạnh đoàn kết của những lý tưởng chung. Sự cống hiến của [Root.GetHisHer] là nguồn cảm hứng cho tất cả chúng ta."
 
  leader_trait_federal_greeter: "Lòng Nhiệt thành"
- leader_trait_federal_greeter_desc: "Đại diện Đế chế này có thể nhanh chóng hòa nhập với các thành viên mới của Liên bang, biết cách làm cho họ cảm thấy ấm áp như ở nhà."
+ leader_trait_federal_greeter_desc: "Lãnh đạo này luôn nhanh chóng chào đón những thành viên mới và biết cách khiến họ cảm thấy mình là một phần của tập thể."
 
  leader_trait_federal_sweet_talker: "Chuyển Thù thành Bạn"
- leader_trait_federal_sweet_talker_desc: "Chúng ta có thể có những niềm tin khác nhau, nhưng chúng ta có cùng một mục tiêu, cùng một Liên bang, cùng một giấc mơ. Chỉ có đoàn kết mới có thể làm chúng ta tràn đầy sức mạnh."
+ leader_trait_federal_sweet_talker_desc: "Chúng ta có thể có những niềm tin khác nhau, nhưng chúng ta có cùng một mục tiêu, cùng một tương lai, cùng một giấc mơ. Xung đột chỉ khiến chúng ta suy yếu."
 
  leader_trait_federal_joint_navy: "Diễn tập Huấn luyện Chung"
  leader_trait_federal_joint_navy_desc: "Đoàn kết là sức mạnh. Đôi khi câu nói này chỉ mang ý nghĩa tượng trưng, nhưng đôi khi nó có nghĩa là chúng ta có thể có một hạm đội lớn hơn."
 
  leader_trait_ambassador_ear_to_the_ground: "Tai mắt Khắp nơi"
- leader_trait_ambassador_ear_to_the_ground_desc: "Mắt, [root.species.GetEarNamePlural] và các cơ quan cảm giác khác của Lãnh đạo này không chỉ nhiều như những gì bạn thấy, chúng lan tràn khắp vũ trụ."
+ leader_trait_ambassador_ear_to_the_ground_desc: "Lãnh đạo này có mắt ở khắp mọi nơi. Thêm cả [root.species.GetEarNamePlural]. Và đủ loại cơ quan cảm giác khác nữa."
  leader_trait_ambassador_ear_to_the_ground_machine: "$leader_trait_ambassador_ear_to_the_ground$"
- leader_trait_ambassador_ear_to_the_ground_machine_desc: "Camera, micro và các cảm biến khác của Lãnh đạo này không chỉ nhiều như những gì bạn thấy, chúng lan tràn khắp vũ trụ."
+ leader_trait_ambassador_ear_to_the_ground_machine_desc: "Lãnh đạo này có camera ở khắp mọi nơi. Thêm cả micro. Và đủ loại cảm biến khác nữa."
 
  leader_trait_ambassador_whisper_networks: "Tài Ăn nói Khéo léo"
- leader_trait_ambassador_whisper_networks_desc: "Quan chức hành chính này giả vờ là người hay nói chuyện, giỏi thiết lập liên lạc với những nhà lãnh đạo quốc gia không kín miệng."
+ leader_trait_ambassador_whisper_networks_desc: "Giả vờ ưa chuyện tầm phào, vị quan chức này là bậc thầy kết giao với những nhà lãnh đạo cấp cao hay lỡ lời."
 
  leader_trait_ambassador_bully: "Thêm Dầu vào Lửa"
  leader_trait_ambassador_bully_desc: "Lòng oán hận là một động lực mạnh mẽ. Lãnh đạo này thành thạo trong việc kêu gọi người khác biến những lời phàn nàn cay đắng thành hành động thực tế."
 
  leader_trait_ambassador_favor_maker: "Tùy Cơ Ứng biến"
- leader_trait_ambassador_favor_maker_desc: "Đặc phái viên Ngoại giao xảo quyệt này có thể biến mọi sai sót nhỏ mà anh ta nhận thấy thành tài liệu tống tiền."
+ leader_trait_ambassador_favor_maker_desc: "Đặc phái viên xảo quyệt này rất giỏi biến mọi sơ hở dù nhỏ nhặt nhất thành bằng chứng tống tiền."
  leader_trait_ambassador_favor_maker_effect: "$EMPIRE_EFFECTS_TXT$$TABBED_NEW_LINE$—Đặc phái viên §YCải thiện Quan hệ§! có §G0.25%§! xác suất nhận được một §YỦng hộ Ngoại giao§! mỗi tháng."
  leader_trait_ambassador_favor_maker_2_effect: "$EMPIRE_EFFECTS_TXT$$TABBED_NEW_LINE$—Đặc phái viên §YCải thiện Quan hệ§! có §G0.50%§! xác suất nhận được một §YỦng hộ Ngoại giao§! mỗi tháng."
  leader_trait_ambassador_favor_maker_3_effect: "$EMPIRE_EFFECTS_TXT$$TABBED_NEW_LINE$—Đặc phái viên §YCải thiện Quan hệ§! có §G1%§! xác suất nhận được một §YỦng hộ Ngoại giao§! mỗi tháng."
@@ -283,7 +284,7 @@
  leader_trait_ambassador_pact_keeper_desc: "Nghi thức thanh lịch giúp Lãnh đạo này giành được các điều kiện thuận lợi trong quá trình đàm phán các thỏa thuận ngoại giao."
 
  leader_trait_ambassador_commercial_pact_focus: "Tinh thần Doanh nghiệp"
- leader_trait_ambassador_commercial_pact_focus_desc: "Thị trường không phải là chiến trường. Chỉ có sự hợp tác toàn diện mới có thể đạt được lợi ích chung và đôi bên cùng có lợi."
+ leader_trait_ambassador_commercial_pact_focus_desc: "Thị trường không phải chiến trường, mà là một bữa tiệc. Cùng hợp tác, tất cả chúng ta đều có thể kiếm lời."
 
  leader_trait_ambassador_research_pact_focus: "Trao đổi Nghiên cứu"
  leader_trait_ambassador_research_pact_focus_desc: "Chia sẻ kiến thức, trao đổi quan điểm, phối hợp nghiên cứu, cùng nhau tạo ra tương lai."
@@ -298,9 +299,9 @@
  leader_trait_academic_minor_artifacts_expert: "Học giả Cổ vật"
  leader_trait_academic_minor_artifacts_expert_desc: "Những gì có thể là đống sắt vụn trong mắt một số người cũng là một báu vật vô giá trong mắt Học giả Tiền phong này. Lãnh đạo tỉ mỉ này sẽ không bao giờ rời khỏi địa điểm khai quật khảo cổ học cho đến khi mọi mảnh vỡ được hiểu rõ hoàn toàn."
  leader_trait_academic_minor_artifacts_expert_tt_intro: "Cơ hội tìm thấy các mỏ $r_minor_artifacts$ khi khai quật các Di tích Khảo cổ học:"
- leader_trait_academic_minor_artifacts_expert_tt: "$leader_trait_academic_minor_artifacts_expert_tt_intro$§G+$@minor_artifacts_expert_amt_1|0$%§!"
- leader_trait_academic_minor_artifacts_expert_2_tt: "$leader_trait_academic_minor_artifacts_expert_tt_intro$§G+$@minor_artifacts_expert_amt_2|0$%§!"
- leader_trait_academic_minor_artifacts_expert_3_tt: "$leader_trait_academic_minor_artifacts_expert_tt_intro$§G+$@minor_artifacts_expert_amt_3|0$%§!"
+ leader_trait_academic_minor_artifacts_expert_tt: "$leader_trait_academic_minor_artifacts_expert_tt_intro$ §G+$@minor_artifacts_expert_amt_1|0$%§!"
+ leader_trait_academic_minor_artifacts_expert_2_tt: "$leader_trait_academic_minor_artifacts_expert_tt_intro$ §G+$@minor_artifacts_expert_amt_2|0$%§!"
+ leader_trait_academic_minor_artifacts_expert_3_tt: "$leader_trait_academic_minor_artifacts_expert_tt_intro$ §G+$@minor_artifacts_expert_amt_3|0$%§!"
 
  leader_trait_academic_dig_site_expert: "Chuyên gia Khai quật"
  leader_trait_academic_dig_site_expert_desc: "Lãnh đạo này đích thân thực hành lao động tay chân, vô cùng thích thú quá trình khảo sát thực địa."

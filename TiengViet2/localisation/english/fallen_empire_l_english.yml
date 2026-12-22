@@ -30,7 +30,7 @@
  tech_fe_fortress_2: "$building_fe_stronghold$"
  tech_fe_fortress_2_desc: "$building_fe_stronghold_desc$"
  tech_fe_administration_1: "Quy trình Hành chính Phân nhánh"
- tech_fe_administration_1_desc: "Nhu cầu hành chính của chúng ta cũng sẽ mở rộng tương ứng khi trình độ làm chủ công nghệ tiên tiến không ngừng phát triển. Chúng ta phải đáp ứng một cách thuần thục các đòi hỏi từ đế chế đang ngày một lớn mạnh."
+ tech_fe_administration_1_desc: "Nhu cầu hành chính của chúng ta cũng sẽ tăng theo khi trình độ làm chủ công nghệ cao ngày một phát triển. Chúng ta phải đáp ứng thành thạo mọi đòi hỏi từ một đế chế đang lớn mạnh."
  tech_fe_administration_2: "Quy trình Hành chính Lượng tử"
  tech_fe_administration_2_desc: "Công nghệ của chúng ta giờ đây vượt xa mọi yêu cầu hành chính. Toàn bộ tri thức chuyên môn cần thiết để cai quản liền mạch một đế chế thiên hà đã hoàn toàn nằm chắc trong tay chúng ta."
  tech_fe_assembly_1: "$building_fe_assembly_1$"
@@ -85,7 +85,7 @@
  building_affluence_emporium: "Thương Điếm Phồn Vinh"
  building_affluence_emporium_desc: "Trung tâm này dự đoán và thỏa mãn mọi khao khát vật chất nhờ vào thuật toán thu mua tiên tiến, mang lại sự mãn nguyện ngay trước cả khi người dân kịp nhận ra ham muốn của mình."
  building_affluence_center:0 "Trung Tâm Phồn Vinh"
- building_affluence_center_desc:0 "Trung tâm này hiện thực hóa những ham muốn kỳ quặc nhất một cách dễ dàng chỉ trong chớp mắt."
+ building_affluence_center_desc:0 "Trung tâm này dễ dàng hiện thực hóa cả những ham muốn kỳ quặc nhất chỉ trong chớp mắt."
  building_nourishment_complex: "Khu Phức Hợp Dưỡng Chất"
  building_nourishment_complex_desc: "Công nghệ tái tạo vật chất nhanh chóng tạo ra các phong vị mới lạ theo từng mệnh lệnh."
  building_nourishment_center:0 "Trung Tâm Dưỡng Chất"
@@ -114,7 +114,7 @@
  building_master_archive:0 "Đại Kho Lưu Trữ"
  building_master_archive_desc:0 "Kho lưu trữ này chứa đựng tri thức trải qua nhiều kỷ nguyên thiên hà, tuy nhiên khả năng vận hành hệ thống truy xuất bí truyền của nó đã bị thất truyền. Những mảnh dữ liệu chắp vá trích xuất được cũng đã chứng tỏ giá trị vô giá."
  building_empyrean_shrine:0 "Đền Thờ Thiên Cung Phân Pha"
- building_empyrean_shrine_desc:0 "Được sử dụng chuyên biệt để giao tiếp với các linh thể của Tấm Màn Tâm Linh (The Shroud), ngôi đền này chỉ hiện diện một phần trong chiều không gian của chúng ta."
+ building_empyrean_shrine_desc:0 "Được xây dựng riêng để giao tiếp với các linh thể trong Tấm Màn Tâm Linh, ngôi đền này chỉ hiện diện một phần trong chiều không gian của chúng ta."
  building_ancient_cryo_chamber:0 "Gian Ngủ Đông Cổ Đại"
  building_ancient_cryo_chamber_desc:2 "Hàng nối hàng các khoang ngủ đông xếp dọc theo kiến trúc đồ sộ này, chứa đựng thi hài đã tiêu tan từ lâu của hàng tỷ mẫu vật sinh vật ngoài hành tinh bị đông lạnh từ thuở xa xưa."
 
@@ -137,7 +137,7 @@
  building_fe_temple_2_desc: "Việc ứng dụng công nghệ siêu hình vào các bài giảng tâm linh khuếch đại sự cộng hưởng tinh thần. Quần thể khổng lồ này giúp các tín đồ kết nối mật thiết với bản thể thiêng liêng ở quy mô toàn hệ sao."
 
  building_fe_assembly_1: "Đầu Mối Chế Tạo Robot"
- building_fe_assembly_1_desc: "Một tổ hợp lắp ráp tiên phong được vận hành bởi các chuyên gia Chế tạo Robot bậc thầy; cơ sở này vượt qua mọi ranh giới thông thường, hiện thực hóa một cách tỉ mỉ những đỉnh cao đổi mới robot."
+ building_fe_assembly_1_desc: "Một tổ hợp lắp ráp tiên phong do các chuyên gia Chế tạo Robot bậc thầy vận hành; cơ sở này vượt xa mọi chuẩn mực thông thường, hiện thực hóa tỉ mỉ những đỉnh cao đổi mới về robot."
  building_fe_assembly_2: "Trung Tâm Sản Xuất Robot Lượng Tử"
  building_fe_assembly_2_desc: "Là một kỳ quan của ngành kỹ thuật, dây chuyền lắp ráp lượng tử của cơ sở này sử dụng các bộ chuyển đổi vướng víu để chế tác các bộ phận máy móc đến từng chi tiết tinh vi nhất. Không một nguyên tử nào bị đặt sai chỗ."
 
@@ -157,7 +157,7 @@
  building_fe_market_2_desc: "Ngự trị tối cao trong nền kinh tế thiên hà, những ngọn tháp khổng lồ của khu thương mại này có thể nhìn thấy rõ từ quỹ đạo không gian."
 
  building_fe_silo_1: "Kho Không Gian Thu Hẹp"
- building_fe_silo_1_desc: "Kho này tác động lên một phần của không gian phụ nơi khoảng cách giữa các phân tử được thu nhỏ, từ đó thu nhỏ kích thước của bất kỳ vật thể nào được lưu trữ tại đây một cách hiệu quả. Sinh vật sống bị cấm tuyệt đối bước vào."
+ building_fe_silo_1_desc: "Kho này tác động vào một phần không gian con khiến khoảng cách giữa các phân tử co lại, giúp thu nhỏ hiệu quả kích thước của mọi vật thể lưu trữ bên trong. Sinh vật sống bị cấm tuyệt đối không được bước vào."
  building_fe_silo_2: "Kho Đa Chiều Không Gian"
  building_fe_silo_2_desc: "Bằng cách tạo ra một chiều không gian túi cục bộ, chúng ta có thể chứa lượng tài nguyên gần như vô tận."
 
@@ -230,7 +230,7 @@
 
  job_fe_acolyte_artisan:0 "Thị Giả Xưởng Đúc"
  job_fe_acolyte_artisan_plural:0 "Thị Giả Xưởng Đúc"
- job_fe_acolyte_artisan_desc:0 "Và thế là Aznakha nói với các thị giả: 'Hãy đi tới những xưởng đúc, và dùng đôi tay thủ công của các ngươi để nhào nặn nên tương lai mà các ngươi kiếm tìm'."
+ job_fe_acolyte_artisan_desc:0 "Và thế là Aznakha phán với các thị giả: 'Hãy bước vào xưởng chế tác, và dùng tay nghề của các con mà nhào nặn nên tương lai các con tìm kiếm'."
  job_fe_acolyte_artisan_effect_desc:0 "£job_fe_acolyte_artisan£ $job_fe_acolyte_artisan_plural$ sản xuất £consumer_goods£ §Y$consumer_goods$§!"
  mod_job_fe_acolyte_artisan_add:0 "Nghề $job_fe_acolyte_artisan$"
 

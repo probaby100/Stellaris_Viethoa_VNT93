@@ -308,7 +308,7 @@
  cyber.205.name: "Dự Án Thí Điểm" # Stage 2 - Start event
  cyber.205.desc.shared: "Đã đến lúc triển khai các dự án thí điểm quy mô rộng hơn. Những dự án này đòi hỏi sự hỗ trợ liên tục và sẽ chỉ khả dụng trên các hành tinh có một $building_augmentation_center$, nhưng những bài học thu được sẽ mang lại lợi ích năng suất ngay lập tức."
  cyber.205.desc.gov: "Các cuộc thử nghiệm quy mô nhỏ do những dự án nghiên cứu được chính quyền tài trợ đã xác nhận rằng các cải tạo cơ giới giúp nâng cao năng suất.\n\n$cyber.205.desc.shared$"
- cyber.205.desc.cor: "Các cuộc thử nghiệm quy mô nhỏ được tiến hành trên các nhóm tình nguyện viên trọng điểm đã xác nhận rằng các cải tạo cơ giới giúp nâng cao năng suất.\n\n$cyber.205.desc.shared$"
+ cyber.205.desc.cor: "Các thử nghiệm quy mô nhỏ trên các nhóm tình nguyện viên trọng điểm đã xác nhận rằng cấy ghép cơ thể máy giúp nâng cao năng suất.\n\n$cyber.205.desc.shared$"
  cyber.205.desc.ind: "Báo cáo từ những người tự độ cơ thể đã xác nhận rằng các cải tạo cơ giới giúp nâng cao năng suất.\n\n$cyber.205.desc.shared$"
  cyber.205.a: "Cường hóa giới tinh hoa."
  cyber.205.a.tt: "£building£ ['building:building_augmentation_center',$building_augmentation_center_plural$] giờ đây cung cấp:\n$t$- $mod_cyborg_ruler_bonus_workforce_mult$: §G+$@cyber_focus_ruler_workforce|0%$§!"
@@ -349,7 +349,7 @@
 # CYBERIZATION STAGE 3
  cyber.300.name: "Triển Khai Quy Mô Lớn" # Stage 3 - Start event
  cyber.300.desc: "Trên khắp lãnh thổ của chúng ta, tại mọi trung tâm đô thị lớn, chúng ta đã dự trữ các thiết bị cấy ghép cơ học cho toàn thể người dân [Owner.Species.GetName]. Được thiết kế bởi các $job_augmentor_plural$ của chúng ta, những thiết bị này hứa hẹn sẽ tăng cường mạnh mẽ thể xác sinh học của chúng ta.\n\nNgày ấy cuối cùng đã đến để rũ bỏ quá khứ và đón nhận một tương lai cơ thể máy."
- cyber.300.a: "Tiến hành cơ khí hóa."
+ cyber.300.a: "Cơ khí hóa."
  cyber.300.a.tt: "Lãnh đạo nhận Đặc trưng: §Y$leader_trait_cyborg$§!\nDân số nhận Đặc trưng: ['trait:trait_cybernetic']\n\nTốc độ cải tạo cường hóa phụ thuộc vào phương hướng giải quyết tình huống và số lượng công trình £building£ ['building:building_augmentation_center']."
 
  cyber.305.name: "Những Người Phản Đối Cơ Khí Hóa" # Spiritualists are Cybernetic Objectors
@@ -362,8 +362,8 @@
  cyber.305.a.materialist: "Đức tin chẳng có nghĩa lý gì, chúng ta phải tiến lên."
  cyber.305.a.spiritualist: "Đức tin phải thích ứng."
  cyber.305.a.tt: "$cyberization_standards_full_effect$\n\nNhận Quyền Tiếp Cận Chính Sách: §Y$policy_cyberization_standards$§!\n"
- cyber.305.b: "Thoái thác cấy ghép là một quyền cơ bản."
- cyber.305.b.spiritualist: "Chúng ta tôn trọng sự thiêng liêng của [Owner.Species.GetFleshTypeCyberCreed]."
+ cyber.305.b: "Chúng ta sẽ tìm một giải pháp thỏa hiệp."
+ cyber.305.b.spiritualist: "Tìm kiếm tiếng nói chung."
  cyber.305.b.tt: "$cyberization_standards_limited_effect$\n\nNhận Quyền Tiếp Cận Chính Sách: §Y$policy_cyberization_standards$§!\n"
 
 # Stage 3 Opportunities - Treatment of Non-Cyborgs
@@ -430,11 +430,11 @@
  cyber.425.c.tt: "Thật may là chúng ta đã tuyển dụng những hacker giỏi nhất về dưới trướng CỦA MÌNH."
 
  cyber.430.name: "Cải Tạo Thiếu Tin Cậy" # Independent rival escalation
- cyber.430.desc.demands: "Mặc dù đã trả một khoản tiền chuộc khổng lồ cho các nhóm gây ra vụ vi phạm an ninh, vào đêm muộn hôm qua, cơ sở mã nguồn chính của chúng ta vẫn bị tải lên mọi mạng thông tin công cộng. Vụ rò rỉ này đã khiến các thiết bị cấy ghép trở nên cực kỳ dễ bị tấn công bởi bất kỳ ai có kiến thức lập trình cơ bản.\n\nDư luận đang sôi sục, và cảm giác \"hối hận sau khi mua\" đối với các thiết bị cấy ghép đang tăng vọt."
+ cyber.430.desc.demands: "Mặc dù đã trả một khoản tiền chuộc khổng lồ cho các nhóm đứng sau vụ vi phạm an ninh, vào đêm muộn hôm qua, mã nguồn chính của chúng ta vẫn bị phát tán lên mọi mạng thông tin công cộng. Trước khi rò rỉ, chúng còn tung ra một hình ảnh thô tục chế giễu sự bất lực của chúng ta trong việc ngăn chặn các cuộc tấn công.\n\nDư luận đã trở nên gay gắt, với tình trạng \"hối hận sau khi mua\" đối với các thiết bị cấy ghép cơ thể máy gia tăng rõ rệt."
  cyber.430.desc.protest: "Việc viết lại phần mềm điều khiển cấy ghép đã tốn nhiều thời gian và công sức, đồng thời làm chậm tốc độ sản xuất.\n\nNgười dân ngày càng trở nên phụ thuộc vào các cải tạo mới nhất, và nhiều người đã đổ ra đường để phản đối sự chậm trễ ra mắt sản phẩm."
  cyber.430.a: "Các sản phẩm mới sẽ sớm ra mắt thôi."
  cyber.430.b: "Mặc kệ họ."
- cyber.430.c.demands: "Tiến hành phản công xâm nhập."
+ cyber.430.c.demands: "Bắt đầu phản công mạng."
  cyber.430.c.protest: "Giải tán những người biểu tình."
 
  cyber.21.name: "Dân Số Được Cải Tạo Cường Hóa" # Situation 1 - Last event
@@ -470,13 +470,13 @@
 
 # Cyber Democratic Collectivist
  auth_cyber_democratic_collectivist: "Dân Chủ Mạng Lưới"
- auth_cyber_democratic_collectivist_desc: "Giao diện ý thức cho phép chia sẻ dữ liệu cảm giác, phản ứng cảm xúc và mô hình tư duy theo thời gian thực giữa các cyborg hoàn chỉnh. Như một biện pháp bảo vệ chống lại độ nhạy của các phản ứng ngoại thân mãnh liệt, các tường lửa cảm xúc sẽ lọc bỏ các phản ứng không mong muốn đối với các gói dữ liệu cảm xúc được chia sẻ.\n\nChính quyền dân chủ này tổ chức các cuộc bầu cử định kỳ, nơi mọi công dân đều có thể bỏ phiếu bầu ra người đại diện cho mình."
+ auth_cyber_democratic_collectivist_desc: "Giao diện ý thức cho phép chia sẻ theo thời gian thực dữ liệu giác quan, phản ứng cảm xúc và mô thức tư duy giữa các cyborg hoàn chỉnh. Để bảo vệ trước sự quá tải từ những phản ứng cảm xúc dữ dội truyền từ cơ thể khác, tường lửa cảm xúc sẽ lọc bỏ các phản ứng không mong muốn trong những gói dữ liệu cảm xúc chia sẻ.\n\nChính quyền dân chủ này tổ chức bầu cử định kỳ, nơi mọi công dân đều có thể bỏ phiếu chọn người đại diện cho mình."
  auth_cyber_democratic_collectivist_tt: "$auth_democratic_election_tt$\n£pop£ §HDân số Cyborg§! không bị ảnh hưởng bởi Hạnh Phúc\n£pop£ §HDân số Cyborg§! gia nhập phe phái §YMạng Lưới Liên Kết§!\n$unlock_edict_self_preservation_override$"
  concept_auth_cyber_democratic_collectivist: "$auth_cyber_democratic_collectivist$"
  gov_cyber_democracy_collectivist: "$auth_cyber_democratic_collectivist$"
  gov_cyber_democracy_collectivist_desc: "$auth_cyber_democratic_collectivist_desc$"
  pft_interlink: "Mạng Lưới Liên Kết"
- pft_interlink_desc: "Giao diện ý thức cho phép chia sẻ dữ liệu cảm giác, phản ứng cảm xúc và mô hình tư duy theo thời gian thực giữa các cyborg hoàn chỉnh. Như một biện pháp bảo vệ chống lại độ nhạy của các phản ứng ngoại thân mãnh liệt, các tường lửa cảm xúc sẽ lọc bỏ các phản ứng không mong muốn đối với các gói dữ liệu cảm xúc được chia sẻ."
+ pft_interlink_desc: "Giao diện ý thức cho phép chia sẻ theo thời gian thực dữ liệu giác quan, phản ứng cảm xúc và mô thức tư duy giữa các cyborg hoàn chỉnh. Để bảo vệ trước sự quá tải từ những phản ứng cảm xúc dữ dội truyền từ cơ thể khác, tường lửa cảm xúc sẽ lọc bỏ các phản ứng không mong muốn trong những gói dữ liệu cảm xúc chia sẻ."
  interlink: "$pft_interlink$"
  INTERLINK_NO_DEMANDS: "Ý Thức Kết Nối"
  INTERLINK_NO_DEMANDS_DESC: "Phe phái Mạng Lưới Liên Kết không có yêu sách chính trị. Các dân số cyborg kết nối vào Mạng Lưới tự do chia sẻ kinh nghiệm của họ mà không đòi hỏi bất kỳ sự nhượng bộ chính trị nào."
@@ -548,7 +548,7 @@
  auth_cyber_dictatorial_collectivist_scientist_tt: "$auth_cyber_dictatorial_collectivist_start$$TABBED_NEW_LINE$$auth_cyber_dictatorial_collectivist_official_title$ $auth_cyber_dictatorial_collectivist_official_effects$$TABBED_NEW_LINE$$auth_cyber_dictatorial_collectivist_commander_title$$auth_cyber_dictatorial_collectivist_commander_effects$$TABBED_NEW_LINE$$auth_cyber_dictatorial_collectivist_scientist_title$ - $auth_cyber_dictatorial_collectivist_active$$auth_cyber_dictatorial_collectivist_scientist_effects$$auth_cyber_dictatorial_collectivist_edict$ $auth_cyber_dictatorial_collectivist_base_effects$"
 
  auth_cyber_dictatorial_collectivist_vacant: "$auth_cyber_dictatorial_collectivist$"
- auth_cyber_dictatorial_collectivist_vacant_tt: "$auth_cyber_dictatorial_collectivist_start$$TABBED_NEW_LINE$$auth_cyber_dictatorial_collectivist_official_title$ $auth_cyber_dictatorial_collectivist_official_effects$$TABBED_NEW_LINE$$auth_cyber_dictatorial_collectivist_commander_title$$auth_cyber_dictatorial_collectivist_commander_effects$$TABBED_NEW_LINE$$auth_cyber_dictatorial_collectivist_scientist_title$$auth_cyber_dictatorial_collectivist_scientist_effects$$auth_cyber_dictatorial_collectivist_edict$ $auth_cyber_dictatorial_collectivist_base_effects$"
+ auth_cyber_dictatorial_collectivist_vacant_tt: "$auth_cyber_dictatorial_collectivist_start$ $TABBED_NEW_LINE$$auth_cyber_dictatorial_collectivist_official_title$$auth_cyber_dictatorial_collectivist_official_effects$$TABBED_NEW_LINE$$auth_cyber_dictatorial_collectivist_commander_title$$auth_cyber_dictatorial_collectivist_commander_effects$$TABBED_NEW_LINE$$auth_cyber_dictatorial_collectivist_scientist_title$$auth_cyber_dictatorial_collectivist_scientist_effects$$auth_cyber_dictatorial_collectivist_edict$"
 
  gov_cyber_dictatorial_collectivist: "$auth_cyber_dictatorial_collectivist$"
  gov_cyber_dictatorial_collectivist_desc: "$auth_cyber_dictatorial_collectivist_desc$"
@@ -562,7 +562,7 @@
 
 # Cyber Imperial Individualist
  auth_cyber_imperial_individualist: "Đế Chế Kế Thừa Ký Ức"
- auth_cyber_imperial_individualist_desc: "Kiến thức và ký ức của các triều đại hoàng gia trước đây được lưu trữ trong một thiết bị cấy ghép tinh vi, cho phép mỗi vị hoàng đế kế nhiệm tiếp thu trọn vẹn kinh nghiệm của tiền nhân.\n\nChính thể đế chế này có một người cai trị nắm quyền trọn đời, người này sẽ được kế vị bởi một người thừa kế đã được chỉ định khi qua đời."
+ auth_cyber_imperial_individualist_desc: "Người thừa kế ngai vàng đế chế không chỉ kế thừa ngôi vị mà còn được truyền lại một thiết bị cấy ghép chuyên biệt qua nhiều thế hệ. Thiết bị này chứa kho tàng tri thức vô giá từ các bậc tiền nhân, truyền thụ đủ mọi kinh nghiệm trị quốc. Công nghệ tương tự cũng được sử dụng rộng rãi khắp đế chế ở phiên bản thấp hơn, cho phép những cá nhân khác lưu truyền trải nghiệm của mình cho hậu thế."
  gov_cyber_imperial_individualist: "$auth_cyber_imperial_individualist$"
  gov_cyber_imperial_individualist_desc: "$auth_cyber_imperial_individualist_desc$"
  auth_cyber_imperial_individualist_tt: "$auth_cyber_imperial_tt$\n$create_relic_the_rulerchip$\n$unlock_edict_levied_experience$"
@@ -591,7 +591,7 @@
  auth_cyber_imperial_collectivist_tt: "$auth_cyber_imperial_tt$\n$unlock_building_cyberdome$\n$unlock_edict_neurocasted_spectacles$"
  concept_auth_cyber_imperial_collectivist: "$auth_cyber_imperial_collectivist$"
  building_cyberdome: "Đấu Trường Cơ Giới"
- building_cyberdome_desc: "Tổ chức các môn thể thao cơ giới man rợ với các vận động viên tăng cường để phục vụ giải trí cho công dân đế chế. Các đấu sĩ, vận động viên và chân chạy tăng cường thi thố tranh giành ân sủng của chúng ta cho đến khi thương tích hoặc tử vong."
+ building_cyberdome_desc: "Tổ chức các môn thể thao cơ giới khốc liệt với những vận động viên được cường hóa để giải trí cho công dân đế chế. Các đấu sĩ, vận động viên và chân chạy cường hóa thi đấu tranh giành sự ưu ái của chúng ta cho tới khi hư hại hoặc bỏ mạng."
  unlock_building_cyberdome: "Mở Khóa Công Trình: ['concept_building_cyberdome']"
  building_cyberdome_edict_effects: "$NEW_LINE$$MOD_PLANET_HOUSING_ADD$: §G+5000§!\n$MOD_PLANET_RESETTLEMENT_UNEMPLOYED_DESTINATION_MULT$: §G+25%§!\n$mod_planet_pops_upkeep_mult$: §G-10%§!\nViệc làm $job_cyberdome_duelist$ trên mỗi §Y20§! Dân số: §G+1§!\nViệc làm $job_cyberdome_spectator$ trên mỗi §Y10§! Dân số: §G+1§!"
  building_cyberdome_edict_tt: "Hiệu Ứng Sắc Lệnh $edict_neurocasted_spectacles$:\n$building_cyberdome_edict_effects$"
@@ -628,7 +628,7 @@
 
 # OLIGARCHIC
  edict_battle_royale: "Đấu Sinh Tử"
- edict_battle_royale_desc: "Kích hoạt giao diện định mức được trò chơi hóa để lôi kéo các chuyên gia và công nhân cạnh tranh thăng chức cùng các huy hiệu thành tích. Bản chất của sự cày cuốc không hồi kết sẽ bù trừ một phần sự gia tăng năng suất."
+ edict_battle_royale_desc: "Kích hoạt giao diện chỉ tiêu theo kiểu trò chơi nhằm lôi kéo chuyên gia và công nhân thi đua giành suất thăng chức cùng huy hiệu thành tích. Bản chất của guồng quay làm việc không hồi kết này sẽ làm giảm bớt một phần mức tăng năng suất."
  concept_edict_battle_royale: "$edict_battle_royale$"
  unlock_edict_battle_royale: "$unlock_edict_tt$['concept_edict_battle_royale']"
  edict_stately_acclaim: "Tán Dương Của Nhà Nước"
@@ -687,35 +687,35 @@
  cyber.505.name: "Cú Sốc Tương Lai"
  cyber.505.desc.gov: "Việc cải tạo cường hóa nhân dân chúng ta là một thắng lợi vẻ vang của quy trình sản xuất và ra quyết định được tinh giản. Vô số tiếng nói riêng biệt đã được lắng nghe và những lo ngại của họ đã được giải quyết thỏa đáng. Giờ đây, mỗi một người §Y[root.GetSpeciesAdj]§! đều có cơ hội bình đẳng để hưởng lợi từ những thiết bị cấy ghép thay đổi cuộc đời này.\n\nBước đi hợp lý tiếp theo là xem xét các hệ lụy rộng lớn hơn của công nghệ này. Liệu chúng ta sẽ tận dụng nó cho tiến trình dân chủ hay nâng cao vị thế công nhân thông qua đồng bộ hóa trải nghiệm?"
  cyber.505.desc.cor: "Quy trình cải tạo phối hợp với các tập đoàn đối tác của chúng ta đã hoàn tất thành công mỹ mãn. Các thiết bị cấy ghép đã được chế tạo, phân phối và lắp đặt với hiệu quả đáng kinh ngạc. Nhiều tiếng nói của xã hội §Y[root.GetSpeciesAdj]§! đã được lắng nghe, và những quan ngại chính đáng của họ đã được giải quyết. Chúng ta đã sẵn sàng đối mặt với tương lai bằng một sức sống mới.\n\nChính quyền giờ đây đã sẵn sàng cho bước đi tiếp theo của mình. Chúng ta có thể sử dụng những tiến bộ công nghệ của mình để cải thiện tiến trình dân chủ hoặc đồng bộ hóa cấy ghép phục vụ cho công nhân."
- cyber.505.desc.ind: "Bất chấp những cảnh báo về sự hỗn loạn của thị trường tự do, việc cải tạo cường hóa người dân của chúng ta đã thành công vang dội. Mạng lưới các nhà phân phối và phòng khám độc lập rộng lớn của chúng ta đã làm việc không mệt mỏi để cung cấp các cải tạo cơ thể máy cho mọi người §Y[root.GetSpeciesAdj]§! có nhu cầu. Thể xác sinh học của chúng ta cuối cùng cũng đã theo kịp trí tưởng tượng vô bờ của mình.\n\nGiờ đây, chúng ta phải quyết định bước tiếp theo cho xã hội của mình. Chúng ta có thể tận dụng những đổi mới này để nâng tầm tiến trình dân chủ hay đồng bộ hóa cấy ghép phục vụ cho người lao động?"
+ cyber.505.desc.ind: "Bất chấp đôi chút e ngại từ giới chức chính phủ, mô hình phân phối thiết bị cấy ghép phi tập trung đã phát huy hiệu quả. Các phòng khám và dịch vụ nhỏ mọc lên ở khắp mọi góc phố, cho phép bất kỳ ai cũng có thể tự nâng cấp cơ thể mà không phải đi xa.\n\nChính phủ của chúng ta cũng phải sẵn sàng bước tiếp. Chúng ta có thể tận dụng thiết bị cấy ghép để củng cố tiến trình dân chủ, hoặc dùng chúng để đồng bộ hóa trải nghiệm vì lợi ích chung của toàn xã hội và người lao động."
  cyber.505.a: "Tích hợp công nghệ cơ thể máy vào nền dân chủ."
- cyber.505.a.tt: "Nhận Quyền Tiếp Cận Chính Thể: §Y$auth_cyber_democratic_individualist$§!\n\n$cyber.social_consequences.tt$"
+ cyber.505.a.tt: "Tập trung vào tăng cường hạnh phúc, đoàn kết và tầng lớp chuyên gia."
  cyber.505.b: "Đồng bộ hóa kinh nghiệm lao động của các công nhân."
- cyber.505.b.tt: "Nhận Quyền Tiếp Cận Chính Thể: §Y$auth_cyber_democratic_collectivist$§!\n\n$cyber.social_consequences.tt$"
+ cyber.505.b.tt: "Tập trung vào tăng cường hạnh phúc, sản lượng công nhân và độ ổn định."
 
 # OLIGARCHIC
  cyber.510.name: "Quản Trị Tinh Giản"
  cyber.510.desc.gov: "Sự chuyển biến to lớn này chỉ có thể được thấu hiểu và ban hành bởi tầng lớp thượng lưu của xã hội, kẻo nó sẽ dẫn đến sự hoang mang và bất đồng trong thần dân của chúng ta. Trong khi người §Y[Species.GetNamePlural]§! đang được trang bị các thiết bị cấy ghép cơ thể máy do chính quyền cấp, chúng ta có một cơ hội độc nhất vô nhị để khám phá những tiềm năng chưa được khai thác mà các con chip này mang lại.\n\nLiệu chúng ta nên thúc đẩy một xã hội nơi sự cạnh tranh khốc liệt nâng tầm công nhân lên những tầm cao mới, hay khai thác sức mạnh tính toán nhàn rỗi từ tâm trí của những người đang ngủ?"
- cyber.510.desc.cor: "Sự kết hợp giữa sáng kiến doanh nghiệp và sự phối hợp của chính quyền đã đưa nỗ lực cải tạo cơ thể máy của chúng ta thành công rực rỡ. Toàn bộ người dân giờ đây đã được trang bị các cải tạo tiên tiến, giúp tăng vọt năng suất lao động và mở ra những thị trường tiêu dùng mới rộng lớn.\n\nGiờ đây khi quá trình chuyển đổi đã hoàn tất, các tập đoàn của chúng ta có thể chuyển sự chú ý sang các mục tiêu tham vọng hơn. Liệu chúng ta nên ép xung các chuyên gia để tối đa hóa lợi nhuận của ban lãnh đạo, hay khai thác thời gian ngủ của người dân cho các công việc tính toán?"
- cyber.510.desc.ind: "Bất chấp những do dự ban đầu, các xưởng độ cơ thể và phòng khám độc lập trên khắp các thế giới của chúng ta đã đưa chương trình cải tạo đến đích thành công. Sự đổi mới phi tập trung đã cho phép người dân tự do thích nghi với cuộc sống cơ thể máy theo tốc độ của riêng mình.\n\nGiờ đây, khi xã hội của chúng ta đã được cơ giới hóa vững chắc, chúng ta phải đối mặt với câu hỏi về quản trị trong thời đại mới. Liệu chúng ta nên ép xung các chip sinh học chuyên gia để tăng cường sự nhàn hạ cho giới tinh hoa, hay khai thác tiềm năng trí tuệ của người dân trong lúc ngủ?"
- cyber.510.a: "Ép xung chuyên gia để phục vụ giới tinh hoa."
- cyber.510.a.tt: "Nhận Quyền Tiếp Cận Chính Thể: §Y$auth_cyber_oligarchic_individualist$§!\n\n$cyber.social_consequences.tt$"
+ cyber.510.desc.cor: "Khi các tập đoàn được chính quyền phê chuẩn liên tục cho ra đời những vi chip sinh học ngày càng tân tiến, chúng ta phải quyết định cách tận dụng tốt nhất bước chuyển biến xã hội phi thường này.\n\nLiệu chúng ta nên mô phỏng tự nhiên, nơi chỉ kẻ mạnh nhất sống sót, hay nuôi dưỡng tiềm năng chưa được khai phá của bộ não trong giấc ngủ?"
+ cyber.510.desc.ind: "Dù tốt hay xấu, người dân sẽ được tự do khẳng định mình trong việc chế tạo và phân phối phần cứng cải tạo cơ thể máy, giúp chúng ta rảnh tay nhìn vào bức tranh tổng thể và cân nhắc cách tận dụng tốt nhất bước chuyển biến xã hội bất ngờ này.\n\nLiệu chúng ta nên thúc ép người dân đạt những chỉ tiêu ngày càng cao, hay thay vào đó khiến họ làm việc cho chúng ta ngay trong giấc ngủ?"
+ cyber.510.a: "Để đám nịnh bợ đó cật lực làm việc cho chúng ta."
+ cyber.510.a.tt: "Tập trung vào tăng cường sản xuất nhưng đánh đổi bằng hạnh phúc."
  cyber.510.b: "Khai thác sức lao động trong giấc ngủ của người dân."
- cyber.510.b.tt: "Nhận Quyền Tiếp Cận Chính Thể: §Y$auth_cyber_oligarchic_collectivist$§!\n\n$cyber.social_consequences.tt$"
+ cyber.510.b.tt: "Tập trung vào tận dụng các phe phái để thu thêm tài nguyên."
 
 # DICTATORIAL
  cyber.515.name: "Ánh Mắt Của Nhà Độc Tài"
  cyber.515.desc.gov: "Một vài cơ hội để gia tăng sự ổn định và quyền kiểm soát đã xuất hiện trong chương trình cải tạo của chúng ta. Khi chúng ta sản xuất các thiết bị cấy ghép do chính quyền cấp và cài đặt chúng trên toàn thể người dân, việc bí mật cài đặt các thuật toán để định hướng người dân tới kết quả mong muốn sẽ rất dễ dàng.\n\nChúng ta có thể gia tăng phạm vi giám sát bằng cách thêm các công cụ theo dõi và cửa hậu vào các thiết bị cấy ghép cá nhân, hoặc chúng ta có thể cài đặt mã nguồn cho phép nhân cách rạng ngời của §Y[Ruler.GetTitle]§! gây ảnh hưởng lên quần chúng."
  cyber.515.desc.cor: "Các tập đoàn đối tác của chúng ta đã sẵn sàng sản xuất, phân phối và lắp đặt các thiết bị cấy ghép cơ thể máy trên quy mô toàn xã hội, và bản cập nhật phần sụn sắp tới mang lại cho chúng ta một cơ hội có một không hai.\n\nChúng ta có thể đưa các công cụ giám sát ẩn vào phần cứng cải tạo cá nhân, cho phép chúng ta nhổ tận gốc những cá nhân có vấn đề. Ngoài ra, chúng ta có thể tạo ra chức năng ghi đè nhân cách để khắc sâu ý chí của §Y[Ruler.GetTitle]§! vào quần chúng."
  cyber.515.desc.ind: "Các bệnh viện đa khoa, các cửa hàng đầu ngõ và cộng đồng hacker hiện đã sẵn sàng phân phối và lắp đặt các thiết bị cấy ghép cơ thể máy cho người dân. Nhưng không nhất thiết phải phân cấp toàn bộ quyền lực của chúng ta đối với công nghệ mới mẻ và thú vị này.\n\nChúng ta có thể cung cấp các bản độ cấy ghép tùy chỉnh có ẩn giấu các công cụ giám sát bí mật của riêng mình để theo dõi các cá nhân có vấn đề. Ngoài ra, chúng ta có thể cài đặt các thuật toán ghi đè nhân cách cho phép ý chí của §Y[Ruler.GetTitle]§! dẫn dắt người dân trong tiềm thức hướng tới sự vĩ đại."
- cyber.515.a: "Tăng cường giám sát thông qua chip độc tài."
- cyber.515.a.tt: "Nhận Quyền Tiếp Cận Chính Thể: §Y$auth_cyber_dictatorial_individualist$§!\n\n$cyber.social_consequences.tt$"
- cyber.515.b: "Khắc sâu lòng sùng bái nhà lãnh đạo vào tâm trí người dân."
- cyber.515.b.tt: "Nhận Quyền Tiếp Cận Chính Thể: §Y$auth_cyber_dictatorial_collectivist$§!\n\n$cyber.social_consequences.tt$"
+ cyber.515.a: "Cài ẩn công cụ giám sát vào các thiết bị cấy ghép cá nhân."
+ cyber.515.a.tt: "Tập trung vào ổn định đế chế và giảm tỷ lệ tội phạm."
+ cyber.515.b: "Nghiên cứu cơ chế ghi đè nhân cách."
+ cyber.515.b.tt: "Tập trung vào sản lượng công nhân và tái định cư."
 
 # IMPERIAL
  cyber.520.name: "Vinh Quang Đế Chế"
- cyber.520.desc.gov: "Các phòng khám do triều đình bảo trợ đã triển khai hiệu quả các nguồn lực to lớn để cải tạo thần dân. Các trung tâm cải tạo được chính quyền phê duyệt làm việc ngày đêm không nghỉ để lắp đặt và hướng dẫn người dân cách sử dụng, bảo trì thiết bị cấy ghép một cách chuẩn mực.\n\nCâu hỏi đặt ra là giá trị thực sự của thiết bị cấy ghép nên tập trung vào việc nâng cao khả năng lãnh đạo vốn đã đáng nể của chúng ta, hay đóng vai trò như một phương tiện giải trí và phân tán sự chú ý cho thần dân.\n\nViệc chế tạo các thiết bị cấy ghép chất lượng cao nhất cho hoàng tộc có thể cho phép bộ máy lãnh đạo lưu giữ tri thức qua nhiều thế hệ, mang lại sự ổn định khôn lường. Hoặc đế chế có thể nâng tầm vị thế thủ đô, cho phép các vận động viên tăng cường cơ thể máy tham gia vào các sự kiện thể thao đẫm máu tột bậc."
+ cyber.520.desc.gov: "Chính quyền đã huy động nguồn lực khổng lồ để cường hóa dân chúng một cách hiệu quả. Các trung tâm cường hóa được cấp phép làm việc ngày đêm lắp đặt thiết bị cấy ghép và hướng dẫn người dân cách sử dụng, bảo trì đúng chuẩn.\n\nCâu hỏi đặt ra là giá trị thực sự của thiết bị cấy ghép nên tập trung vào việc nâng cao năng lực cho bộ máy lãnh đạo vốn đã ấn tượng của ta, hay dùng để giải trí và đánh lạc hướng những người làm việc dưới quyền họ.\n\nCung cấp thiết bị cấy ghép chất lượng cao nhất cho dòng tộc cầm quyền có thể giúp giới lãnh đạo lưu giữ tri thức qua nhiều thế hệ, đem lại sự ổn định vô giá. Hoặc đế chế có thể nâng tầm thủ đô và giải trí bằng các vận động viên cường hóa cơ thể máy tranh tài trong những đấu trường đẫm máu tân tiến nhất."
  cyber.520.desc.cor: "Các tập đoàn được triều đình phê chuẩn đã thực hiện đúng theo các chỉ thị vận hành. Toàn bộ người dân đã được tăng cường bằng các thiết bị cấy ghép cơ thể máy và sẵn sàng cống hiến với hiệu quả cao hơn bao giờ hết.\n\nCâu hỏi lúc này là giá trị thực tế của các thiết bị cấy ghép nên được tập trung vào đâu.\n\nSở hữu những thiết bị cấy ghép chất lượng cao nhất dành cho triều đại của chúng ta có thể cho phép ban lãnh đạo bảo tồn kiến thức qua các thế hệ, mang lại sự ổn định khôn lường. Hoặc đế chế có thể nâng tầm thủ đô và mang lại sự giải trí cho đại chúng với các vận động viên cơ giới hóa tham gia vào các sự kiện thể thao đẫm máu tối tân."
  cyber.520.desc.ind: "Bất chấp vô vàn sự dè dặt từ các quan chức đế chế, việc phân phối và lắp đặt thiết bị cấy ghép cơ thể máy phi tập trung đã diễn ra thành công rực rỡ. Hàng loạt phòng khám nhỏ trên khắp các thế giới của chúng ta đã làm việc không mệt mỏi để cường hóa người dân.\n\nCâu hỏi lúc này là giá trị thực tế của các thiết bị cấy ghép nên tập trung vào đâu. Điều này có thể đồng nghĩa với việc bảo tồn tri thức đế chế bên trong các thiết bị cấy ghép liên thế hệ, hoặc mang đến cho đại chúng những màn giác đấu cơ giới đẫm máu, cảnh tượng chưa từng được chứng kiến bởi bất kỳ cấy ghép thị giác nào trước đây."
  cyber.520.a: "Bảo tồn tri thức hoàng gia."
@@ -805,14 +805,14 @@
  centralized_families: "Gia Đình Tập Trung"
  centralized_families_desc: "Các biện pháp kiểm soát chặt chẽ hơn đối với cải tạo cơ thể máy và phần mềm ngăn cản các hộ gia đình dựng lên những khu vườn kỹ thuật số khép kín." # as in a richly decorated but enclosed space
  cyber.820.name: "Hình Tượng Cấp Tiến"
- cyber.820.desc: "Các tiểu văn hóa ngoại lai đã luôn tồn tại trong suốt lịch sử người [root.GetSpeciesAdj], nhưng với sự ra đời của các cải tạo cơ thể máy, tình hình đã thay đổi: các nhóm bên lề đã bắt đầu biến đổi bản thân một cách triệt để đến mức trông không còn giống người [root.GetSpeciesAdj] nữa. Giới trẻ nói riêng đang kéo căng khoảng cách thế hệ với sự thèm khát những [root.GetSpeciesHandNamePlural] được tùy biến công phu, nghệ thuật cơ thể 3D và các chi phụ trang trí khác.\n\nNhững người ủng hộ tuyên bố họ đang đón nhận bản ngã chân thật hơn của mình, và rằng việc từ bỏ sự đồng nhất của người [root.GetSpeciesAdj] chỉ đơn giản là khẳng định quyền tự quyết đối với cuộc sống của chính họ. Những quan điểm này không được đồng tình bởi một số lượng ngày càng tăng các bậc cha mẹ và chuyên gia xã hội đầy lo lắng, những người lên án các cá nhân đó là những kẻ suy đồi đang hủy hoại xã hội của chúng ta."
- cyber.820.a: "Đó là cơ thể của họ. Hãy để họ tự do lựa chọn."
- cyber.820.b: "Hạn chế các sửa đổi thẩm mỹ cực đoan."
+ cyber.820.desc: "Các tiểu văn hóa ngoại biên đã tồn tại suốt chiều dài lịch sử người [root.GetSpeciesAdj], nhưng từ khi cấy ghép cơ thể máy ra đời, tình hình đã đổi khác: các nhóm bên lề bắt đầu biến đổi bản thân triệt để tới mức trông chẳng còn giống người [root.GetSpeciesAdj] nữa. Đặc biệt là giới trẻ, đang khoét sâu khoảng cách thế hệ với niềm đam mê những [root.GetSpeciesHandNamePlural] tùy biến cầu kỳ, nghệ thuật cơ thể 3D và đủ loại chi phụ trang trí khác.\n\nPhe ủng hộ cho rằng họ đang sống thật với bản ngã hơn, và việc từ bỏ sự đồng nhất của loài [root.GetSpeciesAdj] đơn giản chỉ là khẳng định quyền tự chủ với cuộc đời mình. Quan điểm này vấp phải sự phản đối từ ngày càng nhiều phụ huynh lo lắng và các nhà bình luận xã hội — những người lên án các cá nhân này là thành phần bất hảo đang hủy hoại xã hội."
+ cyber.820.a: "Áp dụng các quy định nghiêm ngặt hơn đối với việc độ cơ thể."
+ cyber.820.b: "Đây chỉ là một trào lưu nhất thời. Nó rồi sẽ qua thôi."
  radical_image: "Hình Tượng Cấp Tiến"
- radical_image_desc: "Việc cởi mở đối với các cải tạo cơ thể máy cực đoan đã thúc đẩy sự tự do cá nhân, đổi lại một chút bất an trong xã hội."
- cyber.820.c: "Thu thập dữ liệu từ các ca cải tạo độc lạ này."
+ radical_image_desc: "Giới trẻ trong xã hội này đang táo bạo thử nghiệm với diện mạo của chính mình."
+ cyber.820.c: "Có lẽ chúng ta sẽ học được điều gì đó từ những người trẻ tuổi này."
  radical_insights: "Góc Nhìn Cấp Tiến"
- radical_insights_desc: "Các quan sát y tế từ các ca cải tạo cơ thể máy kỳ dị mang lại những hiểu biết khoa học quý giá."
+ radical_insights_desc: "Noi theo tấm gương của những người độ cơ thể phản văn hóa, xã hội này đang thử nghiệm diện mạo của chính mình với các loại cải tạo thẩm mỹ mới."
 
  cyber.821.name: "Tiếng Nói Của Sự Bất Bình"
  cyber.821.desc: "Hàng ngàn thanh niên, nhà hoạt động và nghệ sĩ đầy lo ngại đã tụ tập để đòi hỏi quyền tự do cải tạo cơ thể máy. Những người biểu tình bao gồm đủ mọi thành phần, từ những người [root.GetSpeciesNamePlural] có vẻ ngoài bình thường cho đến những cá nhân có các chi tùy biến, thân mình tái định hình và những hình dạng trông như người ngoài hành tinh khác. Tất cả đều tuyên bố đoàn kết với các công dân [root.GetAdj] đang phải đối mặt với sự phân biệt đối xử vì những lựa chọn cá nhân trong việc trang hoàng cơ thể máy."
@@ -865,17 +865,17 @@
  cyber.855.a: "Chi phí là quá đắt đỏ."
  cyber.855.b: "Giáo dục phải tiếp tục dễ tiếp cận đối với tất cả mọi người."
  cyber_education: "Giáo Dục Cường Hóa"
- cyber_education.tt: "Cung cấp thêm kinh nghiệm cho tất cả các nhà lãnh đạo tương lai."
+ cyber_education.tt: "Chúng ta sẽ khởi động một chương trình kéo dài năm năm nhằm thúc đẩy một hệ thống giáo dục vững mạnh và được cải tạo toàn diện."
 
  cyber.860.name: "Trường Học Bình Đẳng"
- cyber.860.desc: "Sau đợt tài trợ gần đây, các phòng khám cấy ghép trường học đã cập nhật thành công các thiết bị cải tạo của học sinh. Các thiết bị hỗ trợ thần kinh được tiêu chuẩn hóa đảm bảo rằng mọi đứa trẻ đều có cơ hội học tập bình đẳng, bất kể nền tảng gia đình."
+ cyber.860.desc: "Khoản đầu tư của chúng ta vào công nghệ tăng cường phục vụ giáo dục đã mang lại thành quả vô cùng xứng đáng.\n\nViệc công chúng được tiếp cận các thiết bị cấy ghép cơ giới chất lượng cao đã kiến tạo nên một nền trọng dụng nhân tài học thuật thực thụ, nơi tất cả mọi người - bất kể tầng lớp xã hội - đều có thể phát huy tối đa tiềm năng của mình. Những lợi ích này thể hiện rõ nét nhất trong các ngành khoa học, nơi sản lượng nghiên cứu lẫn năng lực đổi mới sáng tạo đều được cải thiện đồng loạt trên mọi lĩnh vực."
  egalitarian_excellence: "Ưu Tú Bình Quyền"
- egalitarian_excellence.tt: "Cải thiện kỹ năng và sự phát triển của các nhà lãnh đạo mới."
+ egalitarian_excellence.tt: "Một nền dân số được giáo dục tốt và cải tạo toàn diện chính là chìa khóa cho tiến bộ xã hội và vật chất."
 
  cyber.865.name: "Học Viện Tinh Hoa"
- cyber.865.desc: "Bằng cách tập trung nguồn tài nguyên vào các viện giáo dục hàng đầu, chúng ta đã thúc đẩy một thế hệ các nhà lãnh đạo đặc biệt vượt trội. Những cá nhân ưu tú này được trang bị các thiết bị cấy ghép nhận thức tối tân nhất, sẵn sàng dẫn dắt đế chế tiến về phía trước."
+ cyber.865.desc: "Quyết định không dùng ngân sách công để tài trợ cho cải tạo giáo dục đã chứng minh là vô cùng sáng suốt.\n\nXã hội của chúng ta tin tưởng vào sự xuất chúng của cá nhân. Bất chấp những lời chỉ trích rải rác về khoảng cách xã hội ngày càng nới rộng, sự cạnh tranh học thuật đã tạo ra những nhà lãnh đạo có trình độ học vấn và năng suất cao bậc nhất thiên hà."
  exceptional_leaders: "Lãnh Đạo Xuất Chúng"
- exceptional_leaders.tt: "Tăng cường năng lực chuyên môn của tầng lớp lãnh đạo."
+ exceptional_leaders.tt: "Phát triển những tài năng ưu tú nhất ở cấp độ cá nhân đã tạo nên một nguồn cung dồi dào các nhà lãnh đạo có phẩm chất xuất chúng."
 
  cyber.1005.name: "Kỷ Lục Mới"
  cyber.1005.desc: "\"Kỷ Lục Mới Của Người [Species.GetName] Lại Bị Phá Vỡ!\" - tiêu đề này đã trở nên quen thuộc trong đời sống thể thao của người [Owner.GetAdjective]. Khi các [GetAthletePlural] chạy đua để vượt qua nhau bằng những cải tạo mới hơn và tinh vi hơn, các giới hạn về hiệu suất thể thao liên tục bị xô đổ.\n\nTrong khi những người hâm mộ 'thể thao tăng cường' đang ngây ngất trước những kết quả này, một số lượng ngày càng tăng những tín đồ trung thành đã kêu gọi các cá nhân tăng cường phải bị giới hạn trong một hạng đấu riêng biệt. Một nhóm khác lại muốn giới hạn số lượng người cải tạo thi đấu trong các sự kiện đồng đội, đồng nghĩa với việc các [GetAthletePlural] tự nhiên luôn có một vị trí dưới ánh đèn sân khấu."
@@ -982,23 +982,23 @@
  cyber_subliminhack_hallowed_desc: "Chúng ta sử dụng tin nhắn tiềm thức ngấm ngầm để nhắc nhở người dân về những lời răn dạy của giáo hội."
 
  cyber.1255.name: "Lỗ Hổng An Ninh"
- cyber.1255.intro: "Một cuộc kiểm toán an ninh mạng định kỳ đã phát hiện ra điều không tưởng: toàn bộ hệ thống thông tin của chúng ta đã bị xâm nhập."
- cyber.1255.gov.desc: "$cyber.1255.intro$\n\nLợi dụng việc người dân phụ thuộc vào thiết bị cấy ghép cơ thể máy, các tác nhân vô danh đã xâm nhập vào mạng lưới chính quyền của chúng ta, giành quyền truy cập vào thông tin nhạy cảm. Chúng ta phải khởi động một cuộc điều tra ngay lập tức để tìm ra mức độ nghiêm trọng và thủ phạm của vụ xâm nhập này."
- cyber.1255.hack.desc: "$cyber.1255.intro$\n\nLợi dụng việc người dân phụ thuộc vào thiết bị cấy ghép cơ thể máy, các tác nhân vô danh đã xâm nhập vào mạng lưới của chúng ta, giành quyền truy cập vào thông tin nhạy cảm. Chúng ta phải phát động một cuộc điều tra ngay lập tức để tìm ra quy mô và kẻ chủ mưu đứng sau vụ việc."
+ cyber.1255.intro: "Gần đây, nhiều tài liệu mật đã bị tải xuống trái phép bởi một máy chủ từ xa. Các đặc vụ an ninh của chúng ta khẳng định chắc chắn rằng toàn bộ tường lửa chính và phụ đều còn nguyên vẹn, và cho đến nay vẫn chưa có bằng chứng nào về một cuộc tấn công mạng từ bên ngoài.\n\n"
+ cyber.1255.gov.desc: "$cyber.1255.intro$Kết luận là không thể chối cãi: chúng ta có nội gián tuồn tin, và xét tới mức độ tuyệt mật của những thông tin bị đánh cắp, kẻ đó hẳn phải có quyền hạn tiếp cận cấp cao."
+ cyber.1255.hack.desc: "$cyber.1255.intro$Kết luận là không thể chối cãi: chúng ta có một vụ rò rỉ thông tin — điều khiến quyết định áp dụng công nghệ cải tạo cơ thể máy mã nguồn mở của chúng ta bị đặt dấu hỏi nghiêm trọng."
  cyber.1255.a: "Bắt đầu cuộc điều tra."
  leak_investigation: "Điều Tra Lỗ Hổng An Ninh"
- leak_investigation_desc: "Chúng ta đang nỗ lực truy tìm nguồn gốc của các cuộc tấn công mạng gần đây."
+ leak_investigation_desc: "Để tìm ra nguồn rò rỉ, chúng ta sẽ phải điều tra tất cả những ai có thiết bị cấy ghép cơ thể máy. Quá trình này có thể sẽ... xâm phạm đời tư."
 
  cyber.1260.name: "Phép Thuật Thần Kinh"
  cyber.1260.desc: "Cuộc điều tra về vụ rò rỉ an ninh mạng của chúng ta đã kết thúc.\n\nMột số quan chức cấp cao và được tăng cường trong chính quyền đã bị nhắm tới, phần mềm sinh học thần kinh của họ bị hack. Bị thao túng bởi các đặc vụ bên ngoài và buộc phải hành động trái với ý muốn của mình, những cá nhân này không hề có ký ức gì về các sự kiện được nhắc tới.\n\nMặc dù hiện tại chúng ta đã biết nguyên nhân của vụ rò rỉ, nhưng chúng ta vẫn chưa thể tìm ra ai - hay cái gì - chịu trách nhiệm cuối cùng. Tuy nhiên, bằng cách cấy ghép lén lút dữ liệu giả vào tâm trí của các quan chức bị ảnh hưởng, chúng ta có thể lần ra dấu vết vụ rò rỉ về tận gốc rễ của nó."
- leak_distrust: "Rối Loạn Giữa Chúng Ta"
+ leak_distrust: "Con Rối Giữa Chúng Ta"
  leak_distrust_desc: "Làm sao chúng ta có thể kỳ vọng người dân có niềm tin vào bộ máy lãnh đạo khi bất kỳ ai trong chúng ta cũng có thể là một con rối?"
  leader_trait_hacked: "Con Rối Cơ Giới"
  leader_trait_hacked_desc: "Nhà lãnh đạo này đã bị tổn hại, phần mềm sinh học thần kinh của họ bị một nguồn không xác định xâm nhập."
  hacked_leaders.tt: "Một số lượng ngẫu nhiên các Nhà Lãnh Đạo Cyborg nhận được Đặc trưng §Y$leader_trait_hacked$§!."
 
  cyber.1265.name: "Kẻ Cướp Đoạt Tâm Trí" #Playing on the word 'hijacker'
- cyber.1265.desc: "Chúng ta đã tóm được chúng.\n\nNhững kẻ tội phạm đứng sau các cuộc tấn công mạng chưa từng có đã bị tìm ra. Không có mục tiêu nào khác ngoài việc gieo rắc sự hỗn loạn, những kẻ tự xưng là 'Kẻ Cướp Đoạt Tâm Trí' này đã xoay xở để vượt qua các hệ thống an ninh của chúng ta một cách dễ dàng đến đáng xấu hổ. Trong khi những kẻ cầm đầu đã bị tạm giữ, chúng ta vẫn phải quyết định phải làm gì với các quan chức đã bị tổn hại của mình.\n\nGiải pháp đơn giản nhất là cài đặt một tường lửa tùy chỉnh xung quanh các cấy ghép bị ảnh hưởng của họ. Một lựa chọn sạch sẽ hơn, mặc dù rủi ro hơn, là khởi động lại cứng: truy cập vào các chức năng nhận thức cơ bản của họ, các nhà lãnh đạo nói trên có thể bị 'tắt máy' cưỡng chế trong khi một hệ điều hành mới được cài đặt."
+ cyber.1265.desc: "Chúng ta đã tóm được chúng.\n\nNhững kẻ tội phạm đứng sau các vụ tấn công mạng chưa từng có đã bị lần ra. Không có mục tiêu nào ngoài gieo rắc hỗn loạn, bọn tự xưng là \"Kẻ Cướp Tâm Trí\" này đã vượt qua hệ thống an ninh của chúng ta dễ dàng đến mức đáng xấu hổ. Dù kẻ cầm đầu đã bị giam giữ, ta vẫn phải quyết định xử lý các quan chức bị xâm nhập ra sao.\n\nGiải pháp đơn giản nhất là cài tường lửa tùy chỉnh quanh các thiết bị cấy ghép bị ảnh hưởng của họ. Một lựa chọn sạch sẽ hơn nhưng rủi ro hơn là khởi động lại cứng: truy cập vào chức năng nhận thức nền tảng, cưỡng chế \"tắt máy\" các lãnh đạo nói trên trong lúc cài đặt hệ điều hành mới."
  cyber.1265.a: "Xây dựng tường lửa."
  cyber.1265.b: "Khởi động lại các quan chức."
  cyber.1265.c: "Chúng đang theo dõi chúng ta. Hãy xây tường lửa."
@@ -1029,14 +1029,14 @@
  cyber.1505.c.tt: "$keep_auth_tt$ ['concept_auth_democratic']"
 
 # OLIGARCHIC
- cyber.1510.name: "Thời Gian Rảnh Rỗi Và Lao Động"
- cyber.1510.desc.individualist: "Tầng lớp tinh hoa của chúng ta nên được tự do tận hưởng thành quả lao động của mình. Ép xung các chuyên gia sinh học cho phép các vị lãnh đạo ủy thác nhiều trách nhiệm hơn, giải phóng thời gian cho những nỗ lực trí tuệ và sự giải trí xa hoa. Người dân nhận thức được vị trí của mình trong trật tự vĩ đại của vạn vật và chấp nhận số phận của họ."
- cyber.1510.desc.collectivist: "Người [root.GetSpeciesAdj] chúng ta đã đạt được những điều tuyệt vời, nhưng cơ thể sinh học vẫn đòi hỏi thời gian nghỉ ngơi. Nhờ vào những phát triển công nghệ mới, ranh giới này đã biến mất. Bằng cách kích thích các khớp thần kinh trong khi ngủ, chúng ta có thể tiếp tục đóng góp cho xã hội ngay cả trong những giấc mơ sâu nhất của mình. Hiệu quả là tuyệt đối."
- cyber.1510.desc.neutral: "Các nhà lãnh đạo của chúng ta đang tranh luận về tương lai của xã hội cơ thể máy. Một phe ủng hộ việc tối đa hóa đặc quyền của giới tinh hoa thông qua việc ép xung tầng lớp chuyên gia, trong khi phe kia thúc đẩy một giải pháp tập thể hơn: khai thác sức lao động trong giấc ngủ của toàn thể người dân.\n\nĐã đến lúc phải đưa ra quyết định dứt khoát về con đường mà chúng ta sẽ theo đuổi."
- cyber.1510.a: "Ép xung chuyên gia để phục vụ giới tinh hoa."
- cyber.1510.a.tt: "$change_auth_tt$ ['concept_auth_cyber_oligarchic_individualist']\n$cyber_oligarchic_lifespan_tt$\n$cyber_oligarchic_ruleroutput_tt$\n$unlock_edict_battle_royale$"
+ cyber.1510.name: "Tái Cấu Trúc Quyền Lực"
+ cyber.1510.desc.individualist: "Rõ ràng là người dân mong muốn trở nên nổi bật và tranh tài quyết liệt với nhau. Kế hoạch của chúng ta nhằm hỗ trợ xu hướng siêu cạnh tranh này bằng một hệ thống trò chơi hóa, hứa hẹn thăng tiến xã hội và các phần thưởng nhỏ để đổi lấy năng suất tăng cao, sẽ đáp ứng hoàn hảo khát vọng của họ."
+ cyber.1510.desc.collectivist: "Cảm thức gắn kết cộng đồng của người dân quan trọng hơn sự thăng tiến cá nhân. Vì vậy, thay vì thúc đẩy cạnh tranh, chúng ta sẽ khai thác tiềm năng của bộ não cơ khí hóa trong lúc ngủ. Năng lực tính toán của não bộ được kết nối không dây tới trạm cơ sở thông qua liên kết cơ khí, liên tục truyền các tác vụ xử lý cho chủ thể trong suốt chu kỳ nghỉ ngơi."
+ cyber.1510.desc.neutral: "Thần dân của chúng ta vẫn chưa thể hiện lập trường rõ ràng nghiêng về một xã hội cạnh tranh hay cộng đồng. Với tư cách là bề trên, chúng ta sẽ quyết định phương án tốt nhất cho họ.\n\nChúng ta có thể tạo ra một hệ thống trò chơi hóa đầy cạnh tranh, nơi vượt trội hơn đồng nghiệp sẽ mở ra cơ hội thăng tiến sự nghiệp, hoặc thay vào đó khai thác sức mạnh tính toán của toàn cộng đồng thông qua liên kết cơ giới kết nối bộ não đang ngủ của họ vào các cụm máy chủ của chúng ta."
+ cyber.1510.a: "Để họ tranh đấu với nhau nhằm lấy lòng bề trên."
+ cyber.1510.a.tt: "$change_auth_tt$ ['concept_auth_cyber_oligarchic_individualist']\n$unlock_edict_battle_royale$"
  cyber.1510.b: "Khai thác sức lao động trong giấc ngủ của người dân."
- cyber.1510.b.tt: "$change_auth_tt$ ['concept_auth_cyber_oligarchic_collectivist']\n$cyber_oligarchic_lifespan_tt$\nKích hoạt Tính năng: §YÁp Đặt Phe Phái§!\n$unlock_edict_stately_acclaim$"
+ cyber.1510.b.tt: "$change_auth_tt$ ['concept_auth_cyber_oligarchic_collectivist']\n$unlock_edict_stately_acclaim$"
  cyber.1510.c: "$cyber_keep_auth_option$"
  cyber.1510.c.tt: "$keep_auth_tt$ ['concept_auth_oligarchic']"
 
@@ -1045,9 +1045,9 @@
  cyber.1515.desc.individualist: "Người dân §Y[Species.GetAdj]§! đang đón nhận một thế giới nơi những người được cải tạo có thể thể hiện bản sắc của mình theo những cách hoàn toàn mới.\n\nNhưng sự khoan dung đó chỉ là vẻ bề ngoài, vì các thuật toán giám sát nâng cao bên trong thiết bị cấy ghép giờ đây đang theo dõi từng cá nhân, phát hiện những suy nghĩ bất đồng ngay khoảnh khắc các khớp thần kinh não bộ vừa kết nối."
  cyber.1515.desc.collectivist: "Sức mạnh nằm ở số đông và động lực hợp nhất của nó khi đối mặt với nghịch cảnh. Mỗi một người §Y[Species.GetAdj]§! được tăng cường cơ thể máy đều cùng nhau chiến đấu hướng tới một tương lai tốt đẹp hơn, tin tưởng người bên cạnh cũng sẽ làm như vậy.\n\nNgười dân của chúng ta có thể yên tâm khi biết rằng nhân cách rạng ngời của vị §Y[Ruler.GetTitle] [Ruler.GetName]§! với ý chí sắt đá đang dẫn dắt họ tiến lên phía trước."
  cyber.1515.desc.neutral: "Khi người dân tiếp tục dao động tại ngã ba đường, vị §Y[Ruler.GetTitle] [Ruler.GetName]§! của chúng ta phải nắm bắt cơ hội độc nhất vô nhị này do các cải tạo mang lại và đưa ra quyết định.\n\nLiệu người dân của chúng ta nên được cho phép một số quyền tự do cá nhân trong khi vẫn bị giám sát qua thiết bị cấy ghép, hay để họ chịu ảnh hưởng bởi ý chí từ nhân cách rạng ngời của nhà lãnh đạo?"
- cyber.1515.a: "Triển khai chip độc tài để giám sát toàn diện."
+ cyber.1515.a: "Tự do chừng mực đi kèm giám sát."
  cyber.1515.a.tt: "$change_auth_tt$ ['concept_auth_cyber_dictatorial_individualist']\n$unlock_edict_self_indictment_protocol$"
- cyber.1515.b: "Đồng điệu hóa tâm trí người dân theo nhân cách của nhà độc tài."
+ cyber.1515.b: "Nhà lãnh đạo sẽ dẫn dắt chúng ta."
  cyber.1515.b.official.tt: "$change_auth_tt$ ['concept_auth_cyber_dictatorial_collectivist_official']\n$unlock_edict_love_letter_virus$"
  cyber.1515.b.commander.tt: "$change_auth_tt$ ['concept_auth_cyber_dictatorial_collectivist_commander']\n$unlock_edict_love_letter_virus$"
  cyber.1515.b.scientist.tt: "$change_auth_tt$ ['concept_auth_cyber_dictatorial_collectivist_scientist']\n$unlock_edict_love_letter_virus$"
@@ -1156,21 +1156,21 @@
 
  cyber.2205.name: "Vạn Bản Mẫu. Một Lựa Chọn."
  cyber.2205.desc: "Nghiên cứu cơ thể máy của chúng ta đã tạo ra nhiều bản mẫu cyborg đầy hứa hẹn để chúng ta xem xét. Kết quả sơ bộ cho thấy một số bản mẫu vượt trội về thể chất, trong khi những bản mẫu khác phù hợp hơn cho công việc đòi hỏi độ chính xác. Mỗi loại đều có thế mạnh và hạn chế riêng, chưa có loại nào thể hiện sự vượt trội hoàn toàn.\n\nMột đề xuất táo bạo nảy ra trong tâm trí chúng ta: Liệu chúng ta có thể đa dạng hóa các drone của mình không? Biến đổi cơ thể chúng theo những cách khác nhau tùy thuộc vào chức năng của chúng? Chúng ta sẽ không còn hoàn toàn giống hệt nhau nữa, một viễn cảnh mà chúng ta thấy thật khó nắm bắt. Nhưng sự gia tăng hiệu quả có thể xứng đáng để đánh đổi sự hòa hợp đồng nhất của chúng ta."
- cyber.2205.a: "Tất cả các drone phải đồng nhất."
- cyber.2205.b: "Đa dạng hóa cơ thể của chúng ta."
+ cyber.2205.a: "Chọn nhiều mẫu thử nghiệm đa dạng."
+ cyber.2205.b: "Chọn một mẫu thử nghiệm duy nhất, toàn diện."
 
- cyber.2220.name: "Sự Đào Thải Thể Xác"
- cyber.2220.desc: "Một thử nghiệm cấy ghép quy mô lớn gần đây đã phơi bày một sai sót nghiêm trọng: cơ thể của một số lượng đáng kể các drone đơn giản là đào thải kim loại. [owner.Species.GetFleshTypeCyberCreed] của chúng thối rữa xung quanh các thiết bị cấy ghép, khiến chúng chịu đau đớn dữ dội và chết dần mòn.\n\nChúng ta có thể điều chỉnh các thiết bị cấy ghép để thích ứng với những cơ thể yếu hơn này, nhưng việc này sẽ làm giảm đáng kể hiệu quả của toàn bộ sáng kiến cơ thể máy của chúng ta. Hoặc chúng ta có thể đơn giản là thanh lọc những cá thể không tương thích, hy sinh một phần nhỏ dân số để phục vụ cho sự thịnh vượng của số đông."
- cyber.2220.a: "Thanh lọc các drone khiếm khuyết."
- cyber.2220.b: "Tìm kiếm các giải pháp cấy ghép thay thế."
+ cyber.2220.name: "Một Phần Của Chúng Ta?"
+ cyber.2220.desc: "Dây chuyền lắp ráp cá thể thợ đôi khi tạo ra những cơ thể khiếm khuyết. Các cá thể dị dạng thông thường sẽ bị tiêu hủy, nhưng nhờ thiết bị cấy ghép cơ khí hóa, chúng vẫn có thể được gia nhập hàng ngũ của chúng ta. Gia tăng số lượng là điều đáng mong muốn, song những cá thể lỗi đòi hỏi bộ phận cấy ghép tùy chỉnh riêng theo mức độ khiếm khuyết. Bầy đàn của chúng ta sẽ phát triển nhanh hơn, nhưng cũng trở nên... kém hoàn hảo hơn."
+ cyber.2220.a: "Sức mạnh nằm ở số lượng."
+ cyber.2220.b: "Một Bầy Đàn khiếm khuyết là một Bầy Đàn yếu ớt."
 
- cyber.2260.name: "Vạn Bản Mẫu. Một Bản Thiết Kế."
+ cyber.2260.name: "Một Khiếm Khuyết Vô Hình"
  cyber.2260.desc: "Một tỷ lệ nhỏ các đối tượng thử nghiệm của chúng ta đang gặp phản ứng bất lợi với việc cấy ghép cường hóa. Cơ thể chúng đào thải các thiết bị cấy ghép, kéo theo những tác dụng phụ đe dọa tính mạng. Nguyên nhân dường như bắt nguồn từ một khiếm khuyết di truyền chưa từng được phát hiện trước đây. Theo tính toán sơ bộ, tình trạng này ảnh hưởng tới khoảng 5% quần thể cá thể thợ của chúng ta.\n\nSau khi xác định được vấn đề, giờ đây chúng ta có thể sàng lọc các cá thể thợ để phòng ngừa, nhưng vẫn chưa rõ nên xử lý số dân cư đã bị ảnh hưởng ra sao."
- cyber.2260.a: "Drone của chúng ta sẽ sản xuất."
+ cyber.2260.a: "Thanh lọc các drone khiếm khuyết."
  cyber.2260.a.tt: "Tốc độ tiến trình tình huống §Y$situation_cyberization_hive$§! trong §Y1§! năm: §G+20%§!\n$UNLOCKS_CYBER_STANDARDS_POLICY$"
- cyber.2260.b: "Drone của chúng ta sẽ chiến đấu."
+ cyber.2260.b: "Trang bị cấy ghép giới hạn cho các drone khiếm khuyết."
  cyber.2260.b.tt: "$UNLOCKS_CYBER_STANDARDS_POLICY$"
- cyber.2260.c: "Drone của chúng ta sẽ tư duy."
+ cyber.2260.c: "Nghiên cứu các thiết bị cấy ghép thay thế."
  cyber.2260.c.tt: "Tốc độ tiến trình tình huống §Y$situation_cyberization_hive$§! trong §Y5§! năm: §R-50%§!"
  UNLOCKS_CYBER_STANDARDS_POLICY: "Mở khóa chính sách §Y$policy_cyberization_standards$§!."
 
@@ -1181,14 +1181,14 @@
  cyber.2300.a: "Ưu tiên cơ khí hóa."
  cyber.2300.a.tt: "Dân số được cơ khí hóa mỗi tháng: §G+200§!\n$situation_cyberization_hive_triggered_modifier$Tài Nguyên Hàng Tháng: §R-5%§!\n\n$cyber.2300.shared.tt$"
  cyber.2300.b: "Không làm xáo trộn trật tự của chúng ta."
- cyber.2300.b.tt: "Dân số được cơ khí hóa mỗi tháng: §R-100§!\n$situation_cyberization_hive_triggered_modifier$$unity$s Hàng Tháng: §G+5%§!\n\n$cyber.2300.shared.tt$"
+ cyber.2300.b.tt: "Dân số được cơ khí hóa mỗi tháng: §R-100§!\n$situation_cyberization_hive_triggered_modifier$$unity$ Hàng Tháng: §G+5%§!\n\n$cyber.2300.shared.tt$"
 
  cyber.2320.name: "Số Đông Sợ Hãi Một Kẻ"
  cyber.2320.desc: "Các đế chế gồm các thực thể đơn lẻ quan sát chúng ta với ánh mắt đầy nghi ngờ, sợ hãi tính đa nguyên của chúng ta. Với các thiết bị cấy ghép cơ thể máy, chúng ta có thể mang lại cho các phái viên của mình những khuôn mặt và tính cách riêng biệt hơn, thể hiện một vẻ bề ngoài bớt đồng nhất hơn.\n\nNhững kẻ chia rẽ sẽ cảm kích nỗ lực này. Họ thậm chí có thể bắt đầu... đồng cảm với chúng ta. Coi chúng ta là một trong số họ."
  cyber.2320.a: "Thật đáng ghê tởm."
  cyber.2320.b: "Một sự hy sinh xứng đáng."
  cyber.2320.b.tt: "Tăng cường đánh giá của các đế chế không phải Gestalt đối với chúng ta."
- cyber.2320.c: "Làm cho các phái viên của chúng ta trở nên giống hệt nhau một cách đáng sợ hơn nữa."
+ cyber.2320.c: "Khiến các phái viên của chúng ta giống hệt nhau đến rợn người hơn nữa."
  cyber.2320.c.tt: "Giảm bớt đánh giá của các đế chế không phải Gestalt đối với chúng ta."
 
  cyber.2360.name: "Một Dân Số, Hai Nhóm"
@@ -1212,7 +1212,7 @@
  cyber.2460.name: "Cấy Ghép Cho Một Đời Người"
  cyber.2460.desc: "Dân số hiện tại của chúng ta đang trải qua tiến trình cơ khí hóa với tốc độ ổn định, nhưng chúng ta phải thiết lập một quy trình cho những cá thể chưa ra đời.\n\nVới công nghệ của mình, chúng ta có thể gắn các thiết bị cấy ghép cơ thể máy cho các [owner.Species.GetSpawnNamePlural] trước cả khi chúng ra đời, tạo ra một chủng loài cơ thể máy thực thụ: một giải pháp nhanh chóng, dễ dàng và hiệu quả. Mặt khác, nghiên cứu sơ bộ cho thấy việc lắp đặt cấy ghép từ khi còn quá sớm có thể gây ra hiện tượng phân ly, loạn thần, run rẩy và các rối loạn phát triển khác nhau."
  cyber.2460.a: "Kim loại mạnh mẽ hơn [Owner.Species.GetFleshTypeCyberCreed]."
- cyber.2460.b: "Thiết lập độ tuổi tối thiểu trước khi tiến hành cơ khí hóa."
+ cyber.2460.b: "Quy định độ tuổi tối thiểu trước khi cơ khí hóa."
 
 # CYBERIZATION FINISHED
  cyber.2004.name: "Vạn Drone. Một Ý Chí?"
@@ -1220,12 +1220,12 @@
  cyber.2004.desc.volitional: "$cyber.2004.desc$\n\nCác drone của chúng ta giờ đây có khả năng tư duy cá nhân tốt hơn - và sự tự do lớn hơn đi kèm với những khả năng mới."
  cyber.2004.desc.integrated: "$cyber.2004.desc$\n\nCác drone của chúng ta giờ đây đoàn kết hơn bao giờ hết, những sợi xích kim loại củng cố mối liên kết của tâm trí."
  cyber.2004.desc.neutral: "$cyber.2004.desc$\n\nTrong quá trình này, chúng ta đã nhìn thấy những cơ hội để thay đổi. Có sức mạnh trong sự hợp nhất của chúng ta, nhưng các drone tự chủ hơn cũng có những lợi thế riêng."
- cyber.2004.end: "Khi cơ thể chúng ta tiến hóa, [Owner.Species.GetFleshTypeCyberCreed] được nâng tầm bởi công nghệ, chúng ta phải đưa ra quyết định về tương lai của ý thức chung của mình. Liệu chúng ta sẽ tiếp tục bước đi trên con đường của sự tự do cá nhân, hay củng cố sự kìm kẹp sắt đá của Tâm Trí Bầy Đàn?"
+ cyber.2004.end: "Khi cơ thể chúng ta tiến hóa, Tâm Trí Bầy Đàn của chúng ta cũng có thể vươn tới một tầm cao mới."
  cyber.2004.a: "Chào đón bản sắc cá nhân."
  cyber.2004.a.tt: "$change_auth_tt$ ['concept_auth_cyber_hive_volitional']\n$unlock_edict_tt$['concept_edict_hive_mind_outreach']\n$unlock_edict_tt$['concept_edict_hive_mega_construction']\n$cyber.21.a.end$"
  cyber.2004.b: "Tăng cường sự kiểm soát."
  cyber.2004.b.tt: "$change_auth_tt$ ['concept_auth_cyber_hive_integrated']\n$unlock_edict_tt$['concept_edict_hive_hyper_stimulants']\n$unlock_edict_tt$['concept_edict_hive_mega_construction']\n$cyber.21.a.end$"
- cyber.2004.c: "$cyber_keep_auth_option$"
+ cyber.2004.c: "Không cần phải thay đổi."
  cyber.2004.c.tt: "$cyber.21.a.end$\n$keep_auth_tt$ ['concept_auth_hive_mind_tt']"
 
 ### Driven Assimilator Cyberization ###

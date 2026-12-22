@@ -6,22 +6,22 @@
  astral_rift_research_lab: "Khu Phức Hợp Bị Bỏ Hoang"
 
  astral_rift.2000.name: "Cơ Sở Bị Bỏ Hoang"
- astral_rift.2000.desc: "Chúng ta đang ở bên trong một cơ sở nghiên cứu bị bỏ hoang.\n\nCác bề mặt trong căn phòng này phủ một lớp bụi dày, cho thấy nó đã không được sử dụng trong một thời gian dài.\n\nChúng ta không thể tìm thấy bất kỳ nhà nghiên cứu nào, dù còn sống hay đã chết. Dù nơi này đã được dùng để làm gì, nó đã bị bỏ lại một cách vội vã.\n\nHàng tá cấu trúc giống như những quả trứng lớn nằm rải rác xung quanh phòng thí nghiệm. Chúng dường như được nối với một hệ thống hỗ trợ sự sống trung tâm. Một số ít vẫn còn phát ra ánh sáng huỳnh quang mờ nhạt."
+ astral_rift.2000.desc: "Chúng ta đang ở bên trong một cơ sở nghiên cứu bị bỏ hoang.\n\nCác bề mặt trong căn phòng này phủ một lớp bụi dày, cho thấy nơi đây đã không được sử dụng trong một thời gian dài.\n\nChúng ta không phát hiện được nhà nghiên cứu nào, dù còn sống hay đã chết. Bất kể những người trông coi nơi này là ai, họ đã biến mất từ rất lâu rồi.\n\nNhững chiếc kệ chịu lực xếp dọc các bức tường, mỗi kệ đặt một quả trứng lớn. Hầu hết chúng đang ở các giai đoạn phân hủy khác nhau, nhưng vẫn còn lại một vài mẫu vật còn sống.\n\nỞ trung tâm căn phòng đặt một thùng chứa mở nắp đựng đầy thứ chất lỏng nhớt màu nhợt nhạt. Phân tích chất lỏng cho thấy nó chứa hàm lượng cao protein và axit amin. Dựa vào lớp cặn còn sót lại trên một số quả trứng, chúng ta suy đoán thứ chất lỏng này đã từng được các nhà nghiên cứu tiêm vào chúng."
  astral_rift.2000.a: "Tìm kiếm những người chăm sóc."
  astral_rift.2000.b: "Mở một quả trứng."
 
  astral_rift.2010.name: "Ký Sinh Trùng Lượng Tử"
- astral_rift.2010.desc: "Chúng ta đã mở mẫu vật trông khỏe mạnh nhất trong số các quả trứng.\n\nPhôi thai bên trong có vẻ bị suy dinh dưỡng và bị bao phủ bởi những ký sinh trùng ngoại lai.\n\nĐáng chú ý, những ký sinh trùng này sở hữu các đặc tính lượng tử độc nhất vô nhị không giống bất kỳ sinh vật sống nào từng được biết đến. Chúng ngắt kết nối và tái kết nối một cách ngẫu nhiên với cấu trúc giải phẫu của phôi thai, như thể chúng đang tồn tại ở nhiều nơi cùng một lúc.\n\nChúng ta có thể tiêm cho phôi thai một lượng chất lỏng màu nhạt được tìm thấy trong kho dự trữ của phòng thí nghiệm, hoặc giải thoát cho nó khỏi nỗi đau đớn."
+ astral_rift.2010.desc: "Chúng ta đã mở mẫu vật trông khỏe mạnh nhất trong số các quả trứng.\n\nPhôi thai bên trong có vẻ suy dinh dưỡng và bị bao phủ bởi những ký sinh trùng ngoại lai.\n\nĐáng kinh ngạc là lũ ký sinh trùng này sở hữu các đặc tính lượng tử độc nhất vô nhị so với bất kỳ sinh vật sống nào từng biết. Chúng dịch chuyển tức thời ngẫu nhiên quanh bên trong vỏ trứng, và có lẽ cả bên trong chính phôi thai. Xét việc chỉ còn lại rất ít quả trứng sống trong phòng thí nghiệm này, mẫu vật này hẳn có khả năng kháng cự đặc biệt với hành vi của lũ ký sinh trùng.\n\nTruy vết tinh giới đối với cả hai sinh vật cho thấy lũ ký sinh trùng bắt nguồn từ một chiều không gian riêng biệt và xa xôi. Chúng ta tin rằng loài ký sinh này đã vô tình bị triệu hồi đến đây và làm gián đoạn quá trình nghiên cứu dự kiến của cơ sở này.\n\nChúng ta thấy chúng bị thu hút về phía bể chất lỏng kỳ lạ ở giữa căn phòng. Có lẽ chính thứ này đã thu hút chúng đến đây ngay từ đầu."
  astral_rift.2010.a: "Tiêm chất lỏng vào quả trứng."
  astral_rift.2010.b: "Cái chết nhân đạo cho các sinh vật còn lại."
 
  astral_rift.2015.name: "Những Người Chăm Sóc"
- astral_rift.2015.desc: "Chúng ta đã tìm thấy những người chăm sóc nơi này. Chính xác hơn, chúng ta đã tìm thấy những gì còn sót lại của họ.\n\nMột căn phòng gần đó chứa đầy những thi thể. Các chi và cơ quan của họ đã bị tách rời ở cấp độ nguyên tử bởi một thế lực chưa xác định.\n\nNhìn kỹ hơn, những ký sinh trùng lượng tử tương tự đang bò lúc nhúc trên hài cốt của họ. Một phát hiện đáng lo ngại, nhưng chúng ta vẫn có thể tiếp tục khám phá các quả trứng trong phòng thí nghiệm."
+ astral_rift.2015.desc: "Chúng ta đã tìm thấy những người trông coi nơi này. Chính xác hơn, chúng ta tìm thấy những gì còn sót lại của họ.\n\nMột căn phòng gần đó la liệt thi thể. Tay chân của họ bị tách rời sạch sẽ ở cấp độ nguyên tử bởi một thế lực chưa xác định. Một số xác chết bị hòa lẫn một nửa vào trong các bức tường.\n\nMột ổ trứng phần lớn đã bị mổ xẻ nằm trên bàn khám nghiệm ở trung tâm. Một trong số đó vẫn còn nguyên vẹn.\n\nMang hài cốt của những người trông coi này về nghiên cứu kỹ lưỡng hẳn sẽ hé lộ đôi điều về những gì đã xảy ra tại đây."
  astral_rift.2015.a: "Mở một quả trứng."
  astral_rift.2015.b: "Trở về cùng hài cốt."
 
  astral_rift.2020.name: "Chuyển Hóa Trao Đổi Chất"
- astral_rift.2020.desc: "Việc tiêm chất lỏng màu nhạt vào phôi thai lộ ra đã tạo ra một số kết quả thú vị.\n\nBất chấp lũ ký sinh trùng lượng tử, mẫu vật từng lờ đờ trước đây đã hồi sinh tràn đầy sức sống. Thực tế, chúng ta có thể đã tính toán sai liều lượng. Trong một khoảng thời gian ngắn, các chi của nó bắt đầu phát triển nhanh chóng và đập mạnh vào vỏ trứng, đòi được thoát ra.\n\nNhận thấy tốc độ phân chia tế bào gia tăng của nó, lũ ký sinh trùng dường như cũng đang thích nghi và sinh sôi với tốc độ đáng báo động. Nếu không can thiệp, sinh vật có thể bị xé toạc bởi sự bất ổn lượng tử."
+ astral_rift.2020.desc: "Việc tiêm chất lỏng màu nhợt nhạt vào phôi thai để lộ đã mang lại một số kết quả thú vị.\n\nBất chấp lũ ký sinh trùng lượng tử, mẫu vật từng lờ đờ trước đây đã hồi sinh mạnh mẽ. Thực ra, có thể chúng ta đã tính toán sai liều lượng. Chỉ trong một khoảng thời gian rất ngắn, một sinh vật phát triển hơn hẳn đã bắt đầu đẩy mạnh vào thành trứng - cơ thể nó phủ một mạng lưới các tấm giáp và gai nhọn xếp chồng lên nhau.\n\nTuy nhiên, lũ ký sinh trùng cũng bị kích thích theo. Khi chúng dịch chuyển ra vào phôi thai đầy năng lượng, mô của sinh vật đang bị tổn thương. Với tốc độ này, nó nhiều khả năng sẽ chết.\n\nChúng ta suy đoán rằng tiêm một lượng nhỏ sợi tinh giới có thể làm thỏa mãn lũ ký sinh trùng lượng tử và ngăn ngừa tổn thương thêm."
  astral_rift.2020.a: "Không can thiệp."
  astral_rift.2020.b: "Tiêm sợi tinh giới."
 
@@ -31,25 +31,25 @@
  astral_rift.2025.b.evopred: "Độ axit cao có thể tăng thêm hương vị cho món ăn."
 
  astral_rift.2030.name: "Bất Ổn Sinh Học"
- astral_rift.2030.desc.end: "Sự lây nhiễm lượng tử bất ổn định này hẳn đã phá hỏng bất kỳ thí nghiệm nào dự định tiến hành ở đây.\n\nDù vậy, những quan sát của chúng ta tại nơi này đã nâng cao hiểu biết về sinh học trong các điều kiện vô cùng bất ổn định."
+ astral_rift.2030.desc.end: "Đợt lây nhiễm lượng tử bất ổn này hẳn đã làm hỏng mọi thí nghiệm từng dự định thực hiện trong phòng thí nghiệm này.\n\nDẫu vậy, những quan sát tại đây đã mở rộng hiểu biết của chúng ta về sinh học trong các điều kiện cực kỳ bất ổn."
  astral_rift.2030.desc.default: "Phôi thai đã tan rã.\n\nĐúng như dự đoán, lũ ký sinh trùng trong cơ thể nó nhanh chóng xé toạc nó theo những hướng ngẫu nhiên.\n\n$astral_rift.2030.desc.end$"
  astral_rift.2030.desc.injected: "Phôi thai đã tan rã.\n\nBất chấp những nỗ lực ổn định mẫu vật của chúng ta, lũ ký sinh trùng trong cơ thể nó nhanh chóng xé toạc nó theo những hướng ngẫu nhiên.\n\n$astral_rift.2030.desc.end$"
  astral_rift.2030.a: "Thú vị."
  astral_rift.2030.b.evopred: "Một bữa ăn xay nhuyễn."
 
  astral_rift.2035.name: "Vũ Khí Sinh Học"
- astral_rift.2035.desc: "Thí nghiệm đã thành công tốt đẹp.\n\nSợi tinh giới chúng ta tiêm vào phôi thai đã ổn định được lũ ký sinh trùng lượng tử.\n\nCon non phát triển đầy đủ đã đục vỡ vỏ chui ra nguyên vẹn. Nó ngoan ngoãn một cách đáng ngạc nhiên và nhanh chóng học được các mệnh lệnh cơ bản. Dựa trên bản tính săn mồi hung dữ của nó, chúng ta có thể lai tạo những sinh vật này làm vũ khí hủy diệt hỗ trợ cho quân đội của mình."
+ astral_rift.2035.desc: "Thí nghiệm đã thành công tốt đẹp.\n\nSợi tinh giới mà chúng ta tiêm vào phôi thai đã ổn định được lũ ký sinh trùng lượng tử.\n\nCon non phát triển hoàn thiện đã chui ra khỏi vỏ nguyên vẹn. Nó ngoan ngoãn đến khó tin và nhanh chóng học được những mệnh lệnh cơ bản nhất. Dựa vào điều đó, cùng lớp da giáp dày và những chiếc gai có độc của nó, chúng ta suy đoán rằng những sinh vật này từng được lai tạo cho chiến tranh. \n\nĐáng kinh ngạc thay, nó đã thể hiện khả năng \"dịch chuyển tức thời\" ở cự ly ngắn. Sợi tinh giới dường như đã dệt nên một mối quan hệ cộng sinh độc đáo giữa sinh vật và lũ ký sinh trùng.\n\nCó lẽ chúng ta đã tạo ra một thứ hoàn toàn quá nguy hiểm."
  astral_rift.2035.desc.exterminator: "$astral_rift.2035.desc$\n\nThiên hà thảm hại của chúng ta chưa sẵn sàng cho những gì chúng ta sắp sửa giải phóng."
  astral_rift.2035.desc.non_pacifist: "$astral_rift.2035.desc$\n\nChúng ta sẽ mang về thêm nhiều con nữa."
  astral_rift.2035.a: "Rất ấn tượng."
  astral_rift.2035.a.tooltip: "Giờ đây có thể xây dựng đạo quân Đột kích mới: §H$warpling_army$§!"
 
  astral_rift.2040.name: "Ký Sinh Trùng Lượng Tử"
- astral_rift.2040.desc: "Chúng ta đã hoàn thành việc thu thập hài cốt của các nhà nghiên cứu và đang vận chuyển chúng về để nghiên cứu sâu hơn.\n\nHài cốt của họ chứa đầy ký sinh trùng lượng tử mang những đặc tính không giống bất kỳ sinh vật sống nào từng biết. Chúng dịch chuyển tức thời một cách khó lường và phản ứng mạnh với các trường điện từ.\n\nChúng ta hy vọng các nhà khoa học của chúng ta có thể khai thác các đặc tính lượng tử này để phục vụ nghiên cứu vật lý."
+ astral_rift.2040.desc: "Chúng ta đã hoàn tất việc thu hồi thi thể của các nhà nghiên cứu và đang vận chuyển họ về để nghiên cứu sâu hơn.\n\nTrên người họ phủ đầy lũ ký sinh trùng lượng tử mang các đặc tính độc nhất vô nhị đối với mọi sinh vật sống đã biết. Khả năng 'dịch chuyển tức thời' khó lường xuyên qua vật chất của chúng rất có thể là nguyên nhân dẫn đến cái chết của các vật chủ.\n\nTruy vết tinh giới của cả hai sinh vật cho thấy lũ ký sinh trùng bắt nguồn từ một chiều không gian riêng biệt và xa xôi. Chúng ta tin rằng loài ký sinh này đã vô tình bị triệu hồi đến đây và làm gián đoạn quá trình nghiên cứu của cơ sở này theo cách tàn khốc.\n\nChúng ta đã nhanh chóng tiêu diệt đám sâu bọ này bằng axit clohydric để ngăn chặn nguy cơ lây nhiễm thêm."
  astral_rift.2040.a: "Thật cuốn hút."
 
  astral_rift.2045.name: "Phơi Nhiễm Gây Tử Vong"
- astral_rift.2045.desc: "[From.GetName] được phát hiện đã tử vong. Nguyên nhân là do phơi nhiễm với loài ký sinh trùng chết người bên kia khe nứt thuộc hệ sao [FromFrom.solar_system.GetName]. Khu vực nghiên cứu của [From.GetHisHer] cũng đã bị phong tỏa cách ly để ngăn ngừa thêm thương vong."
+ astral_rift.2045.desc: "[From.GetName] được phát hiện đã tử vong. Nguyên nhân là do phơi nhiễm với loài ký sinh trùng chết người bên kia khe nứt thuộc hệ sao [FromFrom.solar_system.GetName]. Khu vực sinh hoạt của họ đã được phong tỏa cách ly và đang chờ khử nhiễm hoàn toàn."
  astral_rift.2045.a.tooltip: "§Y[From.GetName]§! §Rđã tự phát nổ§!"
 
 #################
@@ -58,26 +58,26 @@
  astral_rift_clock: "Cơ Cấu Máy Móc"
 
  astral_rift.2100.name: "Bánh Răng và Bánh Khía"
- astral_rift.2100.desc: "Chúng ta bị bao quanh bởi các cỗ máy khổng lồ.\n\nBánh răng và bánh khía xoắn vặn theo mọi hướng. Cứ mỗi một phần mười giây, bộ máy lại nhích về phía trước một nấc. Mỗi chiếc răng trên các bánh răng gần như to bằng chiếc §Y$tech_rift_sphere$§! của chúng ta.\n\nMột làn sương mù dày đặc che khuất tầm nhìn, nhưng những tiếng tích tắc đều đặn và tiếng nghiến kim loại vang vọng khắp không gian bao la này."
+ astral_rift.2100.desc: "Xung quanh ta toàn những cỗ máy khổng lồ.\n\nBánh răng và trục truyền động xoay chuyển theo đủ mọi hướng. Cứ mỗi một phần mười giây, bộ máy lại nhích tới một nấc. Chỉ riêng một chiếc răng của bánh răng này đã rộng gần bằng §Y$tech_rift_sphere$§! của ta.\n\nGiữa những dải tinh vân khí và sương mù cuộn xoáy dày đặc, không hề thấy điểm đầu hay điểm cuối của cỗ máy."
  astral_rift.2100.a: "Khám phá làn sương mù."
 
  astral_rift.2105.name: "Cỗ Máy Chiều Không Gian"
- astral_rift.2105.desc: "Chuyển động của cỗ máy chiều không gian này chuẩn xác như chiếc đồng hồ chính xác nhất của chúng ta.\n\nDù chúng ta vẫn chưa hiểu được nguồn năng lượng của nó, một cuộc khảo sát ngắn đã phát hiện ra các giếng thông gió dẫn tới một loạt các Khe Nứt Tinh Giới.\n\nDù nơi này thực sự là gì, nó dường như đóng vai trò điều chỉnh một mạng lưới rộng lớn các khe nứt xuyên suốt thực tại. Cấu trúc này dường như chịu một lực căng cơ học cực lớn."
+ astral_rift.2105.desc: "Chuyển động của cỗ máy chiều không gian này chuẩn xác như những chiếc đồng hồ chính xác nhất của chúng ta.\n\nDù chưa thể xác định nguồn năng lượng của nó, qua quá trình thăm dò chúng ta đã phát hiện nhiều trục dẫn vươn sâu vào một loạt Khe Nứt Tinh Giới.\n\nBất kể nơi này là gì, nó được chế tạo với một mục đích rõ ràng. Cỗ máy này đang vươn tới nhiều vũ trụ khác nhau. \n\nChuyển động của các bộ phận khổng lồ tạo ra nhiễu động trong bầu khí quyển đặc quánh, khiến chúng ta khó ổn định thiết bị đo. Với một chút thao tác thô sơ, chúng ta có thể tháo lỏng một trong các trục dẫn và dùng nó chèn kẹt một cặp bánh răng đang quay. Việc này sẽ làm dịu sự xáo động của khí quyển, cho phép nghiên cứu cặn kẽ hơn cỗ máy đồ sộ ấn tượng này."
  astral_rift.2105.a: "Can thiệp vào lúc này sẽ là thiếu trách nhiệm."
  astral_rift.2105.b: "Làm kẹt các bánh răng."
 
  astral_rift.2110.name: "Nếu Chưa Hỏng..."
- astral_rift.2110.desc: "Những kiến trúc sư của không gian này sở hữu tri thức vượt xa chúng ta. Can thiệp vào những cơ chế này có thể gây ra những hậu quả khó lường.\n\nDù bị làn sương mù cản trở, chúng ta vẫn nán lại đủ lâu để thu thập dữ liệu quý giá về hoạt động của cỗ máy khổng lồ này trước khi rút lui an toàn."
+ astral_rift.2110.desc: "Những kiến trúc sư của không gian này sở hữu tri thức vượt xa chúng ta. Can thiệp vào các cơ cấu này có thể gây ra những hậu quả khôn lường.\n\nBất chấp sự cản trở từ làn sương mù, chúng ta đã nán lại đủ lâu để thu được những hiểu biết kỹ thuật hữu ích về kết cấu tinh xảo của cỗ máy khổng lồ này, đồng thời thu thập được một lượng đáng kể vật chất tinh giới.\n\nNhững kẻ duy trì không gian này quả thực phải là những bậc đại kiến trúc sư."
 
  astral_rift.2115.name: "Bị Kẹt"
  astral_rift.2115.desc: "Các bánh răng đã bị kẹt cứng.\n\nVới một tiếng rung chuyển dữ dội, toàn bộ cơ cấu đã dừng bặt. Nỗ lực phá hoại của chúng ta đã thành công.\n\nKhi lực căng gia tăng, một lõi vàng lộ ra từ bên dưới một tấm lưới kim loại. Nó sáng loáng không tì vết, nhưng năng lượng bên trong nó dường như đang dao động mất kiểm soát. Chúng ta có thể cố gắng thu hồi nó, nhưng nguy cơ nổ là rất cao."
  astral_rift.2115.a: "Hãy thận trọng."
 
  astral_rift.2120.name: "Vỡ Vụn"
- astral_rift.2120.desc: "Khi chúng ta cố gắng thu hồi lõi vàng, một vết nứt nhỏ nhanh chóng lan rộng khắp bề mặt của nó. Trước khi chúng ta kịp kéo nó ra, nó đã phát nổ dữ dội theo mọi hướng.\n\nSự tan vỡ của lõi giải phóng một lượng năng lượng khổng lồ. Sóng xung kích làm vỡ tung các bánh răng xung quanh và thổi bay lớp sương mù, làm lộ ra một không gian trống rỗng vô tận. Rất may, chiếc Khối Cầu của chúng ta không bị hư hại nghiêm trọng."
+ astral_rift.2120.desc: "Khi chúng ta cố gắng thu hồi chiếc lõi vàng, một vết nứt nhỏ nhanh chóng lan rộng khắp bề mặt của nó. Trước khi kịp hoàn tất việc thu hồi, nó đã phát nổ dữ dội theo mọi hướng.\n\nKhi vỡ tan, nó giải phóng một luồng năng lượng khủng khiếp. Vượt qua vật cản của chúng ta, những bánh răng khổng lồ xung quanh bắt đầu quay cuồng mất kiểm soát.\n\nChúng ta đã kích hoạt dây cáp neo khẩn cấp để thoát khỏi tình huống bất trắc này."
 
  astral_rift.2125.name: "Thành Công"
- astral_rift.2125.desc: "Chúng ta đã thu hồi thành công lõi vàng của một trong các cơ cấu máy móc.\n\nCác bánh răng xung quanh chìm vào một sự im lặng kỳ lạ, và lực căng ban đầu trong không gian đã biến mất hoàn toàn.\n\nMạng lưới Khe Nứt Tinh Giới kết nối với cỗ máy này dường như đã ngừng rung động. Nghiên cứu lõi vàng này sẽ mang lại cái nhìn sâu sắc vô song về cơ học không gian-thời gian."
+ astral_rift.2125.desc: "Chúng ta đã thu hồi được lõi vàng của một trong các cơ cấu máy móc.\n\nNhững bánh răng xung quanh giờ nằm im lìm một cách kỳ lạ. Mọi lực căng xung quanh chúng ta đều đã biến mất.\n\nMạng lưới Khe Nứt Tinh Giới kết nối với thiết bị này đã ngừng hẳn những chuyển động tinh vi trước mắt chúng ta, như thể ngưng đọng trong thời gian. Hệ quả của việc này là gì, chúng ta không thể chắc chắn.\n\nChúng ta đã thu hồi dây cáp neo an toàn và rời khỏi không gian này. Chiếc lõi thu hồi được sở hữu những đặc tính thời gian phi thường mà chúng ta chỉ mới bắt đầu tìm hiểu."
 
 ####################
 # Dimensional Dump #
@@ -85,31 +85,31 @@
  astral_rift_dimensional_dump: "Bãi Rác Chiều Không Gian"
 
  astral_rift.2200.name: "Thi Thể Trôi Nổi"
- astral_rift.2200.desc: "Chúng ta bị bao quanh bởi rác rưởi.\n\nThỉnh thoảng, chúng ta lại chứng kiến những vết rách mới mở ra trong không gian xung quanh, trút thêm nhiều phế thải vào bãi rác xoáy tròn này. Dựa trên bản chất của các mảnh vụn, chúng ta xác định đây là bãi thải của một nền văn minh liên sao. Các mảnh máy móc chưa biết, các thùng chứa rỗng và kim loại phế liệu trôi dạt khắp nơi.\n\nCảm biến đã phát hiện một sinh vật mặc bộ đồ du hành vũ trụ đang trôi nổi giữa đống rác rưởi. Các dấu hiệu sinh tồn yếu ớt nhưng vẫn còn tồn tại."
+ astral_rift.2200.desc: "Chúng ta bị bao quanh bởi rác rưởi.\n\nThỉnh thoảng, chúng ta lại chứng kiến những vết rách mới mở ra trong không gian xung quanh và trút thêm nhiều rác thải hơn nữa vào đống rác xoáy tròn này. Dựa trên bản chất của các mảnh vụn, không gian này đang được một nền văn minh du hành vũ trụ dùng làm bãi phế liệu. Các linh kiện và mảnh vỡ của những cỗ máy vô danh nằm vương vãi lẫn trong đồ dùng một lần thường ngày của các hộ gia đình ngoài hành tinh.\n\nNhìn chung, những thứ này chẳng đáng giá hơn phế liệu. Tuy nhiên, cảm biến của chúng ta đã bắt được dấu hiệu sự sống.\n\nBên trong một bộ đồ du hành vũ trụ, cơ thể bất tỉnh của một sinh vật chưa xác định đang nằm bất động. Không rõ nó đã trôi nổi ở đây bao lâu rồi."
  astral_rift.2200.a: "Đưa lên tàu và cấp cứu."
  astral_rift.2200.b: "Đưa lên tàu để thu hồi trang bị."
 
  astral_rift.2205.name: "$astral_rift.2200.name$"
  astral_rift.2205.common.1: "Đưa người ngoài hành tinh trôi nổi trong đống rác lên tàu là một sai lầm."
  astral_rift.2205.common.2: "Họ nói một ngôn ngữ mà chúng ta không hiểu và liên tục chỉ vào bảng điều khiển của Khối Cầu, nhấn mạnh lặp đi lặp lại cùng một cụm từ."
- astral_rift.2205.desc.help: "$astral_rift.2205.common.1$\n\nSau khi khôi phục nhiệt độ cơ thể và điều trị các vết thương, người ngoài hành tinh hồi phục nhanh chóng - bối rối và hoảng loạn.\n\nHọ đã rút ra một vũ khí có lưỡi thô sơ từ quần áo, và [Leader.GetName] đã bị bắt làm con tin.\n\n$astral_rift.2205.common.2$"
- astral_rift.2205.desc.recover_gear: "$astral_rift.2205.common.1$\n\nBộ đồ du hành vũ trụ đã giữ người ngoài hành tinh trong trạng thái ngủ đông. Sau khi cởi bỏ nó, sinh vật hồi phục nhanh chóng - bối rối và hoảng loạn.\n\nHọ đã khiến đội ngũ khoa học của chúng ta bất ngờ, và [Leader.GetName] đã bị bắt làm con tin.\n\n$astral_rift.2205.common.2$"
+ astral_rift.2205.desc.help: "$astral_rift.2205.common.1$\n\nSau khi được khôi phục thân nhiệt và chăm sóc các chỉ số sinh tồn, sinh vật ngoại tinh đã nhanh chóng tỉnh lại — đầy bối rối và hoảng hốt.\n\nNó lập tức chộp lấy một thành viên trong đội ngũ y tế của chúng ta và hiện đang khống chế họ làm con tin bằng một thứ vũ khí rút ra từ ủng.$astral_rift.2205.common.2$"
+ astral_rift.2205.desc.recover_gear: "$astral_rift.2205.common.1$\n\nBộ đồ phi hành gia đã giữ cho sinh vật ngoại tinh ở trạng thái ngủ đông. Sau khi được cởi bỏ bộ đồ, sinh vật đó nhanh chóng tỉnh lại — đầy bối rối và hoảng hốt.\n\nNó lập tức chộp lấy một mỏ hàn gần đó và hiện đang khống chế một thành viên trong đội ngũ kỹ thuật của chúng ta làm con tin.$astral_rift.2205.common.2$"
  astral_rift.2205.a: "Tiêu diệt cá nhân này."
  astral_rift.2205.b: "Cố gắng đàm phán."
 
  astral_rift.2210.name: "$astral_rift.2200.name$"
  astral_rift.2210.common.1: "Chúng ta đã nhanh chóng tiêu diệt sinh vật hiếu chiến được giải cứu khỏi bãi rác này."
- astral_rift.2210.common.2: "Chúng ta đã có thời gian để phân tích các tài liệu trong trang bị của họ. Bản dịch ban đầu cho thấy họ là một công nhân thu gom rác kỳ cựu. Có vẻ như họ đã vô tình bị cuốn vào đống rác và không bao giờ có thể trở về nhà.\n\nBỏ qua sự cố đáng tiếc, việc tháo dỡ các mảnh rác công nghệ cao xung quanh đã mang lại nhiều kiến thức kỹ thuật có giá trị."
+ astral_rift.2210.common.2: "Chúng ta đã có thời gian phân tích các tài liệu mà nó mang theo trong trang bị. Các bản dịch sơ bộ về giấy tờ tùy thân cho thấy nó là một công nhân vận chuyển rác kỳ cựu. Hẳn nó đã vô tình đổ chính mình vào đống rác này cùng chuyến hàng, không bao giờ có thể trở về nhà.\n\nTạm gác sinh vật này sang một bên, chúng ta sẽ ở lại trong khe nứt cho đến khi hoàn tất việc nhận dạng và thu hồi tối đa lượng phế liệu có giá trị."
  astral_rift.2210.desc.help: "$astral_rift.2210.common.1$\n\nDù con tin bị bỏng nhẹ, hành động nhanh chóng của nhân viên an ninh đã ngăn chặn được tổn hại nặng nề hơn.\n\n$astral_rift.2210.common.2$"
- astral_rift.2210.desc.recover_gear: "$astral_rift.2210.common.1$\n\nKhi đã bị tước hết trang bị, việc hạ gục họ bằng một phát đạn plasma tiêu chuẩn không gặp chút khó khăn nào.\n\n$astral_rift.2210.common.2$"
+ astral_rift.2210.desc.recover_gear: "$astral_rift.2210.common.1$\n\nKhi đã bị tước sạch trang bị, chẳng có gì khó khăn để chúng ta hạ gục nó bằng một phát đạn plasma đơn giản.\n\n$astral_rift.2210.common.2$\n\nBộ đồ du hành mà chúng ta thu giữ được có kết cấu cực kỳ tiên tiến, thứ mà chúng ta dự định giữ lại để nghiên cứu thêm."
  astral_rift.2210.a: "Thật bất hạnh cho họ."
 
  astral_rift.2215.name: "Hạ Nhiệt Căng Thẳng"
- astral_rift.2215.desc: "Thể hiện thiện chí hòa bình, chúng ta đã đặt vũ khí xuống. Người ngoài hành tinh đáp lại bằng cách thả [Explorer.GetCrewMember] ra và hạ vũ khí xuống. Họ có vẻ tràn ngập cảm xúc phức tạp, nhanh chóng chỉ vào vũ khí của mình và nói lại với chúng ta."
+ astral_rift.2215.desc: "Để tỏ rõ thiện chí hòa bình, chúng ta hạ vũ khí xuống. Người ngoài hành tinh buông [Explorer.GetCrewMember] của ta ra rồi cũng thả vũ khí. Họ đang ở trạng thái kích động mạnh, điều hoàn toàn dễ hiểu trong hoàn cảnh này.\n\nSau một lúc bình tĩnh lại, họ bắt đầu đón nhận nỗ lực giao tiếp của chúng ta.\n\nTa đã bắt đầu tìm cách trò chuyện đàng hoàng. Tiến độ khá chậm, nhưng bản dịch sơ bộ tài liệu họ mang theo cho thấy người ngoài hành tinh này đã hàng trăm tuổi."
  astral_rift.2215.a: "Xuất sắc."
 
  astral_rift.2220.name: "Tổn Thất Về Người"
- astral_rift.2220.desc: "Trước khi chúng ta kịp vô hiệu hóa người ngoài hành tinh thù địch, họ đã sát hại con tin và một số thành viên khác trong đội khoa học bằng một khẩu súng lục plasma rút ra từ ủng.\n\nThật không may, [Leader.GetName] nằm trong số những người thiệt mạng."
+ astral_rift.2220.desc: "Trước khi chúng ta kịp vô hiệu hóa người ngoài hành tinh thù địch, nó đã sát hại con tin cùng một số người khác bằng một khẩu súng lục plasma uy lực rút ra từ ủng.\n\nThật không may, [Leader.GetName] nằm trong danh sách thương vong.\n\nChúng ta đang kéo mỏ neo khẩn cấp và trở về cùng những người bị thương.\n\nChúng ta đã dành thời gian phân tích bộ đồ du hành thu giữ được của người ngoài hành tinh kia. Nó được chế tạo từ một loại hợp kim cực kỳ tiên tiến hẳn sẽ rất hữu ích."
 
  astral_rift.2225.name: "Kẻ Nhặt Rác Lạc Lối"
  astral_rift.2225.desc: "Tên của người ngoài hành tinh là [astral_rift_dimensional_dump_leader_loc.GetName].\n\nTrong một chuyến chở rác định kỳ vào chiều không gian này, [astral_rift_dimensional_dump_leader_loc.GetHeShe] đã vô tình bị cuốn đi theo chuyến hàng. Một sự cố kỹ thuật với động cơ chiều không gian trên tàu của [astral_rift_dimensional_dump_leader_loc.GetHisHer] đòi hỏi phải sửa chữa thủ công, và [astral_rift_dimensional_dump_leader_loc.GetHeShe] là người duy nhất có kỹ năng kỹ thuật để sửa nó. Khi làm như vậy, [astral_rift_dimensional_dump_leader_loc.GetHeShe] đã vô tình trượt chân vào máy nén không-thời gian và bị mất tích.\n\nHệ thống hỗ trợ sự sống trên bộ đồ vũ trụ tiên tiến của [astral_rift_dimensional_dump_leader_loc.GetHisHer] đã giữ [astral_rift_dimensional_dump_leader_loc.GetHimHer] trong trạng thái ngủ đông hơn hai thế kỷ.\n\n[astral_rift_dimensional_dump_leader_loc.GetName] nhớ thương gia đình của [astral_rift_dimensional_dump_leader_loc.GetHisHer] tha thiết, nhưng hiểu rằng chúng ta không có cách nào đưa [astral_rift_dimensional_dump_leader_loc.GetHimHer] trở về nơi [astral_rift_dimensional_dump_leader_loc.GetHeShe] từng xuất phát.\n\nSở hữu kỹ năng đáng nể trong việc điều khiển phi thuyền tiên tiến, [astral_rift_dimensional_dump_leader_loc.GetHeShe] sẽ là một sự bổ sung tuyệt vời cho chương trình huấn luyện hạm đội của chúng ta."
@@ -117,7 +117,7 @@
  astral_rift.2225.a.tt: "[event_target:astral_rift_dimensional_dump_leader_loc.GetName] sẽ được huấn luyện bài bản."
 
  astral_rift.2230.name: "[From.GetName] Hoàn Thành Huấn Luyện"
- astral_rift.2230.desc: "Sau quá trình huấn luyện chuyên sâu, [From.GetName] đã chứng minh mình là một phi công xuất sắc và đã chiếm được lòng tin của các sĩ quan chúng ta. [From.GetHeSheCap] sẽ là một sự bổ sung đặc biệt cho hạm đội của chúng ta."
+ astral_rift.2230.desc: "Sau quá trình huấn luyện chuyên sâu, [From.GetName] đã chứng minh mình là một phi công xuất sắc và đã chiếm được lòng tin của các sĩ quan chúng ta. [From.GetHeSheCap] sẽ là một Tư Lệnh xuất sắc và đã được thăng cấp vào lực lượng hiện dịch, đang chờ nhận nhiệm vụ."
  astral_rift.2230.a: "Một sự bổ sung xứng đáng."
 
 ###########
@@ -144,7 +144,7 @@
  astral_rift.2310.b: "Con đường của trực giác."
 
  astral_rift.2315.name: "Vô Hiệu Hóa"
- astral_rift.2315.desc: "Chúng ta đã giải phóng một xung điện từ mạnh mẽ qua dây cáp mỏ neo, làm tan biến môi trường ba chiều.\n\n\"Sáng Thế\" chìm vào im lặng. Hóa ra, thực thể này chẳng qua chỉ là một bộ xử lý trung tâm tiên tiến. Chúng ta phát hiện lõi của nó trôi nổi lặng lẽ trong khoảng không trống rỗng. Mặc dù bị hư hại bởi xung điện từ, việc trích xuất các ngân hàng dữ liệu của nó đã mang lại những hiểu biết công nghệ vô giá."
+ astral_rift.2315.desc: "Chúng ta đã phát ra một xung điện từ cực mạnh qua dây cáp neo, làm tan biến môi trường toàn ảnh.\n\n\"Sáng Thế\" đã im bặt. Suy cho cùng, thực thể này chẳng qua chỉ là một bộ xử lý trung tâm tiên tiến. Chúng ta tìm thấy chiếc lõi trơ lì của nó trôi nổi bất động giữa khoảng không. Chúng ta đã đưa nó lên tàu và sẽ mang về để nghiên cứu sâu hơn.\n\nBất kể nơi này từng là gì, giờ đây nó không còn tồn tại nữa."
 
 # Second choice
  astral_rift.final_choice.intro: "Hàng thiên niên kỷ đã trôi qua đối với nền văn minh ba chiều của chúng ta."
@@ -162,7 +162,7 @@
  astral_rift.2320.desc.strength: "$astral_rift.final_choice.intro$\n\n$astral_rift.strength_choice_1$ $astral_rift.2320.desc.common$ $astral_rift.strength_choice_2$\n\n$astral_rift.final_choice.outro$"
  astral_rift.2320.desc.intelligence: "$astral_rift.final_choice.intro$\n\n$astral_rift.intelligence_choice_1$ $astral_rift.2320.desc.common$ $astral_rift.intelligence_choice_2$\n\n$astral_rift.final_choice.outro$"
  astral_rift.2320.a: "Gìn giữ những lề thói cũ."
- astral_rift.2320.b: "Thách thức mọi giới hạn biên cương."
+ astral_rift.2320.b: "Chinh phục mọi vùng biên mới."
 
  astral_rift.2325.name: "$astral_rift.2320.name$"
  astral_rift.2325.desc.common: "sự sáng tạo và trực giác đã giải quyết phần còn lại."
@@ -185,12 +185,12 @@
  astral_rift_entangled_dark_matter: "Vật Chất Tối Vướng Víu"
 
  astral_rift.2400.name: "Tấm Lưới Kỳ Lạ"
- astral_rift.2400.desc: "Chúng ta thấy mình ở bên trong một tấm lưới khổng lồ. Năng lượng kêu tanh tách theo nhịp dọc theo các bức tường dạng lưới.\n\nMột đám mây vật chất tối cô đặc lơ lửng sâu bên trong tấm lưới chằng chịt này. Những xúc tu mờ ảo vươn ra thăm dò các rào cản năng lượng, giật lùi lại khi tiếp xúc. Rõ ràng là nó đang cố gắng thoát ra."
+ astral_rift.2400.desc: "Chúng ta thấy mình đang ở bên trong một tấm lưới khổng lồ. Năng lượng kêu lách tách theo nhịp dọc theo các bức tường dạng lưới.\n\nMột đám mây vật chất tối cô đặc lơ lửng sâu bên trong mạng lưới chằng chịt này. Những xúc tu mờ ảo vươn ra thăm dò rào chắn năng lượng, tóe tia lửa khi tiếp xúc rồi rụt ngược trở lại. Các hạt ma quái chuyển động như có quy luật. Bất kể khối vật chất huyễn ảo này là gì, nó vẫn chưa phản ứng trước sự hiện diện của chúng ta."
  astral_rift.2400.a: "Kiểm tra tấm lưới."
  astral_rift.2400.b: "Tiếp cận khối vật chất tối."
 
  astral_rift.2405.name: "Dòng Điện Hạn Chế"
- astral_rift.2405.desc: "Bao phủ một diện tích bề mặt khổng lồ, tấm lưới hoàn toàn lộ ra với không gian xung quanh. Công nghệ được sử dụng để xây dựng nó vẫn chưa được biết đến, nhưng hợp lý để giả định rằng nó được thiết kế để đánh chặn và bắt giữ các vật liệu phi thể rắn.\n\nKhi chúng ta nhìn quanh, một thiết bị năng lượng đã thu hút sự chú ý của chúng ta. Nằm trong một hốc tường, nó đang hạn chế dòng điện chạy qua tấm lưới. Nếu loại bỏ nó, chúng ta có thể phóng thích một lượng điện tích chết người vào toàn bộ cấu trúc."
+ astral_rift.2405.desc: "Bao phủ một diện tích bề mặt khổng lồ, tấm lưới phơi bày hoàn toàn ra không gian xung quanh. Công nghệ dùng để xây dựng nó vẫn chưa được biết đến, nhưng có cơ sở hợp lý để giả định rằng nó được thiết kế nhằm đánh chặn và bắt giữ vật chất phi thể rắn.\n\nĐám mây vô định hình khẽ cựa quậy khi chúng ta khảo sát xung quanh. Đó là sự hiện diện duy nhất khác bên trong tấm lưới.\n\nKhi chúng ta tiếp tục quan sát, một cơ cấu máy móc lộ ra từ ma trận. Nó dường như đang giới hạn biên độ dòng điện chạy vào tấm lưới."
  astral_rift.2405.a: "Tháo bỏ thiết bị."
  astral_rift.2405.b: "Điều tra khối vật chất bị giam cầm."
 
@@ -225,7 +225,7 @@
  astral_rift.2415.d: "Từ chối đồng hóa."
 
  astral_rift.2420.name: "Lời Cầu Xin Của Tù Nhân"
- astral_rift.2420.desc.common: "Sinh vật thanh tao phản ứng dữ dội trước sự từ chối của chúng ta, quất mạnh vào tấm lưới bằng những xúc tu quang phổ dữ dội và những tia lửa tóe ra.\n\nSau vài phút, mọi thứ lắng xuống. Thực thể kiệt sức mở lại liên lạc: §E\"Các bạn thật tàn nhẫn! Các bạn đày đọa ta vào cõi vĩnh hằng cô độc! Hãy rủ lòng thương, ta van xin các bạn!\"§!"
+ astral_rift.2420.desc.common: "Sinh vật thanh tao phản ứng dữ dội trước sự từ chối của chúng ta, quất mạnh vào cấu trúc lưới bằng một làn sóng xúc tu quang phổ và tia lửa cuồng nộ.\n\nSau vài phút, nó dịu xuống. Thực thể kiệt sức mở lại liên lạc. §E\"Được thôi. Nếu các bạn không muốn ta gia nhập cùng các bạn, thì ít nhất hãy ban cho ta ân huệ của cái chết.\"§!\n\nKhua một xúc tu ra hiệu, nó tiếp tục, §E\"Vô hiệu hóa cơ cấu này sẽ nạp đầy năng lượng cho tấm lưới, khiến các hạt của ta trở nên bất hoạt. Một cuộc đời bị giam cầm thì chẳng còn là sự sống nữa.\"§!"
  astral_rift.2420.desc.machine: "Một tiếng than khóc nguyên thủy truyền qua các đường truyền liên lạc nội bộ cục bộ.\n\n$astral_rift.2420.desc.common$"
  astral_rift.2420.desc.hive: "Một tiếng than khóc nguyên thủy vang lên qua ý thức tập thể của chúng ta.\n\n$astral_rift.2420.desc.common$"
  astral_rift.2420.desc.default: "Một tiếng than khóc nguyên thủy vang vọng qua tâm trí của đội nghiên cứu.\n\n$astral_rift.2420.desc.common$"
@@ -239,8 +239,8 @@
  astral_rift.2425.desc.common.1: "Chúng ta đã vô hiệu hóa cơ chế trung tâm, phóng ra những đợt sóng năng lượng cao chạy khắp tấm lưới."
  astral_rift.2425.desc.common.2: "Khối vật chất trung tâm mờ nhạt dần khi vật chất tối trào dâng và bốc cháy trước mạng lưới tích điện."
  astral_rift.2425.desc.common.3: "Tia lửa sau đó bùng nổ và vật chất tối phun trào ra ngoài, phủ lên chiếc §Y$tech_rift_sphere$§! một lớp mỏng."
- astral_rift.2425.desc: "$astral_rift.2425.desc.common.1$\n\nNhững xúc tu tách ra từ đám mây quang phổ, tuyệt vọng đâm xuyên qua các rào chắn năng lượng. $astral_rift.2425.desc.common.2$\n\n$astral_rift.2425.desc.common.3$"
- astral_rift.2426.desc: "$astral_rift.2425.desc.common.1$\n\nNhững xúc tu tách ra từ sinh vật quang phổ, tuyệt vọng đâm xuyên qua các rào chắn năng lượng. $astral_rift.2425.desc.common.2$\n\n$astral_rift.2425.desc.common.3$"
+ astral_rift.2425.desc: "$astral_rift.2425.desc.common.1$\n\nNhững xúc tu tách ra từ đám mây quang phổ, tuyệt vọng đâm vào rào chắn năng lượng. $astral_rift.2425.desc.common.2$\n\nMột tia lửa xanh dữ dội bùng cháy ở trung tâm cấu trúc, cô đặc các hạt thành một phần rất nhỏ kích thước ban đầu của chúng. $astral_rift.2425.desc.common.3$"
+ astral_rift.2426.desc: "$astral_rift.2425.desc.common.1$\n\nNhững xúc tu tách ra từ sinh vật quang phổ, tuyệt vọng đâm vào rào chắn năng lượng. $astral_rift.2425.desc.common.2$\n\nMột tia lửa xanh dữ dội bùng cháy ở trung tâm cấu trúc, cô đặc thực thể này thành một phần rất nhỏ kích thước ban đầu của nó. $astral_rift.2425.desc.common.3$"
  astral_rift.2427.desc: "$astral_rift.2426.desc$"
  astral_rift.2425.a: "Cỗ máy thật ấn tượng."
  astral_rift.2425.b: "Cầu mong nó được yên nghỉ."
@@ -277,7 +277,7 @@
  astral_rift_bleached_planet: "Hành Tinh Bị Tẩy Trắng"
 
  astral_rift.2500.name: "Môi Trường Tro Tàn"
- astral_rift.2500.desc: "Chúng ta đã tiến vào bầu khí quyển của một thế giới lục địa. Hành tinh này trông có tiềm năng sinh sống được, nhưng địa hình và thảm thực vật lại bị bạc màu rõ rệt, như thể bề mặt hành tinh và mọi thứ trên đó đã bị tẩy trắng hoàn toàn.\n\nDù có thảm thực vật hiện diện rõ ràng, các cảm biến tầm xa không phát hiện bất kỳ dấu hiệu nào của động vật hoang dã. Chiếc Khối Cầu đang hạ độ cao xuống một đồng bằng trống trải, quét tìm dấu vết sự sống."
+ astral_rift.2500.desc: "Chúng ta đã tiến vào bầu khí quyển của một thế giới lục địa. Hành tinh này trông có tiềm năng sinh sống, tuy nhiên địa hình và thảm thực vật lại bị bạc màu nghiêm trọng. Trông như thể bề mặt và mọi thứ trên đó đều bị tẩy trắng.\n\nDù có sự hiện diện rõ rệt của hệ thực vật, cảm biến trên tàu không ghi nhận bất kỳ dấu hiệu sự sống nào. Một phân tích kỹ lưỡng về hệ sinh thái hành tinh sẽ đòi hỏi cuộc khảo sát sinh học trực tiếp.\n\nChúng ta đã xác định được một bãi đáp tiềm năng."
  astral_rift.2500.a: "Thám hiểm địa hình."
 
  astral_rift.2505.name: "Cảnh Quan Bị Tẩy Trắng"
@@ -289,12 +289,12 @@
  astral_rift.2505.b: "Chuẩn bị tiếp xúc."
 
  astral_rift.2510.name: "Sinh Vật Đá"
- astral_rift.2510.desc: "Khi sự chuyển động dưới lòng đất ngày càng mạnh mẽ hơn, chúng ta quan sát từ trên cao khi mặt đất giòn xốp phun trào thành vô số những lỗ nhỏ.\n\nTừ những lỗ này, hàng loạt sinh vật đá nhỏ bé bò trườn ra ngoài. Những sinh vật nhỏ xíu, thô ráp này lấp đầy mọi khoảng trống trong tầm mắt. Chúng tụ tập thành một đàn lớn, hướng về một phía của đường chân trời xa xôi."
+ astral_rift.2510.desc: "Khi chuyển động dưới lòng đất mạnh dần lên, chúng ta quan sát từ trên cao khi mặt đất giòn xốp nổ tung thành một mạng lưới đầy những lỗ nhỏ.\n\nTừ mỗi lỗ ấy chui lên một dạng sống thạch học nhỏ bé. Hình hài thô ráp của chúng phủ kín mặt đất từ chân trời này sang chân trời khác, bao gồm cả bãi đáp trước đó của chúng ta. Bất chấp vẻ ngoài xù xì, lũ sinh vật di chuyển uyển chuyển trên bề mặt đất bùn, cẩn thận không làm hư hại lớp thực vật mỏng manh. Kỳ lạ thay, cảm biến trên tàu vẫn không phát hiện dấu hiệu sự sống nào.\n\nĐồng loạt như một, lũ sinh vật đứng dậy hướng về đường chân trời. Chúng vẫn chưa phản ứng gì trước sự hiện diện của chúng ta.\n\nCó một cảm giác mong chờ rõ rệt, nhưng là mong chờ điều gì?"
  astral_rift.2510.a: "Bay về phía đường chân trời xa xôi."
  astral_rift.2510.b: "Chờ đợi bên cạnh các sinh vật."
 
  astral_rift.2515.name: "$astral_rift.2510.name$"
- astral_rift.2515.desc: "Khi sự chuyển động dưới lòng đất ngày càng mạnh mẽ hơn, chúng ta quan sát xung quanh khi mặt đất giòn xốp phun trào thành vô số những lỗ nhỏ.\n\nTừ những lỗ này, hàng loạt sinh vật đá nhỏ bé bò trườn ra ngoài. Những sinh vật nhỏ xíu, thô ráp này lấp đầy mọi khoảng trống trong tầm mắt. Chúng tụ tập thành một đàn lớn, hướng về một phía của đường chân trời xa xôi."
+ astral_rift.2515.desc: "Khi chuyển động dưới lòng đất mạnh dần lên, chúng ta chứng kiến mặt đất giòn xốp xung quanh mình nổ tung thành một mạng lưới đầy những lỗ nhỏ.\n\nTừ mỗi lỗ ấy chui lên một dạng sống thạch học nhỏ bé. Hình hài thô ráp của chúng phủ kín mặt đất từ chân trời này sang chân trời khác, vây quanh khu trại của chúng ta. Vẻ ngoài xù xì đối lập với bước di chuyển uyển chuyển của chúng; lũ sinh vật lướt qua địa hình, khéo léo né tránh thiết bị của chúng ta và thảm thực vật bản địa. Ngoài việc tránh né chúng ta, không một sinh vật nào phản ứng trước sự hiện diện của chúng ta trên hành tinh của chúng.\n\nBỗng chốc đồng loạt, lũ sinh vật đứng dậy hướng về đường chân trời. Rõ ràng có một cảm giác mong chờ, nhưng là mong chờ điều gì?"
  astral_rift.2515.a: "Kiểm tra một sinh vật đá."
  astral_rift.2515.b: "$astral_rift.2510.b$"
 
@@ -302,13 +302,13 @@
  astral_rift.2520.desc.common: "Chiếc §Y$tech_rift_sphere$§! bắt đầu bay ngang qua bầu khí quyển của hành tinh, đi theo ánh mắt của đàn sinh vật hướng về đường chân trời. Chẳng bao lâu sau, một làn sương mù bắt đầu bao phủ bề mặt xám xịt của hành tinh. Một ngôi sao đen nhô lên bầu trời."
  astral_rift.2520.desc.non_gestalt: "Ánh sáng mê hoặc của nó đã bao trùm lấy chúng ta, và khi nó tỏa sáng, chúng ta bị quyến rũ bởi vẻ đẹp và sự bí ẩn của nó. Trong bóng tối lộng lẫy này, chúng ta càng nhìn vào ngôi sao lâu hơn, cảm giác về mục đích sống của chúng ta lại càng trở nên rõ ràng hơn."
  astral_rift.2520.desc.gestalt: "$astral_rift.2520.desc.common$\n\nBức xạ kỳ lạ của ngôi sao gây ra tác động dị thường lên các [explorer.GetIndividualNamePlural] của chúng ta, nhưng họ đã kịp quay đi trước khi chịu tổn hại nghiêm trọng."
- astral_rift.2520.desc.organic_non_gestalt: "$astral_rift.2520.desc.common$\n\n$astral_rift.2520.desc.non_gestalt$ Những tia sáng của ngôi sao đen đã làm bỏng rát mắt chúng ta, nhưng sự mất đi thị giác trần tục này dường như là một cái giá nhỏ phải trả cho sự khai sáng vĩ đại như vậy."
+ astral_rift.2520.desc.organic_non_gestalt: "$astral_rift.2520.desc.common$\n\n$astral_rift.2520.desc.non_gestalt$ Những tia sáng của ngôi sao đen này khiến cơ thể chúng ta rùng mình đầy mong đợi."
  astral_rift.2520.desc.default: "$astral_rift.2520.desc.common$\n\n$astral_rift.2520.desc.non_gestalt$"
  astral_rift.2520.a: "Tiếp tục quan sát."
  astral_rift.2520.b: "Quay mặt đi!"
 
  astral_rift.2525.name: "Địa Chất Sinh Học"
- astral_rift.2525.desc.common: "Sinh vật đá mà chúng ta kiểm tra trở nên kích động nếu bị xoay mặt khỏi hướng mặt trời mọc ở đường chân trời, nhưng bình thường lại hoàn toàn ngoan ngoãn.\n\nSinh vật này cao khoảng nửa mét và cực kỳ đặc chắc, với phần thân trước có màu nhạt hơn nhiều so với lưng của nó. Nó dường như hấp thụ bức xạ trực tiếp từ môi trường."
+ astral_rift.2525.desc.common: "Sinh vật thạch học mà chúng ta kiểm tra trở nên kích động nếu bị xoay mặt khỏi hướng đường chân trời đang sáng dần lên, còn lại thì hoàn toàn ngoan ngoãn.\n\nDạng sống này cao khoảng nửa mét và cực kỳ đặc chắc, với mặt trước có tông màu xám nhạt hơn nhiều so với lưng. Hai con mắt bạc trắng của nó trũng sâu trong hốc mắt, và lớp vỏ ngoài sờ vào rất nóng. Chúng không có miệng nhìn thấy được, và hẳn phải hấp thụ dưỡng chất bằng một phương thức khác."
  astral_rift.2525.desc.default: "$astral_rift.2525.desc.common$"
  astral_rift.2525.desc.lithoid: "$astral_rift.2525.desc.common$\n\nMột giống loài nguyên thủy, nhưng có những đặc điểm thú vị và một mùi hương thơm ngát. Sẽ là một thú cưng lý tưởng."
  astral_rift.2525.desc.unfriendly_nonlithoid: "$astral_rift.2525.desc.common$\n\nNhư một thử nghiệm, chúng ta đã dùng búa đập vỡ mẫu vật thành hàng trăm mảnh trước mắt những sinh vật khác cùng loài, nhưng chúng dường như hoàn toàn thờ ơ."
@@ -317,8 +317,8 @@
 
  astral_rift.2530.name: "Tối Nhất Trước Bình Minh"
  astral_rift.2530.desc.common: "Các sinh vật đá bắt đầu lê bước tại chỗ khi bầu trời tối sầm lại. Ánh sáng đen xé toạc đường chân trời."
- astral_rift.2530.desc.default: "$astral_rift.2530.desc.common$\n\nMột cơn ớn lạnh bất ngờ bao trùm khu cắm trại của chúng ta. Đắm mình trong ánh sáng của ngôi sao đen, chúng ta cảm thấy một cảm giác trống rỗng, kiệt quệ khi năng lượng bị rút cạn khỏi chiếc §Y$tech_rift_sphere$§!. Chúng ta không dám ở lại đây lâu."
- astral_rift.2530.desc.gestalt: "$astral_rift.2530.desc.common$\n\nCác đường truyền liên lạc nội bộ bị ngắt quãng ngắn dưới ánh mặt trời gay gắt. Thiên thể dị thường này đang rút cạn năng lượng từ các [explorer.GetIndividualNamePlural] của chúng ta. Chúng ta không dám ở lại đây lâu."
+ astral_rift.2530.desc.default: "$astral_rift.2530.desc.common$\n\nMột cơn ớn lạnh bất ngờ bao trùm khu trại của chúng ta. Đắm mình trong ánh sáng của ngôi sao đen, chúng ta cảm nhận một sự trống rỗng khó tả, như thể năng lượng của mình đang bị hút cạn. Chúng ta có thừa thời gian để trở về §Y$tech_rift_sphere$§! trước lúc bình minh, nhưng trong nội bộ đội thám hiểm lại trỗi dậy một sự tò mò đầy ám ảnh về những gì hiện tượng này có thể mang lại cho khoa học."
+ astral_rift.2530.desc.gestalt: "$astral_rift.2530.desc.common$\n\nCác đường truyền liên lạc nội bộ bị gián đoạn trong chốc lát do một đợt bão mặt trời cực mạnh. Thiên thể dị thường này đang hút cạn năng lượng từ các [explorer.GetIndividualNamePlural] của chúng ta! Đánh giá ban đầu chưa chắc chắn, nhưng một nguồn năng lượng độc nhất vô nhị như vậy rất đáng để nghiên cứu thêm."
  astral_rift.2530.a: "Quan sát ngôi sao đen."
  astral_rift.2530.b: "Rút lui."
 
@@ -342,7 +342,7 @@
  astral_rift_cleaning_drones: "Vùng Hoang Vu Hóa Chất"
 
  edict_automated_disinfection: "Khử Trùng Tự Động"
- edict_automated_disinfection_desc: "Các drone vệ sinh mà chúng ta phát hiện trong một chuyến thám hiểm bên kia Khe Nứt Tinh Giới đã truyền cảm hứng cho chúng ta về một phương pháp làm sạch hiệu quả hơn liên quan đến mạng lưới robot tự động."
+ edict_automated_disinfection_desc: "Các drone vệ sinh mà chúng ta phát hiện trong một chuyến thám hiểm bên kia Khe Nứt Tinh Giới đã soi sáng cho chúng ta về những phương pháp vệ sinh hiệu quả hơn sử dụng các đội robot tự hành.\n"
 
  colonization_drones_modifier: "Drone Thuộc Địa Hóa"
  colonization_drones_tt: "Drone thuộc địa hóa xác định và phân loại hệ động thực vật trên các thế giới của chúng ta, cung cấp thông tin sinh học chuyên sâu.\n\nNhận thêm £society_research£ §Y$society_research$§! khi dọn dẹp các chướng ngại vật sau:\n - $d_dangerous_wildlife_blocker$\n - $d_dense_jungle$\n - $d_noxious_swamp$\n - $d_toxic_kelp$\n - $d_poisonous_algae$\n - $d_venomous_insects$"
@@ -353,26 +353,26 @@
 
 
  astral_rift.2600.name: "Làm Sạch Bằng Hóa Chất"
- astral_rift.2600.desc: "Bầu khí quyển của hành tinh này chứa một lượng chất kháng khuẩn đáng kinh ngạc.\n\nCảm biến không phát hiện bất kỳ dấu vết nào của sự sống hữu cơ ở gần đó. Ngay cả ở cấp độ vi mô, nó cũng đã được khử trùng hóa chất kỹ lưỡng. Từ một hang động xa xôi phát ra những tín hiệu sinh học mờ nhạt.\n\nTrên bầu trời, từng bầy drone nhỏ đang tuần tra không ngừng nghỉ."
+ astral_rift.2600.desc: "Bầu khí quyển của hành tinh này chứa một lượng chất kháng khuẩn đáng kinh ngạc.\n\nCảm biến không ghi nhận bất kỳ dấu hiệu nào của sự sống hữu cơ trong khu vực lân cận. Ngay cả ở cấp độ vi mô, mọi thứ đều đã bị hóa chất loại bỏ sạch sẽ. Có một tín hiệu sinh học yếu ớt phát ra từ một hang động ở đằng xa, nhưng từ khoảng cách này không thể phân tích cụ thể được.\n\nNhiều cụm robot được quan sát thấy đang tuần tra trên bầu trời. Chúng vẫn chưa phản ứng trước sự hiện diện của chúng ta."
  astral_rift.2600.a: "Điều tra những con robot."
  astral_rift.2600.b: "Thám hiểm hang động."
 
  astral_rift.2605.name: "Chạm Trán Drone"
- astral_rift.2605.desc: "Chúng ta đã điều tra một nhóm nhỏ các drone đang tuần tra bầu trời. Những khối cầu kim loại lấp lánh này có một máy chiếu hình ba chiều phía trước và một hệ thống đẩy định hướng để duy trì tốc độ và độ cao.\n\nChúng ta giữ một khoảng cách thận trọng khi tiếp cận, nhưng dường như chúng ta đã thu hút sự chú ý của chúng."
+ astral_rift.2605.desc: "Chúng ta đã điều tra một nhóm nhỏ các drone tuần tra trên bầu trời. Những quả cầu kim loại lấp lánh này có một máy chiếu toàn ảnh phía trước và hệ thống động cơ đẩy định hướng để duy trì tốc độ và độ cao.\n\nChúng ta giữ khoảng cách thận trọng khi tiếp cận, nhưng lũ drone vẫn phản ứng trước sự hiện diện của chúng ta. Bốn chiếc tách khỏi đàn và đổi quỹ đạo tiến về phía chúng ta, dù với tốc độ khá chậm. Chúng ta chưa kích hoạt báo động nào, nhưng năng lực của những chiếc drone đang tiến lại gần vẫn chưa rõ."
  astral_rift.2605.a: "Để các drone tiếp cận."
  astral_rift.2605.b: "Vô hiệu hóa chúng."
 
  astral_rift.2610.name: "Dấu Hiệu Sự Sống"
- astral_rift.2610.desc: "Hang động có một bầu không khí khác biệt rõ rệt so với phần còn lại của hành tinh. Các bức tường bên trong phủ đầy rêu phong dày đặc, đất đai ẩm ướt và màu mỡ, tràn ngập các chất hữu cơ đa dạng. Trong một hốc tường khuất nẻo nằm một xác chết chim khô quắt. Dựa trên trang phục của nó, sinh vật này dường như là một nhà nghiên cứu văn minh.\n\nỞ sâu hơn trong hang, một drone vệ sinh đơn độc đang bị kẹt giữa các thạch nhũ."
+ astral_rift.2610.desc: "Hang động có bầu không khí khác biệt rõ rệt so với phần còn lại của hành tinh. Các vách hang bên trong phủ đầy rêu dày và đất đai ẩm ướt, giàu vật chất hữu cơ. Thi thể khô quắt của một sinh vật dạng chim nằm trong một hốc đá khuất nẻo. Chúng ta cho rằng sinh vật này có trí tuệ dựa trên trang phục và vật dụng của nó. Xét việc phần còn lại của hành tinh hoàn toàn vắng bóng vật chất sinh học, cả sống lẫn chết, thi thể này cùng thảm thực vật xung quanh nổi bật như một dị thường.\n\nBị xiên chặt trên một nhũ đá, chúng ta phát hiện ra một chiếc drone. Dù vẫn còn hoạt động, nó không thể di chuyển. Chiếc drone rõ ràng được thiết kế để phát tán một dung dịch hóa chất chưa xác định với số lượng lớn. Nhiều linh kiện bên trong của cỗ máy vẫn còn nguyên vẹn và có thể dễ dàng sửa chữa."
  astral_rift.2610.a: "Khám nghiệm xác chim."
  astral_rift.2610.b: "Kích hoạt lại drone."
 
  astral_rift.2615.name: "Phát Bắn Sạch Sẽ"
- astral_rift.2615.desc: "Bốn chiếc drone từ từ tiếp cận §Y$tech_rift_sphere$§! và kiểm tra bề mặt của nó. Một trong những chiếc drone nâng nòng súng bên phải lên chuẩn bị bắn.\n\nTrước khi chúng ta kịp phản ứng, chiếc drone đã bắn một luồng bọt tẩy rửa dày đặc vào thân tàu của chúng ta, cọ rửa kỹ lưỡng một phần vỏ tàu trước khi thu hồi một mẫu chất lỏng nhỏ. Chiếc drone sau đó nhấp nháy đèn xanh và quay đầu bay đi cùng những chiếc khác."
+ astral_rift.2615.desc: "Bốn chiếc drone từ từ tiếp cận §Y$tech_rift_sphere$§! và kiểm tra bề mặt của nó. Một chiếc nạp sẵn nòng súng bên phải, chuẩn bị khai hỏa.\n\nTrước khi chúng ta kịp phản ứng, chiếc drone phun bọt nén phủ lên một mảng của Khối Cầu. Từ nòng bên trái, nó duỗi ra một cánh tay gắn đầu cọ mềm nhưng bền bỉ và bắt đầu chà sạch mảnh vụn cùng bụi bẩn khỏi vỏ tàu của chúng ta. Những chiếc drone khác lập tức làm theo.\n\nTrong lúc quá trình cọ rửa diễn ra, một chiếc drone dừng lại và đổi đầu gắn sang một que tăm bông tinh xảo. Với một tiếng bíp lớn, nó thu lấy một mẫu vật rồi quay đi. Sau khi cọ rửa thêm một lúc, ba chiếc drone còn lại cũng rời đi theo cùng hướng đó."
  astral_rift.2615.a: "Bám theo các drone."
 
  astral_rift.2620.name: "Drone Bị Vô Hiệu Hóa"
- astral_rift.2620.desc: "Như một biện pháp phòng ngừa an ninh, chúng ta đã giải phóng một xung điện từ tầm ngắn vào vùng lân cận của các drone tuần tra. Chúng lập tức bị vô hiệu hóa, rơi từ trên trời xuống vùng đất cằn cỗi bên dưới.\n\nCác dung dịch hóa chất cực mạnh rò rỉ ra từ đống đổ nát, và một tín hiệu cầu cứu bắt đầu phát đi trên các tần số cục bộ."
+ astral_rift.2620.desc: "Như một biện pháp phòng ngừa an ninh, chúng ta đã phóng ra một xung điện từ tầm ngắn ở vùng lân cận đám drone tuần tra. Bị vô hiệu hóa ngay lập tức, chúng rơi lả tả từ trên trời xuống mặt đất cằn cỗi bên dưới.\n\nCác dung dịch hóa chất cực mạnh rò rỉ ra từ đống xác vỡ, và một tín hiệu cầu cứu bắt đầu được phát đi. Nếu tin rằng mình đã an toàn, chúng ta có thể lần theo tín hiệu cầu cứu này tới điểm đích của nó."
  astral_rift.2620.a: "Truy tìm tín hiệu cầu cứu."
  astral_rift.2620.b: "Rút chạy trước khi quân tiếp viện có thể đến."
 
@@ -383,22 +383,22 @@
  astral_rift.2625.b.evopred: "Thu hồi xác chim và xác định điều gì đã xảy ra ở đây."
 
  astral_rift.2630.name: "Drone Được Sửa Chữa"
- astral_rift.2630.desc: "Với đội nghiên cứu đã được vũ trang và sẵn sàng, chúng ta đã giải thoát chiếc drone khỏi thạch nhũ. Sử dụng hệ thống đẩy định hướng nhỏ gọn, nó nhanh chóng bắt đầu bay lơ lửng tại chỗ. Với một tiếng tách mạnh mẽ, chiếc drone phun một luồng bọt nén vào toàn bộ đội ngũ, tiến hành một quy trình khử trùng nhanh chóng trước khi bay vòng quanh phòng một cách hòa bình."
+ astral_rift.2630.desc: "Đội nghiên cứu vũ trang sẵn sàng rồi giải thoát chiếc drone khỏi khối thạch nhũ. Nó lập tức bay lơ lửng tại chỗ nhờ hệ thống động cơ đẩy định hướng gọn nhẹ. Bụp một tiếng mạnh, chiếc drone phun bọt nén phủ khắp cả đội. Từ nòng trái, nó thò ra một đầu chổi mềm nhưng bền chắc rồi chà rửa sạch bóng cho chúng ta. Cả đội cứ để mặc vì rõ ràng nó chẳng có ý hại ai.\n\nBất chợt chiếc drone khựng lại. Đầu cọ rửa thu vào, thay bằng một que tăm bông tinh tế dùng để lấy mẫu bụi bẩn. Máy chiếu ảnh nổi của nó hiện lên một giao diện đơn giản.\n\nMẫu bụi bẩn bị chiếc drone phân tích và xếp vào danh sách mục tiêu mới cần làm sạch. Xem ra chúng ta vừa mang vật chất lạ vào môi trường của nó."
  astral_rift.2630.a: "Kiểm tra xác chim."
  astral_rift.2630.b: "Điều gì đã xảy ra ở đây?"
 
  astral_rift.2635.name: "Dấu Vết Của Những Kẻ Kiến Tạo"
- astral_rift.2635.desc: "Chúng ta đã lần theo lộ trình của các drone trở lại một cơ sở tiên tiến. Đứng sừng sững trên nền cảnh quan cằn cỗi, tòa nhà này được bao quanh bởi các drone, mỗi chiếc đang vo ve qua lại giữa các khu vực khác nhau để thực hiện những nhiệm vụ khử trùng khác nhau.\n\nChúng ta đã đáp tàu xuống cơ sở mà không gặp sự kháng cự nào. Bên trong dường như trống rỗng, nhưng các hệ thống tự động vẫn đang hoạt động hết công suất."
+ astral_rift.2635.desc: "Ta lần theo lộ trình của các drone tới một cơ sở tiên tiến. Sừng sững giữa cảnh quan vô trùng, tòa nhà có hàng đàn drone bay quanh, vo ve di chuyển giữa các khu vực để hoàn thành nhiệm vụ.\n\nGiữa trung tâm cơ sở là một cụm thiết bị khoa học và trạm nghiên cứu. Kỳ lạ là dù hầu hết quy trình đều tự động hoàn toàn, khu vực này lại có vẻ được thiết kế cho nghiên cứu thủ công — công việc dành cho sinh vật có tri giác chứ không phải drone."
  astral_rift.2635.a: "Khám phá phòng thí nghiệm."
 
  astral_rift.2640.name: "Giả Thuyết Vệ Sinh"
- astral_rift.2640.desc: "Chỉ có một kết luận duy nhất: những sinh vật dạng chim này đã vô tình đẩy bản thân đến chỗ tuyệt chủng trong một chiến dịch khử trùng quá mức kéo dài. Là một loài có hệ miễn dịch bẩm sinh yếu ớt, họ đã tạo ra các drone làm sạch để khử trùng không gian công cộng và riêng tư nhằm giảm thiểu sự lây lan của bệnh tật. Theo thời gian, việc sử dụng hóa chất tràn lan đã tiêu diệt toàn bộ hệ sinh thái của hành tinh, cắt đứt nguồn cung cấp thực phẩm và khiến họ chết đói.\n\nDữ liệu phục hồi từ chiếc drone cung cấp đầy đủ sơ đồ của mạng lưới vệ sinh này."
+ astral_rift.2640.desc: "Chỉ có một kết luận duy nhất: những sinh vật dạng chim này đã vô tình tự đẩy mình đến chỗ tuyệt chủng thông qua một chiến dịch khử trùng quá mức kéo dài. Là một loài có hệ miễn dịch bẩm sinh yếu ớt, họ đã chế tạo các drone vệ sinh để khử trùng không gian công cộng và riêng tư nhằm giảm lây lan dịch bệnh.\n\nTuy nhiên, nhìn vào hiện trạng cảnh quan hành tinh, chúng ta có thể suy đoán rằng đám drone vệ sinh đã đi quá xa trong việc diệt trừ sự sống bản địa, dẫn đến sự hủy diệt hoàn toàn đa dạng sinh học hữu cơ trên hành tinh. Nói ngắn gọn, dân số đã chết đói. Khi các thi thể phân hủy, lũ drone đã cọ rửa sạch trơn mọi dấu vết tồn tại của họ.\n\nCòn về thi thể trong hang động, sự hiện diện của một chiếc drone còn hoạt động trong khu vực hẳn đã điều hướng những chiếc khác đi nơi khác để tối ưu hiệu suất, nhờ đó thảm thực vật nơi đây còn nguyên vẹn. Sinh vật dạng chim kia hẳn đã lợi dụng cơ chế lập trình này để sống sót tại đây. Tiếc thay, nguồn thực vật ít ỏi trong hang không thể nuôi sống nó mãi mãi."
  astral_rift.2640.a: "Tái sử dụng công nghệ của drone."
  astral_rift.2640.b: "Thiết kế một loại virus để vô hiệu hóa mạng lưới vệ sinh."
  astral_rift.2640.c: "Giữ chiếc drone này làm trợ lý nghiên cứu cá nhân."
 
  astral_rift.2645.name: "Lịch Sử Bị Cọ Rửa"
- astral_rift.2645.desc.common_1: "Phòng thí nghiệm này đã không được chạm tới trong nhiều năm. Không giống như phần còn lại của hành tinh, nơi này phủ đầy bụi bẩn và rác rưởi. Từ thông tin thu thập được trên các màn hình phát sáng, các drone là những thiết bị làm sạch hoàn toàn tự động. Chúng được chỉ định tuần tra và khử trùng các khu vực cụ thể trên khắp hành tinh."
+ astral_rift.2645.desc.common_1: "Phòng thí nghiệm này đã bị bỏ mặc suốt nhiều năm. Không giống phần còn lại của hành tinh, nơi đây đóng dày bụi bẩn và cáu ghét. Thông tin thu được từ các màn hình phát sáng xác nhận rằng lũ drone là những thiết bị làm sạch hoàn toàn tự hành. Chúng được phân công tuần tra một khu vực chỉ định, khử trùng nó, rồi quay về cơ sở khi sắp cạn năng lượng hoặc hóa chất. Vận hành bằng nhiều nguồn năng lượng tái tạo khác nhau, dung dịch tẩy rửa của chúng được tái chế từ hơi ẩm trong không khí và nước ngầm, tạo nên một mạng lưới tự duy trì có thể hoạt động gần như vô thời hạn."
  astral_rift.2645.desc.common_2: "Chúng ta đưa ra giả thuyết rằng những người tạo ra các drone làm sạch tự động này hoặc đã rời khỏi hành tinh, hoặc đã bị tuyệt chủng. Mọi dấu vết sinh học về sự tồn tại của họ đã bị cọ rửa sạch sẽ hoàn toàn."
  astral_rift.2645.desc: "$astral_rift.2645.desc.common_1$\n\n$astral_rift.2645.desc.common_2$"
  astral_rift.2645.desc.clean: "$astral_rift.2645.desc.common_1$\n\nChiếc drone đã lấy mẫu thân tàu của chúng ta bay lơ lửng một mình trong phòng thí nghiệm, máy chiếu ba chiều của nó sáng lên, hiển thị một thông điệp chào mừng đơn giản trước khi chiếc §Y$tech_rift_sphere$§! được chỉ định là một vị khách đã khử trùng.\n\n$astral_rift.2645.desc.common_2$"
@@ -422,7 +422,7 @@
  astral_rift.2660.desc: "Đối mặt với nguy cơ bị một số lượng khổng lồ các drone tự động này tràn ngập, chúng ta quyết định tránh bất kỳ khả năng leo thang nguy hiểm nào. Hơn nữa, hành tinh cằn cỗi này dường như cung cấp rất ít cơ hội nghiên cứu. Chúng ta đã thu thập một số tài nguyên từ những chiếc drone bị phá hủy khi rời đi."
 
  astral_rift.2665.name: "Tái Mục Đích Drone"
- astral_rift.2665.desc: "Drone vệ sinh mà chúng ta thu hồi được có thể được phân tích kỹ thuật đảo ngược để hỗ trợ các nỗ lực thuộc địa hóa của chúng ta. Nó có thể được sử dụng để lập danh mục chi tiết về hệ động thực vật địa phương, giúp những người định cư của chúng ta làm quen nhanh hơn với môi trường biên cương mới."
+ astral_rift.2665.desc: "Chiếc drone vệ sinh ta thu hồi có thể được phân tích ngược để hỗ trợ công tác khai hoang. Nó có thể dùng để lập danh mục chi tiết động thực vật bản địa, giúp người định cư nhanh chóng làm quen địa hình ở các vùng đất mới."
 
  astral_rift.2670.name: "Sự Mỉa Mai Mang Tính Virus"
  astral_rift.2670.desc: "Chúng ta đã thiết kế một loại virus máy tính mạnh mẽ và tải nó lên mạng lưới của chiếc drone làm sạch đã được sửa chữa. Khi trở về căn cứ, virus sẽ bắt đầu lan truyền và cuối cùng làm tê liệt toàn bộ cơ sở hạ tầng vệ sinh này.\n\nCó lẽ hành tinh này cuối cùng sẽ hồi phục sau cuộc tắm hóa chất diệt khuẩn kéo dài hàng thế kỷ."
@@ -449,42 +449,42 @@
  forceful_winds_desc: "Bầu khí quyển của thế giới này là nơi sinh sống của các sinh vật gió có tri giác, cùng chung sống hòa hợp với chúng ta."
 
  astral_rift.2700.name: "Hành Tinh Lộng Gió"
- astral_rift.2700.desc: "Chúng ta đã đến một hành tinh bị tàn phá bởi những cơn gió dữ dội với tốc độ cực cao. Bề mặt gần như trơ trụi, các vách đá và tảng đá lớn bị gió bào mòn nhẵn bóng.\n\nMây đen cuồn cuộn làm bầu trời tối sầm, và khi sấm sét đánh xuống mặt đất xung quanh chúng ta, những khối khí phát sáng kỳ lạ nhảy múa giữa cơn bão."
+ astral_rift.2700.desc: "Chúng ta đã đáp xuống một hành tinh bị tàn phá bởi những cơn gió tốc độ cực cao đầy hung dữ. Bề mặt gần như trơ trụi, các vách đá và tảng đá lớn đều bị thiên nhiên bào mòn nhẵn thín.\n\nBầu trời phía trên tối sầm mây giông, và những cột khí sáng rực phụt lên dữ dội mỗi khi sét đánh xuống mặt đất quanh chúng ta.\n\nChúng ta nên sớm tìm nơi trú ẩn khỏi cơn bão đang tụ hội. Cảm biến khí tượng chỉ ra những dòng khí êm dịu hơn ở tầng bình lưu trên cao, nơi chúng ta có thể tránh các luồng phóng điện nguy hiểm. Ngoài ra, gần đó có một hang động lớn có thể làm nơi trú ẩn."
  astral_rift.2700.a: "Bay lên trên cơn bão."
  astral_rift.2700.b: "Trú ẩn trong hang động bên dưới."
 
  astral_rift.2705.name: "Vượt Lên Tầng Bình Lưu"
- astral_rift.2705.desc: "Xuyên qua lớp mây, chúng ta quan sát thấy một bầu trời xanh ngắt. Gió tiếp tục va đập vào thân tàu của chúng ta, mỗi cơn gió giật lại càng mạnh hơn.\n\nNhững luồng khí này không chỉ là một dạng thời tiết đặc biệt, hành vi của chúng còn chính xác một cách bất thường. Hơn nữa, chúng ta đã phát hiện ra các tín hiệu sinh học phức tạp bắt nguồn từ chính các khối không khí đang chuyển động."
+ astral_rift.2705.desc: "Xuyên qua tầng mây, ta thấy bầu trời xanh thẳm chói lòa. Gió vẫn quật mạnh vào thân tàu, mỗi cơn sau lại dữ dội hơn.\n\nKhông chỉ là kiểu thời tiết kỳ lạ, các luồng khí này vận động chính xác bất thường. Hơn nữa, ta phát hiện một hợp chất giống hormone trong luồng khí xoáy. Phân tích sau đó cho thấy nó giống hệt phản ứng sinh học của thực vật khi bị tấn công."
  astral_rift.2705.a: "Lấy mẫu của cơn gió."
 
  astral_rift.2710.name: "Hang Động Nấm"
- astral_rift.2710.desc: "Hạ độ cao qua dòng thác gió không ngừng nghỉ, chúng ta khéo léo luồn lách qua những đám mây bào tử chứa lưu huỳnh dày đặc để tiến vào một hang động che chắn thời tiết.\n\nĐi qua một lối hẹp, chúng ta bước vào một hang động rộng lớn và cao vút. Những thạch nhũ dày nhỏ giọt chất lỏng đục ngầu xuống một tấm thảm nấm phát quang sinh học khổng lồ bao phủ mọi bề mặt.\n\nMạng lưới nấm này dường như phát ra những xung điện thần kinh yếu ớt."
+ astral_rift.2710.desc: "Hạ độ cao xuyên qua dòng thác gió không ngừng nghỉ, chúng ta luồn lách qua những đám mây bào tử lưu huỳnh đặc quánh cho đến khi tiến vào một hang động tránh được thời tiết khắc nghiệt.\n\nSau khi len lỏi qua những lối đi chật hẹp, chúng ta bước vào một khoang hang rộng lớn với trần hang cao vút. Những nhũ đá dày nhỏ giọt chất lỏng đục ngầu xuống nền đất vàng vọt phủ đầy một loài nấm màu vàng. Giữa những cụm nấm, từng đàn côn trùng chạy rào rào trên mặt đất ẩm ướt và những thảm thực vật nhợt nhạt mọc lên trong bóng tối. Rêu phủ kín các vách dốc, và một màn sương bào tử dày đặc lơ lửng trong bầu không khí tù đọng.\n\nBên trong hang, chúng ta phát hiện một điện trường yếu ớt; một mạng lưới xung điện và khớp thần kinh dường như liên kết các cụm nấm với nhau. Có lẽ chúng ta có thể kết nối vào mạng lưới này và giao tiếp với loài nấm."
  astral_rift.2710.a: "Cố gắng giao tiếp."
 
  astral_rift.2715.name: "Gió Sống"
- astral_rift.2715.desc: "Mẫu vật của chúng ta đã xác nhận sự hiện diện của các vi sinh vật bên trong cơn gió.\n\nNhư một thử nghiệm, chúng ta đã tổng hợp các pheromone tương tự và giải phóng chúng vào bầu khí quyển xung quanh. Đột nhiên, cơn gió dữ dội chuyển thành một luồng khí êm dịu.\n\nPhân tích sâu hơn cho thấy các sinh vật gió này sở hữu trí thông minh tập thể bầy đàn. Chúng dường như đang dẫn đường cho chúng ta bay về phía một ngọn núi cao chót vót."
+ astral_rift.2715.desc: "Mẫu vật của chúng ta xác nhận sự hiện diện của vi sinh vật bên trong cơn gió.\n\nNhư một thử nghiệm, chúng ta đã tổng hợp một loại hormone tương tự và phát tán vào bầu khí quyển xung quanh. Bất ngờ thay, những cơn gió hung bạo lập tức biến thành luồng khí êm dịu hơn nhiều.\n\nPhân tích sâu hơn mẫu vật cho thấy khi tụ tập thành cụm đủ lớn, các vi sinh vật này hợp thành một tâm trí duy nhất. Phối hợp cùng nhau, chúng có thể tạo ra những cơn gió \"sống\".\n\nMột số luồng khí mang theo những sợi vật liệu di truyền mảnh như tóc. Bị cuốn theo chính dòng khí đó, chúng ta bị đẩy ngược về phía bề mặt nơi cơn bão lúc này đã lắng dịu."
  astral_rift.2715.a: "Đi theo cơn gió sống."
 
  astral_rift.2720.name: "Giữa Lòng Nấm"
- astral_rift.2720.desc: "Khai thác vào các synap sợi nấm của mạng lưới, chúng ta đã phát ra một dòng điện ngắn; mỗi mũ nấm đột ngột căng cứng, rõ ràng là bối rối trước một tác nhân mới trên mạng lưới nội bộ của chúng. Đáp lại, chúng ta nhận được một lượng tín hiệu khổng lồ, cuối cùng đã giải mã được phương thức giao tiếp của loài nấm."
+ astral_rift.2720.desc: "Kết nối vào các xi-náp sợi nấm của mạng lưới, chúng ta phát đi một dòng điện ngắn; từng chiếc mũ nấm lập tức cứng đờ lại, rõ ràng đang hoang mang trước một tác nhân mới xuất hiện trên mạng lưới nội bộ của chúng. Chúng ta nhận lại một loạt tín hiệu dồn dập cuồng loạn, nhưng cuối cùng vẫn giải mã được thông điệp truyền tải của loài nấm này.\n\nSinh vật này là một ý thức bầy đàn tự coi mình là người giám hộ của các loài bản địa trên hành tinh. Bên dưới lớp bề mặt, đủ mọi loài động thực vật đều được các cụm sợi nấm bảo tồn và che chở. Đổi lại, loài nấm tiêu thụ chất thải của chúng làm nguồn nuôi sống.\n\nTuy nhiên, đang tồn tại một mối đe dọa đối với mối quan hệ cộng sinh này, cũng như đối với sự sinh tồn lâu dài của chính loài nấm."
  astral_rift.2720.a: "Duy trì liên lạc với nấm."
 
  astral_rift.2725.name: "Mối Đe Dọa Từ Nấm"
- astral_rift.2725.desc: "Chúng ta đã chạm tới bề mặt hành tinh, nơi lơ lửng một lớp mây vàng dày đặc. Dù địa hình gần như bằng phẳng và cằn cỗi, mỗi hang động và khe nứt đều là nơi trú ngụ của những cụm nấm đang phát tán bào tử.\n\nLuồng khí mà chúng ta đi theo phả nhẹ qua nơi này, thổi bay một phần bào tử nhưng lại kích thích những phần khác phát triển mạnh mẽ hơn."
+ astral_rift.2725.desc: "Chúng ta đã đặt chân xuống bề mặt hành tinh, nơi phía trên lơ lửng một tầng mây vàng dày đặc. Dù địa hình ở đây bằng phẳng và phần lớn trơ trụi, mọi hốc đá và khe nứt khuất lấp đều chứa đầy những cụm nấm phun bào tử.\n\nCác luồng không khí mà chúng ta lần theo tới đây tràn qua khắp địa hình, giải phóng những búi ấu thể đầy lông bay lơ lửng trong gió. Chúng trôi dạt xuống mặt đất, nơi phần lớn nhanh chóng bị phân hủy bởi lớp màn bào tử nấm.\n\nSố ít ấu thể sống sót bám chặt vào nền đất trơ trụi và hình thành một thể polyp hình nón, tạo ra môi trường được che chở để các vi sinh vật theo gió này trưởng thành an toàn.\n\nRõ ràng, bào tử nấm đang ngăn cản các sinh vật gió sinh sản. Đổi lại, các sinh vật gió đã san phẳng bề mặt hành tinh, buộc loài nấm phải rút sâu vào những nơi trú ẩn kín đáo nhất."
  astral_rift.2725.a: "Tìm cách loại bỏ nấm."
  astral_rift.2725.b: "Điều tra loài nấm."
 
  astral_rift.2730.name: "Những Cơn Gió Ăn Thịt"
- astral_rift.2730.desc: "Loài nấm đã dẫn đường cho chúng ta quay lại lối vào hang động, nơi cơn bão đã lắng dịu. Một sinh vật nhỏ dạng bò sát ngập ngừng trước cửa hang rồi bước ra vùng đất hoang mở. Gần như ngay lập tức, một cơn gió dữ dội cuốn phăng sinh vật này lên không trung và xé toạc nó thành từng mảnh.\n\nNhững cơn gió này không hề vô hại; chúng là những kẻ săn mồi khát máu."
+ astral_rift.2730.desc: "Loài nấm dẫn đường đưa chúng ta trở lại cửa hang, nơi cơn bão đã lắng dịu. Một sinh vật bò sát nhỏ ngập ngừng nơi ngưỡng cửa trước khi bước ra vùng đất hoang trống trải. Gần như ngay lập tức, một luồng gió sắc lẹm cuốn phăng con bò sát lên không trung.\n\nChúng ta bất lực đứng nhìn nó bị xẻ thành từng mảnh ngày càng nhỏ hơn, rồi bị tiêu hóa ngay giữa không trung bởi các enzyme.\n\nBên ngoài thánh địa được loài nấm che chở, sự sống trên bề mặt hoàn toàn phó mặc cho cơn gió ăn thịt. Xét độ chính xác tàn bạo và khả năng phản ứng của nó, có thể chắc chắn rằng cơn gió này ít nhất cũng có phần tri giác.\n\nVà nó đang đói."
  astral_rift.2730.a: "Bảo vệ hệ sinh thái trước cơn gió."
  astral_rift.2730.b: "Nghiên cứu cơn gió."
 
  astral_rift.2735.name: "Tín Hiệu Của Nấm"
- astral_rift.2735.desc: "Di chuyển dọc theo bề mặt hành tinh, chúng ta tiếp cận một cụm nấm phát tán bào tử. Mẫu mô cho thấy đây là một trí tuệ bầy đàn phức tạp cao độ. Bằng cách truyền các xung điện nhanh giữa các nốt hạch, chúng tiến hành giao tiếp mạng lưới tinh vi.\n\nChúng ta có thể khai thác mạng lưới thần kinh này để lắng nghe những gì chúng đang truyền đạt."
+ astral_rift.2735.desc: "Di chuyển dọc bề mặt hành tinh, chúng ta tiếp cận một cụm nấm phát tán bào tử. Mẫu mô cho thấy đây là một tâm thức bầy đàn cực kỳ phức tạp. Bằng cách truyền đi các xung điện siêu nhanh giữa các nút, nó giao tiếp xuyên suốt một mạng lưới tinh vi.\n\nKết nối vào các khớp sợi nấm của mạng lưới, chúng ta phát đi một dòng điện ngắn; mọi tán nấm đột ngột cứng đờ, rõ ràng bối rối trước một nhân tố mới xuất hiện trên mạng nội bộ của chúng. Chúng ta nhận lại một loạt tín hiệu dồn dập, nhưng ý nghĩa vẫn chưa rõ ràng."
  astral_rift.2735.a: "Giải mã tín hiệu truyền tin của nấm."
 
  astral_rift.2740.name: "Các Diễn Biến Hiện Tại"
- astral_rift.2740.desc: "Sau khi rời khỏi hang động, chúng ta đo đạc những cơn gió giật mạnh xoáy quanh phi thuyền. Chúng ta phát hiện một hợp chất giống như hormone trong không khí xung quanh và tiến hành phân tích nó.\n\nNhững hormone này tương tự như chất được giải phóng bởi một số loài thực vật khi bị đe dọa. Chúng dường như điều phối hành vi của các sinh vật gió."
+ astral_rift.2740.desc: "Sau khi rời hang, ta đo được những cơn gió giật mạnh xoáy quanh tàu. Ta phát hiện một hợp chất giống hormone trong không khí xung quanh và đem đi phân tích.\n\nLoại hormone này tương tự chất một số loài cây tiết ra khi gặp nguy hiểm. Ta cũng xác nhận có một loài vi sinh vật mà ta giả thuyết đang điều khiển gió. Để thử nghiệm, ta tổng hợp một hormone tương tự rồi thả vào khí quyển."
  astral_rift.2740.a: "Tiếp tục cuộc điều tra."
 
  astral_rift.2745.name: "Lời Bào Chữa Cho Nấm"
@@ -499,7 +499,7 @@
  astral_rift.2745.d: "Tận diệt cả hai loài."
 
  astral_rift.2750.name: "Lời Bào Chữa Cho Gió"
- astral_rift.2750.desc.common: "Những cơn gió dữ dội đã lắng xuống ngay sau khi chúng ta giải phóng hormone.\n\nMột làn gió nhẹ lướt qua thân tàu của chúng ta, rải một bọc trứng khí sinh mượt mà vào không trung. Những quả trứng này trôi xuống mặt đất, phần lớn nhanh chóng bị bào tử nấm bao phủ và phân hủy.\n\nKhi những con non sống sót chui ra, chúng bay lên không trung và bắt đầu kiếm ăn những bào tử trôi nổi, cho thấy một chu trình sinh tồn khắc nghiệt."
+ astral_rift.2750.desc.common: "Những cơn gió khắc nghiệt nhanh chóng lắng dịu ngay sau khi chúng ta phát tán hormone.\n\nMột làn gió nhẹ lướt qua con tàu, thả xuống một chùm bào tử con có lông bay lơ lửng trong không khí. Chúng trôi xuống mặt đất, nơi phần lớn nhanh chóng bị tấm thảm bào tử nấm phân hủy.\n\nKhi số ít mầm sống sót chạm tới mặt đất, chúng bám vào nền đất trơ trụi và hình thành một khối polyp hình nón, tạo ra môi trường được bảo vệ để các vi sinh vật trong gió trưởng thành an toàn.\n\nChúng ta kết luận rằng cơn gió đang minh họa cho chúng ta thấy loài nấm đang tìm cách phá hoại quá trình sinh sản của chúng như thế nào."
  astral_rift.2750.desc.default: "$astral_rift.2750.desc.common$\n\n$astral_rift.2745.desc.common.friendly$"
  astral_rift.2750.desc.unfriendly: "$astral_rift.2750.desc.common$\n\n$astral_rift.2745.desc.common.unfriendly$"
  astral_rift.2750.a: "$astral_rift.2745.b$"
@@ -508,19 +508,19 @@
  astral_rift.2750.d: "$astral_rift.2745.d$"
 
  astral_rift.2755.name: "Những Cơn Gió Sắc Nhọn"
- astral_rift.2755.desc: "Chúng ta đã cung cấp cho các sinh vật gió một lượng lớn mạt kim loại hợp kim. Những hạt mài mòn này rất nhẹ, có thể bị các luồng khí riêng lẻ cuốn đi, nhưng lại đủ sắc bén để bào mòn hầu hết các khoáng chất trong thời gian ngắn.\n\nMột luồng khí nhanh chóng sử dụng những mạt sắt này để xé toạc các cụm nấm đang ẩn nấp trong các khe nứt đá, quét sạch mạng lưới của chúng khỏi bề mặt hành tinh."
+ astral_rift.2755.desc: "Chúng ta đã cung cấp cho các sinh vật gió một lượng lớn mạt kim loại hợp kim. Những hạt mài mòn này đủ nhẹ để cuốn theo từng luồng khí riêng lẻ, nhưng cũng đủ cứng để bào mòn hầu hết các loại khoáng chất trong thời gian ngắn.\n\nMột nhóm luồng khí nhanh chóng dùng số mạt kim loại này xé nát một cụm nấm vàng đang trú ẩn bên trong khe nứt gần đó.\n\nCác sinh vật gió tiếp tục phân phối số mạt kim loại rộng rãi hơn giữa đồng loại của chúng. Những cơn gió sắc lẹm bắt đầu quất xuống bề mặt hành tinh, nhắm thẳng vào loài nấm phun bào tử trong một cuộc oanh kích phối hợp.\n\nTrong một cử chỉ có lẽ là để bày tỏ lòng biết ơn, một làn gió nhẹ đã mang đến cho chúng ta một chùm ấu thể đầy lông tơ trôi lơ lửng của nó. Với chúng, chúng ta có thể nuôi dưỡng những \"ngọn gió sống\" của riêng mình, mang các luồng khí vận tốc cao tới một nhóm thuộc địa tuyển chọn của chúng ta."
  astral_rift.2755.b.evopred: "Trở về cùng vật liệu nấm."
 
  astral_rift.2760.name: "Nấm Nở Rộ"
- astral_rift.2760.desc: "Chúng ta đã rải một lượng lớn chất dinh dưỡng khoáng chất trên bề mặt hành tinh và đưa các loài thực vật kháng gió mới vào vùng đất được hồi sinh. Sau đó, loài nấm có thể phát tán một lượng lớn bào tử trên vùng đất màu mỡ mới.\n\nCác cụm nấm hiện tại đã phát triển vượt bậc về quy mô và sức mạnh, bọc kín các hang động và bóp nghẹt những sinh vật gió khi chúng cố gắng tiếp cận mặt đất."
+ astral_rift.2760.desc: "Chúng ta đã rải một lượng lớn dưỡng chất khoáng sản khắp bề mặt hành tinh, đồng thời đưa các loài thực vật kháng gió mới vào lớp đất vừa được hồi sinh. Nhờ đó, loài nấm đã có thể phát tán một lượng bào tử khổng lồ trên vùng đất mới màu mỡ này.\n\nCác cụm nấm hiện có đang gia tăng cả về kích thước lẫn sức chống chịu. Theo thời gian, loài nấm sẽ bò lan khắp toàn bộ bề mặt hành tinh, bỏ đói và triệt tiêu sự sinh sôi của các sinh vật gió.\n\nVới các nút mạng căng tràn sức mạnh mới tìm thấy, loài nấm đã truyền đi một thông điệp tri ân dọc theo mạng lưới sợi nấm của nó.\n\nMột mẫu nấm chưa từng được phát hiện trước đây sau đó đã đâm chồi khỏi mặt đất ngay gần vị trí của chúng ta. Những khoang phình dạng củ của nó căng phồng khí hiếm ở nồng độ cao. Chúng ta tin chắc rằng việc nuôi trồng những \"nấm túi phồng\" này sẽ hỗ trợ chúng ta sản xuất nguồn tài nguyên quý giá đó."
  astral_rift.2760.b.evopred: "Trở về cùng vật liệu chim."
 
  astral_rift.2765.name: "Một Thỏa Hiệp Gian Nan"
- astral_rift.2765.desc: "Sự khác biệt cực độ trong giao tiếp giữa loài nấm và các sinh vật gió đã dẫn đến một cuộc thảo luận cam go và phức tạp. Tuy nhiên, chúng ta đã đạt được một thỏa thuận giữa hai giống loài.\n\nMiễn là chúng không can thiệp vào các cụm bào tử hiện có, các sinh vật gió sẽ có quyền săn bắt trên bề mặt hành tinh theo chu kỳ đã được định sẵn, thiết lập một sự cân bằng sinh thái mong manh."
+ astral_rift.2765.desc: "Sự khác biệt tột cùng trong phương thức giao tiếp giữa loài nấm và các sinh vật gió đã dẫn đến một cuộc thảo luận đầy gian nan và phức tạp. Tuy nhiên, chúng ta đã làm trung gian dàn xếp thành công một thỏa thuận giữa hai giống loài.\n\nMiễn là không quấy nhiễu các cụm bào tử hiện có, các sinh vật gió sẽ có quyền săn mồi và sinh sản trên những khu vực được chỉ định thuộc bề mặt hành tinh. Trong khi đó, tâm trí bầy đàn của loài nấm được trao một phần lãnh thổ tương đương, nơi chúng có thể phát tán bào tử mà không cần lo sợ, đồng thời che chở vô vàn loài sinh vật khác bên dưới mạng lưới bảo vệ của mình.\n\nTheo thỏa thuận này, hệ sinh thái độc đáo của hành tinh đã có một cơ hội mới để phát triển thịnh vượng. Chúng ta đã lắp đặt các vệ tinh quan sát nhằm theo dõi tiến triển của nó từ phía bên kia khe nứt."
  astral_rift.2765.b.evopred: "Thu thập mẫu vật của hệ sinh thái này."
 
  astral_rift.2770.name: "Hủy Diệt Sinh Học"
- astral_rift.2770.desc: "Cuộc tranh chấp giữa các giống loài [Explorer.GetPreFTLLower] này đã trở nên nhàm chán.\n\nChúng ta đã tổng hợp một chất axit cực mạnh và phun mù nó vào bầu khí quyển của hành tinh. Khi chất ăn mòn lan rộng, các sinh vật gió tan biến giữa không trung, trong khi các mạng lưới nấm dưới lòng đất khô héo và thối rữa hoàn toàn. Giờ đây, chỉ còn lại sự tĩnh lặng của cái chết bao trùm thế giới này."
+ astral_rift.2770.desc: "Cuộc tranh chấp giữa những giống loài [Explorer.GetPreFTLLower] này đã trở nên nhàm chán.\n\nChúng ta tổng hợp một loại axit cực mạnh và phun sương vào bầu khí quyển hành tinh. Khi tác nhân ăn mòn lan rộng, các sinh vật gió tan thành cát bụi còn loài nấm thì teo tóp và hóa đen. Chúng ta đã lợi dụng các hợp chất sẵn có trong khí quyển hành tinh để tạo phản ứng dây chuyền lan tỏa hiệu ứng này khắp toàn bộ thế giới.\n\nSau khi xác nhận hành tinh đã bị tiêu diệt sự sống hoàn toàn, chúng ta thu gom sạch sẽ mọi vật liệu hữu ích."
  astral_rift.2770.a: "Làm tốt lắm."
  astral_rift.2770.b.evopred: "Một mùa thu hoạch bội thu."
 
@@ -549,11 +549,11 @@
  astral_rift.2800.a: "Tiếp cận hành tinh tí hon."
 
  astral_rift.2805.name: "Va Chạm Mặt Trăng"
- astral_rift.2805.desc: "Vì bản thân hành tinh tí hon này có kích thước tương tự như phi thuyền của chúng ta, chúng ta đã cẩn thận tiếp cận để tránh va chạm, lưu ý rằng chúng ta cũng có thể gây ảnh hưởng hấp dẫn lên nó.\n\nTuy nhiên, chúng ta đã không tính toán chính xác quỹ đạo của mặt trăng của nó. Khi chúng ta tiến vào quỹ đạo, lực hấp dẫn của chúng ta đã làm chệch hướng mặt trăng nhỏ bé, khiến nó lao thẳng vào bề mặt hành tinh bên dưới. Thảm họa địa chấn đang tàn phá giống loài [explorer.GetPreFTLLower] này."
+ astral_rift.2805.desc: "Vì bản thân hành tinh tí hon có kích thước tương đương con tàu của chúng ta, chúng ta đã thận trọng không tiến lại quá gần, lo ngại lực hấp dẫn của mình có thể tác động lên nó.\n\nTuy nhiên, chúng ta đã không tính toán chuẩn xác quỹ đạo mặt trăng của hành tinh. Chỉ trong chốc lát, một vụ va chạm đã xảy ra và mặt trăng bị hất văng ra xa hơn ngoài không gian.\n\nXét tầm ảnh hưởng của một vệ tinh tự nhiên lên hệ sinh thái hành tinh, chúng ta dự liệu những hệ lụy nghiêm trọng đối với giống loài [explorer.GetPreFTLLower] này."
  astral_rift.2805.a: "Một tính toán sai lầm tai hại."
 
  astral_rift.2810.name: "Một Vấn Đề Nhỏ"
- astral_rift.2810.desc.common.1: "Giống loài [explorer.GetPreFTLLower] trên hành tinh tí hon đã nhận thấy sự hiện diện của chúng ta. Do kích thước tương đối của phi thuyền, chúng ta hẳn phải chiếm trọn một phần đáng kể trên bầu trời của họ.\n\nTheo tính toán, sự xê dịch mặt trăng của họ đã gây ra những trận thủy triều thảm khốc cướp đi sinh mạng của hàng ngàn sinh vật [explorer.GetPreFTLLower] này."
+ astral_rift.2810.desc.common.1: "Giống loài [explorer.GetPreFTLLower] trên hành tinh tí hon đã nhận ra sự hiện diện của chúng ta. Với kích thước tương quan của con tàu, chúng ta hẳn đang chiếm trọn tầm nhìn từ hầu hết các đường chân trời của họ.\n\nTheo các tín hiệu vô tuyến cục bộ, họ cũng đã nhận ra quỹ đạo mặt trăng của mình bị đẩy ra xa hơn, gây ra làn sóng hoảng loạn diện rộng. Những đợt triều cường nguy hiểm đã dẫn đến tổn thất nhân mạng nặng nề trong giống loài [explorer.GetPreFTLLower]."
  astral_rift.2810.desc.common.2: "Mặt khác, chúng ta có thể tiếp tục quan sát từ xa để không làm gián đoạn thêm nền văn minh của họ."
  astral_rift.2810.desc.common.3: "Mặt khác, chúng ta có thể tiếp tục quan sát sự hủy diệt từ xa và ghi lại thảm họa này cho các thế hệ tương lai."
  astral_rift.2810.desc.default: "$astral_rift.2810.desc.common.1$\n\nNếu thấy phù hợp, chúng ta có thể cố gắng liên lạc với xã hội này.\n\n$astral_rift.2810.desc.common.2$"
@@ -566,24 +566,24 @@
  astral_rift.2810.e: "Chứng kiến sự hủy diệt diễn ra."
 
  astral_rift.2815.name: "Thiết Lập Liên Lạc"
- astral_rift.2815.desc.common: "Sau một cuộc trò chuyện ngắn ngủi với giống loài [explorer.GetPreFTLLower] bằng khả năng dịch thuật hạn chế của chúng ta, chúng ta biết được rằng giới lãnh đạo của họ vừa khiếp sợ vừa kinh ngạc trước sự hiện diện của chúng ta.\n\nHọ dường như đang phải trải qua một chuỗi liên tiếp các thảm họa thiên nhiên dữ dội, mặc dù họ vẫn chưa liên hệ được cảnh ngộ khốn cùng của mình với sự xuất hiện bất ngờ của con tàu khổng lồ của chúng ta."
+ astral_rift.2815.desc.common: "Sau một cuộc trò chuyện chắp vá với giống loài [explorer.GetPreFTLLower] bằng năng lực dịch thuật hạn chế của chúng ta, chúng ta biết rằng giới lãnh đạo của họ vừa khiếp sợ vừa kinh ngạc trước sự hiện diện của chúng ta. Có vẻ như chúng ta không hề được chào đón."
  astral_rift.2815.desc.outro: "Rào cản ngôn ngữ ngăn cản một lộ trình ngoại giao phức tạp trong tương lai, nhưng chúng ta nên lựa chọn hướng hành động thích hợp."
- astral_rift.2815.desc.default: "$astral_rift.2815.desc.common$\n\nSự xấc xược của những sinh vật này... Có lẽ chúng ta nên làm gì đó để chứng minh cho nỗi sợ hãi của họ.\n\n$astral_rift.2815.desc.outro$"
+ astral_rift.2815.desc.default: "$astral_rift.2815.desc.common$\n\nSự xấc xược của đám ngoại tộc này... Có lẽ chúng ta nên làm điều gì đó để chứng minh nỗi sợ của chúng là có cơ sở."
  astral_rift.2815.desc.xenophile: "$astral_rift.2815.desc.common$\n\nDù họ không nhận thức được chúng ta là nguyên nhân gây ra tình cảnh của họ, chúng ta có cách để chuộc lại lỗi lầm của mình.\n\n$astral_rift.2815.desc.outro$"
  astral_rift.2815.desc.pacifist: "$astral_rift.2815.desc.common$\n\n$astral_rift.2815.desc.outro$"
- astral_rift.2815.desc.barbaric_despoilers: "$astral_rift.2815.desc.common$\n\nYêu cầu đòi tiền chuộc của chúng ta đã bị đáp lại bằng sự thù địch, và có vẻ như họ cũng chẳng có gì giá trị để dâng nộp cho chúng ta.\n\n$astral_rift.2815.desc.outro$"
- astral_rift.2815.desc.homicidal: "Chúng ta đã soạn một thông điệp gửi tới giống loài [explorer.GetPreFTLLower] bằng khả năng dịch thuật hạn chế của mình và phát nó trên tất cả các kênh liên lạc của họ.\n\n§E\"Hãy chứng kiến ngày tàn của các ngươi.\"§!\n\nNhững tín hiệu truyền tin chúng ta chặn thu được kể từ đó tràn ngập sự hoảng loạn và kinh hoàng khi xã hội của họ rơi vào cảnh hỗn loạn tột cùng. Khi mạng lưới liên lạc của họ ngập tràn tiếng la hét và lời kêu cứu, cuộc vui tạm thời lắng xuống.\n\nChúng ta có thể tiếp tục quan sát sự hủy diệt thú vị này diễn ra, hoặc chấm dứt nó một lần và mãi mãi."
+ astral_rift.2815.desc.barbaric_despoilers: "$astral_rift.2815.desc.common$\n\nYêu cầu đòi tiền chuộc của chúng ta đã vấp phải sự thù địch, và dường như chúng chẳng có gì giá trị để dâng nộp."
+ astral_rift.2815.desc.homicidal: "Chúng ta soạn một thông điệp gửi tới giống loài [explorer.GetPreFTLLower] bằng năng lực dịch thuật hạn chế của mình và phát trên mọi kênh liên lạc của họ.\n\n§E\"Hãy nhìn vào hồi kết của các ngươi. Tất cả những gì các ngươi biết và từng biết sẽ sớm bị thời gian xóa nhòa. Không có tương lai nào mà các ngươi tiếp tục tồn tại. Chúng ta mang đến sự lãng quên cho các ngươi.\"§!\n\nKhông có bất kỳ phản hồi nào."
  astral_rift.2815.a: "Cố gắng sửa chữa quỹ đạo mặt trăng."
  astral_rift.2815.b: "Phá hủy mặt trăng."
  astral_rift.2815.c: "Cắt đứt liên lạc. Quan sát thụ động."
  astral_rift.2815.d: "Cắt đứt liên lạc. Chứng kiến sự hủy diệt diễn ra."
 
  astral_rift.2820.name: "Trở Lại Quỹ Đạo"
- astral_rift.2820.desc: "Sau nhiều tính toán, mô phỏng và thử nghiệm, chúng ta đã khéo léo đẩy mặt trăng của hành tinh tí hon trở lại quỹ đạo ban đầu của nó. Điều này sẽ không đảo ngược được sự tàn phá và tổn thất nhân mạng mà các biến động thủy triều đã gây ra, nhưng chúng ta đã làm những gì có thể.\n\nLiên lạc với giống loài [explorer.GetPreFTLLower] không được duy trì, nhưng chúng ta quan sát thấy xã hội của họ nhanh chóng huy động lực lượng để hỗ trợ các vùng bị ảnh hưởng. Một dân tộc kiên cường và đầy triển vọng."
+ astral_rift.2820.desc: "Sau nhiều phép tính toán, mô phỏng và thử nghiệm, chúng ta đã khéo léo đẩy nhẹ mặt trăng của hành tinh nhỏ trở lại đúng quỹ đạo ban đầu. Việc này không thể đảo ngược những thiệt hại và mất mát sinh mạng mà biến đổi thủy triều đã gây ra, nhưng chúng ta đã làm hết sức có thể.\n\nKênh liên lạc với các lãnh đạo [explorer.GetPreFTLLower] hiện đã được mở. Họ có vẻ biết ơn những nỗ lực của chúng ta."
 
  astral_rift.2825.name: "Không Còn Mặt Trăng"
  astral_rift.2825.desc.common: "Tận dụng cơ hội nghiên cứu độc đáo mở ra trước mắt, chúng ta đã phá hủy mặt trăng quay quanh hành tinh tí hon. Chúng ta dễ dàng nghiền nát nó giữa các gọng kìm thu hồi của tàu, và lớp bụi mịn của nó dần hình thành một vành đai mỏng xung quanh hành tinh.\n\nĐiều này đã ngăn chặn các đợt thủy triều hủy diệt, nhưng bụi rơi xuống đang làm ô nhiễm bầu khí quyển và gây ra mùa đông hạt nhân trên toàn cầu."
- astral_rift.2825.desc.default: "$astral_rift.2825.desc.common$\n\nCó lẽ phương án nhân từ nhất là tiêu diệt họ ngay lập tức; làm như vậy thậm chí chỉ cần một cú va chạm nhỏ từ chiếc Khối Cầu của chúng ta."
+ astral_rift.2825.desc.default: "$astral_rift.2825.desc.common$\n\nCó lẽ phương án nhân từ nhất là chấm dứt hoàn toàn sự tồn tại của họ; chỉ cần một cú va chạm nhẹ từ Khối Cầu Khe Nứt của chúng ta là đủ. Tuy nhiên, vẫn còn những cơ hội nghiên cứu sâu hơn."
  astral_rift.2825.desc.unfriendly: "$astral_rift.2825.desc.common$\n\nHọ hoàn toàn bất lực khi các cơn bão hoành hành trên khắp hành tinh. Số phận của họ đã được định đoạt."
  astral_rift.2825.a: "Giải thoát cho họ khỏi nỗi đau đớn."
  astral_rift.2825.b: "Triển khai thiết bị nghiên cứu từ xa."
@@ -621,7 +621,7 @@
  edict_spontaneous_crystallization_tooltip: "Chuyển đổi tối đa 1% tổng sản lượng Khoáng sản £minerals£ thành Pha Lê Hiếm £rare_crystals£."
 
  astral_rift.2900.name: "Mời Tất Cả Đến Đây"
- astral_rift.2900.desc: "Chúng ta đã đến một hệ sao nhộn nhịp được bao quanh bởi vô số lỗ sâu. Tàu vũ trụ đủ mọi hình dạng và kích cỡ đang vây quanh một trạm không gian sáng rực ở trung tâm.\n\nCấu trúc khổng lồ này được bao phủ bởi những biển hiệu rực rỡ đầy màu sắc viết bằng những ngôn ngữ hoa mỹ và xa lạ. Nó dường như là một đấu trường giải trí liên thứ nguyên khổng lồ."
+ astral_rift.2900.desc: "Chúng ta đã đặt chân vào một hệ sao nhộn nhịp được bao quanh bởi vô số lỗ sâu. Các phi thuyền đủ mọi hình dạng và kích cỡ đang lượn quanh một trạm không gian trung tâm sáng rực ánh đèn.\n\nCấu trúc đồ sộ này phủ đầy những biển hiệu rực rỡ sắc màu viết bằng thứ chữ viết lòe loẹt xa lạ. Nơi đây trông giống một khu giải trí được thiết kế để thu hút khán giả đến với một màn trình diễn hoành tráng. Xét số lượng tàu thuyền đang hiện diện, bất kể buổi biểu diễn nào đang diễn ra ở đây cũng đã thu hút một lượng khán giả hết sức ấn tượng."
  astral_rift.2900.a: "Tiếp tục điều tra."
 
  astral_rift.2905.name: "Kỳ Vọng Háo Hức"
@@ -634,58 +634,58 @@
  astral_rift.2905.a: "Rất tốt."
 
  astral_rift.2910.name: "Những Chú Cáo Nhào Lộn"
- astral_rift.2910.desc: "Ngay khi chúng ta vừa an tọa, một đoàn xiếc gồm những động vật có vú dạng cáo trong trang phục lấp lánh xuất hiện trên sân khấu. Sau một màn trình diễn thể dục dụng cụ đỉnh cao ngắn, một lỗ sâu nhỏ mở ra ở trung tâm sân khấu. Ngay trước khi cái lỗ biến mất, một nghệ sĩ nhào lộn dũng cảm đã nhảy phóc vào trong đó."
+ astral_rift.2910.desc: "Chúng ta vừa mới yên vị thì một đoàn nghệ sĩ thuộc loài thú dạng cáo trong những bộ trang phục lấp lánh đã xuất hiện trên sân khấu. Sau một màn trình diễn thể dục dụng cụ điêu luyện ngắn ngủi, một lỗ sâu nhỏ hiện ra ở chính giữa sân khấu. Một diễn viên nhào lộn táo bạo lao mình vào trong ngay trước khi lỗ sâu vụt tắt. Một lỗ sâu khác lại mở ra ở tít trên cao phía trên đám đông, phóng người biểu diễn ra ngoài để rồi nghệ sĩ ấy khéo léo lộn nhào đáp xuống mặt đất.\n\nCác nghệ sĩ khác lập tức nối tiếp, đan xen và tung hứng bắt lấy nhau theo những đội hình phức tạp xuyên qua hàng loạt lỗ sâu biến ảo không ngừng. Khán giả kinh hãi thốt lên khi một diễn viên nhào lộn trượt vào một cánh cổng, khiến một cánh tay bị cắt lìa khỏi cơ thể đúng lúc lỗ sâu khép lại. Ngay khoảnh khắc sắp chạm đất, nghệ sĩ bị thương ấy lại biến mất qua một lỗ sâu khác.\n\nCánh tay bị đứt lìa rơi xuống từ các xà nhà, chụp lấy một thanh đu bay trên đà rơi rồi tự hất mình vút lên không trung. Diễn viên cụt một tay tái xuất, bật nhảy lên cao, gắn lại cánh tay giả ngay giữa không trung rồi đáp gọn lên đỉnh một tháp người do các bạn diễn tạo thành trong màn kết hoành tráng.\n\nĐám đông khán giả vô cùng phấn khích."
  astral_rift.2910.a: "Một cách sử dụng công nghệ ấn tượng đầy phù phiếm..."
 
  astral_rift.2915.name: "Hàm Răng Sinh Mệnh"
- astral_rift.2915.desc: "Một cyborg dạng bò sát to lớn nặng nề tiến vào trung tâm sân khấu. Nó mang theo những khối kim loại khổng lồ và dễ dàng quẳng chúng vào cái miệng há hốc to tướng của mình. Với một tiếng xì thủy lực, nó lần lượt tung từng quả tạ lên không trung và đớp lấy khi chúng rơi xuống."
+ astral_rift.2915.desc: "Một người máy nửa cơ giới dạng bò sát to lớn bước nặng nề ra giữa sân khấu. Nó mang theo những quả tạ kim loại khổng lồ rồi khéo léo hất thẳng vào bộ hàm đồ sộ của mình. Cùng với tiếng xì thủy lực, nó phun lần lượt từng quả tạ lên không trung, hứng lấy khi chúng rơi xuống rồi lại tung lên trong một màn tung hứng nhẹ nhàng như không.\n\nMột thông báo vang lên inh ỏi khiến vài khán giả giật mình. Một con robot nhiều xúc tu, một thực thể đi bằng hai chân và một búi dây leo dày sống động được đưa lên sân khấu. Các sinh vật này sau đó tự nguyện nhảy vào miệng gã người máy bò sát, để mặc bản thân được tung hứng điêu luyện theo đúng cách đó.\n\nCon quái thú cơ khí bèn ngậm chặt cả ba tình nguyện viên trong miệng rồi ngồi thụp xuống, tự ép chặt thân mình sát sàn sân khấu. Bộ khung khổng lồ của nó phát sáng rực màu cam nóng chảy. Khi quá trình hoàn tất, nghệ sĩ biểu diễn há miệng ra và chỉ có duy nhất một sinh vật bước ra ngoài. Nó mang chiếc đầu phồng tròn của con robot xúc tu, phần thân của sinh vật Độc hệ và những tứ chi dày dặn bện từ các sợi dây leo quấn chặt vào nhau. Nó ra hiệu chào đám đông, khiến cả khán đài chết lặng trong kinh ngạc.\n\nGã người máy nửa cơ giới sau đó nuốt lại khối hợp thể sinh học ấy rồi phun cả ba cá thể ra một lần nữa, lành lặn như mới. Sự im lặng căng thẳng của đám đông lập tức vỡ òa thành những tiếng reo hò vang dội."
  astral_rift.2915.a: "Một tài năng thú vị."
 
  astral_rift.2920.name: "Màn Diễn Cuối Cùng"
- astral_rift.2920.desc: "Màn diễn cuối cùng có sự tham gia của một sinh vật làm bằng đá xám dày đặc. Uốn mình thành những tư thế kỳ dị, nó vặn xoắn các chi cồng kềnh của mình thành những nút thắt không tưởng. Sau đó, nó nhảy vút lên không trung và tiếp đất thăng bằng trên đầu ngón tay rộng của mình giữa tiếng vỗ tay lịch sự của đám đông."
+ astral_rift.2920.desc: "Tiết mục cuối có một sinh vật làm từ đá xám đặc. Uốn mình vào những tư thế quái dị, nó xoắn các tứ chi cục mịch thành những nút thắt tưởng như không thể. Rồi nó bật cao lên không trung và đáp xuống bằng những đầu ngón tay bè rộng trong tiếng trầm trồ lịch sự của khán giả. Nhưng đó mới chỉ là màn khởi động.\n\nChuyển động của sinh vật chậm dần lại, tới mức như chính thời gian đang quay ngược. Dáng hình nó lùi theo đúng vòng cung cú nhảy trước rồi đứng im giữa không trung. Cả khán đài bừng tỉnh.\n\nBất chợt trạng thái ngưng đọng vỡ tan. Sinh vật đáp xuống đất và bắt đầu biến hình: từ đá xám trơn sang pha lê đỏ lấp lánh, cát chảy tự do, đá phiến xanh dễ vỡ và đủ thứ khác, tiếp tục chuỗi động tác uốn dẻo ngày càng phức tạp.\n\nỞ cao trào màn diễn, nó nổ tung thành hàng nghìn mảnh lăng kính. Các mảnh vỡ đứng yên giữa không trung theo đội hình tinh xảo, khúc xạ ánh đèn sân khấu đơn giản thành màn trình diễn màu sắc và hoa văn ngoạn mục.\n\nCác mảnh vỡ từ từ tua ngược lại thành hình nguyên vẹn, và sinh vật bước khỏi sân khấu giữa tiếng hò reo vang dội chưa từng có."
  astral_rift.2920.a: "Quả thực là một mẫu vật hiếm có."
 
  astral_rift.2925.name: "Sau Buổi Biểu Diễn"
- astral_rift.2925.desc: "Buổi biểu diễn đã kết thúc, nhưng khán giả được mời nán lại để gặp gỡ một trong các nghệ sĩ. Đây sẽ là một cơ hội tuyệt vời để nghiên cứu sâu hơn về từng cá nhân, vì mỗi người trong số họ đều thể hiện những năng lực mà chúng ta thậm chí không thể tái tạo.\n\nMỗi nghệ sĩ biểu diễn đang đứng ở một góc riêng trong khán phòng."
+ astral_rift.2925.desc: "Buổi biểu diễn đã kết thúc, nhưng khán giả được mời nán lại để gặp gỡ một trong các tiết mục biểu diễn. Đây sẽ là cơ hội tuyệt vời để nghiên cứu kỹ hơn từng cá nhân, vì mỗi người trong số họ đều phô diễn những năng lực mà chúng ta thậm chí chưa thể bắt đầu mô phỏng.\n\nMọi nghệ sĩ đều cực kỳ nổi tiếng, nên chúng ta có lẽ chỉ kịp gặp một người trước khi trạm đóng cửa. Chúng ta nên ưu tiên tiết mục nào?"
  astral_rift.2925.a: "Gặp gỡ các nghệ sĩ nhào lộn dạng cáo."
  astral_rift.2925.b: "Gặp gỡ cyborg miệng rộng."
  astral_rift.2925.c: "Gặp gỡ nghệ sĩ uốn dẻo bằng đá."
 
  astral_rift.2930.name: "Gặp Gỡ Các Nghệ Sĩ Nhào Lộn"
- astral_rift.2930.desc: "Các nghệ sĩ nhào lộn dạng cáo cao khoảng một mét với đôi tai hình tam giác giật giật liên hồi. Các đặc điểm thể chất khác bao gồm bộ lông màu vàng nhạt, bàn chân trước khéo léo với ngón tay cái đối diện uốn cong, và chiếc đuôi ngắn cụp xuống. Khi chúng ríu rít trò chuyện bằng một thứ ngôn ngữ ngoại lai the thé, chúng ta có thể bí mật thu thập một mẫu mô từ chúng."
+ astral_rift.2930.desc: "Các nghệ sĩ nhào lộn dạng cáo cao chừng một mét với đôi tai hình tam giác thỉnh thoảng lại khẽ giật. Những đặc điểm thể chất khác bao gồm bộ lông màu vàng nhạt, đôi bàn chân trước khéo léo có ngón cái giả uốn cong và chiếc đuôi ngắn rủ xuống. Khi họ ríu rít trò chuyện đầy hào hứng bằng thứ ngôn ngữ ngoại tinh sắc gọn của mình, chúng ta có thể thấy hàm răng phẳng, cứng chắc, gợi ý về một chế độ ăn thực vật.\n\nCác nghệ sĩ nhào lộn tương tác đầy năng lượng với nhiều thành viên khác nhau trong khán giả. Do có lượng người hâm mộ tương đối khiêm tốn hơn, họ có thể trò chuyện sôi nổi với từng người mến mộ một, trình diễn những màn ảo thuật lỗ sâu và các động tác nhào lộn thể dục đặc sắc để nhận tiền ủng hộ.\n\nHọ là một nhóm mẫu vật đầy tài năng, sở hữu nhiều đặc tính quý giá để nghiên cứu."
  astral_rift.2930.a: "Bảo đảm thu thập mẫu mô."
  astral_rift.2930.b: "Tặng họ một ít tín dụng năng lượng làm tiền boa."
 
  astral_rift.2935.name: "Gặp Gỡ Cyborg Miệng Rộng"
- astral_rift.2935.desc: "Cyborg dạng bò sát đứng sừng sững với chiều cao và bề ngang của một chiếc tàu vận tải nhỏ, và chiếc miệng của nó đủ lớn để nuốt chửng một con tàu cỡ đó. Các đặc điểm thể chất khác bao gồm: lớp da xám phủ đầy các bảng mạch điện tử trong suốt, một bể chứa dung dịch dinh dưỡng khổng lồ gắn trên lưng, và những chi cơ khí nặng nề."
+ astral_rift.2935.desc: "Cyborg dạng bò sát sừng sững với chiều cao và bề ngang cỡ một con tàu vận tải nhỏ, cùng cái miệng lớn đến mức gần như có thể nuốt chửng luôn cả con tàu ấy. Những đặc điểm thể chất khác bao gồm lớp da vảy màu xám chắp vá những tấm bảng điện trong suốt, một lõi năng lượng phát sáng gắn chặt vào thân mình, và các chi bằng kim loại hợp kim được bổ trợ bởi một hệ thống thủy lực phức tạp.\n\nDo kích thước khổng lồ của mình, cyborg này neo cố định vững chắc tại chỗ và được nhìn ngắm như thể một tượng đài. Nhiều người hâm mộ đã mang đồ ăn đến cho khối tượng đài sống này, và nó dường như rất lấy làm thích thú. Những người ngoài hành tinh tình nguyện tham gia buổi diễn cũng có mặt, tạo dáng như một phần của tiết mục.\n\nMẫu vật đồ sộ này hẳn sẽ mở ra nhiều hướng nghiên cứu đa dạng."
  astral_rift.2935.a: "Bảo đảm thu thập mẫu mô."
  astral_rift.2935.b: "Mời một bữa ăn nhẹ."
 
  astral_rift.2940.name: "Gặp Gỡ Nghệ Sĩ Uốn Dẻo"
- astral_rift.2940.desc: "Nghệ sĩ uốn dẻo đứng sừng sững giữa đám đông tập hợp, với các chi dày bằng đá xám ẩn chứa một cảm giác mềm dẻo khó tin. Phần thân của nó rất mảnh khảnh, chằng chịt những vết xước, vết lõm và vết mẻ, tương phản rõ rệt với các chi phụ nhẵn bóng như bê tông của nó."
+ astral_rift.2940.desc: "Nghệ sĩ uốn dẻo đứng cao nổi bật giữa đám đông tụ tập, với những tứ chi dày dặn bằng đá xám che giấu một sự dẻo dai tiềm ẩn. Phần thân của họ mảnh khảnh một cách đáng kinh ngạc, hằn đầy những vết xước, vết lõm và vết sứt mẻ, tương phản rõ rệt với những chi phụ bằng bê tông hoàn hảo không tì vết.\n\nNghệ sĩ uốn dẻo không mấy hoạt ngôn, nhưng vẫn nhận lời yêu cầu phô diễn năng lực biến dạng của mình, đặc biệt là dành cho những người hâm mộ nhỏ tuổi hoặc những vị khách hào phóng tiền boa.\n\nVới tư cách là tiết mục tâm điểm trong buổi biểu diễn ăn khách này, chúng ta có cơ hội học hỏi được rất nhiều điều từ mẫu vật này."
  astral_rift.2940.a: "Bảo đảm thu thập mẫu mô."
  astral_rift.2940.b: "Tặng họ một ít tín dụng năng lượng làm tiền boa."
 
  astral_rift.2960.name: "Di Truyền Học Siêu Thứ Nguyên"
- astral_rift.2960.desc: "Chúng ta đã có thể điều tra các nghệ sĩ nhào lộn kỹ lưỡng hơn. [leader.GetName] đã bí mật thu thập các mẫu dữ liệu dưới dạng các nang lông rụng và băng gạc bị vứt bỏ. Dường như không ai trong số các nghệ sĩ biểu diễn bận tâm đến hành vi của chúng ta. Họ có thể đã quen với những người hâm mộ cuồng nhiệt."
+ astral_rift.2960.desc: "Chúng ta đã có thể điều tra các nghệ sĩ nhào lộn kỹ lưỡng hơn. [leader.GetName] đã lén thu thập các mẫu dữ liệu dưới dạng những nang lông rụng và băng gạc bị vứt bỏ. Không một nghệ sĩ biểu diễn nào tỏ ra bận tâm trước hành vi của chúng ta. Có lẽ họ đã quen với việc những người hâm mộ cư xử kỳ quặc trong các buổi trình diễn như thế này.\n\nCác mẫu vật tỏ ra vô cùng thú vị: theo phân tích của chúng ta, bộ gen dạng cáo của họ đã bị biến đổi bởi một nguồn gốc dị giới nào đó. Có thể quan sát thấy các tế bào máu dạng tinh thể của họ kéo giãn qua lại giữa các điểm trong không gian và thời gian. Dù điều này có thể gây ra những tác động tiêu cực nào đến sức khỏe đi chăng nữa, nó vẫn cho phép các cá thể thuộc chủng tộc này thao túng các lỗ sâu một cách tự nhiên. Khám phá này sẽ tạo nên cuộc cách mạng trong hiểu biết của chúng ta về di truyền học và tiềm năng kỳ diệu của sự sống sinh học."
  astral_rift.2960.tt: "Trao một công nghệ Di Truyền Học."
 
  astral_rift.2965.name: "Vi Lỗ Sâu"
- astral_rift.2965.desc: "Chúng ta đã có thể gặp gỡ các nghệ sĩ nhào lộn với tư cách cá nhân gần gũi hơn, một phần nhờ vào khoản đóng góp hào phóng của chúng ta. Các nghệ sĩ vô cùng cảm kích và đã biểu diễn nhiều trò ảo thuật ấn tượng trong phòng khách, bao gồm cả các vi lỗ sâu - từ việc cắt đôi các vật thể nhỏ cho đến việc tạo ra một chuỗi cổng dịch chuyển tức thời vô tận giữa hai bàn tay của họ."
+ astral_rift.2965.desc: "Chúng ta đã có thể gặp gỡ các nghệ sĩ nhào lộn trong một buổi tiếp xúc riêng tư hơn, phần nào nhờ vào khoản quyên góp đáng kể của chúng ta. Các nghệ sĩ biểu diễn vô cùng cảm kích và đã trình diễn hàng loạt trò ảo thuật thính phòng ấn tượng liên quan đến các lỗ sâu vi mô - từ việc cắt đôi những vật thể nhỏ cho đến tạo ra một cặp cổng dịch chuyển lặp vô tận.\n\nChúng ta đã ghi chép lại hiện tượng độc đáo này để nghiên cứu thêm, và tin chắc rằng những màn trình diễn ấy sẽ làm sâu sắc thêm đáng kể hiểu biết của chúng ta về công nghệ siêu không gian. Phải thừa nhận rằng, thái độ thản nhiên của họ khi tiếp cận những hiện tượng vật lý nguy hiểm đến vậy thật sự đáng báo động khi tận mắt chứng kiến."
 
  astral_rift.2970.name: "Thu Thập Mẫu Vật Bất Quy Tắc"
  astral_rift.2970.desc.common: "Khi chúng ta cố gắng lén lút thu thập một mẩu nhỏ mô của cyborg dạng bò sát, nó đã nổi giận. Ngay sau đó, nó phun một làn sóng chất nhầy màu xanh lục dính nhớp vào đội thám hiểm của chúng ta, và chúng ta đã bị các drone an ninh hộ tống ra khỏi cơ sở."
- astral_rift.2970.desc.organic: "$astral_rift.2970.desc.common$\n\nKỳ lạ thay, chất nhầy được quan sát thấy có tác dụng tiếp thêm sinh lực cho [leader.species.GetSkinType] của chúng ta. Chúng ta đã cạo sạch những gì có thể và lưu trữ trong kho lạnh của tàu để nghiên cứu sâu hơn."
- astral_rift.2970.desc.inorganic: "$astral_rift.2970.desc.common$\n\nChất lỏng nhớt chứa đầy các vật liệu sinh học và dường như phù hợp để sử dụng làm chất nền cho gel dinh dưỡng cao cấp. Chúng ta đang tận dụng các đặc tính của nó để tổng hợp thực phẩm từ chất thải hữu cơ."
+ astral_rift.2970.desc.organic: "$astral_rift.2970.desc.common$\n\nKỳ lạ thay, chất nhầy được quan sát thấy có đặc tính chữa lành phi thường trên lớp [leader.species.GetSkinType] của chúng ta. Những vết thương nhỏ và vết trầy xước tự liền lại hoàn toàn và để lại cảm giác dễ chịu. Thứ dịch giàu sinh học này có thể được dùng làm dung môi cho nhiều liệu pháp y tế và điều trị khác nhau."
+ astral_rift.2970.desc.inorganic: "$astral_rift.2970.desc.common$\n\nThứ chất lỏng nhớt này đặc quánh vật liệu sinh học, và có vẻ thích hợp làm nền tảng cho một loại gel thực phẩm giàu dinh dưỡng. Chúng ta đang tận dụng các đặc tính của nó để phát triển một loại hỗn hợp dinh dưỡng tương tự từ chất thải hữu cơ, giúp nâng cao vượt bậc hiệu suất hệ thống sản xuất lương thực của chúng ta."
  astral_rift.2970.tt: "Trao một công nghệ Nông Nghiệp."
 
  astral_rift.2975.name: "Hỗ Trợ Sự Sống Toàn Diện"
- astral_rift.2975.desc: "Chúng ta đã có thể gặp gỡ người máy khổng lồ với tư cách cá nhân gần gũi hơn, một phần nhờ vào việc tặng một lượng lớn thực phẩm.\n\nSinh vật miệng rộng này cực kỳ niềm nở và hào hứng quay tròn tại chỗ. Nó mất nhiều phút để hoàn thành vòng quay 360 độ này, giúp chúng ta có đủ thời gian để quan sát kỹ lưỡng hệ thống hỗ trợ sự sống và các bộ phận cơ khí cấy ghép tinh vi của nó."
+ astral_rift.2975.desc: "Chúng ta đã có thể gặp gỡ sinh thể cyborg khổng lồ này trong một buổi tiếp xúc riêng tư hơn, phần nào nhờ vào khoản quyên góp lương thực đáng kể của chúng ta.\n\nSinh vật miệng rộng tỏ ra nhiệt tình khác thường và hào hứng tự xoay tròn cơ thể. Nó mất nhiều phút để hoàn thành vòng xoay 360 độ này, cho phép chúng ta lập danh mục chuyên sâu về các bộ phận tăng cường điều khiển học cùng hệ thống hỗ trợ trên cơ thể cyborg của nó.\n\nTừ kết quả phân tích, chúng ta xác định được rằng cá thể này từng thuộc một loài bò sát có tri giác điển hình với kích thước chỉ bằng một phần nhỏ so với hiện tại, và phần lớn khối lượng cơ thể nó đến từ các bộ phận cấy ghép cường hóa. Xét tới số lượng nâng cấp khổng lồ trong nhiều tình trạng oxy hóa khác nhau, cá thể này ắt hẳn đã sống qua hàng thế kỷ."
  astral_rift.2975.tt: "Trao một công nghệ Cơ Khí Điều Khiển Sinh Học."
 
  astral_rift.2980.name: "Kết Tinh Sinh Học"
- astral_rift.2980.desc: "Chen lấn qua đám đông, chúng ta đã có thể quan sát nghệ sĩ uốn dẻo ở khoảng cách gần hơn.\n\nHọ biểu diễn cho chúng ta thấy một cánh tay bằng đá nặng nề, dễ dàng biến đổi nó thành một cụm các khoáng chất khác nhau. Đá granit thô ráp ban đầu biến thành những viên đá quý màu đỏ sẫm lấp lánh rồi lại trở về trạng thái ban đầu chỉ bằng một cử chỉ co duỗi cơ bắp."
+ astral_rift.2980.desc: "Chen bước qua đám đông, chúng ta đã có thể quan sát nghệ sĩ uốn dẻo ở cự ly gần hơn.\n\nCá thể này phô diễn cho chúng ta xem một trong những cánh tay đá nặng trịch của mình, nhẹ nhàng biến đổi nó thành một cụm gồm nhiều loại khoáng sản khác nhau. Thứ khởi đầu là đá hoa cương thô ráp dần chuyển thành những viên đá quý đỏ sẫm, và cuối cùng hóa thành những tinh thể lấp lánh. Sự biến đổi vật chất làm tung những hạt bụi mịn vào không trung, và chúng ta đã nhanh chóng thu giữ chúng làm mẫu vật.\n\nCác mẫu vật chứa một hợp chất sinh học dễ bay hơi, có thể dùng để kết tinh tức thời một số loại khoáng sản dưới những điều kiện hết sức đặc thù. Việc sử dụng vật liệu này trên quy mô lớn có thể được tích hợp vào hoạt động sản xuất khoáng sản hiện có của chúng ta và đạt được hiệu quả tương tự."
  astral_rift.2980.tt: "Mở khóa Sắc Lệnh §Y$edict_spontaneous_crystallization$§!."
 
  astral_rift.2985.name: "Khoáng Hóa Lượng Tử"
- astral_rift.2985.desc: "Chúng ta đã có thể gặp gỡ nghệ sĩ uốn dẻo với tư cách cá nhân gần gũi hơn, một phần nhờ vào khoản đóng góp đáng kể của chúng ta.\n\nVật chất của sinh vật này dường như không hoàn toàn bị trói buộc bởi thực tại của chúng ta. Sau khi quan sát kỹ lưỡng, nó giải thích cho chúng ta cách nó thay đổi mật độ và cấu trúc tinh thể của các vật liệu composite bằng cách căn chỉnh lại các ma trận lượng tử bên trong tế bào của nó."
+ astral_rift.2985.desc: "Chúng ta đã có thể gặp gỡ nghệ sĩ uốn dẻo trong một buổi tiếp xúc riêng tư hơn, phần nào nhờ vào khoản quyên góp đáng kể của chúng ta.\n\nVật chất cấu thành sinh vật này dường như không hoàn toàn bị ràng buộc vào thực tại này. Khi kiểm tra kỹ hơn, nó chia sẻ với chúng ta cách nó dịch chuyển sự liên kết từ tính trong vật liệu tổng hợp của mình sao cho những khe mở nhỏ dẫn sang các chiều không gian khác hình thành vừa đủ lâu để hoán đổi nguyên tử của chính nó với những nguyên tử từ một thời gian và không gian khác theo đúng nghĩa đen. Với những lần tái sắp xếp lượng tử như vậy, thật khó để biết liệu thực thể này có còn là cùng một cá thể mà chúng ta mới bắt gặp chỉ vài giờ trước hay không.\n\nDù năng lực ấy quả thực tạo nên một màn trình diễn ấn tượng, chúng ta vẫn rùng mình khi nghĩ tới những gì cả một nền văn minh của giống loài này có thể đạt được. Dẫu sao đi nữa, đây vẫn là một cơ hội nghiên cứu vô cùng quý giá."

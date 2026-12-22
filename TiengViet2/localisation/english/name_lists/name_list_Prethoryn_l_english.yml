@@ -76,7 +76,7 @@
  PRETHORYN_CHR_GestaltPatternTerrorizer:0 "Kiểu tâm trí chung 'Kẻ Gây Khiếp Đảm'"
 
 # Sequential name formats
- Prethoryn_STARBROOD:0 "Ổ sao thứ $ORD$"
+ Prethoryn_STARBROOD:0 "Ổ sao $ORD$"
 
 # Obsolete sequentials (for backwards compatibility)
  Prethoryn_xxSTARBROOD_ORD:1 "Ổ sao thứ $O$"

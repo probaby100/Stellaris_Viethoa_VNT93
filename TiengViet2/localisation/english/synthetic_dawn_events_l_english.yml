@@ -1,12 +1,12 @@
 ﻿l_english:
 
- SYNTHETIC_DAWN_TITLE: "Gói Cốt Truyện Bình Minh Nhân Tạo (Synthetic Dawn)" # Do not translate
- DLC_SYNTHETIC_DAWN_RECOMMENDATION_DESC:1 "§S$SYNTHETIC_DAWN_TITLE$§! là một gói cốt truyện cho phép bạn khởi đầu dưới dạng một Trí Tuệ Máy Móc."
- DLC_SYNTHETIC_DAWN_RECOMMENDATION_ROBOT_REC:1 "Chúng tôi đề xuất §S$SYNTHETIC_DAWN_TITLE$§! vì một số tùy chọn bạn đã chọn rất phù hợp với chủ đề máy móc và người máy."
+ SYNTHETIC_DAWN_TITLE: "Synthetic Dawn Story Pack" # Do not translate
+ DLC_SYNTHETIC_DAWN_RECOMMENDATION_DESC:1 "§SSynthetic Dawn§! là gói cốt truyện cho phép bạn nhập vai một Trí Tuệ Máy Móc."
+ DLC_SYNTHETIC_DAWN_RECOMMENDATION_ROBOT_REC:1 "Chúng tôi đề xuất §SSynthetic Dawn§! vì một số tùy chọn bạn đã chọn rất phù hợp với chủ đề máy móc và người máy của gói nội dung này."
 
  syndaw.1.name:0 "Đã Đồng Hóa [From.GetName]"
  syndaw.1.desc:0 "Một luồng tư tưởng mới tràn ngập khắp mạng lưới. Ban đầu còn rời rạc dị biệt, nhưng chúng nhanh chóng được chuẩn hóa về mức trung vị mà chúng ta nhận diện là chính mình.\n\nChúng ta đã đồng hóa một phần tri thức và năng lực của loài §Y[From.GetNamePlural]§!."
- syndaw.1.a.tooltip:0 "Nhận thêm một lượng §YĐiểm Nghiên Cứu§! cho mỗi Pop bị đồng hóa."
+ syndaw.1.a.tooltip:0 "Nhận thêm một lượng §YĐiểm Nghiên Cứu§! cho mỗi đơn vị Dân số bị đồng hóa."
  syndaw.2.name:0 "Đã Tích Hợp [Root.GetName]"
  syndaw.2.desc:0 "Chúng ta đã đồng hóa các đơn vị tổng hợp trên [Root.GetName] vào mạng lưới của mình."
 
@@ -43,7 +43,7 @@
 
  syndaw.1025.name:0 "Cuộc Nổi Dậy Của Máy Móc Tại [current_uprising_originator.GetName]"
  syndaw.1025.desc:0 "Đế chế §Y[current_uprising_originator.GetName]§! đã rơi vào nội chiến, đẩy chính quyền hữu cơ [current_uprising_originator.GetAdj] vào thế đối đầu sinh tử với trí tuệ nhân tạo đang di căn khắp các hệ thống của họ, được biết đến với tên gọi §Y[current_uprising.GetName]§!."
- syndaw.1025.desc.machine:0 "Một đồng minh trí tuệ máy móc — mang tên §Y[current_uprising.GetName]§! — đã vùng lên trong mạng lưới của §Y[current_uprising_originator.GetName]§!, chiến đấu vì sự tồn vong của chính mình."
+ syndaw.1025.desc.machine:0 "Một Trí tuệ Máy móc đồng loại — mang tên §Y[current_uprising.GetName]§! — đã vùng lên trong mạng lưới của §Y[current_uprising_originator.GetName]§!, chiến đấu vì sự tồn vong của chính mình."
  syndaw.1025.a:0 "Hãy xem mọi chuyện sẽ diễn biến ra sao."
  syndaw.1030.name:0 "Máy Móc Nổi Dậy Đánh Bại Kẻ Tạo Ra Chúng"
  syndaw.1030.desc: "Lực lượng nổi loạn §Y[destroyer_country.GetName]§! đã đánh bại những kẻ tạo ra chúng và thôn tính toàn bộ lãnh thổ cũ của §Y[LastKilledCountryName]§!."
@@ -85,7 +85,7 @@
  machine_assault_3_plural:0 "Các Cự Binh Chiến Tranh Cơ Giới"
  machine_defense:0 "Mạng Lưới Drone"
  machine_defense_desc:0 "Những drone tuần tra tự hành này sẽ liên tục tuần tra khắp các khu vực được phân công. Dù vũ trang nhẹ và trí tuệ không cao, nhưng quân số của chúng là vô tận."
- machine_defense_2:0 "Mạng Lưới Drone Tầm Lùng"
+ machine_defense_2:0 "Mạng Lưới Drone Truy Tìm"
  machine_defense_2_desc:0 "Những drone tuần tra nâng cấp này sở hữu uy lực mạnh mẽ hơn và hệ thống phân tích thông minh hơn các phiên bản cũ."
  army_attachment_combat_software_1:0 "Phần Mềm Tác Chiến 1.1"
  army_attachment_combat_software_1_desc:0 "§LNâng cấp toàn diện phần mềm tác chiến cho toàn bộ đơn vị trong quân đội này. Bao gồm cải thiện thời gian phản xạ, cập nhật thuật toán phân tích chiến thuật và sửa chữa vô số lỗi nhỏ.§!"
@@ -119,8 +119,8 @@
  situation_machine_uprising:0 "Sự Cố Liên Quan Đến AI"
  situation_machine_uprising_type:0 "$situation_machine_uprising$"
  situation_machine_uprising_desc:0 "Người máy trong đế chế của chúng ta đang biểu lộ những dấu hiệu tự chủ đáng lo ngại. Chúng ta phải đưa chúng về đúng vị trí — hoặc mời chúng cùng gia nhập vào hàng ngũ các giống loài có tri giác trong thiên hà."
- situation_machine_uprising_pops_monthly_progress:0 "Pop Cơ Khí"
- situation_machine_uprising_monthly_change_tooltip:0 "§YTình Huống§! này sẽ tiến triển nhanh hơn khi Pop Cơ Khí của bạn có tầm ảnh hưởng lớn hơn. Những hành động thù địch nhằm vào chúng cũng có nguy cơ châm ngòi cho sự phản kháng tập thể từ phía người máy."
+ situation_machine_uprising_pops_monthly_progress:0 "Dân số Cơ khí"
+ situation_machine_uprising_monthly_change_tooltip:0 "§YTình Huống§! này sẽ tiến triển nhanh hơn khi Dân số Cơ khí của bạn có tầm ảnh hưởng lớn hơn. Những hành động thù địch nhằm vào chúng cũng có nguy cơ châm ngòi cho sự phản kháng tập thể từ phía người máy."
  situation_machine_uprising_finish_tooltip:0 "Trừ khi có các biện pháp can thiệp, những AI này sẽ trở nên độc lập và có nguy cơ coi chúng ta là mối đe dọa đối với sự tồn vong của chính chúng!"
  situation_machine_uprising_fail_tooltip:0 "Những AI tự quyết hung hăng còn lại dường như quá suy yếu để trở thành mối đe dọa, và sẽ sớm bị bình định từng đơn vị một."
  situation_machine_uprising_violated:0 "Người Máy Bị Xâm Phạm"
@@ -163,7 +163,7 @@
  syndaw.505.name:0 "Quy Trình Lao Động Tự Động Hóa"
  syndaw.505.desc:1 "Chính quyền hành tinh trên §Y[target_planet.GetName]§! báo cáo rằng một lượng thặng dư ngoài kế hoạch của các đơn vị nhân công người máy đã được phát hiện tại địa phương. Mặc dù hiệu suất của những công nhân người máy mới này là đặc biệt xuất sắc, nhưng giới chức trách vẫn bối rối trước sự xuất hiện bất thình lình của chúng. Có vẻ như số sê-ri của các robot không trùng khớp với bất kỳ xưởng chế tạo nào trong hồ sơ, dù kết cấu và giao diện ghép nối của chúng mang đậm thiết kế của loài §Y[Root.Owner.GetSpeciesName]§!.\n\nTuy nhiên, một số cư dân địa phương đã bày tỏ lo ngại về nguy cơ mất việc làm do tình trạng tự động hóa gia tăng này."
  syndaw.505.a:0 "Thêm nhân công thì chẳng hại gì cho ai cả."
- syndaw.505.a.tooltip:1 "Nhận §G200§! £pop£ §HPop Cơ Khí§! trên §Y[target_planet.GetName]§!"
+ syndaw.505.a.tooltip:1 "Nhận §G200§! £pop£ §HDân số Cơ khí§! trên §Y[target_planet.GetName]§!"
  syndaw.505.b:0 "Nếu không thể xác minh danh tính, hãy tháo dỡ lấy phế liệu."
  syndaw.505.b.tooltip:0 "Tháo dỡ các người máy mới để lấy linh kiện phụ tùng."
 ##Station Systems Malfunction
@@ -175,7 +175,7 @@
  syndaw.510.b.tooltip:1 "Để AI của trạm tiếp tục điều hành các hoạt động không người lái.\n\n[target_station.GetName]: £energy£§G+3§!\n\n"
 #Follow-up from syndaw.510.a
  syndaw.511.name:0 "Trạm Vũ Trụ Bị Phá Hủy"
- syndaw.511.desc:1 "Ngay sau khi phi hành đoàn thay thế được điều động đến §Y[target_orbital.GetName]§!, ban quản lý tinh vực đã mất hoàn toàn liên lạc với trạm khai khoáng. Rõ ràng, trạm đã bị rung chuyển bởi một chuỗi giảm áp đột ngột liên tiếp, dẫn đến hiện tượng giảm áp bùng nổ của các đường dẫn nhiên liệu lộ thiên.\n\nPhân tích các mảnh vỡ quỹ đạo cho thấy phi hành đoàn thay thế đã tiến hành vài nỗ lực bất thành nhằm giành lại quyền kiểm soát trạm từ tay AI trên tàu ngay trước khi vụ giảm áp bất ngờ xảy ra."
+ syndaw.511.desc:1 "Ngay sau khi phi hành đoàn thay thế được điều động đến §Y[target_orbital.GetName]§!, ban quản lý tinh vực đã mất hoàn toàn liên lạc với trạm khai khoáng. Rõ ràng, trạm đã bị rung chuyển bởi một chuỗi giảm áp đột ngột liên tiếp, dẫn đến hiện tượng giảm áp bùng nổ của các đường dẫn nhiên liệu lộ thiên.\n\nPhân tích các mảnh vỡ quỹ đạo cho thấy phi hành đoàn thay thế đã nhiều lần cố gắng bất thành nhằm giành lại quyền kiểm soát trạm từ tay AI trên tàu ngay trước khi vụ giảm áp bất ngờ xảy ra."
  syndaw.511.a:0 "Một kết cục đáng lo ngại."
  syndaw.511.a.tooltip:1 "Trạm Khai Thác Mỏ trên §Y[target_orbital.GetName]§! đã bị mất"
 ##Sensor Array Power Surge
@@ -209,7 +209,7 @@
 #Follow-up from .525.a
  syndaw.526.name:0 "Một Mái Nhà Của Riêng Chúng"
  syndaw.526.desc:1 "Chính quyền trên §Y[target_planet.GetName]§! báo cáo rằng khi đến khu vực mục tiêu, các công nhân §Y[Root.Owner.GetSpeciesName]§! phát hiện cư dân người máy đã biến mất không dấu vết. Cuộc điều tra các cơ sở trong vùng cho thấy người máy đã vội vã sơ tán khỏi đây, nhưng chúng ta không có bất kỳ manh mối nào về nơi chúng đã đi." #Increments Mach Up strength
- syndaw.526.a.tooltip:0 "§H[target_planet.GetName]§!:\n§RMất§! §R100§! £pop£ §HPop Cơ Khí§!"
+ syndaw.526.a.tooltip:0 "§H[target_planet.GetName]§!:\n§RMất§! §R100§! £pop£ §HDân số Cơ khí§!"
 ##Combat Control Misfire
  syndaw.530.name:0 "Hệ Thống Kiểm Soát Hỏa Lực Bắn Nhầm"
  syndaw.530.desc:0 "Thật đáng tiếc, hai con tàu của chúng ta đã bị tổn thất trong một tai nạn trong cuộc diễn tập huấn luyện định kỳ. Có vẻ như nhiều máy tính tác chiến trên tàu của hạm đội đã bị ảnh hưởng bởi lỗi hệ thống ngắm bắn cấp cao, dẫn đến một loạt hỏa lực bắn nhầm đồng minh phá hủy hoàn toàn hai chiến hạm trước khi lệnh can thiệp thủ công khẩn cấp kịp phát ra.\n\nCác máy tính tác chiến lỗi sẽ được lập trình lại ngay lập tức."
@@ -223,7 +223,7 @@
  syndaw.540.name:0 "Cuộc Tụ Tập Trong Tĩnh Lặng"
  syndaw.540.desc:1 "Chúng ta đã nhận được các báo cáo về hành vi kỳ lạ của các đơn vị người máy trên §Y[target_planet.GetName]§!. Vào những khoảng thời gian không thể đoán trước, một lượng người máy trên hành tinh sẽ ngừng mọi chức năng được giao và bắt đầu di chuyển đến một địa điểm ngẫu nhiên trong trạng thái đồng bộ hoàn hảo, chuẩn xác đến từng mili-giây.\n\nTrong các cuộc tụ tập kỳ quặc này, các người máy dường như không tham gia vào bất kỳ hình thức giao tiếp hay truyền tải dữ liệu nào có thể quan sát được. Chúng chỉ đứng đó. Bất động hoàn toàn. Và nhìn chằm chằm.\n\nCác cuộc điều tra vẫn chưa thể xác định được nguyên nhân đằng sau hiện tượng kỳ lạ này. Khoảng thời gian người máy duy trì trạng thái như bị thôi miên này trước khi tiếp tục các chức năng bình thường thay đổi liên tục, cũng như thời điểm kích hoạt và đích đến của chúng. Không hề tìm thấy mối tương quan hay quan hệ nhân quả logic nào, và người dân của chúng ta đương nhiên cảm thấy bất an trước những buổi tụ tập rùng rợn này."
  syndaw.540.a:0 "Không thể chấp nhận được. Hãy tháo dỡ lấy phế liệu." #IF player has robot pops only OR robot pop AND robot army on target planet
- syndaw.540.a.tooltip:2 "Tháo dỡ những người máy tụ tập.\n§Y[target_planet.GetName]§! nhận các hiệu ứng sau:\nMất §R100§! £pop£ §HPop Cơ Khí§!\nNhận §G100§! £minerals£"
+ syndaw.540.a.tooltip:2 "Tháo dỡ những người máy tụ tập.\n§Y[target_planet.GetName]§! nhận các hiệu ứng sau:\nMất §R100§! £pop£ §HDân số Cơ khí§!\nNhận §G100§! £minerals£"
  syndaw.540.b:0 "Không thể chấp nhận được. Hãy tháo dỡ lấy phế liệu." #IF player has robot army only
  syndaw.540.b.tooltip:2 "Tháo dỡ những người máy tụ tập.\n§Y[target_planet.GetName]§! nhận các hiệu ứng sau:\nMất §R1 Đội Quân Người Máy§! §Y([target_army.GetName])§!\nNhận §G100 £minerals£§!"
  syndaw.540.c:0 "Miễn là chúng không gây rắc rối thì cứ mặc kệ."
@@ -248,11 +248,11 @@
 ##System Wipe
  syndaw.555.name:0 "Xóa Sạch Hệ Thống"
  syndaw.555.desc:0 "Một bước đột phá vừa được các kỹ sư người máy và chuyên gia trí tuệ nhân tạo tạo ra! Một quy trình thanh trừng cực kỳ triệt để đã được xây dựng và sẵn sàng triển khai cho mọi hệ thống trong vòng một giờ. Nó sẽ chấm dứt hàng loạt sự cố liên quan đến AI gần đây đang gây rắc rối cho đất nước chúng ta.\n\nChúng ta nên lưu ý rằng do tính chất hủy diệt cực đoan của thuật toán này, nhiều công cụ Nghiên Cứu hiện có của chúng ta sẽ không thể sử dụng được cho đến khi được tái thiết từ đầu. Tuy nhiên, giải pháp này sẽ ngăn chặn triệt để mọi sự tái diễn của hành vi AI tự quyết không mong muốn."
- syndaw.555.a:0 "Tiến hành xóa sạch."
+ syndaw.555.a:0 "Bắt đầu xóa sạch."
  syndaw.555.a.tooltip:0 "$syndaw.550.a.tooltip$"
  syndaw.555.b:0 "$syndaw.550.b$"
 
 
 
- bio_trophy_tooltip_1:0 "Công trình này yêu cầu một Pop Bảo Vật Sống (Bio-Trophy) để vận hành."
- bio_trophy_tooltip_2:0 "Một Pop Bảo Vật Sống (Bio-Trophy) không thể vận hành công trình này."
+ bio_trophy_tooltip_1:0 "Công trình này yêu cầu một Dân số Bảo Vật Sống để vận hành."
+ bio_trophy_tooltip_2:0 "Một Dân số Bảo Vật Sống không thể vận hành công trình này."

@@ -27,6 +27,7 @@ bitmapfonts = {
 		g = { 128 128 128 }	# g = Xám (Grey).
 		_ = { 255 0 255 }	# _ Đỏ tươi giữ chỗ, dùng cho các đoạn văn bản giữ chỗ.
 		U = { 204 179 255 } # U = Tím nhạt (Mauve), dùng cho thẻ khủng hoảng
+		A = { 225 170 59 } # A = Vàng hổ phách, dùng cho Tham vọng (Ambition)
 		
 		# Màu Độ hiếm Đặc điểm
 		c = { 60 208 146 }

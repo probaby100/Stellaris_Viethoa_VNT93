@@ -31,7 +31,7 @@
  CONTROL_GROUPS_TITLE:0 "Nhóm Điều Khiển"
  CONTROL_GROUPS_DESC:1 "Bạn có thể tạo phím tắt cho hầu hết các đối tượng bằng cách chọn chúng rồi nhấn phím Ctrl cùng một chữ số (ví dụ: Ctrl 5). Để hủy phím tắt, hãy nhấp chuột phải vào nhóm đã chọn."
  MAP_MODES_TITLE:0 "Chế Độ Bản Đồ"
- MAP_MODES_DESC:0 "Các chế độ bản đồ là phương thức tuyệt vời để hiển thị thông tin trọng yếu về một Đế chế được lựa chọn. Các chế độ bản đồ hiện có bao gồm: Đồ họa Tinh khu, Siêu lộ trình, Liên minh chính trị, Đế chế, Ngoại giao, Ý kiến, Thái độ AI và Các nước láng giềng trực tiếp."
+ MAP_MODES_DESC:0 "Các chế độ bản đồ là cách tuyệt vời để hiển thị thông tin quan trọng về một Đế chế được chọn. Các chế độ bản đồ hiện có gồm: Hiển thị Tinh khu, Siêu Lộ Không Gian, Liên minh chính trị, Đế chế, Ngoại giao, Quan điểm, Thái độ AI và Các láng giềng trực tiếp."
 
  SHOW_MORE:0 "Hiển Thị Thêm"
 
@@ -50,7 +50,7 @@
  MENU_PANEL__EXPANSION_PLANNER_TITLE:0 "Bộ Quy Hoạch Mở Rộng"
  MENU_PANEL__EXPANSION_PLANNER_DESC:0 "Cho phép bạn lập kế hoạch cho các dự án thuộc địa hóa tiếp theo của mình."
  MENU_PANEL__POLICIES_TITLE:0 "Chính Sách"
- MENU_PANEL__POLICIES_DESC:1 "Mở giao diện Chính Sách, nơi bạn có thể thanh tra và kích hoạt các Chính Sách của Đế chế."
+ MENU_PANEL__POLICIES_DESC:1 "Mở giao diện Chính Sách, nơi bạn có thể xem xét và kích hoạt các Chính Sách của Đế chế."
  MENU_PANEL__EDICTS_TITLE:0 "Sắc Lệnh"
  MENU_PANEL__EDICTS_DESC:1 "Mở giao diện Sắc Lệnh, nơi bạn có thể kiểm tra và ban hành các Sắc Lệnh của Đế chế."
  MENU_PANEL__TRADITIONS_AND_RELICS_TITLE:0 "Quản Lý Xã Hội"
@@ -64,7 +64,7 @@
  MENU_PANEL__FACTIONS_TITLE:0 "Phe Phái"
  MENU_PANEL__FACTIONS_DESC:0 "Mở giao diện Phe Phái, hiển thị các phe phái chính trị hiện thời bên trong Đế chế của bạn."
  MENU_PANEL__CLAIMS_TITLE:0 "Tuyên Bố Chủ Quyền"
- MENU_PANEL__CLAIMS_DESC:0 "Cho phép bạn đưa ra các tuyên bố chủ quyền đối với các hệ sao. Tuyên bố chủ quyền có thể được sử dụng làm lý do chính đáng để phát động chiến tranh chống lại các Đế chế khác."
+ MENU_PANEL__CLAIMS_DESC:0 "Cho phép bạn tạo tuyên bố chủ quyền đối với các hệ sao. Tuyên bố chủ quyền có thể được dùng làm lý do phát động chiến tranh chống lại các Đế chế khác."
  MENU_PANEL__SPECIES_TITLE:0 "Chủng Tộc"
  MENU_PANEL__SPECIES_DESC:1 "Xem danh sách các chủng tộc cư ngụ trong Đế chế của bạn."
  MENU_PANEL__LEADERS_TITLE:0 "Lãnh Đạo"

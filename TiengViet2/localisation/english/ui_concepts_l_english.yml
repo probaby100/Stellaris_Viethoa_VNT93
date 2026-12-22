@@ -37,7 +37,8 @@
  government_view_tab_council: "§H$COUNCIL$§!"
  government_view_tab_factions: "§H$FACTIONS$§!"
  government_view_tab_policies_and_edicts: "§H$EDICTS_AND_POLICIES$§!"
- concept_government_view_tabs: "- $government_view_tab_council$: quản lý ['concept_council'] và ['concept_agendas']\n- $government_view_tab_factions$: xem ['concept_factions']\n- $government_view_tab_policies_and_edicts$: lựa chọn ['concept_policies'] và ['concept_edicts']"
+ government_view_tab_ideologies: "§H$IDEOLOGY_PLURAL$§!"
+ concept_government_view_tabs: "- $government_view_tab_council$: quản lý ['concept_council'] và ['concept_agendas']\n- $government_view_tab_factions$: xem ['concept_factions']\n- $government_view_tab_policies_and_edicts$: lựa chọn ['concept_policies'] và ['concept_edicts']\n- $government_view_tab_ideologies$: xem và quản lý ['concept_ideologies']"
 
  # View: £interface£ ['concept_society_management_view'] or £interface£ §H$concept_society_management_view$§!
  concept_society_management_view: "Giao diện $TRADITION_VIEW_TITLE$" # Use this alias when referring to the concept
@@ -67,12 +68,12 @@
 
  # View: £interface£ ['concept_expansion_planner'] or
  concept_expansion_planner: "$MENU_PANEL__EXPANSION_PLANNER_TITLE$"
- concept_expansion_planner_desc: "£interface£ §H$concept_expansion_planner$§! liệt kê các £planet£ ['concept_planets'] mở ra cơ hội thuộc địa hóa. Quá trình thuộc địa hóa có thể được bắt đầu trực tiếp từ màn hình này, hệ thống sẽ tự động đóng một £colony_ship£ ['concept_colony_ship'].\n\nCác £planet£ §H$concept_planets$§! phải được khảo sát bởi một £science_ship£ ['concept_science_ship'] và bất kỳ £anomaly£ ['concept_anomalies'] nào tìm thấy trên hành tinh cũng phải được điều tra trước khi có thể tiến hành thuộc địa hóa.\n\nMột ['concept_starbase'] cũng cần phải được xây dựng tại hệ sao của hành tinh để đảm bảo nó nằm trọn trong biên giới đế chế."
+ concept_expansion_planner_desc: "£interface£ §H$concept_expansion_planner$§! liệt kê các £planet£ ['concept_planets'] mở ra cơ hội thuộc địa hóa. Quá trình thuộc địa hóa có thể được bắt đầu trực tiếp từ màn hình này, hệ thống sẽ tự động đóng một £colony_ship£ ['concept_colony_ship'].\n\nCác £planet£ §H$concept_planets$§! phải được khảo sát bởi một £science_ship£ ['concept_science_ship'] và bất kỳ £anomaly£ ['concept_anomalies'] nào tìm thấy trên hành tinh cũng phải được điều tra trước khi có thể thuộc địa hóa.\n\nMột ['concept_starbase'] cũng cần phải được xây dựng tại hệ sao của hành tinh để đảm bảo nó nằm trọn trong biên giới đế chế."
 
  # View: £interface£ ['concept_fleet_management_view'] or £interface£ §H$concept_fleet_management_view$§!
  concept_fleet_management_view: "Giao diện $topbar_button_fleet_manager_name$" # Use this alias when referring to the concept
  concept_fleet_management: "$topbar_button_fleet_manager_name$" # Left out 'View' to fit in the Databank UI
- concept_fleet_management_desc: "Thiết kế tàu và tạo lập hạm đội. Các §HQuy mô Tàu vũ trụ§! mới và ['concept_components'] được mở khóa bằng cách nghiên cứu các ['concept_technologies'] theo yêu cầu.$ui_available_tabs$[GetConceptFleetManagement]"
+ concept_fleet_management_desc: "Thiết kế tàu và lập hạm đội. Các §HPhân lớp Tàu§! mới và ['concept_components'] được mở khóa bằng cách nghiên cứu các ['concept_technologies'] cần thiết.$ui_available_tabs$[GetConceptFleetManagement]"
  fleet_management_view_tab_fleet_manager: "§H$FLEET_MANAGER_VIEW$§!"
  fleet_management_view_tab_ship_designer: "§H$SHIP_DESIGNER$§!"
  concept_fleet_management_view_space_fauna: "$concept_fleet_management_view_no_space_fauna$\n- §H$CREATURE_DESIGNER$§!: lai tạo ['concept_space_fauna']"
@@ -80,11 +81,11 @@
 
  # View: £interface£ ['concept_contacts_view'] or £interface£ §H$concept_contacts_view$§!
  concept_contacts_view: "Giao diện Liên lạc"
- concept_contacts_view_desc: "£interface£ §H$concept_contacts_view$§! liệt kê mọi đế chế, vùng đất độc lập và thực thể ngoài hành tinh đã biết. Từ giao diện này, bạn có thể khởi xướng ['concept_diplomacy'] và đánh giá mối quan hệ. Nơi đây đóng vai trò là trung tâm liên lạc liên sao và thông tin tình báo đối ngoại."
+ concept_contacts_view_desc: "£interface£ §H$concept_contacts_view$§! liệt kê mọi đế chế, đặc khu độc lập và thực thể ngoài hành tinh đã biết. Từ giao diện này, bạn có thể khởi xướng ['concept_diplomacy'] và đánh giá quan hệ ngoại giao. Đây là trung tâm liên lạc liên sao và thông tin tình báo đối ngoại."
  contacts_view_tab_contacts: "§H$topbar_button_contacts_name$§!"
  contacts_view_tab_agreements: "§H$AGREEMENTS_LIST_TITLE$§!"
  contacts_view_tab_shroud: "§H$THE_SHROUD_TITLE$§!"
- concept_contacts_view_tabs: "- $contacts_view_tab_contacts$: tham gia ['concept_diplomacy']\n- $contacts_view_tab_agreements$: tìm hiểu ['concept_subject_agreements']\n- $contacts_view_tab_shroud$: tiến hành ['concept_psionic_ascension']"
+ concept_contacts_view_tabs: "- $contacts_view_tab_contacts$: tham gia ['concept_diplomacy']\n- $contacts_view_tab_agreements$: tìm hiểu ['concept_subject_agreements']\n- $contacts_view_tab_shroud$: ['concept_psionic_ascension']"
 
  # View: £interface£ ['concept_discoveries_view'] or £interface£ §H$concept_discoveries_view$§!
  concept_discoveries_view: "Giao diện $topbar_button_discoveries_name$"
@@ -146,13 +147,13 @@
 
  # View: £interface£ ['concept_navigation_bar'] or £interface£ §H$concept_navigation_bar$§!
  concept_navigation_bar: "Thanh Điều hướng"
- concept_navigation_bar_desc: "Thanh £interface£ §H$concept_navigation_bar$§! nằm ở phía bên trái màn hình.\n\nNó có thể mở rộng khi tương tác hoặc được khóa ở trạng thái thu gọn tối giản.\n\nChế độ mở rộng cho phép truy cập cài đặt để sắp xếp lại thứ tự các mục trình đơn. Thao tác này cũng đồng thời thay đổi phím tắt mở nhanh từng trình đơn tương ứng."
+ concept_navigation_bar_desc: "£interface£ §H$concept_navigation_bar$§! nằm ở phía bên trái màn hình.\n\nNó có thể mở rộng khi tương tác hoặc được khóa ở trạng thái thu gọn tối giản.\n\nChế độ mở rộng cho phép truy cập cài đặt để sắp xếp lại thứ tự các mục trình đơn. Thao tác này cũng đồng thời thay đổi phím tắt mở nhanh từng trình đơn tương ứng."
 
  # View: £interface£ ['concept_resource_bar'] or £interface£ §H$concept_resource_bar$§!
  concept_resource_bar: "Thanh Tài nguyên"
- concept_resource_bar_desc: "Thanh £interface£ §H$concept_resource_bar$§! nằm ở phía trên cùng màn hình.\n\nNơi đây hiển thị nhiều §HTài nguyên§! khác nhau như £energy£ ['concept_energy'], và các chỉ số đo lường như £trade_value£ ['concept_trade'], ['concept_research'], ['concept_starbase_capacity'], và ['concept_naval_capacity'].\n\nPhía bên phải là các §HPhím điều khiển Thời gian§! dùng để tăng tốc hoặc làm chậm tốc độ trò chơi, cũng như tạm dừng và tiếp tục.\n\nBên dưới các §HPhím điều khiển Thời gian§! là §HTrình phát Nhạc§!."
+ concept_resource_bar_desc: "£interface£ §H$concept_resource_bar$§! nằm ở phía trên cùng màn hình.\n\nNơi đây hiển thị nhiều §HTài nguyên§! khác nhau như £energy£ ['concept_energy'], và các chỉ số đo lường như £trade_value£ ['concept_trade'], ['concept_research'], ['concept_starbase_capacity'], và ['concept_naval_capacity'].\n\nPhía bên phải là các §HPhím điều khiển Thời gian§! dùng để tăng tốc hoặc làm chậm tốc độ trò chơi, cũng như tạm dừng và tiếp tục.\n\nBên dưới các §HPhím điều khiển Thời gian§! là §HTrình phát Nhạc§!."
 
  # View: £interface£ ['concept_outliner'] or £interface£ §H$concept_outliner$§!
- concept_outliner: "Thanh Tổng quan Bảng phụ"
+ concept_outliner: "Bảng Tổng quan"
  concept_outliner_desc: "£interface£ §H$concept_outliner$§! giúp truy cập nhanh vào các tài sản trọng yếu trên khắp đế chế, bao gồm £colony£ ['concept_colonies'], ['concept_fleets'], và ['concept_civilian_space_stations']. Là một giao diện có thể tùy biến, nó cho phép điều hướng và giám sát nhanh chóng, cung cấp thông tin cập nhật trạng thái theo thời gian thực và quyền kiểm soát trực tiếp các hoạt động sống còn."
 
