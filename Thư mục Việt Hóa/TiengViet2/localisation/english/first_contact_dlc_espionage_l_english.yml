@@ -1,56 +1,56 @@
 ﻿l_english:
  ### Pre-FTL Espionage Operations
- diplomacy_wrong_interference_policy:0 "$TRIGGER_FAIL$§RChính Sách §Y$policy_interference$§! của chúng ta không cho phép chúng ta tiến hành Hoạt Động Gián Điệp ở đây.§!"
+ diplomacy_wrong_interference_policy:0 "$TRIGGER_FAIL$§R§YChính Sách $policy_interference$§! của chúng ta không cho phép tiến hành Hoạt Động Gián Điệp tại đây.§!"
 
- operation_requires_observation_outpost:0 "$TRIGGER_FAIL$§RCần phải có một §YTrạm Quan Sát§! trên quỹ đạo quanh hành tinh mẹ của họ.§!"
+ operation_requires_observation_outpost:0 "$TRIGGER_FAIL$§RCần có một §YTrạm Quan Sát§! trên quỹ đạo hành tinh quê nhà của họ.§!"
  operation_has_disguise:0 " " # Intentionally empty string
- operation_no_disguise_bio:0 "§HViệc thiếu §Y$tech_gene_tailoring$§! sẽ khiến đặc vụ của chúng ta gặp nhiều khó khăn hơn trong việc ngụy trang thành người dân địa phương, điều này sẽ làm tăng xác suất kích hoạt các sự kiện tiêu cực ngẫu nhiên.§!"
- operation_no_disguise_machine:0 "§HViệc thiếu §Y$tech_robomodding$§! sẽ khiến các drone thâm nhập của chúng ta gặp nhiều khó khăn hơn trong việc ngụy trang thành người dân địa phương, điều này sẽ làm tăng xác suất kích hoạt các sự kiện tiêu cực ngẫu nhiên.§!"
- operation_wrong_tech_level:0 "$TRIGGER_FAIL$§RCấp độ công nghệ của nền văn minh này chưa đủ tiên tiến, vẫn chưa thể gia nhập đế chế của chúng ta.§!\n\n"
- operation_is_gestalt:0 "$TRIGGER_FAIL$§RHọ là §YÝ thức Gestalt§!. Họ không thể hòa nhập với các hình thái xã hội khác.§!\n\n"
- operation_gestalt_cant_indoctrinate:0 "$TRIGGER_FAIL$§RChúng ta là §YÝ thức Gestalt§!. Chúng ta không thể cải đạo cho họ.§!\n\n"
- operation_gestalt_mismatched:0 "$TRIGGER_FAIL$§RChúng ta không thể thâm nhập một đế chế quá khác biệt với mình.§!\n\n"
- operation_wrong_interference_policy:0 "$TRIGGER_FAIL$§RChính Sách §Y$policy_interference$§! của chúng ta không cho phép Chiến Dịch này.§!\n\n"
- operation_wrong_enlightenment_policy:0 "$TRIGGER_FAIL$§RChính Sách §Y$policy_enlightenment$§! của chúng ta không cho phép Chiến Dịch này.§!\n\n"
- operation_same_ethos:0 "$TRIGGER_FAIL$§RHệ tư tưởng của nền văn minh này đã giống với chúng ta.§!\n\n"
- operation_failed_infiltration:0 "$TRIGGER_FAIL$§RHoạt động gần đây của chúng ta đã khiến cư dân địa phương nâng cao cảnh giác.§!\n\n"
+ operation_no_disguise_bio:0 "§HThiếu §Y$tech_gene_tailoring$§! sẽ khiến đặc vụ của chúng ta khó cải trang thành cư dân bản địa hơn, làm tăng nguy cơ xảy ra các sự kiện bất lợi ngẫu nhiên.§!"
+ operation_no_disguise_machine:0 "§HThiếu §Y$tech_robomodding$§! sẽ khiến đặc vụ của chúng ta khó cải trang thành cư dân bản địa hơn, làm tăng khả năng xảy ra các sự kiện bất lợi ngẫu nhiên.§!"
+ operation_wrong_tech_level:0 "$TRIGGER_FAIL$§RTrình độ công nghệ của nền văn minh này chưa đủ tiên tiến để gia nhập đế chế của chúng ta.§!\n\n"
+ operation_is_gestalt:0 "$TRIGGER_FAIL$§RHọ là một §YÝ Thức Tập Thể§!. Họ không thể hòa nhập với các xã hội khác.§!\n\n"
+ operation_gestalt_cant_indoctrinate:0 "$TRIGGER_FAIL$§RChúng ta là một §YÝ Thức Tập Thể§!. Chúng ta không thể cải hóa họ.§!\n\n"
+ operation_gestalt_mismatched:0 "$TRIGGER_FAIL$§RChúng ta không thể xâm nhập vào một kiểu đế chế khác biệt hoàn toàn so với mình.§!\n\n"
+ operation_wrong_interference_policy:0 "$TRIGGER_FAIL$§R§YChính Sách $policy_interference$§! của chúng ta không cho phép Chiến Dịch này.§!\n\n"
+ operation_wrong_enlightenment_policy:0 "$TRIGGER_FAIL$§R§YChính Sách $policy_enlightenment$§! của chúng ta không cho phép Chiến Dịch này.§!\n\n"
+ operation_same_ethos:0 "$TRIGGER_FAIL$§RNền văn minh này đã có chung Hệ Tư Tưởng với chúng ta.§!\n\n"
+ operation_failed_infiltration:0 "$TRIGGER_FAIL$§RNhững hành động gần đây của chúng ta đã khiến cư dân nơi đây cảnh giác cao độ.§!\n\n"
 
- operation_awareness_risk:0 "\nLàm tăng nguy cơ [from.target.GetName] đạt được £awareness£ §YThức tỉnh§! trong quá trình hoạt động gián điệp của chúng ta." # event tooltip
- operation_random_event_resolved:0 "§YChiến dịch [from.GetName]§! sẽ tiếp tục theo kế hoạch."
- operation_random_event_resolved_poor:0 "§YChiến dịch [from.GetName]§! sẽ vượt qua trở ngại §Rtiêu cực§! này và tiếp tục tiến hành."
- operation_random_event_resolved_good:0 "§YChiến dịch [from.GetName]§! sẽ được khôi phục, và có xu hướng đạt được kết quả §Gtích cực§! hơn."
- operation_random_event_resolved_excellent:0 "§YChiến dịch [from.GetName]§! sẽ được khôi phục, và có thể đạt được kết quả §Gtích cực§!."
+ operation_awareness_risk:0 "\nTăng nguy cơ [from.target.GetName] tích lũy thêm £awareness£ §YNhận Thức§! trong các Hoạt Động Gián Điệp của chúng ta." # event tooltip
+ operation_random_event_resolved:0 "§YChiến dịch [from.GetName]§! sẽ tiếp tục theo đúng tiến độ."
+ operation_random_event_resolved_poor:0 "§YChiến dịch [from.GetName]§! sẽ tiếp tục bất chấp trở ngại §Rtiêu cực§! này."
+ operation_random_event_resolved_good:0 "§YChiến dịch [from.GetName]§! sẽ tiếp tục, nghiêng về kết quả §Gtích cực§! hơn."
+ operation_random_event_resolved_excellent:0 "§YChiến dịch [from.GetName]§! sẽ tiếp tục, nhiều khả năng đạt kết quả §Gtích cực§!."
 
  operation_infiltrate_government:0 "Thâm Nhập Chính Phủ"
- operation_infiltrate_government_desc:0 "Các đặc vụ sẽ thâm nhập vào mọi khía cạnh trong xã hội của họ, dần dần thay thế các nhà lãnh đạo thế giới của họ, luôn sẵn sàng cho việc sáp nhập hành tinh."
- operation_infiltrate_government_on_success:0 "$IF_SUCCESSFUL|E$\nSáp nhập hành tinh này, đồng thời làm cho mức độ hạnh phúc của người dân địa phương tăng mạnh trong thời gian ngắn.\n\n[owner.GetDisguiseState]"
+ operation_infiltrate_government_desc:0 "Các đặc vụ được cử đi thâm nhập xã hội của họ sẽ dần thay thế các nhà lãnh đạo thế giới, chuẩn bị sáp nhập hành tinh này."
+ operation_infiltrate_government_on_success:0 "$IF_SUCCESSFUL|E$\nSáp nhập hành tinh và mang lại mức tăng Hạnh Phúc lớn nhưng tạm thời cho cư dân bản địa.\n\n[owner.GetDisguiseState]"
 
- operation_indoctrinate_society:0 "Truyền Bá Xã Hội"
- operation_indoctrinate_society_desc:1 "Bằng cách tác động đến một nhóm nhỏ người trong [target.GetName], các đặc vụ của chúng ta có thể dẫn dắt cách tư duy của toàn bộ xã hội họ đi theo con đường đúng đắn của chúng ta."
- operation_indoctrinate_society_on_success:0 "$IF_SUCCESSFUL|E$\nChuyển dịch hệ tư tưởng của dân số địa phương sang hệ tư tưởng của chúng ta.\n\n[owner.GetDisguiseState]"
+ operation_indoctrinate_society:0 "Tẩy Não Xã Hội"
+ operation_indoctrinate_society_desc:1 "Bằng cách tác động lên các nhóm cư dân nhỏ trong [target.GetName], đặc vụ của chúng ta có thể hướng toàn bộ xã hội họ theo lối tư duy của chúng ta."
+ operation_indoctrinate_society_on_success:0 "$IF_SUCCESSFUL|E$\nDịch chuyển Hệ Tư Tưởng của cư dân theo hướng của chúng ta.\n\n[owner.GetDisguiseState]"
 
  operation_plant_advanced_knowledge:0 "Gieo Mầm Tri Thức Tiên Tiến"
- operation_plant_advanced_knowledge_desc:0 "[target.GetName] có thể là một xã hội Tiền-FTL, nhưng họ có khả năng vươn tới các vì sao. Điều duy nhất họ cần là một cú hích nhẹ từ ai đó."
- operation_plant_advanced_knowledge_on_success:0 "$IF_SUCCESSFUL|E$\nThúc đẩy tiến độ công nghệ của mục tiêu.\n\n[owner.GetDisguiseState]"
+ operation_plant_advanced_knowledge_desc:0 "[target.GetName] tuy là xã hội chưa có công nghệ vượt ánh sáng, nhưng họ đủ khả năng vươn tới các vì sao. Họ chỉ cần một cú hích nhỏ."
+ operation_plant_advanced_knowledge_on_success:0 "$IF_SUCCESSFUL|E$\nTăng Tiến Độ Công Nghệ của mục tiêu.\n\n[owner.GetDisguiseState]"
 
- operation_increase_awareness:0 "Nâng Cao Mức Độ Thức Tỉnh"
- operation_increase_awareness_desc:0 "Đã đến lúc để [root.target.GetName] hiểu ra rằng, họ không hề đơn độc trong vũ trụ này."
- operation_increase_awareness_on_success:0 "$IF_SUCCESSFUL|E$\nNâng cao cấp độ thức tỉnh của [root.target.GetName].\n\n[owner.GetDisguiseState]"
+ operation_increase_awareness:0 "Gia Tăng Nhận Thức"
+ operation_increase_awareness_desc:0 "Đã đến lúc [root.target.GetName] nhận ra rằng họ không hề đơn độc trong vũ trụ."
+ operation_increase_awareness_on_success:0 "$IF_SUCCESSFUL|E$\nTăng Mức Nhận Thức của [root.target.GetName].\n\n[owner.GetDisguiseState]"
 
  operation_spread_disinformation:0 "Phát Tán Thông Tin Sai Lệch"
- operation_spread_disinformation_desc:0 "Chân lý luôn ở đó, nhưng [root.target.GetName] vẫn chưa sẵn sàng để đối mặt với nó."
- operation_spread_disinformation_on_success:0 "$IF_SUCCESSFUL|E$\nGiảm cấp độ thức tỉnh của [root.target.GetName].\n\n[owner.GetDisguiseState]"
+ operation_spread_disinformation_desc:0 "Sự thật vẫn ở ngoài kia, nhưng [root.target.GetName] chưa sẵn sàng đón nhận."
+ operation_spread_disinformation_on_success:0 "$IF_SUCCESSFUL|E$\nGiảm Mức Nhận Thức của [root.target.GetName].\n\n[owner.GetDisguiseState]"
 
- operation_infiltrate_hive:0 "Thâm Nhập Tổ Đàn"
- operation_infiltrate_hive_desc:0 "Thông qua việc thay thế các cá thể nút mạng một cách có chiến lược, ý thức của chúng ta có thể dần dần tích hợp các chức năng then chốt của cụm tổ đàn địa phương."
- operation_infiltrate_hive_on_success:0 "$IF_SUCCESSFUL|E$\nHòa nhập các cá thể địa phương vào ý thức của chúng ta để từ đó sáp nhập hành tinh này.\n\n[owner.GetDisguiseState]"
+ operation_infiltrate_hive:0 "Thâm Nhập Bầy Đàn"
+ operation_infiltrate_hive_desc:0 "Bằng cách thay thế có chiến lược các cá thể thợ đầu mối, ý thức của chúng ta có thể dần đồng hóa các chức năng trọng yếu của cụm tổ bầy bản địa."
+ operation_infiltrate_hive_on_success:0 "$IF_SUCCESSFUL|E$\nSáp nhập hành tinh và hợp nhất các cá thể thợ bản địa vào ý thức của chúng ta.\n\n[owner.GetDisguiseState]"
 
 ### Operation Events
 
- preftl_operation.1000.name:0 "[from.GetName]: Đặc vụ đã sẵn sàng" # Operation name, i.e. 'Infiltrate Government'
- preftl_operation.1000.desc.okay:0 "Tất cả các nhà lãnh đạo quan trọng của [target.GetSpeciesName] tại [target.capital_scope.GetName] đều đã bị mật vụ của chúng ta đánh tráo. Giờ đây, các nhân sự thâm nhập đang củng cố những bước tiến của chúng ta trên [target.capital_scope.GetPlanetMoon]. Đã đến lúc hành động."
- preftl_operation.1000.desc.good:0 "Hiện tại, chúng ta có hàng ngàn đặc vụ bí mật tại [target.capital_scope.GetName], và đã thâm nhập vào mọi ngóc ngách của [root.target.capital_scope.GetPlanetMoon]. Một số đặc vụ đã vươn lên vị trí cao trong hệ thống quyền lực địa phương, và lợi dụng sức ảnh hưởng từ chức vụ của mình để tạo điều kiện thuận lợi cho các đặc vụ khác."
- preftl_operation.1000.desc.poor:0 "Mặc dù trên bề mặt, chúng ta có hàng ngàn đặc vụ tại [target.capital_scope.GetName], nhưng tiến độ vẫn luôn chậm chạp. Chúng ta từng cố gắng lật đổ một khu định cư chính do [target.GetName] tạo thành, nhưng kết cục lại vô cùng thê thảm. Các đặc vụ liên quan đều đã hy sinh hoặc tự sát.\n\nNhờ hành động dũng cảm của một nhóm điệp viên nằm vùng, chính quyền đã không tìm thấy xác chết, và không thể nhìn thấu các hoạt động của chúng ta trên hành tinh này."
+ preftl_operation.1000.name:0 "[from.GetName]: Đặc Vụ Sẵn Sàng" # Operation name, i.e. 'Infiltrate Government'
+ preftl_operation.1000.desc.okay:0 "Toàn bộ lãnh đạo chủ chốt của [target.GetSpeciesName] trên [target.capital_scope.GetName] đều đã được thay bằng đặc vụ của chúng ta. Các tổ nội gián đang tập trung củng cố toàn bộ hoạt động trên [target.capital_scope.GetPlanetMoon] này. Thời khắc hành động đã điểm."
+ preftl_operation.1000.desc.good:0 "Đội ngũ đặc vụ ngầm của chúng ta trên [target.capital_scope.GetName] nay đã lên tới hàng nghìn, thâm nhập vào mọi mặt của [root.target.capital_scope.GetPlanetMoon] này. Một số đã vươn lên nắm giữ các vị trí lãnh đạo trong bộ máy quyền lực bản địa và đang tận dụng tầm ảnh hưởng từ chức vụ để hỗ trợ các đặc vụ khác."
+ preftl_operation.1000.desc.poor:0 "Dù lực lượng đặc vụ của chúng ta trên bề mặt [target.capital_scope.GetName] nay đã lên tới hàng nghìn, tiến độ vẫn rất chậm. Nỗ lực lật đổ một trong các khu định cư trọng yếu cấu thành [target.GetName] đã kết thúc trong thảm họa, khiến toàn bộ đặc vụ tham gia đều bỏ mạng hoặc tự kết liễu.\n\nChỉ nhờ nỗ lực quả cảm của một tổ nằm vùng, chính quyền bản địa mới không thể thu giữ các thi thể và phơi bày hoạt động của chúng ta trên hành tinh này."
  #preftl_operation.1001.name:1 "Shaping the Future"
  #preftl_operation.1001.desc:1 "Our operatives have successfully embedded themselves within the [infiltrated_country_species.GetAdj] political leadership. We now hold control over every world power, and can shape the future of [infiltrated_country_planet.GetName] to our will."
  #preftl_operation.1002.name:1 "Influencing Affairs"
@@ -58,35 +58,35 @@
  #preftl_operation.1003.name:1 "Minor Influence"
  #preftl_operation.1003.desc:1 "After a poor start, our operatives were able to infiltrate the governments of [infiltrated_country_planet.GetName]. We were unable to secure many high ranking roles within the political leadership, but we are now in a position to influence minor tactical decisions concerning the [infiltrated_country_species.GetName]."
 #  observation.3008.desc:1 "While our agents have successfully replaced most of the local leaders on [root.target.GetSpeciesName], a stubborn few remain. A concerted effort is now underway to remove the last holdouts, but the date of our planned reveal will need to be pushed forward."
- preftl_operation.1005.name:0 "Đại Giá Quang Lâm"
- preftl_operation.1005.desc:1 "Sau khi hoàn toàn kiểm soát giới lãnh đạo chính trị cấp cao của [infiltrated_country_species.GetAdj], nhân sự thâm nhập của chúng ta đã chuẩn bị sẵn sàng để chào đón chuyến thăm chính thức đầu tiên của nhóm liên lạc.\n\nTại một buổi lễ quy mô lớn được tổ chức ở thủ đô mới của hành tinh, toàn bộ các nhà lãnh đạo của [infiltrated_country_planet.GetName] đã cùng ký vào lá đơn thỉnh cầu sáp nhập ngay lập tức [infiltrated_country_planet.GetPlanetMoon] vào [root.GetName]. Đại sứ ngoại giao của chúng ta đã vô cùng độ lượng chấp nhận yêu cầu này. Người dân hân hoan đổ ra đường, reo hò chào đón những ân nhân ngoài hành tinh của họ."
- preftl_operation.1006.name:1 "Sự Đón Tiếp Nồng Nhiệt"
- preftl_operation.1006.desc:1 "Sau khi tạo được chỗ đứng vững chắc trong giới lãnh đạo chính trị của [infiltrated_country_species.GetAdj], đội ngũ thâm nhập của chúng ta đã dọn đường cho sự xuất hiện chính thức của đơn vị liên lạc đầu tiên. Tại một buổi lễ được tổ chức vô cùng trang trọng ở thủ đô hành tinh, đặc sứ của chúng ta đã khiêm tốn nhận lấy bản trần tình do đích thân thủ lĩnh của hành tinh [infiltrated_country_planet.GetName] ký tên. Tài liệu này vạch ra kế hoạch sáp nhập [infiltrated_country_planet.GetPlanetMoon] vào [root.GetName]. Rất đông cư dân đã đổ ra đường để nồng nhiệt chào đón những người ân nhân ngoài hành tinh mới của họ."
- preftl_operation.1007.name:1 "Sự Đón Tiếp Lạnh Nhạt"
- preftl_operation.1007.desc:1 "Sau khi thâm nhập vào giới lãnh đạo chính trị của [infiltrated_country_species.GetAdj], các đặc vụ của chúng ta đã dọn đường cho sự xuất hiện của đơn vị liên lạc đầu tiên. Họ không hề có ý định tổ chức bất kỳ buổi lễ nào để chào đón sự xuất hiện của sứ thần ngoại giao của chúng ta. Tuy nhiên, chúng ta đã đạt được sự đồng thuận với tập đoàn lãnh đạo của [infiltrated_country_planet.GetName]. [infiltrated_country_planet.GetPlanetMoon] của họ sẽ được sáp nhập vào [root.GetName]."
- preftl_operation.1005.tt:0 "§Y[infiltrated_country_planet.GetName]§! cùng toàn bộ cư dân sẽ gia nhập §Y[root.GetName]§!."
- preftl_operation.1008.name:0 "Chiến dịch [From.GetName] Thất bại"
- preftl_operation.1008.desc:0 "Việc chúng ta thâm nhập vào giới lãnh đạo chính trị của [infiltrated_country_species.GetAdj] hoàn toàn không hề triệt để như những gì chúng ta được nhồi sọ. Sau khi bước đầu thâm nhập vào các quốc gia chủ chốt thất bại, chúng ta đã cố gắng kích động đảo chính ở một số chế độ nhỏ hơn. Thế nhưng ngay cả khi làm như vậy, chúng ta vẫn không thể giành được sự ủng hộ của người dân.\n\nChúng ta đã rút toàn bộ các đặc vụ còn sống sót khỏi [infiltrated_country_planet.GetName]. Rõ ràng là cư dân địa phương sẽ tiếp tục duy trì sự cảnh giác cao độ trong nhiều năm tới."
- preftl_operation.failed_annaxation.tt:0 "§RChúng ta không thể phát động bất kỳ nhiệm vụ §H[From.GetName]§! nào nữa trong vòng 5 năm tới.§!"
- attempted_infiltration:0 "Thâm nhập bất thành"
+ preftl_operation.1005.name:0 "Màn Chào Đón Tưng Bừng"
+ preftl_operation.1005.desc:1 "Sau khi nắm trọn quyền kiểm soát giới lãnh đạo chính trị [infiltrated_country_species.GetAdj], các tổ nội gián của chúng ta đã mở đường cho sự xuất hiện của một phái đoàn tiếp xúc lần đầu chính thức.\n\nTrong buổi lễ linh đình tổ chức tại thủ phủ hành tinh, đặc sứ ngoại giao của chúng ta đã trân trọng tiếp nhận bản kiến nghị có chữ ký của toàn bộ nguyên thủ các quốc gia trên [infiltrated_country_planet.GetName]. Văn kiện này kêu gọi sáp nhập ngay lập tức [infiltrated_country_planet.GetPlanetMoon] của họ vào [root.GetName]. Cư dân hân hoan đổ ra chật kín đường phố, hò reo đón chào các ân nhân ngoài hành tinh."
+ preftl_operation.1006.name:1 "Chào Đón Nồng Hậu"
+ preftl_operation.1006.desc:1 "Sau khi tạo được chỗ đứng trong giới lãnh đạo chính trị [infiltrated_country_species.GetAdj], các tổ nội gián đã mở đường cho sự xuất hiện của một phái đoàn tiếp xúc lần đầu chính thức. Trong một buổi lễ giản dị tại thủ phủ hành tinh, đặc sứ ngoại giao của chúng ta đã khiêm nhường tiếp nhận bản kiến nghị có chữ ký của nguyên thủ các quốc gia trên [infiltrated_country_planet.GetName]. Văn kiện này vạch ra kế hoạch sáp nhập [infiltrated_country_planet.GetPlanetMoon] của họ vào [root.GetName]. Nhiều cư dân chào đón những ân nhân ngoài hành tinh mới."
+ preftl_operation.1007.name:1 "Đón Tiếp Lạnh Nhạt"
+ preftl_operation.1007.desc:1 "Sau khi thâm nhập vào giới lãnh đạo chính trị [infiltrated_country_species.GetAdj], các đặc vụ đã dọn đường cho sự xuất hiện của một phái đoàn tiếp xúc lần đầu chính thức. Sẽ không có buổi lễ nào được tổ chức để đón tiếp đặc sứ ngoại giao của chúng ta. Tuy nhiên, chúng ta đã đạt được thỏa thuận với nguyên thủ các quốc gia trên [infiltrated_country_planet.GetName]. Theo đó, [infiltrated_country_planet.GetPlanetMoon] của họ sẽ được sáp nhập vào [root.GetName]."
+ preftl_operation.1005.tt:0 "§Y[infiltrated_country_planet.GetName]§! và cư dân nơi đây gia nhập §Y[root.GetName]§!."
+ preftl_operation.1008.name:0 "[From.GetName] Thất Bại"
+ preftl_operation.1008.desc:0 "Chiến dịch thâm nhập vào giới lãnh đạo chính trị [infiltrated_country_species.GetAdj] không triệt để như chúng ta từng lầm tưởng. Sau thất bại ban đầu khi cài cắm vào các cường quốc của họ, chúng ta đã thử đảo chính tại một quốc gia nhỏ. Thế nhưng ngay cả ở đó, người dân cũng không đón nhận chúng ta.\n\nChúng ta đã rút toàn bộ đặc vụ còn sống sót khỏi [infiltrated_country_planet.GetName]. Cư dân nơi đây chắc chắn sẽ cảnh giác cao độ trong nhiều năm tới."
+ preftl_operation.failed_annaxation.tt:0 "§RChúng ta sẽ không thể triển khai thêm nhiệm vụ §H[From.GetName]§! mới nào trong 5 năm.§!"
+ attempted_infiltration:0 "Âm Mưu Thâm Nhập"
 
 # Operation Indoctrinate Society
- preftl_operation.1015.name:1 "Chuẩn bị lôi kéo [target.GetName]" # pre-FTL country name
- preftl_operation.1015.desc:1 "Công việc của chúng ta nhằm gây ảnh hưởng ngầm lên những cư dân [owner.GetPreFTLLower] tại [target.capital_scope.GetName] đã đạt đến đỉnh điểm. Các đặc vụ của chúng ta đã sẵn sàng để truyền bá các giá trị văn hóa của chúng ta vào xã hội người [target.GetSpeciesAdj]."
+ preftl_operation.1015.name:1 "Sẵn Sàng Xoay Chuyển Tư Tưởng [target.GetName]" # pre-FTL country name
+ preftl_operation.1015.desc:1 "Công tác gây ảnh hưởng lên cư dân [owner.GetPreFTLLower] trên [target.capital_scope.GetName] đã đạt đến đỉnh cao. Các đặc vụ của chúng ta nay đã sẵn sàng cấy ghép chính hệ giá trị văn hóa của mình vào xã hội [target.GetSpeciesAdj]."
 
  preftl_operation.1016.name:1 "Tác động đến quần chúng"
- preftl_operation.1016.intro:0 "Mặc dù đà phát triển ban đầu có vẻ khá khả quan, nhưng chỉ có thời gian mới trả lời được những nỗ lực của chúng ta đối với §H[from.target.GetAdj]§! có thể duy trì được bao lâu. Những người ủng hộ [from.target.GetSpeciesNamePlural] đã hoàn toàn chấp nhận hệ tư tưởng của chúng ta và coi nó như của chính mình." # used for both pre- and post-industrial societies
- preftl_operation.1016.intro.good:0 "Công việc của chúng ta tại §H[from.target.GetName]§! đã đạt được những tiến bộ to lớn. Bằng cách thao túng cẩn thận các meme văn hóa và phong tục xã hội, chúng ta đã thúc đẩy một sự thay đổi văn hóa sâu sắc, và gần như khiến người ta nhầm tưởng đây là một hiện tượng hoàn toàn tự phát." # used for both pre- and post-industrial societies
- preftl_operation.1016.intro.poor:0 "Công việc của chúng ta tại §H[from.target.GetName]§! không hề thuận buồm xuôi gió, nhưng cuối cùng cũng đã thành công. Mặc dù những nỗ lực của chúng ta không thu hút được nhiều người ủng hộ địa phương như mong đợi, nhưng cũng đã đạt được một số kết quả tích cực." # used for both pre- and post-industrial societies
+ preftl_operation.1016.intro:0 "Chỉ thời gian mới cho thấy tác động của chúng ta lên cư dân §H[from.target.GetAdj]§! bền lâu đến đâu, nhưng dự báo ban đầu khá khả quan. Những người ủng hộ trong cộng đồng [from.target.GetSpeciesNamePlural] đã hăng hái đón nhận tư tưởng của chúng ta như thể đó là của chính họ." # used for both pre- and post-industrial societies
+ preftl_operation.1016.intro.good:0 "Công tác của chúng ta tại §H[from.target.GetName]§! tiến triển mỹ mãn. Nhờ khéo léo thao túng các ý niệm văn hóa và tập quán xã hội, chúng ta đã thúc đẩy một bước chuyển biến văn hóa sâu sắc đến mức gần như có thể tin rằng nó tự nảy sinh." # used for both pre- and post-industrial societies
+ preftl_operation.1016.intro.poor:0 "Công tác của chúng ta tại §H[from.target.GetName]§! gặp không ít trở ngại, nhưng chúng ta đã thành công. Dù các nỗ lực này không thu hút được nhiều người ủng hộ bản địa như kỳ vọng ban đầu, chúng ta vẫn đạt được một số kết quả tích cực." # used for both pre- and post-industrial societies
 
- preftl_operation.1016.autho:0 "Các đặc vụ của chúng ta đã vận dụng khéo léo bài học từ các bậc tiền bối vinh quang để dựng nên những mô hình sơ khai của §YChủ Nghĩa Chuyên Chế§! [root.GetAdj]. Một số ít nhân vật bản địa có ảnh hưởng được trao quyền cai trị các cộng đồng này — nơi thì phồn vinh, nơi thì lụi tàn. Tất cả sẽ là những bài học thuyết phục cho người [from.target.GetSpeciesNamePlural] khi họ cân nhắc trật tự xã hội phù hợp." # pre-industrial societies only
- preftl_operation.1016.egali:0 "Các đặc vụ của chúng ta đã đi sâu vào cơ sở, giao lưu với các cộng đồng địa phương về các vấn đề công bằng và bình đẳng. Mặc dù sự hiểu biết của người [from.target.GetSpeciesAdj] về chính trị vẫn đang ở giai đoạn sơ khai, nhưng chúng ta đã thúc đẩy một số hoạt động thảo luận sâu hơn trong số những người dân địa phương. Chiến dịch [from.GetName] đã kết thúc, chúng ta sẽ để lại quyền tự quyết cho những người ủng hộ tại địa phương, để họ tự mình tìm ra con đường hướng tới §YChủ nghĩa Cá nhân§!." # pre-industrial societies only
- preftl_operation.1016.mater:0 "Các đặc vụ được chúng ta tuyển chọn kỹ lưỡng đều có kiến thức uyên thâm trong lĩnh vực nghệ thuật và giáo dục tư duy, họ đang thực hiện công cuộc khai sáng cho các cộng đồng khác nhau trên [from.target.capital_scope.GetPlanetMoon]. Họ đã áp dụng phương pháp giáo dục tùy theo năng lực đối với các nền văn hóa [from.target.GetSpeciesAdj] khác nhau, và đã gặt hái được vô số thành quả dưới hình thức các salon, tác phẩm văn học nghệ thuật và tổ chức giáo dục. Những công cụ mang màu sắc §YChủ nghĩa Duy vật§! này đã được kế thừa lại cho [from.target.GetSpeciesNamePlural]." # pre-industrial societies only
- preftl_operation.1016.milit:0 "Ngày nay, trong nhiều nền văn hóa của người [from.target.GetSpeciesAdj], danh dự và sự dũng cảm đã trở thành những điều quan trọng hàng đầu. Các đặc vụ của chúng ta đã cải trang thành lính đánh thuê, quân khởi nghĩa và những kẻ buôn bán vũ khí, sử dụng các loại vũ khí nghi lễ tinh xảo, kỹ thuật chiến đấu đẹp mắt và một loạt các cuộc chạm trán được dàn dựng công phu để làm cho người dân địa phương phải há hốc mồm kinh ngạc. Tất cả những điều này đang truyền cảm hứng cho một [from.target.GetName] ngày càng mang đậm chất §YChủ nghĩa Quân phiệt§! hơn." # used for both pre- and post-industrial societies
- preftl_operation.1016.pacif:0 "Các đặc vụ được chúng ta tuyển chọn kỹ lưỡng đều rất thành thạo các kỹ năng hòa giải, họ đã tiến hành hòa giải giữa vô số các nhóm người địa phương, và bốc ra những phương thuốc mang đậm tính §YChủ nghĩa Hòa bình§! của [root.GetAdj] để chữa trị cho vô số căn bệnh xã hội thâm căn cố đế của người [from.target.GetSpeciesAdj]. Giờ đây, trong mắt những cộng đồng này, bạo lực đã không còn là sự lựa chọn ưu tiên hàng đầu nữa." # used for both pre- and post-industrial societies
- preftl_operation.1016.phile:0 "Các đặc vụ của chúng ta đã thúc đẩy tiến độ công việc một cách toàn diện, sử dụng những câu chuyện, nghệ thuật và các hoạt động cộng đồng để thúc đẩy sự tò mò và thái độ trân trọng đối với các nền văn hóa khác. Giờ đây, chiến dịch [from.GetName] đã kết thúc, các đặc vụ của chúng ta đặt nhiều kỳ vọng vào những kẻ §YThân ngoại§! tại địa phương, hy vọng họ có thể tiếp tục cuộc thảo luận, để [from.target.GetName] chuẩn bị sẵn sàng cho việc sinh sống trong một vũ trụ đa dạng." # used for both pre- and post-industrial societies
- preftl_operation.1016.phobe:0 "Nỗi sợ hãi và sự nghi ngờ rất dễ nảy sinh từ sự bốc đồng, nhưng lại rất khó để kiểm soát. Các đặc vụ của chúng ta đã cẩn thận biên soạn các bài phát biểu và tác phẩm nghệ thuật để thể hiện những mặt tích cực của việc tự bảo vệ bản thân, đồng thời dạy cho họ biết về những mối nguy hiểm từ các ảnh hưởng bên ngoài. Những người ủng hộ [from.target.GetSpeciesAdj] vô cùng tán thành các khóa học của các đặc vụ về các vấn đề §YBài ngoại§!." # pre-industrial societies only
- preftl_operation.1016.spiri:0 "Chúng ta đã tiến hành theo hai hướng, một mặt để cho một nhóm đặc vụ có sức lôi cuốn lãnh đạo một số giáo phái dựa trên tín ngưỡng địa phương, mặt khác lại phái một nhóm đặc vụ khác để bảo vệ những phong trào đang phát triển mạnh mẽ này khỏi sự can thiệp và chèn ép của chính trị. Những cộng đồng [from.target.GetSpeciesAdj] đã được khai sáng này đã chấp nhận một loại §YChủ nghĩa Duy linh§! dựa trên nền tảng văn hóa địa phương. Họ sẽ tự mình bước lên con đường thần thánh." # used for both pre- and post-industrial societies
+ preftl_operation.1016.autho:0 "Các đặc vụ của chúng ta đã khéo léo vận dụng bài học từ những thế hệ đi trước vẻ vang để dựng lên các mô hình sơ khai theo §Ychủ nghĩa độc tài§! của [root.GetAdj]. Một số ít nhân vật bản địa có tầm ảnh hưởng đã được trao quyền cai quản các cộng đồng này - có nơi sẽ phồn thịnh, còn những nơi khác thì không. Tất cả sẽ trở thành những bài học đầy sức thuyết phục cho [from.target.GetSpeciesNamePlural] khi họ cân nhắc một trật tự xã hội đúng đắn." # pre-industrial societies only
+ preftl_operation.1016.egali:0 "Các đặc vụ của chúng ta đã rong ruổi khắp nơi, tiếp xúc với các cộng đồng địa phương để trao đổi về những vấn đề như bình đẳng và công bằng. Dù nhận thức chính trị của [from.target.GetSpeciesAdj] vẫn còn sơ khai, chúng ta đã truyền cảm hứng cho một số cư dân đứng ra vận động mở rộng tranh luận trong chính dân chúng của họ. Khi Chiến dịch [from.GetName] đã khép lại, chúng ta để những người ủng hộ bản địa như họ tự tìm con đường riêng hướng tới §Ychủ nghĩa bình đẳng§!." # pre-industrial societies only
+ preftl_operation.1016.mater:0 "Nhóm đặc vụ tinh tuyển của chúng ta - tất cả đều tinh thông nghệ thuật tranh biện học thuật - đã nỗ lực khai sáng cho các nhóm cư dân khắp [from.target.capital_scope.GetPlanetMoon]. Nhờ điều chỉnh từng bài học cho phù hợp với vô vàn sắc thái văn hóa [from.target.GetSpeciesAdj], họ đã gặt hái thành quả là các hội quán trí thức, tác phẩm nghệ thuật và cơ sở giáo dục. Những công cụ §Yduy vật§! này nay đã được trao lại cho cộng đồng [from.target.GetSpeciesNamePlural]." # pre-industrial societies only
+ preftl_operation.1016.milit:0 "Danh dự và tài nghệ chiến đấu đã chiếm vị trí hàng đầu trong nhiều nền văn hóa [from.target.GetSpeciesAdj]. Các đặc vụ của chúng ta - trong vỏ bọc lính đánh thuê, quân nổi dậy và nhà cung ứng khí tài quân sự - đã khiến cư dân bản địa choáng ngợp bằng vũ khí nghi lễ, những màn thao diễn chiến đấu hoa mỹ và một số cuộc giao tranh được dàn dựng công phu. Tất cả giờ đây trở thành nguồn cảm hứng cho một [from.target.GetName] §Yquân phiệt§! hơn." # used for both pre- and post-industrial societies
+ preftl_operation.1016.pacif:0 "Nhóm đặc vụ tinh tuyển của chúng ta - tất cả đều là những nhà hòa giải tài ba - đã hòa mình vào nhiều cộng đồng khác nhau, chứng minh giá trị của §Ychủ nghĩa hòa bình§! kiểu [root.GetAdj] như lời giải cho nhiều vấn nạn trong xã hội [from.target.GetSpeciesAdj]. Ít nhất với những cộng đồng này, bạo lực không còn là phản ứng đầu tiên của họ nữa." # used for both pre- and post-industrial societies
+ preftl_operation.1016.phile:0 "Các đặc vụ của chúng ta đã áp dụng cách tiếp cận toàn diện, khơi gợi trí tò mò và sự trân trọng lớn hơn đối với các nền văn hóa khác thông qua truyện kể, nghệ thuật và các sự kiện cộng đồng. Khi Chiến dịch [from.GetName] đã khép lại, các đặc vụ để những cư dân §Ythân ngoại§! bản địa tiếp tục duy trì các cuộc thảo luận này, đồng thời giúp [from.target.GetName] chuẩn bị tốt hơn cho đời sống trong một thiên hà đa dạng." # used for both pre- and post-industrial societies
+ preftl_operation.1016.phobe:0 "Trong các xung động cảm xúc, nỗi sợ và sự ngờ vực vốn dễ khơi dậy nhưng lại khó kiểm soát. Các đặc vụ của chúng ta đã cẩn trọng đảm bảo các bài diễn thuyết và tác phẩm văn hóa của mình đề cao mặt tích cực của tinh thần tự bảo tồn không kém gì việc truyền tải những bài học sắc bén về mối nguy từ ảnh hưởng ngoại lai. Những nhân vật thúc đẩy lợi ích §Ybài ngoại§! của [from.target.GetSpeciesAdj] nay đã tiếp nhận những bài học đó." # pre-industrial societies only
+ preftl_operation.1016.spiri:0 "Chiến lược hai mũi nhọn của chúng ta đã đưa một nhóm đặc vụ đầy sức hút lên đứng đầu các giáo phái và hệ phái dựa trên nhiều tín ngưỡng bản địa, trong khi nhóm còn lại bảo vệ những phong trào đang lớn mạnh này khỏi sự can thiệp chính trị lẫn lời chế giễu. Các cộng đồng [from.target.GetSpeciesAdj] giác ngộ này giờ đã đón nhận một hình thái §Ychủ nghĩa duy tâm§! bắt nguồn từ chính văn hóa của họ. Họ đang bước đi trên con đường riêng hướng tới Đấng Thiêng Liêng." # used for both pre- and post-industrial societies
 
  preftl_operation.1016.autho.desc:0 "$preftl_operation.1016.intro$\n\n$preftl_operation.1016.autho$"
  preftl_operation.1016.egali.desc:0 "$preftl_operation.1016.intro$\n\n$preftl_operation.1016.egali$"
@@ -113,11 +113,11 @@
  preftl_operation.1018.phobe.desc:0 "$preftl_operation.1016.intro.poor$\n\n$preftl_operation.1016.phobe$"
  preftl_operation.1018.spiri.desc:0 "$preftl_operation.1016.intro.poor$\n\n$preftl_operation.1016.spiri$"
 
- preftl_operation.1019.name:0 "Tác động đến công chúng"
- preftl_operation.1019.autho:0 "Các đặc vụ của chúng ta đã vận dụng bài học từ các bậc tiền bối vinh quang, dựng nên những mô hình thu nhỏ của §YChủ Nghĩa Chuyên Chế§! [root.GetAdj] trên [from.target.capital_scope.GetName]. Một số thiết chế được cải tổ, sắp xếp nhiều người [from.target.GetSpeciesNamePlural] vào các hệ thống phân cấp chặt chẽ. Không phải cộng đồng nào cũng trụ vững, nhưng thất bại của họ sẽ là bài học quý giá giúp củng cố trật tự xã hội nói chung." # post-industrial societies only
- preftl_operation.1019.egali:0 "Các đặc vụ của chúng ta đã đi sâu vào cơ sở, giao lưu với các cộng đồng và cơ quan địa phương về các vấn đề công bằng và bình đẳng. Khoa học chính trị của người [from.target.GetSpeciesAdj] đã có xu hướng trưởng thành, nhưng chúng ta vẫn thúc đẩy một số phong trào, nhằm đẩy mạnh các cuộc tranh luận mang tính bao trùm hơn và các chính sách §YChủ nghĩa Bình đẳng§!." # post-industrial societies only
- preftl_operation.1019.mater:0 "Các đặc vụ được chúng ta tuyển chọn kỹ lưỡng đều có kiến thức uyên thâm trong lĩnh vực nghệ thuật và giáo dục tư duy, họ đang thực hiện công cuộc khai sáng cho các cộng đồng và cơ sở giáo dục trên [from.target.capital_scope.GetPlanetMoon]. Những nỗ lực của họ đã hình thành nên một số trung tâm nghiên cứu, quỹ giáo dục và thậm chí là khởi đầu cho một phong trào văn hóa nghệ thuật mới. Những công cụ mang màu sắc §YChủ nghĩa Duy vật§! này đã được kế thừa lại cho [from.target.GetSpeciesNamePlural]." # post-industrial societies only
- preftl_operation.1019.phobe:0 "Nỗi sợ hãi và sự nghi ngờ rất dễ nảy sinh từ sự bốc đồng, nhưng lại rất khó để kiểm soát, đặc biệt là đối với một xã hội đã tiếp cận truyền thông trên diện rộng như thế này thì điều đó lại càng đúng hơn. Các đặc vụ của chúng ta đã âm thầm cấy ghép những luận điệu §YChủ nghĩa Bài ngoại§! và các phong trào văn hóa thể hiện những mặt tích cực của việc tự bảo vệ bản thân bám rễ vào nơi này, đồng thời dạy cho họ biết về những mối nguy hiểm từ các ảnh hưởng bên ngoài. Những người ủng hộ và các nhóm chính trị của người [from.target.GetSpeciesAdj] vô cùng tán thành các khóa học của các đặc vụ." # post-industrial societies only
+ preftl_operation.1019.name:0 "Tác Động Đến Quần Chúng"
+ preftl_operation.1019.autho:0 "Các đặc vụ của chúng ta đã vận dụng những bài học mà các thế hệ đi trước vẻ vang truyền lại để dựng nên các mô hình thu nhỏ của §Ychủ nghĩa chuyên quyền§! kiểu [root.GetAdj] trên [from.target.capital_scope.GetName]. Một số thể chế đã được cải tổ, sắp xếp nhiều cư dân [from.target.GetSpeciesNamePlural] vào những hệ thống thứ bậc được thiết kế tỉ mỉ. Không phải cộng đồng nào trong số này cũng trụ vững, nhưng những thất bại đó sẽ trở thành bài học quý giá, giúp củng cố trật tự xã hội chung của họ." # post-industrial societies only
+ preftl_operation.1019.egali:0 "Các đặc vụ của chúng ta đã đi khắp nơi, tiếp cận các cộng đồng và thể chế địa phương để trao đổi về những vấn đề như công bằng và công minh. Nền khoa học chính trị [from.target.GetSpeciesAdj] vốn đã khá phát triển, nhưng chúng ta đã phát động nhiều chiến dịch hiện đang thúc đẩy những cuộc tranh luận cởi mở hơn cho mọi tầng lớp cùng các chính sách §Ybình đẳng§!." # post-industrial societies only
+ preftl_operation.1019.mater:0 "Nhóm đặc vụ tinh tuyển của chúng ta - tất cả đều tinh thông nghệ thuật tranh biện học thuật - đã nỗ lực khai sáng các nhóm cộng đồng và cơ sở giáo dục trên khắp [from.target.capital_scope.GetPlanetMoon] này. Công sức của họ đã dẫn đến sự ra đời của nhiều trung tâm nghiên cứu, quỹ giáo dục và thậm chí cả một phong trào nghệ thuật mới. Những công cụ của §Ychủ nghĩa duy vật§! này giờ đã được trao truyền lại cho [from.target.GetSpeciesNamePlural]." # post-industrial societies only
+ preftl_operation.1019.phobe:0 "Nỗi sợ hãi và sự nghi kỵ rất dễ khơi dậy nhưng lại khó lèo lái, nhất là trong một xã hội đã có truyền thông đại chúng. Các đặc vụ của chúng ta đã hành động hết sức tinh tế, cài cắm những bài diễn văn và phong trào văn hóa §Ybài ngoại§! vừa đề cao mặt tích cực của ý thức tự bảo tồn, vừa truyền tải những bài học sắc bén về mối nguy từ ảnh hưởng ngoại lai. Giờ đây, các ngọn cờ đầu và nhóm chính trị bản địa [from.target.GetSpeciesAdj] đã tự mình tiếp nối những bài học ấy." # post-industrial societies only
 
  preftl_operation.1019.autho.desc:0 "$preftl_operation.1016.intro$\n\n$preftl_operation.1019.autho$"
  preftl_operation.1019.egali.desc:0 "$preftl_operation.1016.intro$\n\n$preftl_operation.1019.egali$"
@@ -144,8 +144,8 @@
  preftl_operation.1021.phobe.desc:0 "$preftl_operation.1016.intro.poor$\n\n$preftl_operation.1019.phobe$"
  preftl_operation.1021.spiri.desc:0 "$preftl_operation.1018.spiri.desc$"
 
- espionage_pre_ftl_indoctrination:0 "Biến Động Xã Hội"
- espionage_pre_ftl_indoctrination_desc:0 "Một bộ phận người dân trong xã hội này gần đây đã thay đổi quan điểm về triển vọng chính trị, và chấp nhận một hệ tư tưởng mới hoàn toàn khác biệt."
+ espionage_pre_ftl_indoctrination:0 "Chuyển Biến Xã Hội"
+ espionage_pre_ftl_indoctrination_desc:0 "Một bộ phận xã hội này gần đây đã thay đổi quan điểm chính trị, đón nhận một hệ tư tưởng mới đáng chú ý."
  espionage_pre_ftl_indoctrination_authoritarian:0 "$espionage_pre_ftl_indoctrination$"
  espionage_pre_ftl_indoctrination_authoritarian_desc:0 "$espionage_pre_ftl_indoctrination_desc$"
  espionage_pre_ftl_indoctrination_egalitarian:0 "$espionage_pre_ftl_indoctrination$"
@@ -164,231 +164,231 @@
  espionage_pre_ftl_indoctrination_xenophobe_desc:0 "$espionage_pre_ftl_indoctrination_desc$"
 
 # Operation Increase Awareness
- preftl_operation.1025.name:1 "[this.GetName]: Chuẩn bị hiện diện" # Operation name, i.e. 'Increase Awareness'
- preftl_operation.1025.desc:1 "Công tác chuẩn bị của chúng ta trên [target.capital_scope.GetName] đã hoàn tất; các đặc vụ của chúng ta đã sẵn sàng để dẫn dắt [target.GetName] bước ra sân khấu lớn của biển sao, nơi chỉ còn cách họ một bước chân."
- preftl_operation.1026.name:0 "Nơi đó liệu có sự sống?"
- preftl_operation.1026.desc.intro:0 "Nhờ vào hành động của các đặc vụ của chúng ta, [this.GetSpeciesNamePlural] đang ngắm nhìn bầu trời đêm với một niềm hứng thú hoàn toàn mới."
- preftl_operation.1026.desc.low:1 "Lấy cảm hứng từ những câu chuyện do chúng ta lan truyền, [this.GetSpeciesNamePlural] đang chuyển sự chú ý của mình lên bầu trời. Họ bắt đầu tự hỏi bản thân rằng, liệu có tồn tại những sinh mệnh có tri giác khác trong vũ trụ, đang phát triển mạnh mẽ dưới ánh sáng của những ngôi sao khác hay không."
- preftl_operation.1026.desc.medium:1 "$preftl_operation.1026.desc.intro$ Họ thì thầm kể cho nhau nghe những câu chuyện mà hầu như chẳng ai tin, nội dung về bầu trời và những vị khách đến từ những thế giới xa xôi ngoài kia. Những câu chuyện này có pha lẫn một chút sự thật."
- preftl_operation.1026.desc.high:1 "$preftl_operation.1026.desc.intro$ Xem xét những sự thật đang phơi bày trước mắt, nhiều người đã bắt đầu tin rằng họ không hề đơn độc trong vũ trụ. Họ tin rằng bằng chứng đang ở ngay trước mắt, và việc tìm ra sự thật chỉ là vấn đề thời gian."
- preftl_operation.1026.desc.full:1 "Nhờ vào nỗ lực của chúng ta, [this.capital_scope.GetName] tin chắc rằng họ không hề đơn độc trong vũ trụ. Giờ đây, họ đã chuẩn bị sẵn sàng cho việc tiếp nhận liên lạc, mà không gây ra cú sốc đối với lối sống của họ."
+ preftl_operation.1025.name:1 "[this.GetName]: Sẵn Sàng Lộ Diện" # Operation name, i.e. 'Increase Awareness'
+ preftl_operation.1025.desc:1 "Công tác chuẩn bị của chúng ta trên [target.capital_scope.GetName] đã hoàn tất; các đặc vụ đã sẵn sàng đưa [target.GetName] tiến thêm một bước lên vũ đài thiên hà."
+ preftl_operation.1026.name:0 "Ngoài Kia Có Sự Sống Không?"
+ preftl_operation.1026.desc.intro:0 "Nhờ hành động từ các đặc vụ của chúng ta, [this.GetSpeciesNamePlural] đang nhìn lên bầu trời đêm với niềm hứng thú mới mẻ."
+ preftl_operation.1026.desc.low:1 "Được truyền cảm hứng từ những câu chuyện chúng ta lan truyền, [this.GetSpeciesNamePlural] đang hướng mắt lên bầu trời. Họ bắt đầu tự hỏi liệu trong vũ trụ có tồn tại sự sống có tri giác nào khác, đang tắm mình dưới ánh sáng của những vì sao khác hay không."
+ preftl_operation.1026.desc.medium:1 "$preftl_operation.1026.desc.intro$ Họ rỉ tai nhau những câu chuyện ít ai tin về ánh sáng bí ẩn trên trời và khách ghé thăm từ các thế giới bên kia những vì sao... Những câu chuyện ẩn chứa chút sự thật."
+ preftl_operation.1026.desc.high:1 "$preftl_operation.1026.desc.intro$ Trước những dữ kiện bày ra trước mắt, nhiều cư dân tin chắc rằng họ không đơn độc trong vũ trụ. Họ tin bằng chứng đã ở trong tầm với, và tìm ra nó chỉ còn là vấn đề thời gian."
+ preftl_operation.1026.desc.full:1 "Nhờ những nỗ lực của chúng ta, cư dân [this.capital_scope.GetName] giờ đã biết chắc rằng họ không đơn độc trong vũ trụ. Họ đã sẵn sàng để được liên lạc mà không còn nguy cơ gây cú sốc dữ dội cho lối sống của mình."
 
  # Good and Great Outcomes
- preftl_operation.1027.name:0 "Ngoài bầu trời vẫn còn có người"
- preftl_operation.1027.desc.intro:0 "Nhờ vào thành quả xuất sắc của các đặc vụ của chúng ta, [this.GetSpeciesNamePlural] đã bắt đầu say sưa ngắm nhìn bầu trời đầy sao."
- preftl_operation.1027.desc.low:0 "$preftl_operation.1027.desc.intro$\n\nĐược khích lệ và truyền cảm hứng từ những câu chuyện do các đặc vụ của chúng ta lan truyền, [this.GetSpeciesNamePlural] đang hướng sự chú ý của họ lên bầu trời. Họ đang tích cực tưởng tượng về sự tồn tại của các sinh mệnh có tri giác khác trong vũ trụ."
- preftl_operation.1027.desc.medium:0 "$preftl_operation.1027.desc.intro$\n\nHọ hào hứng chia sẻ những câu chuyện về những luồng ánh sáng bí ẩn trên bầu trời và những vị khách đến từ thế giới bên ngoài những vì sao. Rất nhiều người tin rằng những câu chuyện này không phải là vô căn cứ."
- preftl_operation.1027.desc.high:0 "$preftl_operation.1027.desc.intro$\n\nRất nhiều người đã tin chắc rằng họ không hề đơn độc trong vũ trụ. Họ biết rằng bằng chứng đang ở ngay trước mắt, và chắc chắn sẽ có thể tìm thấy nếu cho họ thêm thời gian."
- preftl_operation.1027.desc.full:0 "$preftl_operation.1027.desc.intro$\n\nNhững hành động táo bạo của các đặc vụ trong mạng lưới gián điệp của chúng ta đã giúp cư dân trên [this.capital_scope.GetName] hiểu ra rằng họ không hề đơn độc trong vũ trụ. Giờ đây, họ đã chuẩn bị sẵn sàng cho việc tiếp nhận liên lạc, mà không gây ra cú sốc đối với lối sống của họ."
+ preftl_operation.1027.name:0 "Ngoài kia có sự sống"
+ preftl_operation.1027.desc.intro:0 "Nhờ nghiệp vụ khéo léo của các đặc vụ chúng ta, chủng tộc [this.GetSpeciesNamePlural] đang ngước nhìn bầu trời với niềm say mê khôn nguôi."
+ preftl_operation.1027.desc.low:0 "$preftl_operation.1027.desc.intro$\n\nThích thú và tràn đầy cảm hứng trước những câu chuyện đặc vụ chúng ta lan truyền, cư dân [this.GetSpeciesNamePlural] hướng mắt lên bầu trời. Họ công khai suy đoán về sự tồn tại của những dạng sống có tri giác khác trong vũ trụ."
+ preftl_operation.1027.desc.medium:0 "$preftl_operation.1027.desc.intro$\n\nHọ hào hứng kể nhau nghe về những ánh sáng bí ẩn trên trời cùng khách ghé thăm từ các thế giới bên kia những vì sao. Nhiều người dân tin những chuyện ấy là thật, và họ hoàn toàn có lý."
+ preftl_operation.1027.desc.high:0 "$preftl_operation.1027.desc.intro$\n\nGiờ đây, nhiều người dân tin chắc mình không đơn độc trong vũ trụ. Họ biết bằng chứng đã nằm trong tầm tay, và tìm ra nó chỉ còn là vấn đề thời gian."
+ preftl_operation.1027.desc.full:0 "$preftl_operation.1027.desc.intro$\n\nNhững nỗ lực táo bạo của các đặc vụ Mạng lưới Gián điệp chúng ta đã giúp cư dân trên [this.capital_scope.GetName] hiểu rằng họ không đơn độc trong vũ trụ. Giờ đây họ đã sẵn sàng và sẵn lòng tiếp nhận liên lạc mà không còn nguy cơ sốc văn hóa liên sao."
 
  # Poor Outcome
- preftl_operation.1028.name:0 "Bên ngoài không có gì cả"
- preftl_operation.1028.desc.intro:0 "Hoạt động của các đặc vụ của chúng ta đã khiến cho [this.GetSpeciesNamePlural] bắt đầu cảm thấy sợ hãi bầu trời đêm."
- preftl_operation.1028.desc.low:0 "$preftl_operation.1028.desc.intro$\n\n[this.GetSpeciesNamePlural] đã bị dọa sợ bởi những câu chuyện do các đặc vụ của chúng ta lan truyền, giờ đây họ thậm chí còn nơm nớp lo sợ ngay cả khi chỉ ngước nhìn lên. Họ bắt đầu nghi ngờ liệu trong vũ trụ có tồn tại những sinh mệnh có tri giác khác đang rình rập trong bóng tối hay không."
- preftl_operation.1028.desc.medium:0 "$preftl_operation.1028.desc.intro$\n\nHọ ngập ngừng kể cho nhau nghe những câu chuyện kinh dị về những luồng ánh sáng kỳ dị trên bầu trời và những kẻ xâm lược đến từ thế giới ngoài hành tinh."
- preftl_operation.1028.desc.high:0 "$preftl_operation.1028.desc.intro$\n\nRất nhiều người hiện tại tin rằng họ không hề đơn độc trong vũ trụ. Họ biết rằng sự thật đang nằm ở ngoài kia, nhưng lại hoàn toàn không có hứng thú với điều đó."
- preftl_operation.1028.desc.full:0 "$preftl_operation.1028.desc.intro$\n\nNỗ lực của các đặc vụ trong Mạng Lưới Gián Điệp đã giúp cư dân [this.capital_scope.GetName] hiểu rằng họ không đơn độc trong vũ trụ. Giờ ta có thể liên lạc với họ mà không lo gây cú sốc quá lớn."
+ preftl_operation.1028.name:0 "Ngoài kia chẳng có gì"
+ preftl_operation.1028.desc.intro:0 "Hành động của các đặc vụ chúng ta đã khiến chủng tộc [this.GetSpeciesNamePlural] khiếp sợ bầu trời đêm."
+ preftl_operation.1028.desc.low:0 "$preftl_operation.1028.desc.intro$\n\nHoảng sợ trước những câu chuyện do đặc vụ chúng ta gieo rắc, cư dân [this.GetSpeciesNamePlural] ngước nhìn lên trời với nỗi bất an sâu sắc. Họ bắt đầu tự hỏi liệu còn dạng sống có tri giác nào khác trong vũ trụ đang rình rập giữa bóng tối hay không."
+ preftl_operation.1028.desc.medium:0 "$preftl_operation.1028.desc.intro$\n\nHọ thì thầm kể nhau nghe những chuyện rùng rợn về các ánh sáng bí ẩn trên trời cùng kẻ xâm lược từ các thế giới bên kia những vì sao."
+ preftl_operation.1028.desc.high:0 "$preftl_operation.1028.desc.intro$\n\nGiờ đây, nhiều người dân lo ngại mình không đơn độc trong vũ trụ. Họ tin sự thật nằm ở ngoài kia, nhưng chẳng mấy mặn mà với việc tìm ra nó."
+ preftl_operation.1028.desc.full:0 "$preftl_operation.1028.desc.intro$\n\nNỗ lực của các đặc vụ Mạng lưới Gián điệp chúng ta đã khiến cư dân trên [this.capital_scope.GetName] hiểu rằng họ không đơn độc trong vũ trụ. Giờ đây có thể liên lạc với họ mà không còn nguy cơ gây sốc cực độ."
 
  preftl_operation.1035.name:0 "$preftl_operation.1026.name$"
- preftl_operation.1035.desc:0 "$role_spymaster$ [spynetwork.leader.GetName] của chúng ta đã thu thập và tổng hợp lại các kết quả, liên quan đến hoạt động che giấu sự tồn tại của sự sống giữa các vì sao của chúng ta trên [target.capital_scope.GetName]."
+ preftl_operation.1035.desc:0 "$role_spymaster$ [spynetwork.leader.GetName] của chúng ta đã tóm lược kết quả chiến dịch trên [target.capital_scope.GetName] nhằm che giấu sự tồn tại của các dạng sống liên sao."
 
 # Operation Spread Disinformation
  # Standard conclusion
- preftl_operation.1036.name:0 "Phát tán thông tin sai lệch trên [from.target.GetName]"
- preftl_operation.1036.desc.intro:0 "Thông qua những nỗ lực của mình, các đặc vụ của chúng ta trên §H[this.capital_scope.GetName]§! đã thành công khiến cho người dân địa phương bắt đầu nghi ngờ về những bằng chứng về sự sống ngoài hành tinh đã được phát hiện cho đến nay."
- preftl_operation.1036.desc.none:0 "$preftl_operation.1036.desc.intro$ Những câu chuyện liên quan đến sự tồn tại của những vị khách giữa các vì sao đang dần bị công chúng lãng quên, và bị coi là sự hoang tưởng viển vông của thiểu số những người theo thuyết âm mưu."
- preftl_operation.1036.desc.low:0 "$preftl_operation.1036.desc.intro$ [this.GetSpeciesNamePlural] vẫn đang truyền tai nhau những bằng chứng về sự tồn tại của người ngoài hành tinh, nhưng đã không còn nhiều người tin vào những truyền thuyết này nữa."
- preftl_operation.1036.desc.medium:0 "$preftl_operation.1036.desc.intro$ Mặc dù một số quan chức cấp cao nắm quyền lực có thể sẽ nghi ngờ về sự tồn tại thực sự của chúng ta, nhưng chúng ta đã che mắt thành công những người dân thường."
+ preftl_operation.1036.name:0 "Tung tin sai lệch tại [from.target.GetName]"
+ preftl_operation.1036.desc.intro:0 "Nỗ lực của đặc vụ chúng ta trên §H[this.capital_scope.GetName]§! đã khiến các bằng chứng về sự sống ngoài hành tinh tìm thấy đến nay bị nghi ngờ."
+ preftl_operation.1036.desc.none:0 "$preftl_operation.1036.desc.intro$ Những câu chuyện về sự tồn tại của khách ghé thăm liên sao đang bị bác bỏ như ảo tưởng của một nhóm thiểu số đa nghi."
+ preftl_operation.1036.desc.low:0 "$preftl_operation.1036.desc.intro$ Cư dân [this.GetSpeciesNamePlural] vẫn xì xào về sự tồn tại của sinh vật ngoài hành tinh, nhưng ít ai thực sự tin những chuyện ấy."
+ preftl_operation.1036.desc.medium:0 "$preftl_operation.1036.desc.intro$ Dù một số nhân vật nắm quyền có thể nghi ngờ sự tồn tại của chúng ta, bí mật này vẫn được giữ kín trước công chúng."
  # Great conclusion
- preftl_operation.1037.name:0 "Chiến dịch phát tán thông tin sai lệch trên [from.target.GetName] đã thành công"
- preftl_operation.1037.desc.intro:0 "Các đặc vụ xuất sắc của chúng ta trên §H[this.capital_scope.GetName]§! đã xóa tan những đồn đoán về nền văn minh du hành vũ trụ."
- preftl_operation.1037.desc.none:0 "$preftl_operation.1037.desc.intro$ Hiện tại, việc lan truyền những câu chuyện về người ngoài hành tinh sẽ nhanh chóng bị coi là kẻ mất trí và bị tẩy chay."
- preftl_operation.1037.desc.low:0 "$preftl_operation.1037.desc.intro$ Hầu như không còn [this.GetSpeciesNamePlural] nào cân nhắc đến khả năng tồn tại sự sống ngoài hành tinh nữa."
- preftl_operation.1037.desc.medium:0 "$preftl_operation.1037.desc.intro$ Mặc dù một số người giữ chức vụ quan trọng có thể nghi ngờ về sự tồn tại thực sự của chúng ta, nhưng họ biết rằng tốt nhất là không nên công khai thảo luận về những suy nghĩ bị coi là ngụy biện đó."
+ preftl_operation.1037.name:0 "Tung tin sai lệch thành công tại [from.target.GetName]"
+ preftl_operation.1037.desc.intro:0 "Các đặc vụ lão luyện của chúng ta trên §H[this.capital_scope.GetName]§! đã dập tắt mọi suy đoán về bằng chứng của các nền văn minh du hành vũ trụ."
+ preftl_operation.1037.desc.none:0 "$preftl_operation.1037.desc.intro$ Kể chuyện về sinh vật ngoài hành tinh giờ là cách nhanh nhất để bị xa lánh như kẻ lạc loài hoang tưởng."
+ preftl_operation.1037.desc.low:0 "$preftl_operation.1037.desc.intro$ Rất ít cư dân [this.GetSpeciesNamePlural] còn mảy may nghĩ tới khả năng có sự sống từ các hành tinh khác."
+ preftl_operation.1037.desc.medium:0 "$preftl_operation.1037.desc.intro$ Dù một số nhân vật nắm quyền có thể nghi ngờ sự tồn tại của chúng ta, họ thừa hiểu không nên lên tiếng công khai về những quan niệm sẽ bị xem là nực cười."
  # Good conclusion
- preftl_operation.1038.name:0 "Phát tán thông tin sai lệch trên [from.target.GetName]"
- preftl_operation.1038.desc.intro:0 "Các đặc vụ của chúng ta trên §H[this.capital_scope.GetName]§! đã làm giảm đáng kể những đồn đoán về nền văn minh du hành vũ trụ."
- preftl_operation.1038.desc.none:0 "$preftl_operation.1038.desc.intro$ Hiện tại, việc lan truyền những câu chuyện về người ngoài hành tinh sẽ bị coi là một hành động cần phải tránh xa."
- preftl_operation.1038.desc.low:0 "$preftl_operation.1038.desc.intro$ Hầu như không còn [this.GetSpeciesNamePlural] nào thèm cân nhắc đến khả năng tồn tại sự sống ngoài hành tinh nữa."
- preftl_operation.1038.desc.medium:0 "$preftl_operation.1038.desc.intro$ Mặc dù một số người giữ chức vụ quan trọng có thể nghi ngờ về sự tồn tại thực sự của chúng ta, nhưng họ không muốn công khai thảo luận về những vấn đề này nữa."
+ preftl_operation.1038.name:0 "Tin Sai Lệch Lan Rộng Tại [from.target.GetName]"
+ preftl_operation.1038.desc.intro:0 "Các đặc vụ của chúng ta trên §H[this.capital_scope.GetName]§! đã làm giảm đáng kể những đồn đoán xoay quanh bằng chứng về các nền văn minh du hành vũ trụ."
+ preftl_operation.1038.desc.none:0 "$preftl_operation.1038.desc.intro$ Việc kể chuyện về sinh vật ngoài hành tinh giờ đây bị coi là thói lập dị đáng xa lánh."
+ preftl_operation.1038.desc.low:0 "$preftl_operation.1038.desc.intro$ Rất ít cư dân [this.GetSpeciesNamePlural] bận tâm nghĩ đến khả năng tồn tại sự sống ngoài hành tinh."
+ preftl_operation.1038.desc.medium:0 "$preftl_operation.1038.desc.intro$ Dù một số nhân vật nắm quyền có thể nghi ngờ sự tồn tại của chúng ta, họ khó lòng lên tiếng công khai về những chuyện như vậy."
  # Poor conclusion
- preftl_operation.1039.name:1 "Phát tán thông tin sai lệch trên [from.target.GetName] thất bại"
- preftl_operation.1039.desc.intro:0 "Các đặc vụ của chúng ta trên §H[this.capital_scope.GetName]§! đã thất bại trong việc gieo rắc sự nghi ngờ về việc liệu có tồn tại các nền văn minh ngoài hành tinh hay không."
- preftl_operation.1039.desc.none:0 "$preftl_operation.1036.desc.intro$ Những câu chuyện về sự tồn tại của những vị khách giữa các vì sao đang làm mưa làm gió."
- preftl_operation.1039.desc.low:0 "$preftl_operation.1036.desc.intro$ [this.GetSpeciesNamePlural] vẫn đang công khai lan truyền về sự tồn tại của người ngoài hành tinh, và rất nhiều người dân đã tin đó là sự thật."
- preftl_operation.1039.desc.medium:0 "$preftl_operation.1036.desc.intro$ Những người giữ chức vụ quan trọng đó đang công khai thảo luận về những vị khách ngoài hành tinh. Về cơ bản, họ đã khẳng định sự tồn tại của chúng ta."
+ preftl_operation.1039.name:1 "Chiến Dịch Tung Tin Sai Lệch Thất Bại Tại [from.target.GetName]"
+ preftl_operation.1039.desc.intro:0 "Các đặc vụ của chúng ta trên §H[this.capital_scope.GetName]§! đã làm rất kém trong việc gieo rắc hoài nghi về sự tồn tại của sự sống ngoài hành tinh."
+ preftl_operation.1039.desc.none:0 "$preftl_operation.1036.desc.intro$ Hậu quả là những câu chuyện về sự tồn tại của khách ghé thăm liên sao đang nhanh chóng trở nên phổ biến."
+ preftl_operation.1039.desc.low:0 "$preftl_operation.1036.desc.intro$ Dân chúng [this.GetSpeciesNamePlural] vẫn bàn tán công khai về sự tồn tại của sinh vật ngoài hành tinh, và nhiều cư dân tin những câu chuyện đó là sự thật."
+ preftl_operation.1039.desc.medium:0 "$preftl_operation.1036.desc.intro$ Những nhân vật nắm quyền bàn luận công khai về khách ghé thăm từ các vì sao. Họ gần như chắc chắn chúng ta có tồn tại."
 
  preftl_operation.1041.name:0 "$preftl_operation.1005.name$"
- preftl_operation.1041.desc:0 "Các đặc vụ của chúng ta báo cáo rằng, nhiệm vụ nâng cao trình độ công nghệ trên §H[root.target.GetName]§! đang được thực hiện theo đúng kế hoạch."
+ preftl_operation.1041.desc:0 "Các đặc vụ của chúng ta báo cáo rằng nỗ lực nâng cao trình độ công nghệ của §H[root.target.GetName]§! đang diễn ra đúng kế hoạch."
 
- preftl_operation.1045.name:0 "Chiến dịch [from.GetName]: Chuẩn bị sẵn sàng" # Operation name, i.e. Plant Advanced Knowledge
- preftl_operation.1045.desc:0 "Các đặc vụ của chúng ta đã làm hết sức mình để gieo rắc những tiến bộ công nghệ nhỏ nhặt vào xã hội người [from.target.GetSpeciesAdj]. Giờ đây, chỉ còn chờ xem người dân địa phương sẽ kết nối những điểm nhỏ này lại với nhau như thế nào, để biến sự thay đổi về lượng thành sự thay đổi về chất. Họ đã chuẩn bị sẵn sàng cho mọi thứ."
+ preftl_operation.1045.name:0 "[from.GetName]: Chuẩn Bị Hoàn Tất" # Operation name, i.e. Plant Advanced Knowledge
+ preftl_operation.1045.desc:0 "Các đặc vụ của chúng ta đã làm tất cả những gì có thể, gieo mầm nhiều tiến bộ công nghệ nhỏ vào xã hội [from.target.GetSpeciesAdj]. Giờ đến lượt cư dân bản địa tự xâu chuỗi các mảnh ghép và tổng hợp những bước đi nhỏ này thành một bước tiến lớn hơn. Họ đã sẵn sàng hết mức có thể rồi."
 
- preftl_operation.1046.name:0 "[from.target.GetName]: Phát triển thần tốc"
- preftl_operation.1046.desc:0 "Thành công rồi! Công nghệ và kiến thức mà chúng ta gieo mầm vào xã hội người [from.target.GetSpeciesAdj] đang phát triển vô cùng mạnh mẽ, thúc đẩy đáng kể nền văn minh của họ từ bên trong. Chỉ có thời gian mới có thể trả lời được những tác động lâu dài có thể nảy sinh từ điều này, nhưng hiện tại các đặc vụ của chúng ta báo cáo rằng, [from.target.capital_scope.GetName] đang rất phồn vinh, với một thiện chí chưa từng có."
+ preftl_operation.1046.name:0 "[from.target.GetName]: Một Bước Nhảy Vọt Khổng Lồ"
+ preftl_operation.1046.desc:0 "Thành công! Công nghệ và tri thức chúng ta gieo vào xã hội [from.target.GetSpeciesAdj] đã nở rộ mạnh mẽ, thúc đẩy nền văn minh của họ tiến vượt bậc từ bên trong. Chỉ thời gian mới trả lời được điều này sẽ để lại những tác động lâu dài nào, nhưng trước mắt, các đặc vụ của chúng ta báo cáo bầu không khí hòa thuận và thịnh vượng đang lan tỏa khắp [from.target.capital_scope.GetName]."
 
- preftl_operation.1047.name:0 "[from.target.GetName]: Bước nhảy vọt"
- preftl_operation.1047.desc:0 "Các đặc vụ của chúng ta đã gửi tin mừng từ [from.target.capital_scope.GetName]! Công nghệ và kiến thức mà chúng ta gieo mầm vào xã hội người [from.target.GetSpeciesAdj] đã đơm hoa kết trái, thúc đẩy nền văn minh của họ tiến bước ra ngoài hệ sao. Chỉ có thời gian mới có thể trả lời được những tác động lâu dài có thể nảy sinh từ điều này, nhưng hiện tại các đặc vụ của chúng ta báo cáo rằng, mức độ phồn vinh của hành tinh [from.owner.GetPreFTLLower] đã được cải thiện."
+ preftl_operation.1047.name:0 "[from.target.GetName]: Một Bước Nhảy Vọt Đáng Kể"
+ preftl_operation.1047.desc:0 "Các đặc vụ của chúng ta báo cáo kết quả khả quan trên [from.target.capital_scope.GetName]! Công nghệ và tri thức chúng ta gieo vào xã hội [from.target.GetSpeciesAdj] đã đơm hoa kết trái, đưa nền văn minh của họ tiến gần hơn tới vũ đài thiên hà. Chỉ thời gian mới trả lời được điều này sẽ để lại những tác động lâu dài nào, nhưng trước mắt, các đặc vụ ghi nhận sự thịnh vượng đang tăng lên trên hành tinh [from.owner.GetPreFTLLower] này."
 
- preftl_operation.1048.name:0 "[from.target.GetName]: Thăng tiến vững chắc"
- preftl_operation.1048.desc:0 "Các đặc vụ của chúng ta báo cáo rằng, chiến dịch khai sáng cho cư dân trên [from.target.capital_scope.GetName] đã thành công tốt đẹp. Công nghệ và kiến thức mà chúng ta truyền bá cho xã hội người [from.target.GetSpeciesAdj] đã bén rễ và nảy mầm, thúc đẩy nền văn minh của họ tiến thêm một bước trên con đường hướng tới biển sao."
+ preftl_operation.1048.name:0 "[from.target.GetName]: Tiến Triển Vững Chắc"
+ preftl_operation.1048.desc:0 "Các đặc vụ của chúng ta báo cáo nỗ lực khai sáng cư dân [from.target.capital_scope.GetName] đã khép lại thành công. Công nghệ và tri thức chúng ta đưa vào xã hội [from.target.GetSpeciesAdj] đã bén rễ, giúp nền văn minh của họ tiến gần hơn một chút tới ngày vươn ra các vì sao."
 
- preftl_operation.1049.name:0 "[from.target.GetName]: Chuyện tốt thường gian nan"
- preftl_operation.1049.desc:0 "Chiến dịch khai sáng cho cư dân trên [from.target.capital_scope.GetName] của chúng ta đã đạt được một phần thành công. Mặc dù gặp phải một số trở ngại, chúng ta vẫn thúc đẩy được một số tiến bộ công nghệ cơ bản, và tin chắc rằng xã hội người [from.target.GetSpeciesAdj] cuối cùng cũng sẽ cất cánh. Tuy nhiên, nền văn minh của họ có lẽ sẽ không thể phát triển lên cấp độ giữa các vì sao một cách nhanh chóng hay suôn sẻ như chúng ta đã từng hy vọng."
+ preftl_operation.1049.name:0 "[from.target.GetName]: Gặp Trở Ngại"
+ preftl_operation.1049.desc:0 "Chúng ta đã thành công một phần trong việc khai sáng cư dân [from.target.capital_scope.GetName]. Dù gặp phải vài trở ngại, chúng ta vẫn thúc đẩy được một số tiến bộ công nghệ cơ bản và tin chắc xã hội [from.target.GetSpeciesAdj] cuối cùng sẽ phát triển rực rỡ. Tuy nhiên, nền văn minh của họ có lẽ sẽ không thể vươn ra các vì sao nhanh chóng hay suôn sẻ như chúng ta kỳ vọng ban đầu."
 
- preftl_operation.1060.name:0 "Chiến dịch [from.GetName]: Tích hợp các cá thể nút mạng" # Operation name, i.e. 'Infiltrate Government'
- preftl_operation.1060.desc.okay:0 "Chúng ta đã dần dần tích hợp được một số trung tâm nút mạng then chốt của [target.GetSpeciesNamePlural] địa phương trên [target.capital_scope.GetName]. Mục tiêu là làm cho tổ đàn địa phương ngày càng phụ thuộc vào chúng ta hơn trong các hoạt động thường ngày, để từ đó chúng ta có thể sáp nhập hành tinh của họ một cách liền mạch vào phút cuối. Đơn vị thâm nhập đang củng cố tiến độ của chúng ta trên [target.capital_scope.GetPlanetMoon]. Việc khi nào thì bắt đầu hành động hoàn toàn phụ thuộc vào chúng ta."
- preftl_operation.1060.desc.good:0 "Việc chúng ta thâm nhập vào [target.capital_scope.GetName] gần như đã hoàn tất, gần như tất cả các nút mạng trên toàn bộ [root.target.capital_scope.GetPlanetMoon] đều đã bị chúng ta đồng hóa. Chúng ta đã tiếp quản rất nhiều hoạt động thường ngày ở đây. Chẳng bao lâu nữa, chúng ta sẽ sẵn sàng để tích hợp họ hoàn toàn."
- preftl_operation.1060.desc.poor:0 "Ngay cả khi trên bề mặt [target.capital_scope.GetName] có vô số trung tâm nút mạng nằm dưới sự kiểm soát của chúng ta, nhưng tiến độ vẫn rất chậm chạp. Nỗ lực tích hợp hoàn toàn một tổ đàn nguyên thủy quy mô lục địa đã trở thành một thảm họa, và các đặc vụ của chúng ta tại địa phương cũng đã bị trục xuất.\n\nNhờ vào nhiều biện pháp dự phòng của chúng ta, bao gồm cả việc liên tục thu hồi các cá thể thợ, mới giúp cho các di tích và công việc của chúng ta trên hành tinh này tránh khỏi việc bị bại lộ."
- preftl_operation.1065.name:0 "Hòa Làm Một"
- preftl_operation.1065.desc:0 "Sau khi hoàn thành việc thống trị ý thức của [infiltrated_country_species.GetAdj], chúng ta nhanh chóng đảm bảo rằng không có bất kỳ một cá thể thợ nào bị bỏ sót.\n\nÝ thức của [infiltrated_country_species.GetName] không hề tiêu vong, mà chỉ là bị chúng ta hấp thu. Ý thức của chúng ta tiếp tục vươn xa vào những nơi sâu thẳm của vũ trụ. \"Một\" như đã từng."
- preftl_operation.1066.name:0 "Nắm Giữ Quyền Kiểm Soát"
- preftl_operation.1066.desc:0 "Sau khi giành được ảnh hưởng then chốt lên tâm trí [infiltrated_country_species.GetAdj], các trung tâm nút mạng của chúng ta đã sẵn sàng tiếp quản quyền kiểm soát trực tiếp. Ngoại trừ vài trục trặc lệch chuẩn nhỏ, ta nay đã hoàn toàn sáp nhập [infiltrated_country_planet.GetPlanetMoon] vào [root.GetName]."
- preftl_operation.1067.name:0 "Sự Trì Hoãn Miễn Cưỡng"
- preftl_operation.1067.desc:0 "Sau khi thâm nhập vào ý thức tổ đàn của [infiltrated_country_species.GetAdj], các trung tâm nút mạng mà chúng ta đã tích hợp đã chuẩn bị sẵn sàng để sáp nhập [infiltrated_country_planet.GetPlanetMoon] còn lại. Khi chúng ta giành quyền kiểm soát, một khu vực nhỏ trên lục địa đã thể hiện sự kháng cự đối với ảnh hưởng của chúng ta, thà chọn cách tự kết liễu bản thân chứ không muốn bị ý thức của chúng ta hấp thụ. [infiltrated_country_planet.GetPlanetMoon] của họ sẽ được sáp nhập vào [root.GetName]."
- preftl_operation.1068.name:0 "Chiến dịch [From.GetName] Thất bại"
- preftl_operation.1068.desc:0 "Ý thức tổ đàn của [infiltrated_country_species.GetAdj] đã phát hiện ra ảnh hưởng của chúng ta. Ngay khoảnh khắc chúng ta chuẩn bị kích hoạt trung tâm nút mạng đã tích hợp, kết nối với toàn bộ tổ đàn đã bị cắt đứt. Sau khi nhanh chóng đình chỉ các hoạt động của mình, chúng ta phải thừa nhận rằng, chiến dịch [from.GetName] đã thất bại. Dân số [infiltrated_country_species.GetClass] hiện đang vô cùng cảnh giác đối với những sự can thiệp từ bên ngoài."
+ preftl_operation.1060.name:0 "[from.GetName]: Đã Thôn Tính Các Điểm Nút" # Operation name, i.e. 'Infiltrate Government'
+ preftl_operation.1060.desc.okay:0 "Chúng ta đã dần đồng hóa nhiều trung tâm nút trọng yếu của loài [target.GetSpeciesNamePlural] bản địa trên [target.capital_scope.GetName]. Mục tiêu là khiến bầy đàn bản địa ngày càng phụ thuộc vào chúng ta trong các hoạt động thường nhật, cho đến khi có thể sáp nhập êm thấm thế giới của chúng. Các tổ xâm nhập hiện đang tập trung nguồn lực của chúng ta trên [target.capital_scope.GetPlanetMoon] này. Thời khắc hành động đã điểm."
+ preftl_operation.1060.desc.good:0 "Việc xâm nhập [target.capital_scope.GetName] gần như đã tuyệt đối, khi chúng ta đồng hóa các điểm nút ở mọi khía cạnh trên khắp [root.target.capital_scope.GetPlanetMoon]. Chúng ta đã tiếp quản phần lớn hoạt động thường nhật của thế giới này. Chẳng mấy chốc nữa, chúng ta sẽ sẵn sàng hợp nhất hoàn toàn chúng."
+ preftl_operation.1060.desc.poor:0 "Dù đã kiểm soát nhiều trung tâm nút trên bề mặt [target.capital_scope.GetName], tiến độ vẫn hết sức chậm chạp. Nỗ lực đồng hóa hoàn toàn một tổ bầy chủ chốt quy mô lục địa đã kết thúc trong thảm họa, khiến toàn bộ đặc vụ tại chỗ của chúng ta bị quét sạch.\n\nChỉ nhờ hàng loạt phương án dự phòng, chúng ta mới ngăn được các cá thể tái chế thu hồi phần xác và làm bại lộ hoạt động của mình trên hành tinh này."
+ preftl_operation.1065.name:0 "Chúng Ta Là Một"
+ preftl_operation.1065.desc:0 "Sau khi giành quyền chi phối tuyệt đối tâm trí loài [infiltrated_country_species.GetAdj], chúng ta nhanh chóng đảm bảo không một cá thể nào bị bỏ sót.\n\nTâm thức [infiltrated_country_species.GetName] không hề biến mất, mà chỉ được hấp thụ. Tâm trí chúng ta giờ đây sẽ vươn xa hơn nữa vào không gian. Hòa làm một."
+ preftl_operation.1066.name:0 "Chi Phối Có Kiểm Soát"
+ preftl_operation.1066.desc:0 "Sau khi giành được tầm ảnh hưởng then chốt lên tâm thức [infiltrated_country_species.GetAdj], các trung tâm nút của chúng ta đã chuẩn bị cho bước tiếp quản trực tiếp. Chỉ gặp một vấn đề lệch chuẩn nhỏ, giờ đây chúng ta đã sáp nhập hoàn toàn [infiltrated_country_planet.GetPlanetMoon] này vào [root.GetName]."
+ preftl_operation.1067.name:0 "Khuất Phục Miễn Cưỡng"
+ preftl_operation.1067.desc:0 "Sau khi xâm nhập vào ý thức bầy đàn [infiltrated_country_species.GetAdj], các trung tâm nút đã đồng hóa sẵn sàng thôn tính phần còn lại của [infiltrated_country_planet.GetPlanetMoon]. Khi chúng ta nắm quyền kiểm soát, một lục địa nhỏ đã kháng cự lại sự chi phối này, chọn tự chấm dứt sự tồn tại thay vì bị hấp thụ vào tâm thức của chúng ta. Dù vậy, [infiltrated_country_planet.GetPlanetMoon] của chúng vẫn sẽ được sáp nhập vào [root.GetName]."
+ preftl_operation.1068.name:0 "Chiến Dịch [From.GetName] Thất Bại"
+ preftl_operation.1068.desc:0 "Ý thức bầy đàn [infiltrated_country_species.GetAdj] đã phát hiện ra tác động của chúng ta. Ngay lúc chuẩn bị kích hoạt các trung tâm nút đã đồng hóa, chúng ta bị cắt đứt khỏi phần còn lại của bầy đàn chúng. Sau khi nhanh chóng hủy bỏ các nhiệm vụ, chúng ta buộc phải tuyên bố Chiến dịch [from.GetName] thất bại. Quần thể [infiltrated_country_species.GetClass] giờ đang cảnh giác cao độ trước mọi can thiệp từ bên ngoài."
 
 ### Random event chains
 
 # Sorcery!
- preftl_operation.3000.name:0 "Yêu thuật!"
- preftl_operation.3000.desc:0 "Những nỗ lực gây ảnh hưởng đến [from.target.GetSpeciesNamePlural] của chúng ta trên [from.target.capital_scope.GetName] đã vấp phải sự nghi ngờ trên diện rộng. Rất nhiều người dân địa phương tin chắc rằng các đặc vụ của chúng ta nếu không phải là yêu quái thì cũng là ác linh, và đang tìm mọi cách để tránh xa họ. Các cuộc biểu tình phản đối dường như rất có khả năng sẽ xảy ra."
- preftl_operation.3000.a:0 "Thuận theo tình hình chung."
- preftl_operation.3000.b:0 "Hành động cẩn trọng. Chuyển đến nơi khác."
- preftl_operation.3000.c:0 "Đảo lộn tín ngưỡng của họ!"
+ preftl_operation.3000.name:0 "Ma Thuật!"
+ preftl_operation.3000.desc:0 "Những nỗ lực gây ảnh hưởng lên loài [from.target.GetSpeciesNamePlural] trên [from.target.capital_scope.GetName] đang vấp phải sự nghi kỵ lan rộng. Nhiều cư dân bản địa tìm đủ mọi cách né tránh đặc vụ của chúng ta, tin rằng họ là sinh vật ma thuật hay ác linh. Rất có khả năng sẽ nổ ra các cuộc biểu tình thù địch."
+ preftl_operation.3000.a:0 "Thuận theo và tận dụng niềm tin đó."
+ preftl_operation.3000.b:0 "Hãy thận trọng. Di chuyển sang khu vực khác."
+ preftl_operation.3000.c:0 "Thách thức niềm tin của họ!"
 
- preftl_operation.3001.name:0 "Yêu thuật: Không Thể Phủ Nhận"
- preftl_operation.3001.desc:0 "Các đặc vụ của chúng ta đã tận dụng danh tiếng từ thế giới khác của mình để thiết lập một vị thế đặc quyền tại địa phương. Do đó, [from.target.GetSpeciesNamePlural] đã bị thuyết phục và chấp nhận công nghệ của chúng ta. Tuy nhiên, giờ đây họ đã nhận thức rõ ràng hơn về sự tồn tại của những sinh vật \"siêu nhiên\" giống như chúng ta."
+ preftl_operation.3001.name:0 "Ma Thuật: Không Thể Chối Cãi"
+ preftl_operation.3001.desc:0 "Các đặc vụ của chúng ta đã tận dụng danh tiếng đến từ thế giới khác của mình và khẳng định rằng đúng thế, họ vượt trội hơn hẳn cư dân bản địa. Nhờ vậy, loài [from.target.GetSpeciesNamePlural] đã bị thuyết phục đón nhận công nghệ của chúng ta - tuy nhiên, giờ đây họ cũng nhận thức rõ hơn về sự tồn tại của những sinh vật 'siêu nhiên' như chúng ta."
 
- preftl_operation.3002.name:0 "Yêu thuật: Thuyết Phục"
- preftl_operation.3002.desc:0 "Các đặc vụ của chúng ta đã sử dụng những sự thật và logic không thể chối cãi để lật đổ thành công hệ thống tư tưởng mê tín đang nhen nhóm trong xã hội người [from.target.GetSpeciesAdj]. Kết quả là, người dân địa phương không chỉ bắt đầu chấp nhận các kế hoạch của chúng ta, mà còn bắt đầu có một cái nhìn khách quan hơn đối với thế giới xung quanh họ."
+ preftl_operation.3002.name:0 "Ma Thuật: Đã Thuyết Phục"
+ preftl_operation.3002.desc:0 "Các đặc vụ của chúng ta đã dùng bằng chứng xác thực và logic để phản bác thành công hệ thống niềm tin mê tín mới của xã hội [from.target.GetSpeciesAdj]. Nhờ vậy, dân bản địa không chỉ bắt đầu đón nhận các kế hoạch của chúng ta mà còn dần có cái nhìn khách quan hơn về thế giới xung quanh."
 
- preftl_operation.3003.name:0 "Yêu thuật: Hành Quyết"
- preftl_operation.3003.desc:0 "Một tin tức khủng khiếp được gửi đến từ [from.target.capital_scope.GetName], những kẻ bạo loạn đã bắt giữ và sát hại một đặc vụ của chúng ta. Các nhà lãnh đạo và cư dân địa phương đều cho rằng họ đã bị các pháp sư siêu nhiên xâm lược một cách ác ý, và vô cùng phẫn nộ trước điều này. Nhiệm vụ giúp [from.target.GetName] bước vào một kỷ nguyên mới sẽ trở nên khó khăn hơn."
+ preftl_operation.3003.name:0 "Ma Thuật: Hành Quyết"
+ preftl_operation.3003.desc:0 "Bi kịch đã xảy ra trên [from.target.capital_scope.GetName] khi một đám đông giận dữ bắt giữ và sát hại một đặc vụ của chúng ta. Cả giới lãnh đạo lẫn cư dân bản địa đều phẫn nộ vì cho rằng đây là cuộc xâm nhập của những kẻ siêu nhiên dùng ma thuật với ý đồ xấu. Nhiệm vụ chuẩn bị cho [from.target.GetName] bước vào kỷ nguyên mới giờ đã trở nên khó khăn hơn."
 
 # Pariah
- preftl_operation.3010.name:1 "Kẻ Bị Ruồng Bỏ"
- preftl_operation.3010.desc:1 "Chúng ta cứ tưởng rằng mình đã hiểu rõ về văn hóa của người [from.target.GetSpeciesAdj], đủ để các đặc vụ hòa nhập thành công vào xã hội của họ, nhưng thực tế là họ vẫn gặp phải muôn vàn khó khăn. Người dân địa phương dường như tỏ thái độ lạnh nhạt với họ, loại trừ các đặc vụ của chúng ta ra khỏi các hoạt động xã hội, thậm chí bao gồm cả một số hoạt động văn hóa thường nhật.\n\nGiờ đây, việc thuyết phục bất kỳ ai tiếp nhận chúng ta đều trở nên vô cùng khó khăn, chứ đừng nói đến việc thực hiện các mục tiêu của chiến dịch [from.GetName]. Xem xét tình hình cân bằng xã hội hiện đang ở trong một trạng thái rất tinh tế và phức tạp, chúng ta nên cân nhắc cẩn thận cho các bước đi tiếp theo."
- preftl_operation.3010.a:1 "Có lẽ họ sẽ phản ứng với tiền bạc chăng?"
- preftl_operation.3010.b:1 "Thử những cách làm táo bạo hơn."
- preftl_operation.3010.c:1 "Dành thêm thời gian để nghiên cứu văn hóa của họ."
+ preftl_operation.3010.name:1 "Kẻ Bị Xa Lánh"
+ preftl_operation.3010.desc:1 "Chúng ta từng nghĩ mình đã hiểu văn hóa [from.target.GetSpeciesAdj] đủ rõ để đội ngũ đặc vụ dễ dàng hòa nhập xã hội, nhưng nhiều thành viên vẫn đang chật vật. Dân bản địa dường như xa lánh họ, gạt các đặc vụ của chúng ta khỏi các buổi giao lưu xã hội và thậm chí cả một số hoạt động văn hóa thường ngày.\n\nCàng lúc càng khó thuyết phục ai đó cho chúng ta góp mặt, chứ chưa nói đến việc thực thi các mục tiêu của Chiến dịch [from.GetName]. Trước thế cân bằng xã hội mong manh đang bị đe dọa, chúng ta nên cân nhắc kỹ bước đi tiếp theo."
+ preftl_operation.3010.a:1 "Có lẽ họ sẽ xiêu lòng trước của cải?"
+ preftl_operation.3010.b:1 "Thử cách tiếp cận lập dị hơn."
+ preftl_operation.3010.c:1 "Dành thêm thời gian nghiên cứu văn hóa của họ."
 
- preftl_operation.3011.name:0 "Không Còn Bị Tẩy Chay"
- preftl_operation.3011.desc:0 "Người dân trên [from.target.capital_scope.GetName] đã bắt đầu tôn sùng chúng ta! Nói cách khác, các đặc vụ của chúng ta không còn cần phải cố gắng hòa nhập với họ một cách gượng ép nữa, giờ đây bất kể họ đi đến đâu cũng đều nhận được sự chào đón nồng nhiệt. Có lẽ chúng ta đã không chú ý đến một mâu thuẫn tuy nhỏ bé nhưng lại mang tính then chốt trong văn hóa của người [from.target.GetSpeciesAdj]: Mặc dù trên bề mặt, xã hội của họ đề cao sự hòa hợp, nhưng trong thâm tâm, họ lại rất tán thưởng những hành vi phá cách và phô trương.\n\nGiờ đây, các đặc vụ của chúng ta đã trở thành những người dẫn đầu xu hướng thời trang tại địa phương, và chúng ta cũng có thể vui vẻ báo cáo rằng, chiến dịch [from.GetName] đang tiến triển mượt mà hơn bao giờ hết."
+ preftl_operation.3011.name:0 "Không Còn Bị Xa Lánh"
+ preftl_operation.3011.desc:0 "Cư dân [from.target.capital_scope.GetName] cực kỳ yêu mến chúng ta! Nói chính xác hơn: các đặc vụ của chúng ta không còn phải chật vật hòa nhập nữa, mà đi đến đâu cũng được chào đón nồng nhiệt. Có vẻ trước đây chúng ta đã bỏ sót một mâu thuẫn tinh tế nhưng cốt lõi trong văn hóa [from.target.GetSpeciesAdj]. Dù xã hội của họ công khai đề cao sự đồng nhất, họ lại ngầm ngưỡng mộ những hành động phá cách hào nhoáng.\n\nGiờ đây, khi các đặc vụ của chúng ta đã được nâng lên vị thế dẫn đầu xu hướng, xin vui mừng báo cáo rằng Chiến dịch [from.GetName] đang vận hành trơn tru hơn bao giờ hết."
 
- preftl_operation.3012.name:0 "Bị Trục Xuất"
- preftl_operation.3012.desc:0 "Những sắc thái tinh tế trong văn hóa của người [from.target.GetSpeciesAdj] vẫn rất khó để nắm bắt, thậm chí tình hình còn tồi tệ hơn: Một số đặc vụ của chúng ta thậm chí còn bị trục xuất vì những tội ác mà họ vừa mới phạm phải. Có vẻ như [from.target.GetSpeciesNamePlural] là một nhóm người bảo thủ và đa nghi hơn chúng ta dự tính.\n\nNhững sai lầm trong giao tiếp xã hội này đã làm chậm tiến độ của chiến dịch [from.GetName], tuy nhiên ít nhất chúng ta cũng đã rút ra được một số bài học kinh nghiệm. Những thân phận giả mạo mới và các quy tắc đào tạo đã được phác thảo, và các đặc vụ của chúng ta sẽ không vấp ngã hai lần ở cùng một chỗ."
- operation_pariahs:0 "Những Kẻ Bị Xua Đuổi"
- operation_pariahs_desc:0 "Sau khi vi phạm một số cấm kỵ văn hóa, nhiều đặc vụ của chúng ta đã bị trục xuất khỏi xã hội địa phương. Những nguồn lực còn lại đang ngày càng trở nên căng thẳng."
+ preftl_operation.3012.name:0 "Những Kẻ Bị Trục Xuất"
+ preftl_operation.3012.desc:0 "Những sắc thái tinh tế của văn hóa [from.target.GetSpeciesAdj] vẫn tiếp tục làm khó chúng ta, và tệ hơn nữa: một số đặc vụ của chúng ta nay đã bị trục xuất vì những sai phạm gần đây. Hóa ra [from.target.GetSpeciesNamePlural] là một dân tộc bảo thủ và đa nghi hơn chúng ta từng nghĩ.\n\nNhững sơ suất ứng xử này đã làm chậm tiến độ Chiến dịch [from.GetName], nhưng ít nhất chúng ta cũng đã biết điều gì không nên làm trong tương lai. Danh tính cùng quy trình huấn luyện mới đã bắt đầu được xây dựng; các đặc vụ của chúng ta sẽ không vấp phải cùng một sai lầm đó lần thứ hai."
+ operation_pariahs:0 "Những Kẻ Bị Ruồng Bỏ"
+ operation_pariahs_desc:0 "Nhiều đặc vụ của chúng ta đã bị trục xuất khỏi xã hội bản địa sau khi lỡ vi phạm một số chuẩn mực văn hóa. Nguồn lực còn lại đang chịu áp lực lớn."
 
 ## Distracted Agent
- preftl_operation.3020.name:0 "Kẻ Nổi Loạn"
- preftl_operation.3020.desc:0 "Một đặc vụ chủ chốt hoạt động trên [from.target.capital_scope.GetName] đã... mê mẩn nền văn minh địa phương và liên tục từ chối nhiều nhiệm vụ được giao. Thay vào đó, đặc vụ quá đỗi độc lập này lại tự thực hiện nghiên cứu ngoại sinh học riêng và liên tục đệ đơn xin được bổ nhiệm chính thức vào vị trí đó.\n\nDù hành động này khiến Chiến Dịch [from.GetName] có nguy cơ chậm trễ, ta phải thừa nhận công việc của đặc vụ ngỗ ngược này thực sự mang lại nhiều ích lợi. Bác bỏ nỗ lực đó sẽ làm chậm tiến độ của chúng ta."
- preftl_operation.3020.a:0 "Cần phải nhấn mạnh tính kỷ luật."
- preftl_operation.3020.b:0 "Tinh thần độc lập này rất đáng được khen ngợi!"
- operation_no_more_distractions:0 "Tập Trung Toàn Lực"
- operation_no_more_distractions_desc:0 "Chúng ta sẽ không còn nhận được những lợi ích từ những hiểu biết về dị chủng của đặc vụ nổi loạn đó nữa."
+ preftl_operation.3020.name:0 "Chệch Hướng"
+ preftl_operation.3020.desc:0 "Một đặc vụ chủ chốt của chúng ta đang hoạt động trên [from.target.capital_scope.GetName] đã trở nên... say mê nền văn minh bản địa và liên tục từ chối nhiều nhiệm vụ được giao. Thay vào đó, đặc vụ quá tự tung tự tác này lại bắt tay vào nghiên cứu dị chủng học độc lập, đồng thời gửi hàng loạt đề nghị chuyển công việc này thành vị trí công tác chính thức.\n\nDù những hành động này khiến Chiến dịch [from.GetName] có nguy cơ bị trì hoãn, chúng ta phải thừa nhận công việc của đặc vụ khó bảo này đã tỏ ra khá hữu ích. Bác bỏ nỗ lực này sẽ làm chậm tiến độ của chúng ta."
+ preftl_operation.3020.a:0 "Kỷ luật phải được duy trì."
+ preftl_operation.3020.b:0 "Tinh thần chủ động như vậy rất đáng biểu dương!"
+ operation_no_more_distractions:0 "Không Còn Xao Nhãng"
+ operation_no_more_distractions_desc:0 "Chúng ta không còn hưởng lợi từ những hiểu biết ngoại chủng học do một đặc vụ khó bảo và hay xao nhãng mang lại."
  observation_distraction_insights:0 "Nghiên Cứu Bí Mật Độc Lập"
- observation_distraction_insights_desc:0 "Một cựu đặc vụ đã mang đến một vài hiểu biết độc quyền trong quá trình nghiên cứu nền văn hóa này của chúng ta."
+ observation_distraction_insights_desc:0 "Một cựu điệp viên đã mang lại những hiểu biết bí mật độc đáo cho nghiên cứu của chúng ta về nền văn hóa này."
 
 ## Mimicry
  preftl_operation.3030.name:0 "Sự Bắt Chước"
- preftl_operation.3030.desc:0 "Công việc của chúng ta trên [from.target.capital_scope.GetName] đã gặp phải một bài toán vô cùng kỳ lạ: Tổ đàn [from.target.GetSpeciesAdj] đang bắt chước lại các hành vi của chúng ta. Ban đầu, chúng ta tưởng rằng đó chỉ là những hành vi lập dị của những cá thể thợ địa phương, nhưng phần lớn những thói quen mới này chắc chắn đều mang bản chất của [from.owner.GetSpeciesAdj].\n\nĐiều này không chỉ ám chỉ rằng chúng ta đã tác động đến tổ đàn địa phương nằm ngoài phạm vi được thiết kế tỉ mỉ của chiến dịch [from.GetName], mà còn nhắc nhở chúng ta rằng sự thất bại trong việc hòa nhập của chính chúng ta đang phản chiếu lại chính chúng ta. Hiện tại không có dấu hiệu nào cho thấy tổ đàn này đã nhận thức được các hoạt động của chúng ta, nhưng có lẽ việc chúng ta bị lộ chỉ còn là vấn đề thời gian."
- preftl_operation.3030.a:0 "Vậy ra họ trở nên... dễ kiểm soát hơn sao?"
- preftl_operation.3030.b:0 "Chúng ta phải cẩn thận hơn nữa."
- preftl_operation.3030.b.tt:0 "Điều động thêm nhiều nguồn lực hơn để đảm bảo kiềm chế được những bản năng và thói quen không phù hợp của các đặc vụ của chúng ta."
- preftl_operation.3030.c:0 "Chúng ta cứ kiên trì làm cho đến cùng."
- preftl_operation.3030.d:0 "Rút lui, từ bỏ."
- spynetwork_hive_mimicry:0 "Sự Bắt Chước Linh Hoạt"
- spynetwork_hive_mimicry_desc:0 "Tổ đàn này đã bắt đầu bắt chước các hành vi của chúng ta, và những cá thể thợ của nó cũng đã thiết lập một sự tương tác mang tính bản năng với các đặc vụ của chúng ta."
- espionage_hive_mimicry:0 "Sự Bắt Chước Bị Phơi Bày"
- espionage_hive_mimicry_desc:0 "Tổ đàn này có thói quen bắt chước các hành vi của những sự vật bên ngoài. Điều này có thể sẽ giúp nó dễ dàng phát hiện ra các tác động từ bên ngoài hơn."
+ preftl_operation.3030.desc:0 "Nhiệm vụ trên [from.target.capital_scope.GetName] vừa gặp một rắc rối bất thường: tổ bầy [from.target.GetSpeciesAdj] đang bắt chước hành vi của chúng ta. Ban đầu, chúng ta tưởng các cá thể bầy đàn bản địa chỉ trở nên lập dị, nhưng nhiều thói quen mới này rõ ràng mang bản chất [from.owner.GetSpeciesAdj] không thể nhầm lẫn.\n\nĐiều này không chỉ cho thấy chúng ta đang tác động lên tổ bầy vượt ngoài phạm vi hoạch định kỹ lưỡng của Chiến dịch [from.GetName], mà chính những sơ hở khi trà trộn của chúng ta giờ cũng đang bị phản chiếu ngược lại. Chưa có dấu hiệu nào cho thấy tổ bầy đã phát hiện ra chiến dịch này, nhưng đó có lẽ chỉ còn là vấn đề thời gian."
+ preftl_operation.3030.a:0 "Vậy là chúng có vẻ dễ bị... ám thị hơn?"
+ preftl_operation.3030.b:0 "Chúng ta phải cẩn trọng hơn."
+ preftl_operation.3030.b.tt:0 "Phân bổ thêm nguồn lực để kiểm soát bản năng và thói quen hành xử của các đặc vụ."
+ preftl_operation.3030.c:0 "Chúng ta quyết tâm theo đuổi đến cùng."
+ preftl_operation.3030.d:0 "Rút lui và hủy chiến dịch."
+ spynetwork_hive_mimicry:0 "Kẻ Bắt Chước Dễ Dẫn Dắt"
+ spynetwork_hive_mimicry_desc:0 "Bầy đàn này đã bắt đầu bắt chước hành vi của chúng ta, còn các cá thể thợ của nó hình thành sự gắn kết bản năng với đặc vụ của chúng ta."
+ espionage_hive_mimicry:0 "Lộ Diện Do Bắt Chước"
+ espionage_hive_mimicry_desc:0 "Tổ bầy này có thói quen bắt chước những hành vi vốn xa lạ với nó. Điều này tiềm ẩn nguy cơ giúp nó dễ dàng phát hiện các tác động từ bên ngoài hơn."
 
 ## Academic Shenanigans (note only some of these strings refer to the intended event ID, preftl_operation.3040)
- preftl_operation.1100.name:0 "Theo Đuổi Học Thuật"
- preftl_operation.1100.desc:1 "Các đặc vụ của chúng ta tại [from.target.capital_scope.GetName] được trang bị những kiến thức tiên tiến nhất, đã thâm nhập vào các trường đại học địa phương, và nhờ vào các lý thuyết mang tính đột phá để xác lập vị thế của bản thân như những nhà tư tưởng lỗi lạc. Tuy nhiên, những thành công liên tiếp của người này đã vấp phải sự nghi ngờ từ các học giả địa phương: rất nhiều người từ chối tiếp xúc với người này, và cáo buộc họ là kẻ lừa đảo.\n\nNhững cuộc tranh cãi học thuật không hồi kết đã cản trở các đặc vụ của chúng ta truyền bá những tư tưởng mới. $role_spymaster$ của chúng ta đang thỉnh cầu các chỉ thị tiếp theo."
- preftl_operation.1100.a:0 "Xóa bỏ sự cạnh tranh."
- preftl_operation.1100.b:1 "Sử dụng một số thủ đoạn cực đoan hơn để hối lộ những học giả này: Kinh phí nghiên cứu khoa học."
- preftl_operation.1100.c:0 "Cứ để họ cãi nhau đi. Chuyện này chắc chắn sẽ rất thú vị đây."
+ preftl_operation.1100.name:0 "Con Đường Học Thuật"
+ preftl_operation.1100.desc:1 "Với vốn tri thức vượt trội, các đặc vụ của chúng ta trên [from.target.capital_scope.GetName] đã thâm nhập vào các trường đại học bản địa, tạo dựng danh tiếng là những nhà tư tưởng xuất chúng nhờ các học thuyết đột phá. Tuy nhiên, thành công ngày một lớn của họ lại vấp phải sự nghi kỵ từ giới học thuật bản địa: nhiều học giả từ chối trao đổi và cáo buộc họ là kẻ lừa đảo.\n\nNhững màn đấu khẩu học thuật bất tận đang khiến các điệp viên khó lòng truyền bá tư tưởng mới. $role_spymaster$ của chúng ta đang yêu cầu chỉ thị tiếp theo."
+ preftl_operation.1100.a:0 "Trừ khử những kẻ cạnh tranh."
+ preftl_operation.1100.b:1 "Hối lộ đám học giả này bằng một thứ thật táo bạo: kinh phí."
+ preftl_operation.1100.c:0 "Cứ để họ đấu khẩu. Chuyện này có thể sẽ thú vị đấy."
 
- preftl_operation.1101.name:0 "Sự Cố Bất Ngờ..."
- preftl_operation.3041.desc:0 "$preftl_operation.3042.desc$\n\nTrời ạ, kế sách này của chúng ta thiếu đi sự tinh tế, khiến các đặc vụ rước lấy sự nghi ngờ. Phần lớn họ đều bị đuổi khỏi các học viện của người [from.target.GetSpeciesAdj], và vị trí của họ đã nhanh chóng được thay thế bởi một số nhà tư tưởng bảo thủ hơn."
- preftl_operation.3042.desc:0 "Trong vài tuần gần đây, nhiều học giả phản đối các lý thuyết của đặc vụ chúng ta đã phải rời khỏi vị trí của mình, và theo sau đó là một loạt các \"sự cố ngoài ý muốn\" tưởng chừng như không có mối liên hệ nào——và đôi khi còn khá là bạo lực." # note this forms the first paragraph for preftl_operation.3041
- preftl_operation.3042.a:0 "Rất tốt. Đây chính là đòn phủ đầu của chúng ta."
+ preftl_operation.1101.name:0 "Tai Nạn Là Chuyện Thường..."
+ preftl_operation.3041.desc:0 "$preftl_operation.3042.desc$\n\nTiếc thay, mưu đồ của chúng ta lại thiếu tinh tế, khiến các đặc vụ rơi vào tầm ngắm nghi ngờ nặng nề. Phần lớn đã bị cấm hoạt động trong giới học thuật [from.target.GetSpeciesAdj], còn các vị trí bỏ trống lập tức có những nhà tư tưởng bảo thủ hơn thế chỗ."
+ preftl_operation.3042.desc:0 "Nhiều học giả từng phản đối học thuyết của các đặc vụ chúng ta đã buộc phải rời bỏ vị trí trong những tuần gần đây, sau một loạt vụ \"tai nạn\" tưởng chừng không liên quan - và đôi khi khá bạo lực." # note this forms the first paragraph for preftl_operation.3041
+ preftl_operation.3042.a:0 "Rất tốt. Đúng chỗ trống chúng ta cần."
 
- preftl_operation.1103.name:0 "Tài Trợ Nghiên Cứu Khoa Học"
- preftl_operation.3043.desc:0 "Ý đồ hối lộ các học giả bất đồng chính kiến của chúng ta trên [from.target.capital_scope.GetName] đã bị phát hiện và báo cáo ngay lập tức. Các cơ quan tư pháp địa phương đã hành động vô cùng nhanh chóng: rất nhiều đặc vụ của chúng ta đã bị đuổi khỏi các học viện. Vị trí trống của họ đã nhanh chóng bị những nhà tư tưởng [from.target.GetSpeciesAdj] bảo thủ hơn chiếm lấy."
- operation_academic_bribery_caught:0 "Tội Danh Hối Lộ Thành Lập"
- operation_academic_bribery_caught_desc:0 "Chiến dịch gián điệp này đã bị trì hoãn do các đặc vụ của chúng ta đã bị bắt vì tội hối lộ."
- preftl_operation.3044.desc:0 "Nhờ vào một nhà tài trợ ẩn danh hào phóng, kinh phí nghiên cứu của các học giả địa phương cuối cùng cũng đã được giải quyết: miếng bánh từ trên trời rơi xuống này đến quá bất ngờ, đến mức họ không còn cả thời gian dành cho những cuộc cạnh tranh vô bổ.\n\nSự bùng nổ gần đây cũng đã tạo ra một số vị trí học thuật mới, và đã nhanh chóng bị các đặc vụ của chúng ta chiếm lấy. Chúng ta dần dần siết chặt sự kiểm soát đối với các học viện của [from.target.GetSpeciesAdj], để giúp cho việc truyền bá những tư tưởng của chúng ta trở nên dễ dàng hơn."
+ preftl_operation.1103.name:0 "Tài Trợ Nghiên Cứu"
+ preftl_operation.3043.desc:0 "Nỗ lực hối lộ các học giả bất đồng quan điểm trên [from.target.capital_scope.GetName] đã lập tức bị phát hiện và tố giác. Công lý bản địa ra tay vô cùng nhanh gọn: một số đặc vụ của chúng ta đã bị cấm hoạt động trong giới học thuật. Những vị trí họ bỏ trống cũng đã có các nhà tư tưởng [from.target.GetSpeciesAdj] bảo thủ hơn thế chỗ."
+ operation_academic_bribery_caught:0 "Bị Kết Tội Hối Lộ"
+ operation_academic_bribery_caught_desc:0 "Tiến độ của Hoạt Động Gián Điệp này đã chậm lại sau khi các đặc vụ của chúng ta bị bắt và kết tội hối lộ."
+ preftl_operation.3044.desc:0 "Nhờ lòng hào phóng của một nhà tài trợ ẩn danh, các học giả bản địa đã có được kinh phí nghiên cứu: một vận may bất ngờ khiến họ chẳng còn mấy thời gian cho những màn kèn cựa nhỏ nhen.\n\nSự thịnh vượng mới có này mang theo nhiều vị trí học thuật mới, và thêm nhiều đặc vụ của chúng ta đã nhanh chóng vào đảm nhiệm. Tầm kiểm soát của chúng ta đối với giới học thuật [from.target.GetSpeciesAdj] ngày càng siết chặt, giúp việc truyền bá tư tưởng trở nên dễ dàng hơn phần nào."
  operation_academic_bribery:0 "Hối Lộ Thành Công"
- operation_academic_bribery_desc:0 "Sau khi chúng ta sử dụng việc tài trợ nghiên cứu để bịt miệng những đối thủ cạnh tranh học thuật, chiến dịch gián điệp này đã tiến triển ngày càng suôn sẻ hơn."
+ operation_academic_bribery_desc:0 "Tiến độ của Hoạt Động Gián Điệp này đang diễn ra suôn sẻ hơn sau khi chúng ta làm im tiếng các đối thủ học thuật của đặc vụ bằng cách tài trợ nghiên cứu cho họ."
 
- preftl_operation.1105.name:0 "Tranh Cãi Không Hồi Kết"
- preftl_operation.3045.desc:0 "Những cuộc tranh luận học thuật không hồi kết trên [from.target.capital_scope.GetName] quả nhiên là một trở ngại lớn, chứ không phải là một cơ hội. Các đặc vụ của chúng ta đã không thể giành được một chỗ đứng trong các học viện văn hóa chủ chốt trên [from.target.capital_scope.GetPlanetMoon]. Có lẽ những tư tưởng mà chúng ta cố gắng mang đến ở thời điểm hiện tại vẫn còn quá gây tranh cãi."
- preftl_operation.3046.desc:0 "Chúng ta vớ được một cơ hội ngon ăn rồi! Trong quá trình tranh luận với các nhà tư tưởng của [from.target.GetName], các đặc vụ của chúng ta nhận ra rằng họ đã bị một số đối thủ gay gắt nhất đẩy đến một vị thế mà ai ai cũng biết đến. Kết quả là, những tư tưởng của chúng ta hiện đã được mang đến trước mặt những đại diện của tổ chức học thuật được kính trọng nhất trên [from.target.capital_scope.GetName].\n\nNhững tổ chức này không những thấu hiểu được tư tưởng của chúng ta, mà còn bắt đầu chọn lọc chúng, và biến chúng thành những thứ không ai ngờ tới: một vài kiến giải mới có thể đã được nảy sinh sau quá trình trao đổi ý kiến đầy hỗn loạn."
+ preftl_operation.1105.name:0 "Cuộc Tranh Luận Bất Tận"
+ preftl_operation.3045.desc:0 "Những cuộc đấu đá học thuật tưởng chừng bất tận trên [from.target.capital_scope.GetName] hóa ra lại là trở ngại nhiều hơn là cơ hội. Các đặc vụ của chúng ta đã không thể tạo dựng chỗ đứng tại bất kỳ tổ chức văn hóa chủ chốt nào của [from.target.capital_scope.GetPlanetMoon] này. Có lẽ những tư tưởng chúng ta cố gắng đưa vào vẫn còn quá gây tranh cãi ở thời điểm này."
+ preftl_operation.3046.desc:0 "Một cơ hội lý tưởng vừa đến với chúng ta! Trong lúc tranh luận với các nhà tư tưởng bản địa, các đặc vụ của chúng ta tại [from.target.GetName] đã bị chính một số đối thủ gay gắt nhất đẩy lên một diễn đàn vô cùng danh giá. Kết quả là các ý tưởng của chúng ta nay đã được đưa ra trước đại diện từ những tổ chức học thuật uy tín nhất trên [from.target.capital_scope.GetName].\n\nCác tổ chức này không chỉ hiểu rõ những ý tưởng ấy mà còn bắt tay vào hoàn thiện, biến chúng thành một điều hoàn toàn bất ngờ: những hiểu biết mới mẻ, nảy sinh từ quá trình trao đổi ý tưởng đầy hỗn loạn."
 
 ## Spymaster Exposed / Blackmail
- preftl_operation.3050.name:0 "[from.spynetwork.leader.GetName] Bị Bại Lộ"
- preftl_operation.3050.desc:0 "Đã xảy ra sự cố lộ lọt nghiêm trọng! $role_spymaster$ [from.spynetwork.leader.GetName] đã bị bại lộ trong chuyến thị sát bí mật trên bề mặt [from.target.capital_scope.GetName]. Một số chi tiết vẫn chưa rõ, nhưng [from.spynetwork.leader.GetHeShe] đã chạm mặt trực tiếp trong chốc lát với một người [from.target.GetSpeciesName] bản địa, và kẻ đó lập tức bỏ chạy. Các đặc vụ đã cố bắt giữ nhân chứng nhưng đến nay vẫn thất bại.\n\nChiến Dịch [from.GetName] hiện vẫn tiếp diễn, nhưng ta đã kích hoạt các biện pháp đặc biệt cho đến khi khắc phục xong sự cố này."
- preftl_operation.3050.a:0 "Tốt, giữ liên lạc."
- preftl_operation.3050.a.gestalt:0 "Tiếp tục theo dõi."
- preftl_operation.3050.b:0 "Bắt lấy tên [from.target.GetSpeciesName] này, khiến hắn biến mất khỏi thế giới này."
- preftl_operation.3050.c:0 "Quá càn rỡ rồi! Chúng ta phải đình chỉ chiến dịch này."
+ preftl_operation.3050.name:0 "[from.spynetwork.leader.GetName] bị phát hiện"
+ preftl_operation.3050.desc:0 "Một sự cố bảo mật nghiêm trọng vừa xảy ra! $role_spymaster$ [from.spynetwork.leader.GetName] đã bị lộ diện trong chuyến đi bí mật xuống bề mặt [from.target.capital_scope.GetName]. Hiện một số chi tiết vẫn chưa rõ, nhưng [from.spynetwork.leader.GetHeShe] đã chạm mặt trực tiếp trong chốc lát với một cá thể [from.target.GetSpeciesName] bản địa; đối tượng này đã lập tức bỏ chạy khỏi hiện trường. Các đặc vụ của chúng ta đã tìm cách bắt giữ nhân chứng này, nhưng đến nay mọi nỗ lực đều thất bại.\n\nChiến dịch [from.GetName] tạm thời vẫn đang tiếp diễn, nhưng chúng ta đã kích hoạt các biện pháp đặc biệt cho đến khi sự cố này được kiểm soát."
+ preftl_operation.3050.a:0 "Tốt. Tiếp tục báo cáo tình hình."
+ preftl_operation.3050.a.gestalt:0 "Tiếp tục giám sát."
+ preftl_operation.3050.b:0 "Truy lùng và thủ tiêu cá thể [from.target.GetSpeciesName] này."
+ preftl_operation.3050.c:0 "Thật không thể chấp nhận nổi! Chúng ta phải hủy bỏ chiến dịch."
  preftl_operation.3050.d:0 "Chúng ta nên thông báo cho [global_event_country.GetGalCommunityOrGalImperium]."
- spynetwork_extra_containment:0 "Giao Thức Ngăn Chặn Đặc Biệt"
- spynetwork_extra_containment_desc:0 "Các hoạt động trong mạng lưới gián điệp này đã bị phong tỏa sau một sự cố bại lộ nghiêm trọng gần đây."
+ spynetwork_extra_containment:0 "Giao Thức Phong Tỏa Đặc Biệt"
+ spynetwork_extra_containment_desc:0 "Các hoạt động trong Mạng Lưới Gián Điệp này đã bị phong tỏa sau sự cố lộ vỏ bọc nghiêm trọng gần đây."
 
- preftl_operation.3051.name:0 "Loại Bỏ Người Làm Chứng"
- preftl_operation.3051.desc:0 "Các đặc vụ của chúng ta báo cáo rằng, họ đã loại bỏ thành công mục tiêu: nhân chứng duy nhất trong vụ xâm nhập gần đây của chúng ta tại [from.target.GetName]. Chúng ta đã truy lùng người này đến một khu nhà hẻo lánh nằm ở ngoại ô của một khu định cư lớn của người [from.target.GetSpeciesAdj]. Nhân chứng này dường như đang trong trạng thái vô cùng hoảng sợ, không có dấu hiệu nào cho thấy người này đã tiếp xúc với những [from.target.GetSpeciesNamePlural] khác. Chúng ta tin chắc rằng sự việc này đã được kiểm soát."
+ preftl_operation.3051.name:0 "Đã thủ tiêu nhân chứng"
+ preftl_operation.3051.desc:0 "Các đặc vụ của chúng ta báo cáo đã thủ tiêu thành công mục tiêu: nhân chứng duy nhất của sự cố bại lộ gần đây tại [from.target.GetName]. Cá thể này đã bị truy dấu đến một chỗ ở hẻo lánh tại vùng ngoại ô một khu định cư lớn của [from.target.GetSpeciesAdj]. Nhân chứng dường như đang trong trạng thái sốc nặng, và không có dấu hiệu nào cho thấy đối tượng đã tiếp xúc với các cá thể [from.target.GetSpeciesNamePlural] khác. Chúng ta tin chắc rằng vụ việc này đã được kiểm soát."
 
- preftl_operation.3055.name:0 "Tống Tiền"
- preftl_operation.3055.desc:0 "Người [from.target.GetSpeciesName] đã tận mắt chứng kiến cuộc xâm nhập gần đây của chúng ta tại [from.target.GetName] không những vẫn đang lẩn trốn, mà thậm chí còn đưa ra một tối hậu thư đầy thô bạo cho chúng ta. Nhân chứng này đe dọa sẽ vạch trần $role_spymaster$ của chúng ta——và cả [from.owner.GetName]——rằng chúng ta đã nhúng tay can thiệp vào các vấn đề của người [from.target.GetSpeciesAdj] như thế nào.\n\nKẻ trơ trẽn này đang cản trở chúng ta bằng cách ở lỳ trong một khu vực đông dân cư, nơi mà chúng ta không thể làm gì hắn nếu không muốn đối mặt với nguy cơ bị bại lộ. Có lẽ chúng ta đành phải đồng ý với yêu cầu của người này vậy."
- preftl_operation.3055.a:0 "Không thể chấp nhận được. Hủy bỏ nhiệm vụ, rút lui ngay lập tức."
- preftl_operation.3055.b:0 "Chúng ta tuyệt đối không đàm phán. Tiêu diệt người làm chứng."
- preftl_operation.3055.c:0 "Một cái giá cắt cổ, nhưng chúng ta sẽ chi số tiền này."
- preftl_operation.3055.c.tt:1 "Các đặc vụ sẽ được chỉ định để giám sát đối tượng này liên tục suốt ngày đêm, nhằm đảm bảo tính bảo mật tuyệt đối.\n§RĐiều này sẽ gây tác động tiêu cực đến§! §Y$MOD_SPY_NETWORK_DAILY_VALUE_ADD$§! của chúng ta."
+ preftl_operation.3055.name:0 "Tống tiền"
+ preftl_operation.3055.desc:0 "Cá thể [from.target.GetSpeciesName] từng chứng kiến sự cố bại lộ gần đây tại [from.target.GetName] không chỉ vẫn đang lẩn trốn, mà còn gửi tới chúng ta một tối hậu thư thô thiển. Nhân chứng này đe dọa sẽ vạch trần $role_spymaster$ của chúng ta – và kéo theo đó là cả [from.owner.GetName] – vì hành vi can thiệp vào công việc nội bộ của [from.target.GetSpeciesAdj].\n\nKẻ trơ trẽn này đang ngăn chúng ta tiếp cận bằng cách luôn ở trong những khu vực đông dân cư, nơi chúng ta không thể ra tay mà không lo bị lộ thêm. Thay vào đó, có lẽ chúng ta chỉ cần đáp ứng yêu sách của kẻ này."
+ preftl_operation.3055.a:0 "Không thể chấp nhận. Hủy bỏ chiến dịch và rút lui."
+ preftl_operation.3055.b:0 "Chúng ta sẽ không thương lượng. Thủ tiêu nhân chứng."
+ preftl_operation.3055.c:0 "Cái giá rất đắt, nhưng chúng ta đành chấp nhận."
+ preftl_operation.3055.c.tt:1 "Các đặc vụ sẽ được phân công giám sát cá thể này mọi lúc, đảm bảo bí mật tuyệt đối.\n§RĐiều này sẽ ảnh hưởng tiêu cực đến§! §Y$MOD_SPY_NETWORK_DAILY_VALUE_ADD$§! của chúng ta."
  spynetwork_blackmailed:0 "Bị Tống Tiền"
- spynetwork_blackmailed_desc:0 "Năng lực của Mạng Lưới Gián Điệp này bị giảm nhẹ kể từ khi chúng ta nhượng bộ trước sự tống tiền của một cư dân địa phương. Các đặc vụ đã được chỉ định để giám sát đối tượng này liên tục suốt ngày đêm."
+ spynetwork_blackmailed_desc:0 "Năng lực của Mạng lưới Tình báo này bị giảm nhẹ kể từ khi chúng ta khuất phục trước hành vi tống tiền của một cư dân bản địa. Các đặc vụ đã được phân công theo dõi cá thể này mọi lúc."
 
 ## Stricken
- preftl_operation.3060.name:0 "Bị Thương"
- preftl_operation.3060.desc:1 "Hai đặc vụ chủ chốt của chúng ta trên [from.target.capital_scope.GetName] đã bị thương nặng trong một thảm họa thiên nhiên bất ngờ, thảm họa này cũng đã gây ra thương vong cho rất nhiều [from.target.GetSpeciesNamePlural]. Những người dân sống gần đó đã khẩn cấp ứng cứu, vài đặc vụ đó hiện đã nhận được những sự chăm sóc cơ bản.\n\n[from.target.GetSpeciesNamePlural] vẫn chưa bắt đầu nghi ngờ các đặc vụ của chúng ta, mặc dù họ bị thương rất nặng, nhưng so với số lượng lớn những người gặp nạn ở địa phương thì chẳng đáng là bao. Chẳng bao lâu nữa, chiến dịch [from.GetName] sẽ phải chịu sự giám sát nghiêm ngặt hơn——đặc biệt là trong tình huống hai đặc vụ chủ chốt của chúng ta đang bị thương tích đầy mình."
- preftl_operation.3060.hive.desc:0 "Hai đặc vụ chủ chốt của chúng ta trên [from.target.capital_scope.GetName] đã bị thương nặng trong một thảm họa thiên nhiên bất ngờ, thảm họa này cũng đã phá hủy rất nhiều cá thể thợ của [from.target.GetSpeciesAdj]. Những người cứu hộ đã khẩn cấp ứng cứu, và đưa hai đặc vụ bị thương của chúng ta đi để tiến hành những sự chăm sóc cơ bản.\n\nHiện tại, tổ đàn chủ của [from.target.GetSpeciesAdj] đang có xu hướng quan tâm hơn đến những vết thương nghiêm trọng hơn. Nhưng chẳng bao lâu nữa, chiến dịch [from.GetName] sẽ phải chịu sự giám sát nghiêm ngặt hơn——đặc biệt là trong tình huống hai đặc vụ chủ chốt của chúng ta đang bị thương tích đầy mình. Chúng ta có nguy cơ bị bại lộ rất lớn."
- preftl_operation.3060.a:0 "Lập tức giải cứu các đặc vụ của chúng ta."
- preftl_operation.3060.a.tt:0 "Nếu chúng ta thành công, §YChiến dịch [from.GetName]§! sẽ được tiến hành theo đúng kế hoạch. Tuy nhiên, có một tỷ lệ nhỏ sẽ thất bại, và hậu quả tiềm tàng sẽ khá nghiêm trọng."
+ preftl_operation.3060.name:0 "Gặp nạn"
+ preftl_operation.3060.desc:1 "Một trận thiên tai bất ngờ trên [from.target.capital_scope.GetName] đã khiến hai đặc vụ chủ chốt của chúng ta bị thương nặng, đồng thời cướp đi sinh mạng của một số cư dân [from.target.GetSpeciesNamePlural]. Người dân địa phương lập tức lao tới ứng cứu; hai đặc vụ này hiện đang được chăm sóc y tế thô sơ.\n\nPhía [from.target.GetSpeciesNamePlural] vẫn chưa thể thẩm vấn đặc vụ của chúng ta, nhưng thương tích của họ — tuy nặng — vẫn chẳng là gì so với tai họa đã quật ngã rất nhiều cư dân bản địa quanh đó. Chẳng bao lâu nữa, Chiến dịch [from.GetName] sẽ bị phía bản địa nghi ngờ và dò xét gắt gao hơn nhiều — nhất là khi hai điệp viên chủ chốt không thể làm nhiệm vụ."
+ preftl_operation.3060.hive.desc:0 "Một trận thiên tai bất ngờ trên [from.target.capital_scope.GetName] đã khiến hai đặc vụ chủ chốt của chúng ta bị thương nặng, đồng thời xóa sổ một số cá thể thợ [from.target.GetSpeciesAdj]. Các cá thể hỗ trợ lập tức lao tới ứng cứu và chuyển các đặc vụ gặp nạn của chúng ta vào một khoang chăm sóc thô sơ.\n\nHiện tại, bầy đàn [from.target.GetSpeciesAdj] vẫn đang bận chữa trị những tổn thương nặng hơn của mình. Tuy nhiên, chẳng bao lâu nữa Chiến dịch [from.GetName] sẽ bị soi xét kỹ lưỡng hơn — nhất là khi hai điệp viên chủ chốt không thể làm nhiệm vụ. Chúng ta đang đứng trước nguy cơ bại lộ rất lớn."
+ preftl_operation.3060.a:0 "Lập tức rút các đặc vụ của chúng ta về."
+ preftl_operation.3060.a.tt:0 "Khả năng cao chúng ta sẽ thành công và §YChiến dịch [from.GetName]§! sẽ tiếp tục đúng kế hoạch. Tuy nhiên, vẫn có một tỷ lệ thất bại nhỏ, tiềm ẩn những hậu quả khôn lường."
  preftl_operation.3060.b:0 "Chúng ta phải tin rằng vỏ bọc của họ đủ vững chắc."
- preftl_operation.3060.c:1 "Chúng ta không thể mạo hiểm để bị bại lộ! Đình chỉ chiến dịch."
- preftl_operation.3060.d:0 "Đã đến lúc để tiết lộ bộ mặt thật của chúng ta."
- preftl_operation.3060.d.negative.tt:0 "Giao phó hoàn toàn các đặc vụ của chúng ta cho sự chăm sóc y tế của [from.target.GetSpeciesAdj]. Điều này sẽ gây ra ảnh hưởng §Rtiêu cực§! cho §YChiến dịch [from.GetName]§!."
- preftl_operation.3060.d.positive.tt:0 "Giao phó hoàn toàn các đặc vụ của chúng ta cho sự chăm sóc y tế của [from.target.GetSpeciesAdj]. Điều này sẽ mang lại ảnh hưởng §Gtích cực§! cho §YChiến dịch [from.GetName]§!."
- operation_stricken_operatives:0 "Đặc Vụ Bị Thương"
- operation_stricken_operatives_desc:0 "Một vài đặc vụ chủ chốt của chúng ta không may đã bị thương, dẫn đến sự chậm trễ đáng kể trong tiến độ."
+ preftl_operation.3060.c:1 "Chúng ta không thể mạo hiểm để bại lộ thế này! Hủy chiến dịch."
+ preftl_operation.3060.d:0 "Đã đến lúc chúng ta lộ diện."
+ preftl_operation.3060.d.negative.tt:0 "Giao phó hoàn toàn đặc vụ của chúng ta cho phía [from.target.GetSpeciesAdj] chăm sóc y tế. Điều này sẽ gây tác động §Rtiêu cực§! đến §YChiến dịch [from.GetName].§!"
+ preftl_operation.3060.d.positive.tt:0 "Giao phó hoàn toàn đặc vụ của chúng ta cho phía [from.target.GetSpeciesAdj] chăm sóc y tế. Điều này sẽ mang lại tác động §Gtích cực§! cho §YChiến dịch [from.GetName].§!"
+ operation_stricken_operatives:0 "Đặc Vụ Lâm Nạn"
+ operation_stricken_operatives_desc:0 "Một số đặc vụ chủ chốt của chúng ta đã bị thương, gây chậm trễ đáng kể."
 
- preftl_operation.3061.success.desc:1 "$role_spymaster$ [from.spynetwork.leader.GetName] báo cáo rằng, các đặc vụ bị thương của chúng ta đã được sơ tán khỏi các cơ sở y tế địa phương trên [from.target.capital_scope.GetName]. Dưới góc nhìn của [from.target.GetSpeciesNamePlural], những \"người sống sót\" này đã phải hứng chịu những vết thương chí mạng vô hình. Bản sao thi thể của họ đã được xử lý ổn thỏa."
- preftl_operation.3061.failure.desc:1 "$role_spymaster$ [from.spynetwork.leader.GetName] khẩn cấp báo cáo rằng, chiến dịch giải cứu các đặc vụ bị thương khỏi bề mặt [from.target.capital_scope.GetName] đã thất bại. Một vài người [from.target.GetSpeciesAdj] đã chứng kiến những gì họ cho là một \"vụ bắt cóc bất thành\", và đã can thiệp bằng những định kiến của mình. Họ không chỉ tăng cường an ninh cho một vài đặc vụ bị thương đó, mà thậm chí còn bắt giữ các thành viên trong đội cứu hộ của chúng ta!\n\nNgười [from.target.GetSpeciesName] hiện đang cảnh giác cao độ. Ít nhất theo một nghĩa nào đó, chiến dịch [from.GetName] đã bị bại lộ."
- preftl_operation.3061.a:0 "Cảnh báo cho [global_event_country.GetGalCommunityOrGalImperium]."
+ preftl_operation.3061.success.desc:1 "$role_spymaster$ [from.spynetwork.leader.GetName] báo cáo đã giải cứu thành công các đặc vụ bị thương của chúng ta khỏi một cơ sở y tế trên [from.target.capital_scope.GetName]. Theo những gì phía [from.target.GetSpeciesNamePlural] biết, những 'người sống sót' này đã không qua khỏi vì các tổn thương ngầm chí mạng. Các thi thể giả của họ đã bắt đầu được đem đi xử lý."
+ preftl_operation.3061.failure.desc:1 "$role_spymaster$ [from.spynetwork.leader.GetName] khẩn cấp báo cáo nỗ lực giải cứu các đặc vụ gặp nạn của chúng ta khỏi bề mặt [from.target.capital_scope.GetName] đã thất bại. Một vài cư dân [from.target.GetSpeciesAdj] đã chứng kiến sự việc, tưởng nhầm là một vụ bắt cóc nên lập tức can thiệp cực kỳ quyết liệt. Họ không chỉ siết chặt an ninh xung quanh các đặc vụ bị thương của chúng ta, mà còn bắt giữ cả một số thành viên trong đội giải cứu!\n\nPhía [from.target.GetSpeciesName] hiện đang trong tình trạng báo động cao. Chí ít ở một mức độ nào đó, Chiến dịch [from.GetName] đã bị bại lộ."
+ preftl_operation.3061.a:0 "Báo cáo lên [global_event_country.GetGalCommunityOrGalImperium]."
 
- preftl_operation.3062.success.desc:0 "Vỏ bọc của chúng ta vẫn chưa bị lộ. Việc các đặc vụ của chúng ta trốn thoát khỏi những vết thương chí mạng một cách gần như kỳ diệu quả thực đã gây ra một số nghi ngờ, nhưng [from.target.GetSpeciesNamePlural] dường như cho rằng may mắn chỉ đang mỉm cười với họ.\n\nCác đặc vụ của chúng ta sẽ phải mất một thời gian nữa mới có thể trở lại với công việc, nhưng hiện tại họ đã bắt tay vào việc báo cáo tình hình. Chiến dịch [from.GetName] sẽ khôi phục lại lịch trình ban đầu của nó."
- preftl_operation.3062.failure.desc.intro:1 "$role_spymaster$ [from.spynetwork.leader.GetName] khẩn cấp báo cáo rằng, chúng ta đã không thể duy trì vỏ bọc trên [from.target.GetName]. Mặc dù được đào tạo bài bản và sở hữu công nghệ ngụy trang tiên tiến nhất mà chúng ta có thể cung cấp, nhưng thân phận không phải là [from.target.GetSpeciesNamePlural] của các đặc vụ của chúng ta vẫn bị lộ."
- preftl_operation.3062.failure.unaware.desc:0 "$preftl_operation.3062.failure.desc.intro$\n\nThực tế phũ phàng đã giáng một đòn chí mạng vào các đặc vụ của chúng ta: Trong lúc họ đang được phẫu thuật cơ bản, nhân viên điều dưỡng của người [from.target.GetSpeciesAdj] đã phát hiện ra danh tính thực sự của họ, và vô cùng hoảng loạn vì điều này."
- preftl_operation.3062.failure.aware.desc:0 "$preftl_operation.3062.failure.desc.intro$\n\nMay mắn là người dân địa phương không hề hoảng loạn, và các đặc vụ của chúng ta tạm thời vẫn không bị tổn hại gì. Tuy nhiên, hy vọng tiếp tục che đậy sự tồn tại của họ và thành công của chiến dịch là vô cùng mong manh. Có vẻ như chúng ta phải đối mặt với những hậu quả nhãn tiền rồi."
+ preftl_operation.3062.success.desc:0 "Vỏ bọc của chúng ta vẫn nguyên vẹn. Dù việc các đặc vụ thoát khỏi vết thương chí mạng gần như kỳ tích đã dấy lên ít nhiều nghi ngờ, phía [from.target.GetSpeciesNamePlural] dường như đã tin rằng họ chỉ đơn giản là gặp may.\n\nPhải một thời gian nữa các điệp viên mới có thể trở lại công tác, nhưng họ đã hoàn tất báo cáo tình hình. Chiến dịch [from.GetName] có thể quay lại lịch trình ban đầu."
+ preftl_operation.3062.failure.desc.intro:1 "$role_spymaster$ [from.spynetwork.leader.GetName] báo cáo khẩn rằng chúng ta đã không giữ được vỏ bọc tại [from.target.GetName]. Dù đã qua huấn luyện kỹ lưỡng và được tiếp cận những công nghệ hoạt động ngầm tối tân nhất mà chúng ta có thể cung cấp, các đặc vụ vẫn bị lộ thân phận không phải [from.target.GetSpeciesNamePlural]."
+ preftl_operation.3062.failure.unaware.desc:0 "$preftl_operation.3062.failure.desc.intro$\n\nSự thật kinh hoàng này đã khiến các đặc vụ bỏ mạng: họ đang trải qua một ca phẫu thuật thô sơ thì các y sĩ [from.target.GetSpeciesAdj] phát hiện ra bản chất thật của họ và hoảng loạn."
+ preftl_operation.3062.failure.aware.desc:0 "$preftl_operation.3062.failure.desc.intro$\n\nMay mắn là cư dân bản địa không hoảng loạn, và các đặc vụ tạm thời vẫn an toàn. Tuy nhiên, cơ hội để chúng ta phủ nhận thành công mối liên hệ với họ cũng như những việc họ đã làm là vô cùng mong manh. Xem ra chúng ta chỉ còn cách giải quyết những hậu quả ngay trước mắt."
 
 ## Mixed Signals
  preftl_operation.3100.name:0 "Tín Hiệu Hỗn Loạn"
- preftl_operation.3100.desc:0 "Các cá thể thợ tại một khu định cư lớn trên [from.target.capital_scope.GetName] hôm nay đã bất ngờ nổ ra một cuộc xung đột. Các đặc vụ của chúng ta đã sử dụng nhầm pheromone khi ngụy trang thành những cá thể thợ cấp thấp của địa phương, và đã gây ra một vụ giẫm đạp kinh hoàng. Tổ đàn [from.target.GetSpeciesAdj] có vẻ như đặc biệt nhạy cảm với các loại pheromone mà chúng ta đã chuẩn bị sẵn từ trước. Nhưng nếu tiếp tục biên đạo những cuộc giao tranh bùng nổ như vậy giữa các khu định cư địa phương, chúng ta chắc chắn sẽ học hỏi được rất nhiều điều.\n\nRõ ràng là, sự tồn tại của chính chúng ta đang gây nguy hiểm cho tiến độ của chiến dịch [from.GetName]. Lần tới nếu gửi bất kỳ tín hiệu nào, chúng ta bắt buộc phải đảm bảo sự hoàn hảo tuyệt đối."
- preftl_operation.3100.a:0 "Nghiên cứu phản ứng của chúng đối với việc giải phóng hormone có kiểm soát."
- preftl_operation.3100.b:0 "Che đậy pheromone lại."
- preftl_operation.3100.b.tt:0 "Điều động thêm tài nguyên, đảm bảo các đặc vụ của chúng ta hoàn thành nhiệm vụ, tránh khỏi nguy cơ xảy ra thêm các sự cố ngoài ý muốn."
- spynetwork_hive_no_pheromones:0 "Vô Hiệu Hóa Pheromone"
- spynetwork_hive_no_pheromones_desc:0 "Bởi vì ý thức tổ đàn gần đây đã bị phơi nhiễm với pheromone nhân tạo, chúng ta quyết định sẽ hạn chế sử dụng phương pháp này trong các chiến dịch tương lai."
+ preftl_operation.3100.desc:0 "Hôm nay, các cá thể tại một quần thể lớn trên [from.target.capital_scope.GetName] bất ngờ bị kích động vào trạng thái chiến đấu. Điệp viên của chúng ta đã dùng nhầm loại pheromone khi cố cải trang thành các cá thể thợ bản địa, gây ra một trận giẫm đạp hỗn loạn. Bầy đàn [from.target.GetSpeciesAdj] tỏ ra nhạy cảm bất thường với các loại pheromone mà chúng ta chuẩn bị sẵn. Nếu dàn dựng thêm những va chạm bùng nổ giữa các quần thể bản địa, sẽ có rất nhiều điều để học hỏi.\n\nĐiều rõ ràng là sự hiện diện của chúng ta đang đặt Chiến dịch [from.GetName] vào tình thế nguy hiểm. Dù tín hiệu tiếp theo gửi đi là gì, nó nhất định phải chuẩn xác."
+ preftl_operation.3100.a:0 "Nghiên cứu phản ứng của chúng trước các đợt phát tán pheromone có kiểm soát."
+ preftl_operation.3100.b:0 "Đậy kín nắp chỗ pheromone đó lại."
+ preftl_operation.3100.b.tt:0 "Phân bổ thêm tài nguyên để các điệp viên hoàn thành nhiệm vụ mà không mạo hiểm gây thêm sự cố nào nữa."
+ spynetwork_hive_no_pheromones:0 "Không Dùng Pheromone"
+ spynetwork_hive_no_pheromones_desc:0 "Do bầy đàn này gần đây đã tiếp xúc với pheromone nhân tạo, chúng ta quyết định hạn chế dùng pheromone trong các chiến dịch sau này."
 
 ## Technological Contamination
  preftl_operation.3105.name:0 "Ô Nhiễm Công Nghệ"
- preftl_operation.3105.desc:0 "Một cá thể thợ trên [from.target.capital_scope.GetName] đã cố gắng đặt [from.target.species.GetHandNamePlural] của mình lên thiết bị đo đạc của chúng ta. Nó đã bắt đầu tháo rời thiết bị của chúng ta, nếu nó hiểu ra được điều gì đó, việc ý thức này lan truyền đến ý thức tổ đàn địa phương sẽ chỉ là vấn đề thời gian.\n\nNếu chúng ta muốn tránh can thiệp vào sự phát triển tự nhiên của chúng, chúng ta phải hành động thật nhanh chóng."
- preftl_operation.3105.a:0 "Hãy để những cá thể thợ này nghịch ngợm đống phế liệu của chúng ta."
+ preftl_operation.3105.desc:0 "Một trong các thiết bị đo đạc của chúng ta đã lọt vào [from.target.species.GetHandNamePlural] của một cá thể trên [from.target.capital_scope.GetName]. Cá thể này đã bắt đầu tháo rời thiết bị; chỉ còn là vấn đề thời gian trước khi kiến thức kỹ thuật thu được lan ra khắp bầy đàn bản địa.\n\nChúng ta phải hành động nhanh chóng nếu muốn tránh can thiệp vào quá trình phát triển tự nhiên của chúng."
+ preftl_operation.3105.a:0 "Cứ để đám cá thể đó nhặt nhạnh đống phế liệu của chúng ta."
  preftl_operation.3105.a.tt:0 "§Y[from.target.GetName]§!: Tiến độ công nghệ §G+20%§!."
- preftl_operation.3105.b:0 "Nếu chúng ta khởi động thiết bị thì sao?"
- preftl_operation.3105.b.tt:0 "§Y[from.target.GetName]§! sẽ tiến tới cấp độ công nghệ tiếp theo."
- preftl_operation.3105.c:1 "Kích nổ từ xa toàn bộ các thiết bị thâm nhập tại địa phương."
+ preftl_operation.3105.b:0 "Nếu chúng ta bật nó lên từ xa thì sao nhỉ?"
+ preftl_operation.3105.b.tt:0 "§Y[from.target.GetName]§! sẽ tiến lên thời đại công nghệ tiếp theo."
+ preftl_operation.3105.c:1 "Kích nổ từ xa toàn bộ thiết bị xâm nhập tại hiện trường."

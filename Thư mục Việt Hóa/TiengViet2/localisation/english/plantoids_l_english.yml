@@ -3,198 +3,198 @@
  # Plantoids Species Pack
  ########################
 
- PLANTOID_TITLE: "Plantoids Species Pack" # Do not translate
- DLC_PLANTOID_RECOMMENDATION_DESC:1 "§SGói Chủng Tộc Thực Vật (Plantoid Species Pack)§! là một DLC bao gồm chân dung các loài thực vật có tri giác, cắm rễ sâu rộng khắp thiên hà."
- DLC_PLANTOID_RECOMMENDATION_PLANTS_REC:1 "Chúng tôi đề xuất §SGói Chủng Tộc Thực Vật (Plantoid Species Pack)§! vì đế chế này rất phù hợp với chủ đề thực vật học."
+ PLANTOID_TITLE: "Gói Chủng Loài Thực Vật" # Do not translate
+ DLC_PLANTOID_RECOMMENDATION_DESC:1 "§SGói Chủng Loài Thực Vật§! là bản DLC mang đến chân dung các loài thực vật có tri giác, bén rễ khắp thiên hà."
+ DLC_PLANTOID_RECOMMENDATION_PLANTS_REC:1 "Chúng tôi đề xuất §SGói Chủng Loài Thực Vật§! vì đế chế này rất hợp với chủ đề thực vật của gói."
 
  ### Fruitful Partnership Origin
  ## By Giada Zavarise
 
- feeding_station: "Vườn Cây Ăn Trái"
- feeding_station_plural: "Vườn Cây Ăn Trái"
+ feeding_station: "Vườn Quả"
+ feeding_station_plural: "Vườn Quả"
 
- origin_fruitful: "Cộng Sinh Kết Quả"
- origin_fruitful_desc: "Nền văn minh xanh tươi này đã phát triển một sự hiệp đồng độc đáo với các sinh vật vũ trụ. Bằng cách dâng tặng hoa quả cho những sinh vật này, họ thu hút những kẻ phát tán hạt giống trợ giúp nỗ lực lập thuộc địa của mình."
- origin_tooltip_fruitful_effects: "- Sinh Vật Vũ Trụ: Phát tán ['concept_seed_pod', Vỏ Hạt] khắp thiên hà \n- $AVAILABLE_STARBASE_BUILDINGS$ ['concept_sm_feeder', Vườn Hạt Tinh Tú] \n- $AVAILABLE_BOMBARDMENT_STANCE$ ['concept_seed_bombing']\n- $HOME_SYSTEM$ ['concept_tiyanki'] trong một hệ sao lân cận"
- civic_tooltip_hive_xenophile_or_pacifist: "Có một mức độ nhất định về §YThân Ngoại Bang§!, §YThân Hòa Bình§!, hoặc là một §YÝ Thức Đồng Thể (Gestalt Consciousness)§!"
+ origin_fruitful: "Cộng Sinh Trĩu Quả"
+ origin_fruitful_desc: "Nền văn minh xanh tươi này đã tạo dựng mối tương hỗ độc đáo với động vật không gian. Nhờ trao tặng trái quả của mình cho những sinh vật này, họ thu hút các loài phát tán hạt giống hỗ trợ nỗ lực thuộc địa hóa."
+ origin_tooltip_fruitful_effects: "- Động Vật Vũ Trụ: Phát tán ['concept_seed_pod', Kén Hạt Giống] khắp thiên hà \n- $AVAILABLE_STARBASE_BUILDINGS$ ['concept_sm_feeder', Vườn Hạt Sao] \n- $AVAILABLE_BOMBARDMENT_STANCE$ ['concept_seed_bombing' ]\n- $HOME_SYSTEM$ ['concept_tiyanki' ] tại một hệ sao lân cận"
+ civic_tooltip_hive_xenophile_or_pacifist: "Có tư tưởng §YThân Ngoại§!, §YHòa Bình§! ở bất kỳ mức độ nào, hoặc là §YÝ Thức Tập Thể§!"
 
- START_SCREEN_FRUITFUL_PLANTOID: "Nếu rễ của bạn cắm sâu, nhưng tâm hồn lại trở nên bồn chồn, hãy để kẻ khác mang những nhọc nhằn của bạn đi xa. Hãy để muông thú ngửi những đóa hoa của bạn, hấp thụ dưỡng chất từ quả ngọt của bạn, và tắm mình dưới bóng râm của tán lá. Hãy để chúng mang phấn hoa và hạt giống đến những vùng đất xa xôi, để con cháu bạn có thể cắm rễ trên mảnh đất xa lạ. Và khi làn gió mang đến cho bạn âm thanh xào xạc của lá cây, bạn sẽ biết những đứa con của mình đã tìm thấy một mái nhà mới.\n\nTừ thời xa xưa không thể nhớ nổi, chúng ta đã hợp tác với hệ động vật địa phương để phát tán chủng tộc của mình khắp [GetHomeWorldName]. Vì vậy khi thời điểm đến để chúng ta nhổ rễ bước đi, các cành nhánh vươn cao hơn về phía bầu trời, việc kết nối với các loài sinh vật nơi hư không là điều hết sức tự nhiên. Chúng nhai quả ngọt của chúng ta. Chúng gặm lá cây của chúng ta. Và chúng sẽ mang con cháu chúng ta đến những thế giới xa xôi, nơi chúng sẽ nở rộ và được nuôi dưỡng bởi những vầng thái dương xa lạ.\n\nHãy để hạt giống của chúng ta lan tỏa. Hãy để thiên hà trở thành khu vườn của chúng ta."
- START_SCREEN_FRUITFUL_FUNGOID: "Nếu hệ sợi nấm của bạn cắm sâu, nhưng tâm hồn lại trở nên bồn chồn, hãy để kẻ khác mang những nhọc nhằn của bạn đi xa. Hãy để muông thú hít hà bào tử của bạn, hấp thụ dưỡng chất từ thân nấm của bạn, và tắm mình dưới bóng râm của mũ nấm. Hãy để chúng mang bào tử đến những vùng đất xa xôi, để con cháu bạn có thể cắm rễ trên mảnh đất xa lạ. Và khi lòng đất mang đến cho bạn những rung động của một mạng lưới nấm rễ mới, bạn sẽ biết những đứa con của mình đã tìm thấy một mái nhà.\n\nTừ thời xa xưa không thể nhớ nổi, chúng ta đã hợp tác với hệ động vật địa phương để phát tán chủng tộc của mình khắp [GetHomeWorldName]. Vì vậy khi thời điểm đến để chúng ta nhổ rễ bước đi, những cây nấm vươn cao hơn về phía bầu trời, việc kết nối với các loài sinh vật nơi hư không là điều hết sức tự nhiên. Chúng nhai thể quả của chúng ta. Chúng gặm phiến nấm của chúng ta. Và chúng sẽ mang con cháu chúng ta đến những thế giới xa xôi, nơi chúng sẽ nở rộ và được nuôi dưỡng bởi những vầng thái dương xa lạ.\n\nHãy để bào tử của chúng ta lan tỏa. Hãy để thiên hà trở thành vườn nấm của chúng ta."
+ START_SCREEN_FRUITFUL_PLANTOID: "Nếu rễ bạn cắm sâu mà tâm hồn vẫn bồn chồn khôn yên, hãy để những loài khác mang nỗi khắc khoải ấy đi xa. Hãy để các loài vật ngửi hương hoa, ăn trái ngọt nuôi thân và tắm mình dưới bóng lá của bạn. Hãy để chúng mang phấn hoa và hạt giống tới những miền đất xa xôi, cho thế hệ sau của bạn cắm rễ trên vùng đất lạ. Và khi ngọn gió đưa về tiếng lá xào xạc, bạn sẽ biết những đứa con của mình đã tìm thấy một mái nhà mới.\n\nTừ thuở xa xưa, chúng ta đã hợp tác cùng động vật bản địa để phát tán giống loài khắp [GetHomeWorldName]. Vì thế, khi đến lúc nhổ rễ lên đường, vươn cành cao hơn nữa lên bầu trời, việc chúng ta kết nối với các sinh vật ngoài khoảng không cũng là lẽ tự nhiên. Chúng nhai trái của chúng ta. Chúng gặm lá của chúng ta. Và chúng sẽ mang những đứa con của chúng ta đến những thế giới xa xôi, nơi những mầm sống ấy sẽ bung nở dưới sự nuôi dưỡng của những mặt trời xa lạ.\n\nHãy để hạt giống của chúng ta lan rộng. Hãy để thiên hà trở thành khu vườn của chúng ta."
+ START_SCREEN_FRUITFUL_FUNGOID: "Nếu sợi nấm của bạn cắm sâu mà tâm hồn vẫn bồn chồn khôn yên, hãy để những loài khác mang nỗi khắc khoải ấy đi xa. Hãy để các loài vật đánh hơi bào tử, ăn cuống nấm nuôi thân và tắm mình dưới bóng mũ nấm của bạn. Hãy để chúng mang bào tử tới những miền đất xa xôi, cho thế hệ sau của bạn cắm rễ trên vùng đất lạ. Và khi lòng đất truyền về những nhịp rung của một mạng lưới nấm rễ mới, bạn sẽ biết những đứa con của mình đã tìm thấy một mái nhà.\n\nTừ thuở xa xưa, chúng ta đã hợp tác cùng động vật bản địa để phát tán giống loài khắp [GetHomeWorldName]. Vì thế, khi đến lúc nhổ rễ lên đường, vươn tán nấm cao hơn nữa lên bầu trời, việc chúng ta kết nối với các sinh vật ngoài khoảng không cũng là lẽ tự nhiên. Chúng nhai quả thể nấm của chúng ta. Chúng gặm phiến nấm của chúng ta. Và chúng sẽ mang những đứa con của chúng ta đến những thế giới xa xôi, nơi những mầm sống ấy sẽ bung nở dưới sự nuôi dưỡng của những mặt trời xa lạ.\n\nHãy để bào tử của chúng ta lan rộng. Hãy để thiên hà trở thành khu vườn nấm của chúng ta."
 
  ## Techs
- sm_feeder: "Vườn Hạt Tinh Tú"
- sm_feeder_desc: "Một khu vườn chân không cho Căn Cứ Sao của chúng ta, tràn ngập các loài thực vật được cường hóa gen nhằm thu hút các loài sinh vật vũ trụ."
- sm_feeder_tt: "Hiệu ứng:\n$t$Dụ các Sinh Vật Vũ Trụ đến gặm ăn tại Căn Cứ Sao, thu thập §YVỏ Hạt§! để phát tán"
+ sm_feeder: "Vườn Hạt Sao"
+ sm_feeder_desc: "Một khu vườn chân không cho Căn Cứ Sao của chúng ta, tràn ngập thực vật được tối ưu gen để thu hút động vật vũ trụ."
+ sm_feeder_tt: "Hiệu ứng:\n$t$Dụ Động Vật Vũ Trụ đến kiếm ăn tại Căn Cứ Sao, mang theo §YKén Hạt Giống§! để phát tán"
  sm_ring_feeder: "Vườn Quỹ Đạo"
- sm_ring_feeder_desc: "Một khu vườn chân không cho Vành Đai Quỹ Đạo của chúng ta, nở rộ các loài thực vật được cường hóa gen nhằm thu hút các loài sinh vật vũ trụ."
+ sm_ring_feeder_desc: "Một khu vườn chân không cho Vành Đai Quỹ Đạo của chúng ta, nở rộ thảm thực vật tối ưu gen được thiết kế để thu hút động vật vũ trụ."
 
- tech_critter_feeder: "Vườn Cây Ăn Trái"
- tech_critter_feeder_desc: "Những khu vườn chân không chứa đầy trái cây công nghệ sinh học, được cường hóa gen nhằm thu hút các loài sinh vật vũ trụ."
+ tech_critter_feeder: "Vườn Quả"
+ tech_critter_feeder_desc: "Những khu vườn chân không tràn ngập quả lai tạo sinh học, được tối ưu gen để thu hút động vật vũ trụ."
 
- sseeder: "Trạm Cây Ăn Trái"
+ sseeder: "Trạm Vườn Quả"
 
- has_origin_fruitful_special_project_key: "Các đế chế có Khởi Nguyên §Y$origin_fruitful$§! có thể sử dụng một §YDự Án Đặc Biệt§!"
+ has_origin_fruitful_special_project_key: "Các đế chế có Khởi Nguyên §Y$origin_fruitful$§! có thể sử dụng §YDự Án Đặc Biệt§!"
 
- seeded_planet_0_modifier: "Vỏ Hạt Ngủ Say"
- seeded_planet_0_modifier_desc: "Những hạt giống kỳ lạ từ một hệ sinh thái hoàn toàn khác đang nằm ngủ say trên hành tinh này."
- seeded_planet_0_modifier_tooltip: "$has_origin_fruitful_special_project_key$ để mở Vỏ Hạt và lập thuộc địa hành tinh."
- seeded_planet_1_modifier: "Thực Vật Xâm Lấn Ngoại Lai"
- seeded_planet_1_modifier_desc: "Hạt giống từ một vùng đất khác đã tìm thấy đất màu mỡ ở đây, dần thay thế thảm thực vật bản địa."
+ seeded_planet_0_modifier: "Kén Hạt Giống Ngủ Yên"
+ seeded_planet_0_modifier_desc: "Những hạt giống kỳ lạ từ một hệ sinh thái hoàn toàn khác đang ngủ yên trên hành tinh này."
+ seeded_planet_0_modifier_tooltip: "$has_origin_fruitful_special_project_key$ để mở các Kén Hạt Giống và lập thuộc địa trên hành tinh này."
+ seeded_planet_1_modifier: "Thực Vật Ngoại Lai Xâm Lấn"
+ seeded_planet_1_modifier_desc: "Hạt giống từ vùng đất khác đã tìm thấy thổ nhưỡng màu mỡ tại đây, lấn át thảm thực vật bản địa."
  seeded_planet_1_modifier_tooltip: "$has_origin_fruitful_special_project_key$ để triệu hồi quân đội xuất hiện trên hành tinh này trong thời chiến."
- seeded_planet_2_modifier: "Thực Vật Xâm Lấn Ngoại Lai Lan Rộng"
- seeded_planet_2_modifier_desc: "Hạt giống từ một vùng đất khác đã tìm thấy đất màu mỡ ở đây, thay thế thảm thực vật bản địa."
+ seeded_planet_2_modifier: "Thực Vật Ngoại Lai Xâm Lấn Lan Rộng"
+ seeded_planet_2_modifier_desc: "Hạt giống từ vùng đất khác đã tìm thấy thổ nhưỡng màu mỡ tại đây, lấn át thảm thực vật bản địa."
  seeded_planet_2_modifier_tooltip: "$seeded_planet_1_modifier_tooltip$"
- seeded_planet_3_modifier: "Thực Vật Xâm Lấn Ngoại Lai Áp Đảo"
- seeded_planet_3_modifier_desc: "Hạt giống từ một vùng đất khác đã tìm thấy đất màu mỡ ở đây, đang thay thế thảm thực vật bản địa."
+ seeded_planet_3_modifier: "Thực Vật Ngoại Lai Xâm Lấn Bao Trùm"
+ seeded_planet_3_modifier_desc: "Hạt giống từ vùng đất khác đã tìm thấy thổ nhưỡng màu mỡ tại đây, lấn át thảm thực vật bản địa."
  seeded_planet_3_modifier_tooltip: "$seeded_planet_1_modifier_tooltip$"
 
- MESSAGE_FRUITFUL_SEED_PLANTED_TITLE: "Đã Gieo Vỏ Hạt"
- MESSAGE_FRUITFUL_SEED_PLANTED_OWNER: "Sinh Vật Vũ Trụ đã mang Vỏ Hạt của chúng ta đến $PLANET|Y$, trong hệ sao $SYSTEM|Y$, nơi chúng đã tạo nên một khu rừng mới."
- MESSAGE_FRUITFUL_SEED_PLANTED_NO_OWNER: "Sinh Vật Vũ Trụ đã mang Vỏ Hạt của chúng ta đến $PLANET|Y$, trong hệ sao $SYSTEM|Y$. Chúng sẽ nằm ngủ say cho đến khi chúng ta sẵn sàng mở chúng ra."
+ MESSAGE_FRUITFUL_SEED_PLANTED_TITLE: "Đã Gieo Kén Hạt Giống"
+ MESSAGE_FRUITFUL_SEED_PLANTED_OWNER: "Sinh vật Không gian đã mang các Kén Hạt Giống của chúng ta đến $PLANET|Y$, thuộc hệ sao $SYSTEM|Y$, tạo nên một khu rừng mới tại đó."
+ MESSAGE_FRUITFUL_SEED_PLANTED_NO_OWNER: "Sinh vật Không gian đã mang các Kén Hạt Giống của chúng ta đến $PLANET|Y$, thuộc hệ sao $SYSTEM|Y$. Các kén này sẽ ngủ yên cho đến khi chúng ta sẵn sàng mở ra."
 
- MESSAGE_FRUITFUL_SEED_LOST_TITLE: "Mất Vỏ Hạt"
- MESSAGE_FRUITFUL_SEED_LOST: "Chúng ta đã mất liên lạc với các Vỏ Hạt trên $PLANET|Y$. Rất có thể chúng đã bị phá hủy."
+ MESSAGE_FRUITFUL_SEED_LOST_TITLE: "Mất Kén Hạt Giống"
+ MESSAGE_FRUITFUL_SEED_LOST: "Chúng ta đã mất liên lạc với các Kén Hạt Giống trên $PLANET|Y$. Rất có thể chúng đã bị phá hủy."
 
  MESSAGE_FRUITFUL_SEED_CRITTER_TITLE: "Hạt Giống Đã Được Hấp Thụ"
- MESSAGE_FRUITFUL_SEED_CRITTER: "Sinh Vật Vũ Trụ ghé thăm $SYSTEM|Y$ đã ăn quả ngọt từ vườn của chúng ta, và hiện đang mang theo các Vỏ Hạt của chúng ta băng qua các vì sao."
+ MESSAGE_FRUITFUL_SEED_CRITTER: "Sinh vật Không gian ghé qua $SYSTEM|Y$ đã ăn trái từ khu vườn của chúng ta và nay đang mang các Kén Hạt Giống đi khắp các vì sao."
 
- OPEN_SEED_PODS_PROJECT: "Mở Vỏ Hạt trên [this.GetName]"
- OPEN_SEED_PODS_PROJECT_DESC: "Sinh Vật Vũ Trụ đã mang những Vỏ Hạt ngủ say của chúng ta đến §H[this.GetName]§!. Bằng cách nhắm chùm năng lượng tập trung vào hành tinh, chúng ta có thể kích thích sự sinh trưởng của chúng, biến một khối đá không người ở thành một thuộc địa xanh tươi mới."
+ OPEN_SEED_PODS_PROJECT: "Mở Kén Hạt Giống trên [this.GetName]"
+ OPEN_SEED_PODS_PROJECT_DESC: "Sinh Vật Không Gian đã mang các Nang Hạt đang ngủ yên của chúng ta đến §H[this.GetName]§!. Chiếu một chùm năng lượng tập trung xuống hành tinh này sẽ kích thích chúng phát triển, biến khối đá hoang vu thành thuộc địa mới xanh tươi."
 
- WEEDS_ARMY_PROJECT: "Nuôi Dưỡng Quân Đội trên [this.GetName]"
- WEEDS_ARMY_PROJECT_DESC: "Sinh Vật Vũ Trụ đã mang Vỏ Hạt của chúng ta đến §H[this.GetName]§!, nơi chúng được §H[this.owner.GetName]§! vun trồng và chăm sóc. Bằng cách nhắm chùm năng lượng tập trung về phía hành tinh, chúng ta có thể kích thích sinh trưởng, biến khu rừng thành các §HĐạo Quân Thực Vật Ngoại Lai§!. Cấp độ của §HThực Vật Xâm Lấn Ngoại Lai§! trên hành tinh càng cao, số lượng quân đội được sinh ra càng nhiều."
+ WEEDS_ARMY_PROJECT: "Ươm Mầm Quân Đội trên [this.GetName]"
+ WEEDS_ARMY_PROJECT_DESC: "Sinh Vật Không Gian đã mang các Nang Hạt của chúng ta đến §H[this.GetName]§!, nơi §H[this.owner.GetName]§! đã ươm trồng và chăm sóc chúng. Chiếu một chùm năng lượng tập trung xuống hành tinh này sẽ kích thích sự sinh trưởng, biến khu rừng thành các §HĐạo Quân Thực Vật Ngoại Lai§!. Cấp độ §HThực Vật Ngoại Lai Xâm Lấn§! trên hành tinh càng cao, càng có nhiều đạo quân xuất hiện."
 
- FRUITFUL_SEED_POD: "Vỏ Hạt"
+ FRUITFUL_SEED_POD: "Kén Hạt Giống"
 
  fruitful_army: "Đạo Quân Thực Vật Ngoại Lai"
- fruitful_army_desc: "Một tín hiệu mã hóa đã đánh thức thảm thực vật ngoài hành tinh ngủ say từ lâu này. Một khi bị nhổ rễ, chúng sẽ hành quân, vung chính rễ cây của mình như những vũ khí đập vụn nặng nề."
+ fruitful_army_desc: "Một tín hiệu mã hóa đã đánh thức loài thực vật ngoại lai ngủ yên bấy lâu. Vừa bật rễ, chúng liền tiến quân, vung chính bộ rễ của mình như thứ vũ khí đập nặng nề."
 
  # Events
  origin.7100.name: "Phát Tán Hạt Giống"
- origin.7100.desc: "Đối với các sinh vật vũ trụ trong thiên hà, chúng ta đã xây dựng một khu vườn. Chúng ta phủ đầy nơi đây bằng hoa, quả ngọt và những vỏ hạt dính nhớp, sẵn sàng bám vào da của những sinh vật tráng lệ này. Nhưng liệu những cư dân nơi hư không này có thưởng thức bữa tiệc của chúng ta không? Ngay khi chúng cắn miếng quả đầu tiên, nỗi lo âu của chúng ta đã tan biến hoàn toàn.\n\nTừ thời xa xưa, chúng ta đã dâng tặng quả ngọt và bóng râm cho các loài muông thú trên hành tinh của mình. Đổi lại, chúng mang theo hạt giống của chúng ta. Giờ đây, hiệp ước cổ xưa này đã được tái hiện ở quy mô thiên hà: sinh vật vũ trụ sẽ mang theo §YVỏ Hạt§! của chúng ta khi chúng du hành. Với một chút may mắn, hạt giống của chúng ta sẽ rơi xuống một §Hhành tinh có thể lập thuộc địa§!, nơi chúng sẽ có mọi thứ cần thiết để thiết lập một khu vườn mới cho đồng bào chúng ta. Chúng ta chỉ cần phóng chùm năng lượng để kích hoạt chúng, cho phép chúng ta định cư trên các hành tinh mới mà không cần phải điều tàu thuộc địa."
- origin.7100.tooltip: "Khi tiến vào một hệ sao mới, Sinh Vật Vũ Trụ sẽ có cơ hội để lại §HVỏ Hạt§! trên một hành tinh có thể sinh sống được. Hãy kiên nhẫn."
+ origin.7100.desc: "Vì các sinh vật vũ trụ khắp thiên hà, chúng ta đã dựng nên một khu vườn. Nơi ấy tràn ngập hoa trái cùng những bọc hạt dính, sẵn sàng bám lên lớp da của những sinh thể tráng lệ này. Nhưng liệu những cư dân chốn hư không ấy có đón nhận bữa tiệc của chúng ta? Ngay khi chúng cắn miếng táo đầu tiên, mọi nỗi lo âu liền tan biến.\n\nTừ thuở xa xưa, chúng ta đã trao quả ngọt và bóng mát cho các loài động vật trên hành tinh quê nhà. Đổi lại, chúng mang hạt giống của chúng ta đi khắp nơi. Giờ đây, giao ước cổ xưa ấy đã được tái hiện ở quy mô toàn thiên hà: các sinh vật vũ trụ sẽ mang theo §YBọc Hạt Giống§! trên suốt hành trình của chúng. Với chút may mắn, hạt giống sẽ rơi xuống một §Hhành tinh có thể định cư§!, nơi chúng có đủ mọi điều kiện để gây dựng một khu vườn mới cho người dân chúng ta. Chúng ta chỉ cần chiếu một chùm năng lượng để kích hoạt chúng, giúp định cư trên những hành tinh mới mà không cần cử Tàu Thuộc Địa."
+ origin.7100.tooltip: "Khi tiến vào một hệ sao mới, Sinh Vật Vũ Trụ sẽ có cơ hội để lại §HBọc Hạt Giống§! trên một hành tinh có thể sinh sống. Hãy kiên nhẫn."
 
- origin.7304.name: "Phát Tán Phối Hợp"
- origin.7304.desc: "Dù chúng ta có thể dựa vào các sinh vật vũ trụ hoang dã để phát tán §YVỏ Hạt§!, chúng ta có thể thực hiện điều đó đáng tin cậy hơn với những sinh vật mới gia nhập hạm đội của mình.\n\nCác §YVườn Hạt Tinh Tú§! của chúng ta sẽ phân phát hạt giống cho các sinh vật dưới trướng, sau đó chúng ta có thể phái chúng trực tiếp đến các §Hhành tinh có thể lập thuộc địa§! để thiết lập một khu vườn mới."
+ origin.7304.name: "Phối Hợp Phát Tán"
+ origin.7304.desc: "Dù có thể dựa vào các sinh vật vũ trụ hoang dã để phát tán §YBọc Hạt Giống§!, chúng ta có thể làm điều đó chắc chắn hơn nhiều nhờ những cá thể mới gia nhập hạm đội.\n\nCác §YVườn Hạt Sao§! của chúng ta sẽ phân phát hạt giống cho những sinh vật trong hàng ngũ, để rồi điều thẳng chúng tới các §Hhành tinh có thể định cư§! nhằm gây dựng một khu vườn mới."
 
- origin.7321.name: "Kiên Nhẫn Hái Quả Ngọt"
- origin.7321.desc: "§YVỏ Hạt§! của chúng ta trên §H[from.GetName]§! đã mở ra, và những [root.GetSpeciesNamePlural] mới sinh đã bắt đầu cắm rễ sâu vào lòng đất."
+ origin.7321.name: "Kiên Nhẫn Kết Trái"
+ origin.7321.desc: "§YBọc Hạt Giống§! của chúng ta trên §H[from.GetName]§! đã tách mở, và những [root.GetSpeciesNamePlural] mới chào đời đã bắt đầu bén rễ."
 
  origin.7326.name: "Hạt Giống Bí Ẩn"
- origin.7326.desc.base: "Lòng đất của [this.GetName] rải rác những hạt giống dường như không thuộc về hệ sinh thái địa phương. Chỉ với lượng ánh sáng và nước tối thiểu, những hạt giống đã nhanh chóng phát triển, bao phủ hành tinh trong một khu rừng mới và hỗ trợ các nỗ lực lập thuộc địa của chúng ta."
- origin.7326.desc.knowowner: "$origin.7326.desc.base$\n\nTheo phân tích di truyền của chúng ta, những hạt giống sinh học tăng trưởng nhanh này đã được phát triển bởi §Y[seeds_owner.GetName]§!."
- origin.7326.desc.notknowowner: "$origin.7326.desc.base$. Các nhà khoa học của chúng ta không thể xác định được nguồn gốc của những hạt giống này, nhưng có một điều chắc chắn: chúng mang tính nhân tạo, được tạo ra bằng công nghệ sinh học để nhanh chóng bén rễ trên đất ngoại lai."
+ origin.7326.desc.base: "Lớp đất trên [this.GetName] rải rác đầy những hạt giống dường như không thuộc hệ sinh thái bản địa. Chỉ với lượng ánh sáng và nước tối thiểu, đám hạt này phát triển rất nhanh, phủ lên hành tinh những cánh rừng mới và hỗ trợ tích cực cho công cuộc định cư của chúng ta."
+ origin.7326.desc.knowowner: "$origin.7326.desc.base$\n\nTheo phân tích di truyền của chúng ta, những hạt giống biến đổi sinh học sinh trưởng nhanh này do §Y[seeds_owner.GetName]§! phát triển."
+ origin.7326.desc.notknowowner: "$origin.7326.desc.base$ Các nhà khoa học của chúng ta chưa thể xác định nguồn gốc của số hạt giống này, nhưng có một điều chắc chắn: chúng mang bản chất nhân tạo, được biến đổi sinh học để nhanh chóng bén rễ trên đất ngoại lai."
  origin.7326.a.desc: "Mở khóa Quyết Định §Y$decision_uproot_weed$§! trên hành tinh này."
 
  origin.7327.name: "$origin.7326.name$"
- origin.7327.desc.base: "Khi bay qua hệ sao [this.solar_system.GetName], một đàn sinh vật vũ trụ đã đánh rơi một vật thể lạ xuống bề mặt của [this.GetName]. Chúng ta nhanh chóng tiếp cận hố va chạm, và chỉ thấy nó tràn ngập thảm thực vật xa lạ. Vật thể rơi xuống giống như một tàu thuộc địa: một vỏ hạt chứa đầy đủ mọi nhu yếu phẩm để bắt đầu một thuộc địa mới, từ các vật liệu thiết yếu cho đến những cư dân vừa được đánh thức."
- origin.7327.desc.knowowner: "$origin.7326.desc.base$\n\nTheo phân tích di truyền của chúng ta, những hạt giống kỳ lạ này đã được phát triển bởi §Y[seeds_owner.GetName]§!."
- origin.7327.desc.notknowowner: "$origin.7326.desc.base$\n\nNhờ có hệ thống liên lạc trong các vỏ hạt, chúng ta đã có thể nhanh chóng thiết lập liên lạc với đế chế nơi hạt giống nảy mầm."
- origin.7327.desc.moreseeds: "Thực vật ngoài hành tinh đã có mặt trên hành tinh của chúng ta nay phát triển mạnh mẽ hơn nữa."
+ origin.7327.desc.base: "Khi đi qua hệ sao [this.solar_system.GetName], một đàn sinh vật vũ trụ đã làm rơi một vật thể chưa xác định xuống bề mặt [this.GetName]. Chúng ta nhanh chóng tiếp cận hố va chạm, để rồi phát hiện bên trong phủ đầy thảm cây xanh lạ lẫm. Vật thể rơi xuống trông giống một Tàu Thuộc Địa: một bọc hạt giống chứa đủ mọi thứ cần thiết để dựng nên một thuộc địa mới, từ vật liệu thiết yếu đến những người định cư vừa thức tỉnh."
+ origin.7327.desc.knowowner: "$origin.7326.desc.base$\n\nTheo phân tích di truyền của chúng ta, loại hạt giống khác thường này do §Y[seeds_owner.GetName]§! phát triển."
+ origin.7327.desc.notknowowner: "$origin.7326.desc.base$\n\nNhờ hệ thống liên lạc trong các bọc hạt giống, chúng ta đã nhanh chóng thiết lập liên lạc với đế chế nơi loại hạt giống này khởi nguồn."
+ origin.7327.desc.moreseeds: "Thảm thực vật ngoại lai vốn có trên hành tinh của chúng ta càng phát triển mạnh mẽ hơn."
 
  origin.7328.name: "$origin.7321.name$"
- origin.7328.desc: "Tàu thuộc địa của chúng ta vừa đáp xuống §H[from.GetName]§!, nhưng đồng bào của chúng ta đã ở đó từ trước, nằm ngủ say trong lòng đất. Lượng [root.owner.GetSpeciesNamePlural] và tài nguyên bổ sung chứa trong §YVỏ Hạt§! sẽ giúp các cư dân của chúng ta phát triển hành tinh.\n\nCầu chúc cho rễ của họ đâm sâu và lan rộng muôn nơi."
+ origin.7328.desc: "Tàu Thuộc Địa của chúng ta vừa hạ cánh xuống §H[from.GetName]§!, nhưng đồng loại đã ở sẵn nơi đó, ngủ yên trong lòng đất. Những [root.owner.GetSpeciesNamePlural] cùng tài nguyên bổ sung bên trong §YBọc Hạt Giống§! sẽ giúp những người định cư của chúng ta phát triển hành tinh này.\n\nMong cho bộ rễ của họ vươn xa rộng khắp."
 
  origin.7400.name: "Đã Triển Khai Tiền Đồn!"
- origin.7400.desc: "Những [owner.GetColonistPlural] ở xa xôi của chúng ta trên §Y[Root.GetName]§! đã triển khai một §Y$starbase_outpost$§! quanh ngôi sao, giành quyền kiểm soát hệ sao §Y[Root.GetStarName]§!."
+ origin.7400.desc: "Những [owner.GetColonistPlural] nơi xa xôi của chúng ta trên §Y[Root.GetName]§! đã triển khai một §Y$starbase_outpost$§! quanh ngôi sao, giành quyền kiểm soát hệ sao §Y[Root.GetStarName]§!."
 
- origin.7500.name: "Bảo Vệ Sinh Vật Vũ Trụ"
- origin.7500.desc: "Mối quan hệ của chúng ta với các sinh vật vũ trụ khá độc đáo, nhưng chúng ta không đơn độc trong việc tôn trọng quyền tồn tại của chúng; một nghị quyết vừa được thông qua tại Cộng Đồng Thiên Hà sẽ giúp bảo vệ sự sống của những sinh vật kỳ diệu này."
+ origin.7500.name: "An Toàn Cho Sinh Vật Không Gian"
+ origin.7500.desc: "Mối quan hệ giữa chúng ta với các loài sinh vật không gian vốn khá đặc biệt, nhưng không chỉ có chúng ta tôn trọng quyền tồn tại của chúng; một nghị quyết vừa được Cộng Đồng Thiên Hà thông qua sẽ giúp bảo vệ mạng sống cho những sinh vật kỳ diệu này."
 
- origin.7510.name: "Mối Nguy Hiểm Cho Sinh Vật Vũ Trụ"
- origin.7510.desc: "Các sinh vật vũ trụ luôn là bạn của chúng ta, nhưng không phải tất cả thành viên của Cộng Đồng Thiên Hà đều chia sẻ tình yêu dành cho những cư dân nơi hư không này. Nghị quyết họ vừa thông qua đã đẩy sinh kế của bạn bè chúng ta - và của chính chúng ta - vào vòng nguy hiểm."
+ origin.7510.name: "Mối Nguy Cho Sinh Vật Không Gian"
+ origin.7510.desc: "Các loài sinh vật không gian luôn là bạn của chúng ta, nhưng không phải thành viên nào trong Cộng Đồng Thiên Hà cũng cùng yêu quý những cư dân khoảng không này. Nghị quyết họ vừa thông qua đang đe dọa nguồn sống của những người bạn ấy — và cả chính chúng ta."
 
- origin.7600.name: "Gieo Nhân Nào Gặt Quả Nấy"
- origin.7600.desc: "Kẻ thù nghĩ rằng chúng ta sẽ khuất phục trước sức mạnh của chúng, như những rặng sậy bị gió thổi rạp. Chúng đã quên rằng cây cỏ cũng có gai nhọn.\n\nBinh lính của chúng ta đang ngủ say trong lòng đất của chúng. Nếu nhu cầu nảy sinh, chúng ta có thể biến §HThực Vật Xâm Lấn Ngoại Lai§! thành quân đội, để bảo vệ những gì thuộc về chúng ta và bóp nghẹt những gì chúng tự nhận là của riêng mình. Chúng ta chỉ cần nhắm chùm năng lượng vào hành tinh mong muốn để bắt đầu cuộc xâm lăng."
+ origin.7600.name: "Gieo Gì Gặt Nấy"
+ origin.7600.desc: "Kẻ thù tưởng chúng ta sẽ khuất phục trước sức mạnh của chúng, như lau sậy rạp mình trước gió. Chúng quên mất rằng cây cỏ cũng có gai.\n\nBinh sĩ của chúng ta đang ngủ yên ngay dưới lòng đất địch. Khi cần thiết, chúng ta có thể biến §HThực Vật Ngoại Lai Xâm Lấn§! thành các đạo quân, để bảo vệ những gì thuộc về chúng ta và bóp nghẹt thứ kẻ địch tự nhận là của riêng. Chỉ cần hướng một tia năng lượng vào hành tinh mục tiêu để phát động cuộc xâm lược."
 
- origin.7710.name: "Gieo Nhân Nào Gặt Quả Nấy"
- origin.7710.desc: "§HThực Vật Xâm Lấn Ngoại Lai§! trên §H[from.GetName]§! đột nhiên mọc ra các chi, biến thành một đội quân. Hành tinh đang bị tấn công!"
+ origin.7710.name: "Gieo Gì Gặt Nấy"
+ origin.7710.desc: "§HThực Vật Ngoại Lai Xâm Lấn§! trên §H[from.GetName]§! bất ngờ mọc ra các chi, hóa thành một đạo quân. Hành tinh đang bị tấn công!"
 
  MESSAGE_FRUITFUL_WEED_ARMY_TITLE: "Quân Đội Đã Nảy Mầm"
  MESSAGE_FRUITFUL_WEED_ARMY: "Hạt giống trên $PLANET|Y$ đã phát triển thành một đội quân."
 
- opinion_nice_forests: "Những Người Làm Vườn Hữu Ích"
- opinion_cut_our_forests: "Chặt Phá Vườn Của Chúng Ta"
+ opinion_nice_forests: "Người Làm Vườn Hữu Ích"
+ opinion_cut_our_forests: "Chặt Phá Khu Vườn Của Chúng Ta"
 
- opinion_voted_to_kill_tiyanki: "Đã Bỏ Phiếu Hại Sinh Vật Vũ Trụ"
- opinion_voted_to_help_tiyanki: "Đã Bỏ Phiếu Bảo Vệ Sinh Vật Vũ Trụ"
+ opinion_voted_to_kill_tiyanki: "Bỏ Phiếu Gây Hại Sinh Vật Không Gian"
+ opinion_voted_to_help_tiyanki: "Bỏ Phiếu Bảo Vệ Sinh Vật Không Gian"
 
  fruitful_partnership_chain_title: "Phát Tán Hạt Giống"
- fruitful_partnership_chain_desc: "Sinh vật vũ trụ sẽ mang theo §YVỏ Hạt§! của chúng ta đến những vùng đất xa xôi. Với một cái chạm của ánh sáng tinh tú, hạt giống của chúng ta có thể nở rộ thành một thuộc địa mới."
+ fruitful_partnership_chain_desc: "Sinh vật không gian sẽ mang §YNang Hạt§! của chúng ta đến những miền đất xa xôi. Chỉ cần một tia ánh sao, hạt giống ấy có thể nở rộ thành một thuộc địa mới."
 
  fruitful_partnership_war_chain_title: "Hạt Giống Chiến Tranh"
- fruitful_partnership_war_chain_desc: "Trong thời chiến, các §YVỏ Hạt§! của chúng ta có thể nở rộ thành quân đội, sẵn sàng bảo vệ thuộc địa hoặc xâm lược các mục tiêu xa xôi."
+ fruitful_partnership_war_chain_desc: "Trong thời chiến, các §YKén Hạt Giống§! của chúng ta có thể bung nở thành quân đội, sẵn sàng bảo vệ thuộc địa hoặc xâm chiếm các mục tiêu ở xa."
 
- decision_uproot_weed: "Nhổ Cỏ Tận Gốc"
+ decision_uproot_weed: "Nhổ Cỏ Dại"
  decision_uproot_weed_desc: "Loại bỏ $seeded_planet_2_modifier$."
 
  ## Seed Bombing
- bombardment_seed_bombing: "Ném Bom Hạt Giống"
- bombardment_seed_bombing_desc: "$bombardment_seed_bombing$ rải thảm hành tinh bằng những quả cầu hạt giống siêu thụ phấn, gây ra sự phát triển bùng nổ.\n- §EKhông§! gây sát thương lên §YQuân Đội§!\n- Sát thương §HNặng§! lên §YHành Tinh§!\n- §EKhông§! gây sát thương lên §YDân Số§!\n- Sẽ bắn phá các hành tinh không được phòng thủ\n- Tạo ra chướng ngại vật trên hành tinh"
+ bombardment_seed_bombing: "Oanh Tạc Hạt Giống"
+ bombardment_seed_bombing_desc: "$bombardment_seed_bombing$ phủ kín hành tinh bằng những viên hạt giống siêu dưỡng chất, gây ra sự sinh trưởng bùng nổ.\n- §EKhông§! gây sát thương cho §YĐạo Quân§!\n- Gây sát thương §HNặng§! cho §YHành Tinh§!\n- §EKhông§! gây sát thương cho §YDân Số§!\n- Sẽ oanh tạc các hành tinh không có phòng thủ\n- Tạo ra chướng ngại vật trên hành tinh"
 
- d_seed_bombing_plantoid_blocker: "£blocker£ Rừng Cây Tăng Trưởng Bùng Nổ"
- d_seed_bombing_plantoid_blocker_desc: "Khu vực này của hành tinh đã bị xâm nhiễm bởi một khu rừng thực vật ngoài hành tinh không ngừng sinh sôi."
+ d_seed_bombing_plantoid_blocker: "£blocker£ Rừng Cây Sinh Sôi Bùng Phát"
+ d_seed_bombing_plantoid_blocker_desc: "Một khu rừng thực vật ngoài hành tinh không ngừng sinh sôi đã xâm chiếm khu vực này trên hành tinh."
 
- d_seed_bombing_fungoid_blocker: "£blocker£ Nấm Tăng Trưởng Bùng Nổ"
- d_seed_bombing_fungoid_blocker_desc: "Khu vực này của hành tinh đã bị xâm nhiễm bởi một quần thể nấm ngoài hành tinh không ngừng sinh sôi."
+ d_seed_bombing_fungoid_blocker: "£blocker£ Hệ Nấm Sinh Sôi Bùng Phát"
+ d_seed_bombing_fungoid_blocker_desc: "Một khu rừng nấm ngoài hành tinh không ngừng sinh sôi đã xâm chiếm khu vực này trên hành tinh."
 
  d_seed_bombing_blocker_custom_tooltip: "$d_decrepit_dwellings_custom_tooltip$\n"
 
- origin.7201.name: "Tăng Trưởng Bùng Nổ"
- origin.7201.desc: "Thuộc địa của chúng ta trên §H[this.GetName]§! đang bị bắn phá bằng những quả cầu hạt giống siêu thụ phấn. Những khu rừng mới đang mọc lên khắp nơi, làm nứt sàn nhà, hủy hoại công trình và phủ kín [this.GetPlanetMoon] bằng thực vật ngoài hành tinh phát triển chóng mặt."
- MESSAGE_FRUITFUL_SEED_BOMBING_TITLE: "Ném Bom Hạt Giống"
- MESSAGE_FRUITFUL_SEED_BOMBING: "Ném bom hạt giống đã tạo ra một chướng ngại vật mới trên $PLANET|Y$."
+ origin.7201.name: "Sinh Trưởng Bùng Nổ"
+ origin.7201.desc: "Thuộc địa của chúng ta trên §H[this.GetName]§! đang bị oanh tạc bằng những quả cầu hạt giống siêu dưỡng chất. Rừng cây mới mọc lên khắp nơi, làm nứt toác mặt sàn, phá hủy công trình và phủ kín cả [this.GetPlanetMoon] trong lớp thực vật ngoại lai sinh trưởng cực nhanh."
+ MESSAGE_FRUITFUL_SEED_BOMBING_TITLE: "Oanh Tạc Hạt Giống"
+ MESSAGE_FRUITFUL_SEED_BOMBING: "Đợt oanh tạc hạt giống đã tạo ra một chướng ngại mới trên $PLANET|Y$."
 
  ## Critters interactions
 
  # Amoebas
- story.101.desc.fruitful: "Nếu được thuần hóa, chúng có thể trở thành những kẻ mang Vỏ Hạt lý tưởng cho chúng ta."
- story.107.fruitful.desc: "Dù phần lớn chúng là loài ăn thịt, nhưng những quả mọng nhiều thịt mà các nhà nghiên cứu của chúng ta phát triển đã thu hút được khẩu vị của chúng."
- story.107.a.fruitful.tooltip: "§H$sm_feeder$§! của chúng ta hiện có thể thu hút các hạm đội §HAmip Không Gian§!."
+ story.101.desc.fruitful: "Nếu xoa dịu được, chúng có thể trở thành tác nhân phát tán lý tưởng cho Kén Hạt Giống của chúng ta."
+ story.107.fruitful.desc: "Dù chủ yếu ăn thịt, những loại quả phình tròn, đậm vị thịt do các nhà nghiên cứu của chúng ta phát triển lại rất hợp khẩu vị của chúng."
+ story.107.a.fruitful.tooltip: "Các §H$sm_feeder$§! của chúng ta giờ đã có thể thu hút hạm đội §HAmip Không Gian§!."
 
  # Crystals
- story.201.desc.fruitful: "Chúng ta không chắc liệu những sinh vật này có khả năng ăn uống hay không, nhưng nếu có, chúng có thể trở thành vật mang hữu ích cho hạt giống của chúng ta. Thuần hóa chúng sẽ cho phép chúng ta nghiên cứu sâu hơn."
- story.207.fruitful.desc: "Phát triển một loại quả hợp khẩu vị cho những sinh vật này quả là một thách thức. Chúng ta không chắc liệu chúng đang ăn những quả dạng táo thủy tinh mà chúng ta tạo ra, hay chúng chỉ thích mang chúng theo bên mình vì bị quyến rũ bởi bề mặt bóng loáng của chúng. Dù sao thì điều đó cũng đủ đáp ứng nhu cầu của chúng ta."
- story.207.a.fruitful.tooltip: "§H$sm_feeder$§! của chúng ta hiện có thể thu hút các hạm đội §HThực Thể Tinh Thể§!."
+ story.201.desc.fruitful: "Chúng ta chưa rõ những sinh vật này có khả năng ăn uống hay không, nhưng nếu có, chúng có thể trở thành tác nhân phát tán hữu ích cho hạt giống của chúng ta. Xoa dịu chúng sẽ giúp chúng ta tiến hành nghiên cứu sâu hơn."
+ story.207.fruitful.desc: "Phát triển một loại quả hợp khẩu vị những sinh vật này thực sự là một thử thách. Chúng ta không chắc liệu chúng có ăn những trái quả dạng táo như thủy tinh mình tạo ra, hay chỉ thích tha chúng đi khắp nơi vì mê mẩn bề mặt bóng loáng ấy. Chừng đó là đủ cho nhu cầu của chúng ta."
+ story.207.a.fruitful.tooltip: "Các §H$sm_feeder$§! của chúng ta giờ đã có thể thu hút hạm đội §HThực Thể Pha Lê§!."
 
  # Study the Tyanki and get their tech
  origin.7000.name: "$story.501.name$"
- origin.7000.desc.common: "và chúng ta đã hiểu được nhiều điều về những sinh vật hiền lành này.\n\nCó khả năng tiếp cận một chiều không gian thấp hơn của hạ không gian, các sinh vật vũ trụ này lang thang từ hệ sao này sang hệ sao khác một cách hết sức dễ dàng. Chúng gặm các loại khí phổ biến ở các tầng trên của nhiều hành tinh khí khổng lồ, nhưng đã tỏ ra ưa thích trái cây của chúng ta. Chúng hiếm khi, thậm chí không bao giờ tấn công, ngay cả khi bị khiêu khích.\n\nKẻ chuyên chở hoàn hảo cho hạt giống của chúng ta: điềm tĩnh, vô hại, thậm chí gần như tẻ nhạt. Liệu chúng có ẩn giấu bí mật nào không?"
- origin.7000.desc.default: "§YTiyanki§! là chủng loài ngoài hành tinh đầu tiên chúng ta chạm trán, $origin.7000.desc.common$"
- origin.7000.desc.beastmasters: "§YTiyanki§! là một chủng loài ngoài hành tinh mới mà chúng ta chạm trán, $origin.7000.desc.common$"
- origin.7000.a: "Dành thêm thời gian để nghiên cứu chúng."
+ origin.7000.desc.common: "và chúng ta đã tìm hiểu được rất nhiều về những sinh vật hiền lành này.\n\nNhờ khả năng đi vào một chiều bậc thấp nào đó của hạ không gian, những dạng sống vũ trụ này lang thang qua lại giữa các hệ sao dễ dàng đến kinh ngạc. Chúng kiếm ăn từ các loại khí phổ biến ở tầng trên của nhiều hành tinh khí khổng lồ, nhưng lại tỏ ra thích những loại quả của chúng ta. Chúng hầu như không bao giờ tấn công, kể cả khi bị khiêu khích.\n\nTác nhân phát tán hoàn hảo cho hạt giống của chúng ta: điềm tĩnh, vô hại, gần như nhàm chán. Liệu chúng có ẩn giấu bí mật nào không?"
+ origin.7000.desc.default: "§YTiyanki§! là chủng loài ngoài hành tinh đầu tiên chúng ta bắt gặp, $origin.7000.desc.common$"
+ origin.7000.desc.beastmasters: "§YTiyanki§! là một chủng loài ngoài hành tinh mới mà chúng ta bắt gặp, $origin.7000.desc.common$"
+ origin.7000.a: "Dành thêm thời gian nghiên cứu chúng."
  origin.7000.b: "Chúng ta có những ưu tiên khác."
 
- TIYANKIS_PROJECT: "Quan Sát Tiyanki"
- TIYANKIS_PROJECT_DESC: "Dành một phần nhân sự trạm không gian để nghiên cứu loài Tiyanki có thể mang lại cho chúng ta những hiểu biết sâu sắc hơn về đời sống của những sinh vật nơi hư không thanh bình và bí ẩn này."
+ TIYANKIS_PROJECT: "Quan Sát Cá Voi Không Gian Tiyanki"
+ TIYANKIS_PROJECT_DESC: "Phân công một số nhân sự trạm không gian chuyên tâm nghiên cứu loài Tiyanki có thể giúp chúng ta hiểu sâu hơn về đời sống của những sinh vật hiền hòa, bí ẩn sống trong khoảng không này."
 
  origin.7005.name: "$story.501.name$"
- origin.7005.desc: "Bằng cách nghiên cứu tập tính kiếm ăn của những người bạn nơi hư không, các nhà khoa học của chúng ta đã tạo ra một bước đột phá khoa học. $tech_space_whale_weapon_1_desc$. Công nghệ này chắc chắn sẽ rất hữu ích."
+ origin.7005.desc: "Nhờ nghiên cứu tập tính kiếm ăn của những người bạn sống ngoài khoảng không, các nhà khoa học của chúng ta đã đạt được một bước đột phá khoa học. $tech_space_whale_weapon_1_desc$. Công nghệ này chắc chắn sẽ rất hữu ích."
 
  ### Civics
 
- civic_idyllic_bloom:0 "Hoa Nở Điền Viên"
- civic_idyllic_bloom_desc:0 "Xã hội này từ lâu đã cống hiến hết mình cho việc chăm sóc và cải thiện môi trường, phấn đấu tạo ra một thiên đường thực sự cho cư dân của mình."
- civic_hive_idyllic_bloom:0 "Lý Tưởng Nấm Rễ"
- civic_hive_idyllic_bloom_desc:0 "Ý Thức Bầy Đàn này chăm sóc môi trường, kiến tạo một thiên đường để mưu cầu sự hoàn mỹ hiệp đồng."
+ civic_idyllic_bloom:0 "Nở Rộ Điền Viên"
+ civic_idyllic_bloom_desc:0 "Xã hội này từ lâu đã dành trọn tâm huyết cho việc chăm sóc và cải thiện môi trường, nỗ lực kiến tạo một thiên đường thực thụ cho cư dân của mình."
+ civic_hive_idyllic_bloom:0 "Lý Tưởng Cộng Sinh Nấm Rễ"
+ civic_hive_idyllic_bloom_desc:0 "Ý Thức Bầy Đàn chăm lo cho môi trường, xây dựng một thiên đường để theo đuổi sự hoàn hảo cộng hưởng."
  civic_wilderness_idyllic_bloom: "$civic_hive_idyllic_bloom$"
- civic_wilderness_idyllic_bloom_desc: "Cõi Hoang Dã này khao khát một trạng thái hoàn mỹ hiệp đồng thực sự, và do đó trao quyền cho các loài cộng sinh thực vật và nấm để biến đổi thế giới xung quanh."
- civic_tooltip_idyllic_bloom_effects:2 "Có thể xây dựng £building£ §Y$building_gaiaseeders$§! trên các thế giới lý tưởng với chủng tộc khởi đầu của bạn và chư hầu.\n$building_gaiaseeders_all_desc$\nKhi bạn mở khóa các công nghệ £society£ §YCải Tạo Hành Tinh§! nâng cao, £building£ §Y$building_gaiaseeders$§! có thể được xây dựng trên các loại hành tinh bổ sung."
+ civic_wilderness_idyllic_bloom_desc: "Sinh Quyển Hoang Dã này khao khát trạng thái cộng hưởng hoàn mỹ thực thụ, nên trao sức mạnh cho các loài cộng sinh thực vật và nấm của mình để biến đổi thế giới xung quanh."
+ civic_tooltip_idyllic_bloom_effects:2 "Có thể xây £building£ §Y$building_gaiaseeders$§! trên các hành tinh của bạn và nước chư hầu có điều kiện lý tưởng cho chủng loài khởi đầu.\n$building_gaiaseeders_all_desc$\nKhi mở khóa các công nghệ £society£ §YCải Tạo Hành Tinh§! tiên tiến hơn, bạn có thể xây £building£ §Y$building_gaiaseeders$§! trên thêm nhiều loại hành tinh khác."
 
  disables_idyllic_bloom:0 "§RChọn Đặc Quyền Thăng Hoa này sẽ vô hiệu hóa Quốc Sách $civic_idyllic_bloom$.§!"
 
  civic_tooltip_not_idyllic_bloom: "KHÔNG có Quốc Sách ['concept_idyllic_bloom_civics']"
- concept_idyllic_bloom_civics: "Hoa Nở Điền Viên"
- concept_idyllic_bloom_civics_desc: "Quốc Sách $concept_idyllic_bloom_civics$ bao gồm: \n- ['civic:civic_idyllic_bloom']$NEW_LINE$- ['civic:civic_hive_idyllic_bloom']"
+ concept_idyllic_bloom_civics: "Nở Rộ Điền Viên"
+ concept_idyllic_bloom_civics_desc: "Các Quốc Sách $concept_idyllic_bloom_civics$ bao gồm: \n- ['civic:civic_idyllic_bloom']$NEW_LINE$- ['civic:civic_hive_idyllic_bloom']"
 
- gaia_seeder_bloomed_pops_effect: "Sau khi hoàn thành việc biến đổi [This.GetName] thành một $pc_gaia$, Máy Gieo Hạt Gaia giờ đây sẽ biến đổi dân số của chúng ta để giúp họ thích nghi tốt hơn với thế giới này.\n\nTăng hiệu ứng của các Đặc Tính §Y$trait_plantoid_bloomed$§! và §Y$trait_plantoid_budding$§! thêm §G+50%§!."
- gaia_seeder_bloom_timer_tooltip: "\nĐợt Nở Hoa tiếp theo trên §Y[This.GetName]§! sẽ diễn ra vào ngày §Y[Carrier.gaia_seeder_bloom_timer]§!."
- MESSAGE_POPS_IDYLLIC_BLOOMED_TITLE: "Dân Số Nở Rộ"
- MESSAGE_POPS_IDYLLIC_BLOOMED: "Máy Gieo Hạt Gaia của chúng ta trên $PLANET|Y$ đã giải phóng một Đợt Nở Hoa khác, cải thiện các £pop£ Dân Số của chúng ta."
+ gaia_seeder_bloomed_pops_effect: "Sau khi hoàn tất biến đổi [This.GetName] thành một $pc_gaia$, Trạm Gieo Mầm Gaia giờ sẽ cải biến cư dân của chúng ta để thích nghi tốt hơn với hành tinh này.\n\nTăng hiệu lực của Đặc Tính §Y$trait_plantoid_bloomed$§! và §Y$trait_plantoid_budding$§! thêm §G+50%§!."
+ gaia_seeder_bloom_timer_tooltip: "\nĐợt Nở Rộ tiếp theo trên §Y[This.GetName]§! sẽ diễn ra vào ngày §Y[Carrier.gaia_seeder_bloom_timer]§!."
+ MESSAGE_POPS_IDYLLIC_BLOOMED_TITLE: "Đơn Vị Dân Cư Đã Nở Rộ"
+ MESSAGE_POPS_IDYLLIC_BLOOMED: "Trạm Gieo Mầm Gaia của chúng ta trên $PLANET|Y$ đã phát tán thêm một Đợt Nở Rộ, cải thiện các £pop£ Đơn Vị Dân Cư."
 
- gaiaseeders_tomb_world:0 "$TRIGGER_FAIL$Yêu cầu £society£ §Y$tech_climate_restoration$§! để xây dựng trên §YThế Giới Mộ Địa§!."
- gaiaseeders_same_climate_start:0 "$TRIGGER_FAIL$Yêu cầu £society£ §Y$tech_terrestrial_sculpting$§! để xây dựng trên"
- gaiaseeders_different_climate_start:0 "$TRIGGER_FAIL$Yêu cầu £society£ §Y$tech_ecological_adaptation$§! để xây dựng trên"
+ gaiaseeders_tomb_world:0 "$TRIGGER_FAIL$Cần £society£ §Y$tech_climate_restoration$§! để xây trên §YThế Giới Mộ Địa§!."
+ gaiaseeders_same_climate_start:0 "$TRIGGER_FAIL$Cần £society£ §Y$tech_terrestrial_sculpting$§! để xây trên"
+ gaiaseeders_different_climate_start:0 "$TRIGGER_FAIL$Cần £society£ §Y$tech_ecological_adaptation$§! để xây trên"
  gaiaseeders_wet:0 "§YẨm Ướt§!"
  gaiaseeders_dry:0 "§YKhô Hạn§!"
  gaiaseeders_cold:0 "§YLạnh Giá§!"
@@ -202,134 +202,134 @@
  gaiaseeders_same_climate_dry:0 "$gaiaseeders_same_climate_start$ §YHành Tinh§! $gaiaseeders_dry$."
  gaiaseeders_same_climate_cold:0 "$gaiaseeders_same_climate_start$ §YHành Tinh§! $gaiaseeders_cold$."
  gaiaseeders_different_climate_wet:0 "$gaiaseeders_different_climate_start$ §YHành Tinh§! $gaiaseeders_dry$ hoặc $gaiaseeders_cold$."
- gaiaseeders_different_climate_dry:0 "$gaiaseeders_different_climate_start$ $gaiaseeders_same_climate_wet$ hoặc §YHành Tinh§! $gaiaseeders_cold$."
- gaiaseeders_different_climate_cold:0 "$gaiaseeders_different_climate_start$ $gaiaseeders_same_climate_wet$ hoặc $gaiaseeders_same_climate_dry$ §YHành Tinh§!."
+ gaiaseeders_different_climate_dry:0 "$gaiaseeders_different_climate_start$ §YHành Tinh§! $gaiaseeders_same_climate_wet$ hoặc $gaiaseeders_cold$."
+ gaiaseeders_different_climate_cold:0 "$gaiaseeders_different_climate_start$ §YHành Tinh§! $gaiaseeders_same_climate_wet$ hoặc $gaiaseeders_same_climate_dry$."
  gaiaseeders_special_habitability_preference:0 "$gaiaseeders_different_climate_start$ §YHành Tinh§! $gaiaseeders_wet$, $gaiaseeders_dry$ hoặc $gaiaseeders_cold$."
 
- building_gaiaseeders:0 "Máy Gieo Hạt Gaia"
+ building_gaiaseeders:0 "Cơ Sở Gieo Mầm Gaia"
  building_gaiaseeders_1:0 "$building_gaiaseeders$ - Giai Đoạn 1"
  building_gaiaseeders_2:0 "$building_gaiaseeders$ - Giai Đoạn 2"
  building_gaiaseeders_3:0 "$building_gaiaseeders$ - Giai Đoạn 3"
  building_gaiaseeders_4:0 "$building_gaiaseeders$ - Giai Đoạn Cuối"
- building_gaiaseeders_all_desc:0 "Các cơ sở trải khắp hành tinh sẽ từng bước đưa thế giới này tiến gần hơn tới việc trở thành một §YThế Giới Gaia§!, thông qua 4 giai đoạn nâng cấp."
- building_gaiaseeders_1_desc:0 "$building_gaiaseeders_all_desc$\n\nĐây là giai đoạn thúc đẩy tăng trưởng ban đầu."
- building_gaiaseeders_2_desc:0 "$building_gaiaseeders_all_desc$\n\nGiai đoạn này chuyển hướng sang cải thiện khả năng sinh sống."
- building_gaiaseeders_3_desc:0 "$building_gaiaseeders_all_desc$\n\nGiai đoạn này chú trọng đặc biệt vào khả năng sinh sống."
+ building_gaiaseeders_all_desc:0 "Các cơ sở trải khắp hành tinh dần cải tạo nơi đây thành §YThế Giới Gaia§! qua 4 giai đoạn nâng cấp."
+ building_gaiaseeders_1_desc:0 "$building_gaiaseeders_all_desc$\n\nĐây là giai đoạn đầu giúp thúc đẩy tăng trưởng."
+ building_gaiaseeders_2_desc:0 "$building_gaiaseeders_all_desc$\n\nGiai đoạn này chuyển hướng sang cải thiện độ thích nghi."
+ building_gaiaseeders_3_desc:0 "$building_gaiaseeders_all_desc$\n\nGiai đoạn này tập trung mạnh vào độ thích nghi."
  building_gaiaseeders_4_desc:0 "$building_gaiaseeders_all_desc$"
- building_gaiaseeders_4_effect_desc:0 "Cải tạo hành tinh thành một §YThế Giới Gaia§! khi hoàn tất."
+ building_gaiaseeders_4_effect_desc:0 "Cải tạo hành tinh thành §YThế Giới Gaia§! khi hoàn tất."
 
  building_gaiaseeders_pc_gaia: "$building_gaiaseeders_4$"
  building_gaiaseeders_pc_gaia_desc: "$building_gaiaseeders_4_desc$"
 
- plant.100.name:0 "Sự Hoàn Mỹ Điền Viên"
- plant.100.desc:1 "Thông qua công nghệ sinh học vượt trội, những khoản đầu tư đáng kể và nhiều năm lao động miệt mài, dự án Gieo Hạt Gaia trên §Y[Root.GetName]§! đã đơm hoa kết trái.\n\nKể từ ngày này, §Y[Root.GetName]§! phải được coi là một viên ngọc quý thực sự giữa muôn vì tinh tú, để chiêm ngưỡng, hoặc có lẽ là để ghen tị."
- plant.100.a:0 "Hãy để lễ hội ăn mừng bắt đầu!"
+ plant.100.name:0 "Thanh Bình Hoàn Mỹ"
+ plant.100.desc:1 "Nhờ kỹ thuật sinh học vượt trội, nguồn đầu tư đáng kể cùng nhiều năm lao động miệt mài, dự án Gieo Mầm Gaia của chúng ta trên §Y[Root.GetName]§! đã đơm hoa kết trái.\n\nKể từ hôm nay, §Y[Root.GetName]§! xứng đáng được xem là một viên ngọc quý thực thụ giữa các hành tinh — để chiêm ngưỡng, hay có lẽ là để ghen tị."
+ plant.100.a:0 "Hãy bắt đầu lễ ăn mừng!"
  plant.100.b:0 "Chúng ta đã làm rất tốt, giờ là lúc tập trung vào nơi khác."
 
- plant.105.desc:0 "Thông qua công nghệ sinh học vượt trội, những khoản đầu tư đáng kể và nhiều năm lao động miệt mài, dự án Gieo Hạt Gaia trên §Y[From.Planet.GetName]§! đã đơm hoa kết trái.\n\nKể từ ngày này, §Y[From.Planet.GetName]§! phải được coi là một viên ngọc quý thực sự giữa muôn vì tinh tú, để chiêm ngưỡng, hoặc có lẽ là để ghen tị. Chúng ta tin chắc rằng các chư hầu sẽ đánh giá cao nỗ lực của chúng ta."
+ plant.105.desc:0 "Nhờ kỹ thuật sinh học vượt trội, nguồn đầu tư lớn và nhiều năm lao động miệt mài, dự án Gieo Mầm Gaia của chúng ta trên §Y[From.Planet.GetName]§! đã đơm hoa kết trái.\n\nTừ hôm nay, §Y[From.Planet.GetName]§! hẳn phải được xem là một viên ngọc quý thực thụ giữa các hành tinh, đáng để chiêm ngưỡng, hay có lẽ là ghen tị. Chúng ta tin chắc các chư hầu của mình sẽ trân trọng nỗ lực này."
 
- plant.110.desc:0 "Bá Chủ của chúng ta đã hoàn thành dự án kỳ lạ trên §Y[from.from.planet.GetName]§!, biến nó thành một thế giới Gaia. Nhờ có họ, giờ đây chúng ta có thể tận dụng khí hậu điền viên và những không gian rộng lớn của thiên đường này cho mục đích hữu ích."
- plant.110.desc.hydrocentric:0 "Bá Chủ của chúng ta đã hoàn thành dự án kỳ lạ trên §Y[from.from.planet.GetName]§!. Hành tinh này đã bị hủy hoại! Họ đã phủ lấp các đại dương bằng những đồng bằng và đồi trập trùng. Bầu khí quyển từng ẩm ướt nay trở nên cằn cỗi và khô khốc. Tệ hơn nữa, khi chúng ta bày tỏ mối lo ngại, họ đã gạt phắt đi! Những kẻ Bá Chủ nói rằng họ đã làm cho thế giới của chúng ta \"xinh đẹp hơn\"."
+ plant.110.desc:0 "Đế Chế Bá Chủ của chúng ta đã hoàn thành dự án kỳ lạ trên §Y[from.from.planet.GetName]§!, biến hành tinh này thành một Thế Giới Gaia. Nhờ họ, giờ đây chúng ta có thể tận dụng tốt khí hậu tuyệt vời và không gian rộng mở của chốn thiên đường này."
+ plant.110.desc.hydrocentric:0 "Đế Chế Bá Chủ của chúng ta đã hoàn thành dự án kỳ lạ trên §Y[from.from.planet.GetName]§!. Hành tinh này bị hủy hoại rồi! Họ phủ kín đại dương bằng đồng bằng và những triền đồi nhấp nhô. Bầu khí quyển vốn ẩm ướt nay trở nên khô khốc và cằn cỗi. Tệ hơn nữa, khi chúng ta bày tỏ lo ngại, họ thẳng thừng bác bỏ ngay! Đế Chế Bá Chủ còn bảo họ đã làm thế giới của chúng ta \"đẹp hơn\"."
 
- plant.110.a:0 "Sao họ dám làm thế chứ!"
- plant.110.b:0 "Thật chu đáo làm sao!"
- plant.110.c:0 "Thật là một quyết định kỳ quặc."
+ plant.110.a:0 "Sao họ dám!"
+ plant.110.b:0 "Thật là chu đáo!"
+ plant.110.c:0 "Một quyết định thật thú vị."
 
- celebrate_idyllic_bloom:0 "Ăn Mừng Biến Đổi Điền Viên"
- celebrate_idyllic_bloom_desc:0 "Một lễ ăn mừng quy mô toàn hành tinh đang diễn ra sau sự kiện biến đổi thành công thế giới này thành một thiên đường điền viên."
- terraformed_our_ocean_world:0 "Đã Cải Tạo Thế Giới Đại Dương Của Chúng Ta"
- terraformed_our_ocean_world_desc:0 "Bá Chủ của chúng ta đã cải tạo hành tinh một thế giới đại dương tuyệt đẹp thành một thế giới Gaia tồi tệ. Quả là một gu thẩm mỹ kinh khủng."
+ celebrate_idyllic_bloom:0 "Ăn Mừng Cuộc Chuyển Hóa Tuyệt Mỹ"
+ celebrate_idyllic_bloom_desc:0 "Lễ hội ăn mừng trên toàn hành tinh đang diễn ra sau khi hoàn tất việc cải tạo thế giới này thành một thiên đường thanh bình."
+ terraformed_our_ocean_world:0 "Đã Cải Tạo Hành Tinh Đại Dương"
+ terraformed_our_ocean_world_desc:0 "Đế Chế Bá Chủ của chúng ta đã cải tạo một hành tinh đại dương tuyệt đẹp thành thứ thế giới Gaia gớm ghiếc. Gu thẩm mỹ thật tệ hại."
 
  thankful_for_gaia:0 "Biết Ơn Vì Thế Giới Gaia"
- thankful_for_gaia_desc:0 "Bá Chủ của chúng ta gần đây đã cải tạo hành tinh một trong những hành tinh của chúng ta thành thế giới Gaia. Họ thật tốt bụng làm sao!"
+ thankful_for_gaia_desc:0 "Đế Chế Bá Chủ mới đây đã cải tạo một hành tinh của chúng ta thành thế giới Gaia. Họ thật tử tế!"
 
 ### Traits by Byron Aytoun
 
- trait_plantoid_phototrophic:0 "Quang Hợp"
- trait_plantoid_phototrophic_desc:0 "§LChủng tộc này được duy trì sự sống bằng sự kết hợp giữa thức ăn và ánh sáng mặt trời.§!\n"
- TRAIT_PLANTOID_PHOTOTROPHIC_EFFECT:0 "Thay thế §Y50%§! Chi Phí Duy Trì $food_with_icon$ (hoặc tương đương) bằng Chi Phí Duy Trì $energy_with_icon$"
+ trait_plantoid_phototrophic:0 "Quang Dưỡng"
+ trait_plantoid_phototrophic_desc:0 "§LLoài này duy trì sự sống nhờ kết hợp cả thức ăn lẫn ánh sáng mặt trời.§!\n"
+ TRAIT_PLANTOID_PHOTOTROPHIC_EFFECT:0 "Thay thế §Y50%§! chi phí duy trì $food_with_icon$ (hoặc tương đương) bằng chi phí duy trì $energy_with_icon$"
 
- trait_plantoid_radiotrophic:0 "Hấp Thụ Bức Xạ"
- trait_plantoid_radiotrophic_desc:0 "§LChủng tộc này được duy trì sự sống bằng sự kết hợp giữa thức ăn và bức xạ năng lượng thấp, nhờ đó có thể sinh sôi nảy nở trên những thế giới khắc nghiệt nhất.§!"
- TRAIT_PLANTOID_RADIOTROPHIC_EFFECT:1 "$TRAIT_PLANTOID_PHOTOTROPHIC_EFFECT$\n$t$- Chi Phí Duy Trì £energy£ §YNăng Lượng§! này được xóa bỏ đối với Dân Số sinh sống trên §YThế Giới Mộ Địa§!.\n$t$- Tốc Độ Tăng Trưởng Dân Số trên §YThế Giới Mộ Địa§! §G+10%§!\n$t$- Khả Năng Thích Nghi Thế Giới Mộ Địa: §G+10%§!"
+ trait_plantoid_radiotrophic:0 "Xạ Dưỡng"
+ trait_plantoid_radiotrophic_desc:0 "§LChủng loài này duy trì sự sống nhờ kết hợp cả thực phẩm lẫn bức xạ năng lượng thấp, nên có thể phát triển mạnh trên những thế giới khắc nghiệt nhất.§!"
+ TRAIT_PLANTOID_RADIOTROPHIC_EFFECT:1 "$TRAIT_PLANTOID_PHOTOTROPHIC_EFFECT$\n$t$- Phí Duy Trì £energy£ §YNăng Lượng§! này được miễn cho Đơn Vị Dân Cư sống trên §YThế Giới Mộ Địa§!.\n$t$- Tốc Độ Tăng Trưởng Đơn Vị Dân Cư trên §YThế Giới Mộ Địa§! §G+10%§!\n$t$- Độ Thích Nghi Thế Giới Mộ Địa: §G+10%§!"
  trait_harvested_radiotrophic:0 "$trait_plantoid_radiotrophic$"
  trait_harvested_radiotrophic_desc:0 "$trait_plantoid_radiotrophic_desc$"
  trait_lithoid_radiotrophic:0 "$trait_plantoid_radiotrophic$"
  trait_lithoid_radiotrophic_desc:0 "$trait_plantoid_radiotrophic_desc$"
- TRAIT_LITHOID_RADIOTROPHIC_EFFECT:1 "Thay thế §Y50%§! Chi Phí Duy Trì Cơ Bản £minerals£ §YKhoáng Sản§! bằng Chi Phí Duy Trì £energy£ §YNăng Lượng§!.\nChi Phí Duy Trì £energy£ §YNăng Lượng§! này được xóa bỏ đối với Dân Số sinh sống trên §YThế Giới Mộ Địa§!.\nTốc Độ Tăng Trưởng Dân Số trên §YThế Giới Mộ Địa§! §G+10%§!\nKhả Năng Thích Nghi Thế Giới Mộ Địa: §G+10%§!"
+ TRAIT_LITHOID_RADIOTROPHIC_EFFECT:1 "Thay thế §Y50%§! Phí Duy Trì £minerals£ §YKhoáng Sản§! Cơ Bản bằng Phí Duy Trì £energy£ §YNăng Lượng§!.\nPhí Duy Trì £energy£ §YNăng Lượng§! này được miễn cho Đơn Vị Dân Cư sống trên §YThế Giới Mộ Địa§!.\nTốc Độ Tăng Trưởng Đơn Vị Dân Cư trên §YThế Giới Mộ Địa§! §G+10%§!\nĐộ Thích Nghi Thế Giới Mộ Địa: §G+10%§!"
 
- trait_plantoid_budding:0 "Đâm Chồi"
- trait_plantoid_budding_desc:0 "§LChủng tộc này có khả năng sinh sản bằng cách đâm chồi, bên cạnh phương thức thụ phấn hạt hoặc bào tử thông thường.§!"
- trait_plantoid_budding_portrait_override_tt: "Hoặc bất kỳ chủng tộc nào sinh sản thông qua hình thức sinh dưỡng"
- trait_lithoid_budding:0 "Kết Tinh Hóa"
- trait_lithoid_budding_desc:0 "§LVới các khối tinh thể phát triển, chủng tộc này có khả năng tự nhân bản mạng lưới tinh thể của chính mình, bên cạnh các phương thức sinh sản thông thường.§!"
- TRAIT_PLANTOID_BUDDING_EFFECT: "Mỗi $pop_group_unit$ £pop£ §HDân Số§! làm việc với thân phận nô lệ hoặc cao hơn sẽ tạo ra 0.02 £mod_logistic_growth_mult£ §Y$MOD_BONUS_POP_GROWTH$§!.\n\nHiệu ứng này cộng dồn với các nguồn $MOD_BONUS_POP_GROWTH$ khác như £building£ §Y$building_clone_vats$§! hoặc £job_spawning_drone£ §Y$job_spawning_drone_plural$§!."
+ trait_plantoid_budding:0 "Nảy Chồi"
+ trait_plantoid_budding_desc:0 "§LLoài này có thể sinh sản bằng cách nảy chồi, bên cạnh phương thức thụ tinh hạt hoặc bào tử thông thường.§!"
+ trait_plantoid_budding_portrait_override_tt: "Hoặc bất kỳ loài nào sinh sản sinh dưỡng"
+ trait_lithoid_budding:0 "Kết Tinh"
+ trait_lithoid_budding_desc:0 "§LNhờ các cụm tinh thể mọc dày, chủng loài này có thể tạo ra những mạng tinh thể tự nhân bản của chính mình, bên cạnh các phương thức sinh sản thông thường hơn.§!"
+ TRAIT_PLANTOID_BUDDING_EFFECT: "Mỗi $pop_group_unit$ £pop£ §HĐơn Vị Dân Cư§! làm việc từ bậc nô lệ trở lên tạo ra 0.02 £mod_logistic_growth_mult£ §Y$MOD_BONUS_POP_GROWTH$§!.\n\nHiệu ứng này cộng dồn với các nguồn $MOD_BONUS_POP_GROWTH$ khác như £building£ §Y$building_clone_vats$§! hoặc £job_spawning_drone£ §Y$job_spawning_drone_plural$§!."
  TRAIT_LITHOID_BUDDING_EFFECT:0 "$TRAIT_PLANTOID_BUDDING_EFFECT$"
 
  trait_advanced_phototrophic:0 "$trait_plantoid_phototrophic$"
- trait_advanced_phototrophic_desc:0 "§LThông qua kỹ thuật di truyền tiên tiến, chủng tộc này giờ đây được duy trì sự sống một phần bằng ánh sáng mặt trời.§!"
- TRAIT_ADVANCED_PHOTOTROPHIC_EFFECT:0 "Thay thế §Y50%§! Chi Phí Duy Trì Cơ Bản £food£ §YLương Thực§! hoặc £minerals£ §YKhoáng Sản§! bằng Chi Phí Duy Trì £energy£ §YNăng Lượng§!."
+ trait_advanced_phototrophic_desc:0 "§LNhờ kỹ thuật di truyền tiên tiến, loài này giờ đây duy trì một phần sự sống bằng ánh sáng mặt trời.§!"
+ TRAIT_ADVANCED_PHOTOTROPHIC_EFFECT:0 "Thay thế §Y50%§! phí duy trì £food£ §YThực Phẩm§! hoặc £minerals£ §YKhoáng Sản§! cơ bản bằng phí duy trì £energy£ §YNăng Lượng§!."
 
  trait_advanced_radiotrophic:0 "$trait_plantoid_radiotrophic$"
- trait_advanced_radiotrophic_desc:0 "§LThông qua kỹ thuật di truyền tiên tiến, chủng tộc này giờ đây được duy trì sự sống một phần bằng bức xạ năng lượng thấp, và nhờ đó có thể sinh sôi trên những thế giới khắc nghiệt nhất.§!"
- TRAIT_ADVANCED_RADIOTROPHIC_EFFECT:0 "$TRAIT_PLANTOID_PHOTOTROPHIC_EFFECT$\nChi Phí Duy Trì £energy£ §YNăng Lượng§! này được xóa bỏ đối với Dân Số sinh sống trên §YThế Giới Mộ Địa§!."
+ trait_advanced_radiotrophic_desc:0 "§LNhờ kỹ thuật di truyền tiên tiến, chủng loài này giờ duy trì một phần sự sống bằng bức xạ năng lượng thấp, nên có thể phát triển mạnh trên những thế giới khắc nghiệt nhất.§!"
+ TRAIT_ADVANCED_RADIOTROPHIC_EFFECT:0 "$TRAIT_PLANTOID_PHOTOTROPHIC_EFFECT$\nPhí duy trì £energy£ §YNăng Lượng§! này được miễn cho dân cư sống trên §YHành Tinh Hoang Tàn§!."
 
  trait_advanced_budding:0 "$trait_plantoid_budding$"
- trait_advanced_budding_desc:0 "§LNhững thay đổi trong chuỗi DNA cho phép chủng tộc này sinh sản bằng cách đâm chồi, bên cạnh các phương pháp thông thường.§!"
+ trait_advanced_budding_desc:0 "§LBiến đổi trong trình tự DNA cho phép loài này sinh sản bằng cách nảy chồi, bên cạnh các phương thức thông thường hơn.§!"
 
  trait_plantoid_bloomed: "Nở Rộ"
- trait_plantoid_bloomed_desc: "Chủng tộc này đã tiếp xúc với các hiệu ứng biến đổi của Máy Gieo Hạt Gaia, khiến họ mọc ra những bông hoa địa y cộng sinh hỗ trợ lẫn nhau khi sinh sống trên Thế Giới Gaia."
- plantoid_bloomed_trait_tooltip: "Hiệu ứng trên Thế Giới Gaia:$TABBED_NEW_LINE$$MOD_POP_BONUS_WORKFORCE_MULT$: §G+10%§!$TABBED_NEW_LINE$$MOD_LOGISTIC_GROWTH_MULT$: §G+10%§!\n$t$$MOD_POP_AMENITIES_USAGE_MULT$: §G-10%§!$TABBED_NEW_LINE$$MOD_POP_HOUSING_USAGE_MULT$: §G-10%§!\n\nNhững hiệu ứng này được gia tăng bởi một £building£ $building_gaiaseeders_4$."
+ trait_plantoid_bloomed_desc: "Chủng loài này đã tiếp xúc với tác động biến đổi của Trạm Gieo Mầm Gaia, khiến chúng nảy nở những khóm địa y cộng sinh khi sống trên các Thế Giới Gaia."
+ plantoid_bloomed_trait_tooltip: "Hiệu ứng trên Hành Tinh Gaia:$TABBED_NEW_LINE$$MOD_POP_BONUS_WORKFORCE_MULT$: §G+10%§!$TABBED_NEW_LINE$$MOD_LOGISTIC_GROWTH_MULT$: §G+10%§!\n$t$$MOD_POP_AMENITIES_USAGE_MULT$: §G-10%§!$TABBED_NEW_LINE$$MOD_POP_HOUSING_USAGE_MULT$: §G-10%§!\n\nCác hiệu ứng này được tăng cường khi có £building£ $building_gaiaseeders_4$."
 ### Catalytic Processing by Byron Aytoun
 
 # Regular
  civic_catalytic_processing:0 "Xử Lý Xúc Tác"
- civic_catalytic_processing_desc:0 "Bằng cách tập trung các nỗ lực công nghiệp vào hóa học xúc tác, nền văn minh này đã mở khóa được chìa khóa sử dụng vật liệu hữu cơ trong việc xây dựng các công trình không gian."
- civic_tooltip_catalytic_processing_effects:0 "$t$- §Y$job_foundry_plural_with_icon$§! được thay thế bằng §Y$job_catalytic_technician_plural_with_icon$§!\n$t$- [foundry.GetIcon] [artisan.GetIcon] §YCông Việc Công Nghiệp§! có Chi Phí Duy Trì $r_minerals$ được thay bằng Chi Phí Duy Trì $r_food$."
+ civic_catalytic_processing_desc:0 "Nhờ tập trung nỗ lực công nghiệp vào hóa học xúc tác, nền văn minh này đã mở ra chìa khóa sử dụng vật liệu hữu cơ để xây dựng các công trình không gian."
+ civic_tooltip_catalytic_processing_effects:0 "$t$- §Y$job_foundry_plural_with_icon$§! được thay bằng §Y$job_catalytic_technician_plural_with_icon$§!\n$t$- [foundry.GetIcon] [artisan.GetIcon] §YViệc Làm Công Nghiệp§! chuyển phí duy trì từ $r_minerals$ sang $r_food$."
 
 # Corporate
  civic_corporate_catalytic_processing:1 "Tái Chế Xúc Tác"
- civic_corporate_catalytic_processing_desc:0 "Siêu Tập Đoàn này tìm cách tối đa hóa lợi nhuận bằng cách tái chế chất hữu cơ dư thừa thành các tài nguyên tiên tiến phù hợp cho các cấu trúc không gian."
- civic_tooltip_catalytic_processing_corporate_effects:0 "$civic_tooltip_catalytic_processing_effects$ $TABBED_NEW_LINE$- Tòa nhà £building£ §Y$building_private_shipyards$§! $megacorp_civic_branch_office_building_effect$"
+ civic_corporate_catalytic_processing_desc:0 "Siêu Tập Đoàn này hướng tới tối đa hóa lợi nhuận bằng cách tái chế vật chất hữu cơ dư thừa thành tài nguyên cao cấp phù hợp cho các công trình không gian."
+ civic_tooltip_catalytic_processing_corporate_effects:0 "$civic_tooltip_catalytic_processing_effects$ $TABBED_NEW_LINE$- £building£ §Y$building_private_shipyards$§! $megacorp_civic_branch_office_building_effect$"
 
 # Hive Mind
  civic_hive_catalytic_processing:1 "Tái Chế Hữu Cơ"
- civic_hive_catalytic_processing_desc:0 "Ý Thức Bầy Đàn tái xử lý các chất hữu cơ dư thừa thành các tài nguyên tiên tiến phù hợp cho các công trình không gian."
- civic_tooltip_hive_catalytic_processing_effects:0 "$t$- [alloy_drone.GetIcon] §Y$job_alloy_drone_plural$§! được thay thế bằng §Y$job_catalytic_drone_plural_with_icon$§!\n$t$- [fabricator.GetIcon] [artisan_drone.GetIcon] §YCông Việc Công Nghiệp§! có Chi Phí Duy Trì $r_minerals$ được thay bằng Chi Phí Duy Trì $r_food$."
+ civic_hive_catalytic_processing_desc:0 "Ý Thức Bầy Đàn tái chế vật chất hữu cơ dư thừa thành tài nguyên cao cấp phù hợp cho các công trình ngoài không gian."
+ civic_tooltip_hive_catalytic_processing_effects:0 "$t$- [alloy_drone.GetIcon] §Y$job_alloy_drone_plural$§! được thay bằng §Y$job_catalytic_drone_plural_with_icon$§!\n$t$- [fabricator.GetIcon] [artisan_drone.GetIcon] §YViệc Làm Công Nghiệp§! chuyển phí duy trì từ $r_minerals$ sang $r_food$."
 
- catalytic_gestalt_additional_effects: "\n[artisan_drone.GetIcon] §Y[artisan_drone.GetNamePlural]§! có Chi Phí Duy Trì $r_minerals$ được thay bằng Chi Phí Duy Trì $r_food$."
+ catalytic_gestalt_additional_effects: "\n[artisan_drone.GetIcon] §Y[artisan_drone.GetNamePlural]§! chuyển phí duy trì từ $r_minerals$ sang $r_food$."
 
 # Machine Intelligence
  civic_machine_catalytic_processing:1 "Cải Tạo Hữu Cơ"
- civic_machine_catalytic_processing_desc:0 "Trí Tuệ Máy Móc tái xử lý các chất hữu cơ dư thừa thành các tài nguyên tiên tiến phù hợp cho các công trình không gian."
- civic_tooltip_machine_catalytic_processing_effects:0 "$t$- [fabricator.GetIcon] §Y$job_fabricator_plural$§! được thay thế bằng §Y$job_catalytic_drone_plural_with_icon$§!\n$t$- [fabricator.GetIcon] [artisan_drone.GetIcon] §YCông Việc Công Nghiệp§! có Chi Phí Duy Trì $r_minerals$ được thay bằng Chi Phí Duy Trì $r_food$."
+ civic_machine_catalytic_processing_desc:0 "Trí Tuệ Máy Móc tái xử lý vật chất hữu cơ dư thừa thành tài nguyên cao cấp phù hợp cho các công trình không gian."
+ civic_tooltip_machine_catalytic_processing_effects:0 "$t$- [fabricator.GetIcon] §Y$job_fabricator_plural$§! được thay bằng §Y$job_catalytic_drone_plural_with_icon$§!\n$t$- [fabricator.GetIcon] [artisan_drone.GetIcon] §YViệc Làm Công Nghiệp§! chuyển phí duy trì từ $r_minerals$ sang $r_food$."
 
  civic_tooltip_not_catalytic: "KHÔNG có Quốc Sách ['concept_catalytic_civics']"
  concept_catalytic_civics: "Xử Lý Xúc Tác"
- concept_catalytic_civics_desc: "Quốc Sách $concept_catalytic_civics$ bao gồm \n- ['civic:civic_catalytic_processing']$NEW_LINE$- ['civic:civic_corporate_catalytic_processing']$NEW_LINE$- ['civic:civic_hive_catalytic_processing']$NEW_LINE$- ['civic:civic_machine_catalytic_processing']"
+ concept_catalytic_civics_desc: "Các Quốc Sách $concept_catalytic_civics$ bao gồm:\n- ['civic:civic_catalytic_processing']$NEW_LINE$- ['civic:civic_corporate_catalytic_processing']$NEW_LINE$- ['civic:civic_hive_catalytic_processing']$NEW_LINE$- ['civic:civic_machine_catalytic_processing']"
 
 # Regular & Corporate
  job_catalytic_technician:0 "Kỹ Thuật Viên Xúc Tác"
  job_catalytic_technician_plural:0 "Kỹ Thuật Viên Xúc Tác"
  job_catalytic_technician_plural_with_icon: "£job_catalytic_technician£ $job_catalytic_technician_plural$"
- job_catalytic_technician_desc:0 "Cần có các công nhân được đào tạo chuyên môn cao để biến vật chất hữu cơ thô thành các hợp kim bền vững cần thiết cho công trình xây dựng tiên tiến."
- job_catalytic_technician_effect_desc:0 "£job_catalytic_technician£ $job_catalytic_technician_plural$ biến £food£ §Y$food$§! thành £alloys£ §Y$alloys$§!"
- mod_job_catalytic_technician_add:0 "Công Việc $job_catalytic_technician$"
- mod_job_catalytic_technician_per_pop:0 "§G+1§! Công Việc $job_catalytic_technician$ trên mỗi $VALUE$ Dân Số"
- mod_job_catalytic_technician_per_pop_short:0 "\n§G+1§! £mod_job_catalytic_technician_add£ trên mỗi $VALUE$ £pop£"
+ job_catalytic_technician_desc:0 "Cần đội ngũ lao động được đào tạo bài bản để chuyển hóa vật chất hữu cơ thô thành hợp kim bền chắc cho các công trình tiên tiến."
+ job_catalytic_technician_effect_desc:0 "£job_catalytic_technician£ $job_catalytic_technician_plural$ chuyển hóa £food£ §Y$food$§! thành £alloys£ §Y$alloys$§!"
+ mod_job_catalytic_technician_add:0 "Việc Làm $job_catalytic_technician$"
+ mod_job_catalytic_technician_per_pop:0 "§G+1§! Công Việc $job_catalytic_technician$ mỗi $VALUE$ Đơn Vị Dân Cư"
+ mod_job_catalytic_technician_per_pop_short:0 "\n§G+1§! £mod_job_catalytic_technician_add£ mỗi $VALUE$ £pop£"
 
 # Gestalt
  catalytic_drone: "$job_catalytic_drone$"
- job_catalytic_drone:0 "Drone Xúc Tác"
- job_catalytic_drone_plural:0 "Drone Xúc Tác"
+ job_catalytic_drone:0 "Cá Thể Xúc Tác"
+ job_catalytic_drone_plural:0 "Cá Thể Xúc Tác"
  job_catalytic_drone_plural_with_icon: "£job_catalytic_drone£ $job_catalytic_drone_plural$"
- job_catalytic_drone_desc:0 "Các hợp chất hữu cơ quý giá được chế biến thành hợp kim bền bỉ phục vụ phát triển hải quân và xây dựng công trình tiên tiến bởi các Drone Xúc Tác chuyên biệt hóa cao."
- job_catalytic_drone_effect_desc:0 "£job_catalytic_drone£ §Y$job_catalytic_drone_plural$§! biến £food£ §Y$food$§! thành £alloys£ §Y$alloys$§!"
+ job_catalytic_drone_desc:0 "Các Đơn Vị Xúc Tác chuyên biệt cao xử lý những hợp chất hữu cơ quý giá thành hợp kim bền chắc, phục vụ phát triển hạm đội và xây dựng công trình tiên tiến."
+ job_catalytic_drone_effect_desc:0 "£job_catalytic_drone£ §Y$job_catalytic_drone_plural$§! chuyển hóa £food£ §Y$food$§! thành £alloys£ §Y$alloys$§!"
  mod_job_catalytic_drone_add:0 "Công Việc $job_catalytic_drone$"
- mod_job_catalytic_drone_per_pop:0 "§G+1§! Công Việc $job_catalytic_drone$ trên mỗi $VALUE$ Dân Số"
- mod_job_catalytic_drone_per_pop_short:0 "\n§G+1§! £mod_job_catalytic_drone_add£ trên mỗi $VALUE$ £pop£"
+ mod_job_catalytic_drone_per_pop:0 "§G+1§! Công Việc $job_catalytic_drone$ mỗi $VALUE$ Đơn Vị Dân Cư"
+ mod_job_catalytic_drone_per_pop_short:0 "\n§G+1§! £mod_job_catalytic_drone_add£ mỗi $VALUE$ £pop£"
 
  ### Invasive Species trait
- trait_invasive: "Chủng Loài Xâm Lấn"
- TRAIT_INVASIVE_EFFECT: "§YChỉ có thể chọn các đặc tính tiêu cực hoặc đặc tính thực vật§!\n\n    - Khả Năng Thích Nghi: §G+5%§! cho mỗi đặc tính tiêu cực được chọn\n    - Tốc Độ Tăng Trưởng Dân Số: §G+5%§! cho mỗi đặc tính tiêu cực được chọn"
- trait_invasive_desc: "Sinh sản nhanh chóng. Khả năng phát tán cực cao. Không có bất kỳ năng lực hữu ích nào."
+ trait_invasive: "Loài Xâm Lấn"
+ TRAIT_INVASIVE_EFFECT: "§YChỉ có thể chọn đặc tính tiêu cực hoặc thực vật§!\n\n    - Độ Thích Nghi: §G+5%§! cho mỗi đặc tính tiêu cực được chọn\n    - Tốc Độ Tăng Trưởng Đơn Vị Dân Cư: §G+5%§! cho mỗi đặc tính tiêu cực được chọn"
+ trait_invasive_desc: "Sinh sản nhanh. Khả năng phát tán cao. Không có năng lực hữu ích nào."

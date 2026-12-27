@@ -3,7 +3,7 @@
  # Strings and special keys
  # for use in game names
  ####################################
- NAME_Absorbed_Species:0 "Đã Hấp Thu [Root.GetSpeciesNamePlural]"
+ NAME_Absorbed_Species:0 "[Root.GetSpeciesNamePlural] Bị Hấp Thụ"
 
  # Common name formats
 
@@ -39,7 +39,7 @@
  # Default adjective word order. Any adjective that doesn't already have '$1$' in it
  # will use this pattern to add a '$1$' before or after the adjective, as appropriate
  # for the language. A space is optional.
- adj_format:0 "adj $1$"
+ adj_format:0 "$1$ adj"
 
  # Patterns for turning nouns into adjectives
  # NOTE: Languages can have more or fewer entries here than English has.
@@ -50,20 +50,20 @@
  # and the remainder of the word it's attributing will replace the '*': e.g. 'Jhabbanid'->'Jhabbanan Confederacy'
  # Patterns can be 2 last letters (adj_NNid), 1 last letter (adj_NNd) or 0 last letters
  # (i.e. default, adj_NN). If you need more, contact dev.
- adj_NNi:0 "* $1$"
- adj_NNr:0 "* $1$"
- adj_NNa:0 "* $1$"
- adj_NNe:0 "* $1$"
- adj_NNus:0 "* $1$"
- adj_NNis:0 "* $1$"
- adj_NNes:0 "* $1$"
- adj_NNss:0 "* $1$"
- adj_NNid:0 "* $1$"
- adj_NNed:0 "* $1$"
- adj_NNad:0 "* $1$"
- adj_NNod:0 "* $1$"
- adj_NNud:0 "* $1$"
- adj_NNyd:0 "* $1$"
+ adj_NNi:0 "$1$ *ian"
+ adj_NNr:0 "$1$ *ran"
+ adj_NNa:0 "$1$ *an"
+ adj_NNe:0 "$1$ *an"
+ adj_NNus:0 "$1$ *an"
+ adj_NNis:0 "$1$ *an"
+ adj_NNes:0 "$1$ *an"
+ adj_NNss:0 "$1$ *an"
+ adj_NNid:0 "$1$ *an"
+ adj_NNed:0 "$1$ *an"
+ adj_NNad:0 "$1$ *"
+ adj_NNod:0 "$1$ *"
+ adj_NNud:0 "$1$ *"
+ adj_NNyd:0 "$1$ *"
  pref_format: "*$1$"
  pref_NNa: "*&!vowel_ended"
  pref_NNe: "*&!vowel_ended"

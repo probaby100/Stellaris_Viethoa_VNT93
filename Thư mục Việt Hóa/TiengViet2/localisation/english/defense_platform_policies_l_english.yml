@@ -1,30 +1,30 @@
 ﻿l_english:
 # Defense Platform Protocols policy
- policy_defense_platform_protocols: "Giao thức Nền tảng Phòng thủ"
- policy_defense_platform_protocols_desc: "Mệnh lệnh thường trực quy định cách bọc giáp, cấp năng lượng và phục hồi cho các nền tảng phòng thủ của chúng ta."
+ policy_defense_platform_protocols: "Giao Thức Bệ Pháo Phòng Thủ"
+ policy_defense_platform_protocols_desc: "Mệnh lệnh thường trực quy định cách bọc giáp, cấp năng lượng và khôi phục bệ pháo phòng thủ của chúng ta."
 
- defense_platform_standard: "Học thuyết Tiêu chuẩn"
+ defense_platform_standard: "Học Thuyết Tiêu Chuẩn"
  defense_platform_standard_name: "$defense_platform_standard$"
- defense_platform_standard_desc: "Các nền tảng phòng thủ vận hành theo các thông số kỹ thuật cơ bản.\n\n§EKhông có hiệu ứng hay chi phí duy trì bổ sung.§!"
+ defense_platform_standard_desc: "Các bệ pháo phòng thủ vận hành theo thông số cơ bản.\n\n§EKhông có hiệu ứng hay chi phí duy trì bổ sung.§!"
 
- defense_platform_synchronized_shielding: "Lá chắn Đồng bộ"
+ defense_platform_synchronized_shielding: "Lá Chắn Đồng Bộ"
  defense_platform_synchronized_shielding_name: "$defense_platform_synchronized_shielding$"
- defense_platform_synchronized_shielding_desc: "Hệ thống cộng hưởng lá chắn phân tán giúp che chở các nền tảng phòng thủ của chúng ta trước hỏa lực dữ dội nhất.\n\n§ECác nền tảng phòng thủ chịu ít sát thương hơn từ Pháo Tinh Tú.§!"
- defense_platform_synchronized_shielding_effect: "Giảm sát thương từ Pháo Tinh Tú: §G+60%§!"
+ defense_platform_synchronized_shielding_desc: "Hài cấu khiên phân tán che chắn cho các bệ phòng thủ của chúng ta trước những đợt hỏa lực tàn khốc nhất.\n\n§EBệ phòng thủ chịu ít sát thương hơn từ Pháo Sao.§!"
+ defense_platform_synchronized_shielding_effect: "Giảm Sát Thương Từ Pháo Sao: §G+60%§!"
 
- defense_platform_reinforced_plating: "Giáp Tấm Gia cường"
+ defense_platform_reinforced_plating: "Giáp Gia Cường"
  defense_platform_reinforced_plating_name: "$defense_platform_reinforced_plating$"
- defense_platform_reinforced_plating_desc: "Các lớp giáp tiêu tán nhiều tầng giúp gia cố Căn Cứ Sao cùng các nền tảng phòng thủ đi kèm trước hỏa lực địch.\n\n§ECăn Cứ Sao và các nền tảng phòng thủ chịu ít sát thương hơn từ mọi loại vũ khí.§!"
- defense_platform_reinforced_plating_effect: "Giảm sát thương Căn Cứ Sao và Nền Tảng Phòng Thủ: §G+15%§!"
+ defense_platform_reinforced_plating_desc: "Lớp giáp tiêu tán đa tầng giúp gia cố các căn cứ sao của chúng ta cùng bệ phòng thủ trực thuộc trước hỏa lực tấn công.\n\n§ECăn cứ sao và các bệ phòng thủ trực thuộc chịu ít sát thương hơn từ mọi loại vũ khí.§!"
+ defense_platform_reinforced_plating_effect: "Giảm Sát Thương Cho Căn Cứ Sao và Bệ Pháo Phòng Thủ: §G+15%§!"
 
- defense_platform_resilient_frames: "Khung Vỏ Kiên cố"
+ defense_platform_resilient_frames: "Khung Sườn Bền Bỉ"
  defense_platform_resilient_frames_name: "$defense_platform_resilient_frames$"
- defense_platform_resilient_frames_desc: "Các lõi năng lượng dự phòng và kết cấu khung mô-đun cho phép các nền tảng bị hư hại nặng tự ngắt nguồn và tái khởi động thay vì bị vỡ vụn.\n\n§ECác nền tảng phòng thủ chỉ bị vô hiệu hóa thay vì bị phá hủy, và sẽ tái kích hoạt sau khi trận chiến kết thúc.§!"
+ defense_platform_resilient_frames_desc: "Lõi năng lượng dự phòng và khung kết cấu mô-đun cho phép các bệ phòng thủ bị hư hại nặng tạm ngắt nguồn rồi khởi động lại thay vì vỡ tan.\n\n§EBệ phòng thủ sẽ bị vô hiệu hóa thay vì bị phá hủy, và tự kích hoạt lại khi giao tranh kết thúc.§!"
 
- defense_platform_provocation_arrays: "Mảng Cảm biến Khiêu khích"
+ defense_platform_provocation_arrays: "Tổ Hợp Khiêu Khích"
  defense_platform_provocation_arrays_name: "$defense_platform_provocation_arrays$"
- defense_platform_provocation_arrays_desc: "Khóa cảm biến chủ động cùng tư thế sẵn sàng khai hỏa sẽ hút hỏa lực đối phương về phía các nền tảng phòng thủ thay vì hạm đội.\n\n§ETàu địch có khả năng cao hơn nhiều sẽ nhắm bắn vào các nền tảng phòng thủ của chúng ta trong giao tranh.§!"
+ defense_platform_provocation_arrays_desc: "Cảm biến khóa mục tiêu đầy khiêu khích cùng tư thế sẵn sàng khai hỏa sẽ dẫn dụ hỏa lực địch dồn về phía bệ phòng thủ của chúng ta và rời xa hạm đội.\n\n§ETàu địch có khả năng nhắm vào bệ phòng thủ của chúng ta cao hơn hẳn trong giao tranh.§!"
 
 # Fleet modifier from the Reinforced Plating doctrine
- defense_platform_reinforced_field: "Giáp Tấm Gia cường"
+ defense_platform_reinforced_field: "Giáp Gia Cường"
 

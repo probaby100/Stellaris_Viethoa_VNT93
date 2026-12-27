@@ -1,6 +1,6 @@
 ﻿l_english:
  format.federation.1:0 "<default_federation_names_1_2> <default_federation_names_1_1>"
- format.federation.2:0 "<default_federation_names_2_2> <default_federation_names_2_1>"
+ format.federation.2:0 "<default_federation_names_2_1> <default_federation_names_2_2>"
  format.federation.3:0 "<trade_federation_names_1_3> <trade_federation_names_1_2> <trade_federation_names_1_1>"
  format.federation.4:0 "<research_federation_names_1_3> <research_federation_names_1_2> <research_federation_names_1_1>"
  format.federation.5:0 "<military_federation_names_1_2> <military_federation_names_1_1>"

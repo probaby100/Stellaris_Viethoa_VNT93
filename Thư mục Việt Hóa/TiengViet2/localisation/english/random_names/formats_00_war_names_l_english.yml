@@ -37,7 +37,7 @@
  format.war.36:0 "<fe_cleanse_holy_worlds_war_names> [This.MainAttacker.GetAdj] - [This.MainDefender.GetAllianceName]"
  format.war.37:0 "<fe_cleanse_border_worlds_war_names> [This.MainAttacker.GetAdj] - [This.MainDefender.GetAdj]"
  format.war.38:0 "<fe_cleanse_border_worlds_war_names> [This.MainAttacker.GetAdj] - [This.MainDefender.GetAllianceName]"
- format.war.39:0 "<independence_war_names> [This.MainAttacker.GetAdj]"
+ format.war.39:0 "<independence_war_names> của [This.MainAttacker.GetAdj]"
  format.war.40:0 "<war_in_heaven_war_names>"
  format.war.41:0 "<machine_uprising_war_names> [This.MainDefender.GetAdj]"
  format.war.42:0 "<expel_corp_war_names> [This.MainAttacker.GetAdj] - [This.MainDefender.GetAdj]"

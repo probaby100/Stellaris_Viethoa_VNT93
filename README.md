@@ -1,11 +1,11 @@
 # Việt Hóa Stellaris — Toàn Diện Bản Gốc & Full DLC v4.6.1 (VNT93)
 
 <p align="center">
-  <img src="Hướng%20dẫn/Media/Stellaris_4.6.1_VietHoa_Banner.png" alt="Việt Hóa Stellaris v4.6.1 — Full DLC (VNT93)" width="100%">
+  <img src="Hướng%20dẫn/Media/Stellaris_VietHoa_Banner.png" alt="Việt Hóa Stellaris — Bản Gốc & Full DLC (VNT93)" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v4.6.1.2-2ea44f?style=flat-square" alt="Phiên bản: v4.6.1.2">
+  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v4.6.1.3-2ea44f?style=flat-square" alt="Phiên bản: v4.6.1.3">
   <img src="https://img.shields.io/badge/T%C6%B0%C6%A1ng%20th%C3%ADch-Stellaris%204.6.*-0969da?style=flat-square" alt="Tương thích: Stellaris 4.6.*">
   <img src="https://img.shields.io/badge/%C4%90%E1%BB%99%20ph%E1%BB%A7-100%25%20Full%20DLC-8250df?style=flat-square" alt="Độ phủ: 100% Full DLC">
   <img src="https://img.shields.io/badge/An%20to%C3%A0n-100%25%20Mod%20YML%20%2B%20Font-1f883d?style=flat-square" alt="An toàn: 100% Mod YML + Font">
@@ -24,8 +24,8 @@
 | :--- | :--- |
 | **Tựa game & Phiên bản** | ***Stellaris*** **`v4.6.1`** *('Corona Borealis' / Willpower & Nomads)* — Hỗ trợ `v4.6.*`, phủ trọn bản gốc và toàn bộ các bản mở rộng DLC chính thức |
 | **Quy mô gói ngôn ngữ** | **`234` tệp ngôn ngữ `.yml`** với **`155.266` chuỗi văn bản**, đi kèm bộ font Tiếng Việt có dấu đầy đủ (`fonts/`, `gfx/fonts/`, `interface/`) |
-| **Kiểm định chất lượng** | Khớp 100% khóa định danh & hậu tố `:version` so với `4.6.1`, UTF-8 BOM + NFC chuẩn Clausewitz Engine, bảo toàn 100% mã màu `§X...§!`, biến `$VAR$`, icon `£icon£`, Scope `[...]` và liên kết `['concept_...']` |
-| **Phong cách biên tập** | Tiếng Việt hiện đại, tự nhiên, đọc phát hiểu ngay; chuẩn hóa đồng nhất thuật ngữ (*Hiệp Sĩ Của Thần Độc*, *Thần Độc*, *Tấm Màn Tâm Linh*, *Thăng Hoa*, *Tàu Ark*, *Đặc Quyền Tham Vọng*, *Tư Tế Chiêm Bốc*...) |
+| **Kiểm định chất lượng** | Dịch mới toàn diện 100% chuỗi cần dịch (`112.989` chuỗi / `3.487` gói) + hậu kiểm tiếng Nhật 0-CJK (`38.922` chuỗi ngoại giao & sự kiện) + thẩm định mù A/B chọn lọc bản tốt nhất; khớp 100% khóa & `:version`, UTF-8 BOM + NFC, bảo toàn 100% mã màu `§X...§!`, `$VAR$`, `£icon£`, `[Scope]` và `['concept_...']` |
+| **Phong cách biên tập** | Tiếng Việt Space Opera hiện đại, trung tính chủng loài, đọc phát hiểu ngay; khóa đồng nhất `2.228` thuật ngữ chuẩn (*Hiệp Sĩ Của Thần Độc*, *Thần Độc*, *Tổng Chỉ Huy*, *Tấm Màn Tâm Linh*, *Văn Minh Tiền Nhân*, *Tín Điều Cơ Khí*, *Tư Tế Chiêm Bốc*, *Tàu Hộ Vệ*, *Tàu Ark*, *Đặc Quyền Tham Vọng*...) |
 | **Cơ chế cài đặt** | **Mod ngôn ngữ & Font thuần túy** • **0 tệp `.exe`**, **0 tệp `.dll`** • Chạy qua Paradox Launcher hoặc chép đè trực tiếp |
 
 ---
@@ -71,7 +71,7 @@ Bạn có thể chọn **1 trong 3 cách** dưới đây (tất cả đều dùn
 ## 🔍 Tra cứu Wiki & Dịch thêm Mod phụ
 
 - **Tra nhanh tên gốc tiếng Anh để xem hướng dẫn trên Stellaris Wiki:** Mở tệp `Hướng dẫn/Tra cứu thuật ngữ Stellaris.xlsx` (`8` tab, hỗ trợ gõ tiếng Việt có dấu, không dấu hoặc tiếng Anh vào ô vàng `B5` ở tab **`1. Tra Cứu Nhanh`** để tra cứu tức thì và mở thẳng **Stellaris Wiki / Google**).
-- **Dùng AI dịch thêm Mod trên Steam Workshop:** Gửi kèm `Hướng dẫn/Huong_dan_AI_dich.md` và `Hướng dẫn/Thu_vien_thuat_ngu_AI.json` (`2.200` thuật ngữ chuẩn) cho AI để bản dịch mod phụ đồng bộ 100% thuật ngữ và cú pháp Clausewitz với bản gốc.
+- **Dùng AI dịch thêm Mod trên Steam Workshop:** Gửi kèm `Hướng dẫn/Huong_dan_AI_dich.md` và `Hướng dẫn/Thu_vien_thuat_ngu_AI.json` (`2.228` thuật ngữ chuẩn 6 trường) cho AI để bản dịch mod phụ đồng bộ 100% thuật ngữ và cú pháp Clausewitz với bản gốc.
 
 ---
 
@@ -86,10 +86,13 @@ Bạn có thể chọn **1 trong 3 cách** dưới đây (tất cả đều dùn
 │   └── TiengViet2.mod                                 # Tệp khai báo Mod cho Paradox Launcher
 └── Hướng dẫn/
     ├── Media/
-    │   └── Stellaris_4.6.1_VietHoa_Banner.png         # Ảnh giới thiệu bản cập nhật v4.6.1
+    │   ├── Stellaris_VietHoa_Banner.png               # Banner giới thiệu tối giản (1300×372 PNG, dùng lâu dài)
+    │   ├── Stellaris_4.6.1_VietHoa_Banner.png         # Ảnh giới thiệu bản cập nhật v4.6.1
+    │   ├── Stellaris_VietHoa_NexusMods_Header_1300x372.png  # Ảnh bìa đầu trang NexusMods
+    │   └── Stellaris_VietHoa_NexusMods_Main_1920x1080.png   # Ảnh giới thiệu chính NexusMods 16:9
     ├── Tra cứu thuật ngữ Stellaris.xlsx               # Bảng Excel tra cứu thuật ngữ Việt – Anh (8 tab + tìm nhanh B5)
-    ├── Thu_vien_thuat_ngu_AI.json                     # Từ điển 2.200 thuật ngữ chuẩn cho AI dịch mod phụ
-    └── Huong_dan_AI_dich.md                           # Bộ quy tắc dịch thuật & kỹ thuật Clausewitz Engine cho AI
+    ├── Thu_vien_thuat_ngu_AI.json                     # Từ điển 2.228 thuật ngữ chuẩn 6 trường cho AI dịch mod phụ
+    └── Huong_dan_AI_dich.md                           # Bộ quy tắc dịch thuật & kỹ thuật Clausewitz Engine cho AI (v2.0)
 ```
 
 ---
@@ -103,9 +106,14 @@ Bạn có thể chọn **1 trong 3 cách** dưới đây (tất cả đều dùn
 
 ## 📋 Lịch sử cập nhật
 
-<details>
-<summary>Xem chi tiết các bản cập nhật gần nhất (v4.6.0.1 → v4.6.1.2)</summary>
+<details open>
+<summary>Xem chi tiết các bản cập nhật gần nhất (v4.6.0.1 → v4.6.1.3)</summary>
 
+- **v4.6.1.3 (Đại biên tập toàn bộ 100% game + Hậu kiểm Tiếng Nhật 0-CJK + Thẩm định mù A/B):**
+  - Dịch mới hoàn toàn `112.989` chuỗi cần dịch (`3.487` gói, `234` tệp `.yml`) theo chuẩn 2 tầng Space Opera (tiếng Việt hiện đại, trung tính chủng loài, loại bỏ triệt để Hán-Việt cổ/tiên hiệp, `viên` quan liêu, `Ngân hà`, `địa khai hóa`, `Phương Chu`, khẩu ngữ đường phố & dịch máy).
+  - Áp dụng 100% hậu kiểm ngữ dụng với bản **Tiếng Nhật** chính thức trên toàn bộ `38.922` chuỗi ngoại giao (`52` AI Personalities) & sự kiện/khảo cổ/Paragon qua tường lửa `0-CJK` (`Role A ➔ 0-CJK Firewall ➔ Role B`, `14.131` phiếu ngữ dụng sạch `0` CJK → tinh chỉnh chọn lọc `5.236` câu), cùng giải nhập nhằng đồng âm `EN+JP+ZH` (`309` gợi ý UI ngắn).
+  - Tổ chức thẩm định mù A/B (`New v2 vs Old VI`) trên từng chuỗi để giữ lại bản dịch chất lượng cao nhất (`92.277` bản mới tốt hơn, `1.775` bản cũ trượt QA tự thay bằng mới, `3.857` bản cũ hay hơn được giữ lại, `1.228` chuỗi ghép ưu điểm hai bản, `13.852` chuỗi trùng khớp).
+  - Nâng cấp `Thu_vien_thuat_ngu_AI.json` lên chuẩn 6 trường (`2.228` thuật ngữ), khóa đồng bộ `Tổng Chỉ Huy`, `Văn Minh Tiền Nhân`, `Tín Điều Cơ Khí`, `Tàu Hộ Vệ`, `Động Cơ Hạ Không Gian`, `Học Viện Chư Hầu`..., tái tạo bảng Excel tra cứu & đồng bộ `Huong_dan_AI_dich.md` v2.0.
 - **v4.6.1.2 (Chuẩn hóa bản dịch):**
   - `Knights of the Toxic God` → **`Hiệp Sĩ Của Thần Độc`**, chuẩn hóa toàn bộ nghề/công trình/sự kiện/hạm đội thuộc hệ thống `Knight` & `Knightly Order` (`Hiệp Sĩ` / `Hiệp Sĩ Đoàn`).
   - `Toxic God` → **`Thần Độc`**.

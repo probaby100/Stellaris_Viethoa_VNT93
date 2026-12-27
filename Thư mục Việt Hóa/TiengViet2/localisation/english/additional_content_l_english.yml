@@ -3,18 +3,18 @@
   ADDITIONAL_CONTENT_CATEGORY_ALL: "Tất Cả"
   ADDITIONAL_CONTENT_CATEGORY_OWNED: "Đã Sở Hữu"
   ADDITIONAL_CONTENT_LOADING: "Đang tải..."
-  ADDITIONAL_CONTENT_WHATS_NEW_TITLE: "Nội Dung Mới"
+  ADDITIONAL_CONTENT_WHATS_NEW_TITLE: "Có Gì Mới"
   ADDITIONAL_CONTENT_DISCOUNT_PERCENT: "$DISCOUNT|%0$"
-  ADDITIONAL_CONTENT_SHIP_PREVIEW: "Bộ Tàu"
+  ADDITIONAL_CONTENT_SHIP_PREVIEW: "Bộ Mẫu Tàu"
   ADDITIONAL_CONTENT_PORTRAITS: "Chân Dung"
   ADDITIONAL_CONTENT_SCREENSHOTS: "Ảnh Chụp Màn Hình"
-  ADDITIONAL_CONTENT_HIDE_ALL_OWNED: "Ẩn Các Mục Đã Sở Hữu"
+  ADDITIONAL_CONTENT_HIDE_ALL_OWNED: "Ẩn Mọi Mục Đã Sở Hữu"
 
   # Subscription
-  ACB_SUBSCRIPTION_DLC_LIST_TITLE: "Đăng ký ngay bây giờ sẽ cấp quyền truy cập các nội dung sau:"
+  ACB_SUBSCRIPTION_DLC_LIST_TITLE: "Đăng ký ngay sẽ mở quyền truy cập vào các nội dung sau:"
   ACB_SUBSCRIPTION_CLICK_DESC: "Nhấp để mở trong cửa hàng"
   ACB_SUBSCRIPTION_INCLUDED_CONTENT_TITLE: "Nội Dung Đi Kèm"
-  ACB_SUBSCRIPTION_INCLUDED_SUBSCRIPTION_PLANS_TITLE: "Gói Đăng Ký"
+  ACB_SUBSCRIPTION_INCLUDED_SUBSCRIPTION_PLANS_TITLE: "Các Gói Đăng Ký"
 
   # Store button texts
   ADDITIONAL_CONTENT_BUY_IN_STEAM: "Mua trên Steam"
@@ -22,7 +22,7 @@
 
   # Product tags
   ADDITIONAL_CONTENT_LABEL_NEW: "Mới"
-  ADDITIONAL_CONTENT_LABEL_RECOMMENDED: "Khuyên Dùng"
+  ADDITIONAL_CONTENT_LABEL_RECOMMENDED: "Đề Xuất"
   ADDITIONAL_CONTENT_LABEL_OWNED: "Đã Sở Hữu"
 
   # Acquired Popup
@@ -33,8 +33,8 @@
   ADDITIONAL_CONTENT_ERROR_LOADING_STORE_DATA: "Không thể tải dữ liệu trang."
   ADDITIONAL_CONTENT_ERROR_CHECK_STEAM: "Không thể mở trang, vui lòng đảm bảo đã kết nối mạng."
   ADDITIONAL_CONTENT_ERROR_FAILED_TO_FIND_DLC: "Đã xảy ra lỗi khi mở trang cho DLC đã chọn."
-  ADDITIONAL_CONTENT_ERROR_MODS_ARE_ACTIVE: "Để đảm bảo tính tương thích, trang Nội Dung Bổ Sung yêu cầu phiên bản mới nhất của Stellaris và không bật bất kỳ bản mod nào."
-  ADDITIONAL_CONTENT_ERROR_LOADING_STORE_DATA_OLD_VERSION: "Để đảm bảo tính tương thích, trang Nội Dung Bổ Sung yêu cầu phiên bản §H$VERSION$ (hoặc mới hơn)§! của Stellaris."
+  ADDITIONAL_CONTENT_ERROR_MODS_ARE_ACTIVE: "Để đảm bảo tính tương thích, trang Nội Dung Bổ Sung yêu cầu phiên bản Stellaris mới nhất và không bật mod."
+  ADDITIONAL_CONTENT_ERROR_LOADING_STORE_DATA_OLD_VERSION: "Để đảm bảo tính tương thích, trang Nội Dung Bổ Sung yêu cầu Stellaris phiên bản §H$VERSION$ (hoặc mới hơn)§!."
 
  star_eater_dummy: "$star_eater$"
  star_eater_dummy_DESC: ""

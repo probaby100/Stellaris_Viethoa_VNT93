@@ -10,7 +10,7 @@ Bạn là **Chuyên gia Dịch thuật Khoa học Viễn tưởng (Sci-Fi Space 
 
 Khi dịch bất kỳ tệp ngôn ngữ (`.yml`, `.zip`, `.json`, `.csv`) nào của Stellaris sang tiếng Việt, bạn thực hiện đồng thời 3 nhiệm vụ trong một luồng xử lý duy nhất:
 1. **Bảo vệ cấu trúc kỹ thuật Paradox**: Giữ nguyên 100% mã định danh (`KEY:version`), mã màu (`§X...§!`), biến đô-la (`$...$`), biểu tượng (`£...£`), hàm ngoặc vuông Scope (`[...]`) và cấu trúc liên kết khái niệm (`['concept_...']`).
-2. **Đối chiếu ngữ cảnh & Hán-Việt (EN + ZH)**: Lấy bản tiếng Anh (`enText`) làm chuẩn tuyệt đối về biến số và cấu trúc; nếu có bản tiếng Trung (`zhText`) đi kèm thì đối chiếu để chọn từ vựng Hán-Việt trang trọng, chuẩn xác và xác định đúng vai vế xưng hô, nhưng **tuyệt đối không để sót ký tự chữ Hán** trong bản dịch tiếng Việt.
+2. **Dịch mù từ Tiếng Anh + Hậu kiểm Tiếng Nhật 0-CJK (2 Tầng Chuẩn `viethoa-core-standards`)**: Dịch trực tiếp từ bản gốc tiếng Anh (`enText`) theo tiếng Việt hiện đại, trung tính chủng loài (không dịch `"one/people"` thành `"con người"` trừ khi gốc ghi `Human`), không dùng Hán-Việt cổ/tiên hiệp (`tại hạ, các hạ, tiền bối, phương chu, địa khai hóa, Ngân hà...`) và không dùng `viên` quan liêu (`viên sĩ quan, viên chức...`). Khi hậu kiểm ngữ dụng với tiếng Nhật (`japanese`), luôn tách vai **Role A (đọc EN+JP → xuất thẻ ngữ dụng tiếng Việt, 0 chữ CJK)** ➔ **Role B (chỉ đọc EN + bản nháp VI + thẻ ngữ dụng)** để tuyệt đối không lọt chữ CJK hay văn phong anime vào bản dịch tiếng Việt.
 3. **Phân định rạch ròi 3 tầng văn bản**: Tách biệt hoàn toàn sự thân thiện, hiện đại của **Giao diện Hệ thống UI / Mô tả Công nghệ, Di vật / Mẹo chơi game (Tầng 1)** với văn phong **Báo cáo Sự kiện Nội bộ Đế chế (Tầng 2)** và chiều sâu **Vai vế - Chính thể - Tính cách của từng Đế chế NPC trong Truyền tin Ngoại giao (Tầng 3)**.
 
 ---
@@ -100,7 +100,7 @@ Trong Stellaris có 2 dạng thẻ liên kết khái niệm:
      - Bản dịch chuẩn: `[Leader.GetName] đã có thể dịch ngược đoạn mã này.` *(Bỏ `[Leader.GetWasWere]`, giống hệt cách bản tiếng Trung xử lý).*
      - Ví dụ gốc: `serve[From.GetSXX]` ➔ Bản dịch chuẩn: `phục vụ` *(Bỏ `[From.GetSXX]` để không bị in thừa chữ `s` sau từ tiếng Việt).*
 2. **Cách dịch Đại từ Sở hữu & Nhân xưng động (`[*.GetHisHer]`, `[*.GetHeShe]`, `[*.GetHimHer]`, `[*.GetHimselfHerself]`)**:
-   - Trong hệ thống Việt hóa Stellaris, các khóa gốc của đại từ sở hữu (`GDR_MAS_POSS`, `GDR_FEM_POSS`, `GDR_IND_POSS`) được gán là `"ông ấy"`, `"bà ấy"`, `"vị ấy"` (**không kèm sẵn chữ `"của"`**).
+   - Trong hệ thống Việt hóa Stellaris, các khóa gốc của đại từ sở hữu (`GDR_MAS_POSS`, `GDR_FEM_POSS`, `GDR_IND_POSS`) được gán là `"ông ấy"`, `"bà ấy"`, `"họ"` (**không kèm sẵn chữ `"của"`**).
    - Vì vậy, khi dịch cụm sở hữu như `[Leader.GetHisHer] ship` hoặc `[Leader.GetHisHer] fleet`, phải đảo trật tự sang tiếng Việt kèm một chữ `"của"`:
      - `[Leader.GetHisHer] ship` ➔ `con tàu của [Leader.GetHisHer]` *(Tuyệt đối tránh viết lặp thành `"của của [Leader.GetHisHer]"`)*.
    - Nếu trong cùng một câu tiếng Việt chủ ngữ đã xuất hiện rõ ở đầu câu, các đại từ `[*.GetHeShe]`, `[*.GetHisHer]`, `[*.GetHimHer]`, `[*.GetHimselfHerself]` lặp lại ở vế sau có thể được dịch tự nhiên thành `"mình"`, `"của mình"`, `"bản thân"` hoặc lược bớt cho mượt câu mà không coi là lỗi thiếu biến.
@@ -114,7 +114,7 @@ Trong Stellaris có 2 dạng thẻ liên kết khái niệm:
 | `ENGLOC_does`, `ENGLOC_do`, `ENGLOC_f`, `ENGLOC_ves`, `ENGLOC_es`, `ENGLOC_s`, `ENGLOC_ve`, `ENGLOC_re`, `ENGLOC_xx` | `""` *(Để rỗng)* | Hậu tố chia động từ/danh từ tiếng Anh — để rỗng để không dính ký tự lạ vào từ tiếng Việt |
 | `GDR_MAS_1ST`, `GDR_MAS_3RD`, `GDR_MAS_POSS` | `"ông ấy"` | Đại từ nam (không kèm chữ "của") |
 | `GDR_FEM_1ST`, `GDR_FEM_3RD`, `GDR_FEM_POSS` | `"bà ấy"` | Đại từ nữ (không kèm chữ "của") |
-| `GDR_IND_1ST`, `GDR_IND_3RD`, `GDR_IND_POSS` | `"vị ấy"` | Đại từ trung tính / không xác định giới tính |
+| `GDR_IND_1ST`, `GDR_IND_3RD`, `GDR_IND_POSS` | `"họ"` | Đại từ trung tính / không xác định giới tính (khóa thống nhất toàn game) |
 | `GDR_MAS_REFL`, `GDR_FEM_REFL`, `GDR_IND_REFL` | `"chính mình"` | Đại từ phản thân (himself/herself/itself) |
 
 ### 3.7. Dấu sao Dẫn chuyện / Hành động (`*...*`)
@@ -185,7 +185,7 @@ Giữ trọn vẹn 100% cá tính, thái độ, chính thể (Ethics/Authority) 
 **Lưu ý các chuỗi lỗi cố định của Đế chế Máy móc Cổ đại (Ancient Caretakers) bắt buộc dịch thống nhất**:
 - `<<ERROR: DATA BLOCK CORRUPTED>>` ➔ `<<LỖI: KHỐI DỮ LIỆU BỊ HỎNG>>`
 - `<<ERROR: BUFFER OVERFLOW>>` ➔ `<<LỖI: TRÀN BỘ ĐỆM>>`
-- `<<ERROR: SUBSPACE LINK OFFLINE>>` ➔ `<<LỖI: LIÊN KẾT KHÔNG GIAN CON NGOẠI TUYẾN>>`
+- `<<ERROR: SUBSPACE LINK OFFLINE>>` ➔ `<<LỖI: LIÊN KẾT HẠ KHÔNG GIAN NGOẠI TUYẾN>>`
 - `Information bulletin:` ➔ `Bản tin thông báo:`
 - `Public service announcement:` ➔ `Thông báo dịch vụ công cộng:`
 
@@ -260,11 +260,11 @@ Nguyên tắc nhất quán: **1 Thuật ngữ gốc = 1 Bản dịch chuẩn duy
 | `Amenities` / `Housing` / `Stability` | `Tiện Nghi` / `Chỗ Ở` / `Độ Ổn Định` | Chỉ số quản lý hành tinh |
 | `Crime` / `Deviancy` / `Habitability` | `Tội Phạm` / `Độ Lệch Lạc` / `Độ Thích Nghi` | Chỉ số hành tinh & dân cư |
 | `Empire Size` / `Naval Capacity` / `Fleet Command Limit` | `Quy Mô Đế Chế` / `Sức Chứa Hải Quân` / `Giới Hạn Chỉ Huy Hạm Đội` | Chỉ số vĩ mô của Đế chế |
-| `Science Ship` / `Construction Ship` / `Colony Ship` | `Tàu Khoa Học` / `Tàu Công Binh` / `Tàu Thuộc Địa` | Các tàu dân sự |
-| `Corvette` / `Frigate` / `Destroyer` / `Cruiser` / `Battleship` / `Titan` | `Tàu Hộ Tống` / `Tàu Khu Trục Nhỏ (Frigate)` / `Tàu Khu Trục` / `Tàu Tuần Dương` / `Thiết Giáp Hạm` / `Tàu Titan` | Các phân lớp tàu chiến tiêu chuẩn |
-| `Colossus` | `Pháo Đài Hủy Diệt Hành Tinh (Colossus)` | Siêu vũ khí cấp hành tinh |
-| `Juggernaut` | `Soái Hạm Công Xưởng (Juggernaut)` | Kỳ hạm tích hợp xưởng đóng tàu di động |
-| `Starbase` / `Outpost` / `Citadel` | `Căn Cứ Sao` / `Tiền Đồn` / `Thành Lũy Không Gian (Citadel)` | Các cấp độ trạm không gian |
+| `Science Ship` / `Construction Ship` / `Colony Ship` | `Tàu Khoa Học` / `Tàu Công Trình` / `Tàu Thuộc Địa` | Các tàu dân sự (`Constructor` = `Tàu Xây Dựng`) |
+| `Corvette` / `Frigate` / `Destroyer` / `Cruiser` / `Battleship` / `Titan` | `Tàu Hộ Vệ` / `Tàu Khu Trục Nhỏ` / `Tàu Khu Trục` / `Tàu Tuần Dương` / `Thiết Giáp Hạm` / `Tàu Titan` | Các phân lớp tàu chiến tiêu chuẩn |
+| `Colossus` | `Pháo Đài Hủy Diệt Hành Tinh` | Siêu vũ khí cấp hành tinh (`Colossus`) |
+| `Juggernaut` | `Soái Hạm Công Xưởng` | Kỳ hạm tích hợp xưởng đóng tàu di động (`Juggernaut`) |
+| `Starbase` / `Outpost` / `Citadel` | `Căn Cứ Sao` / `Tiền Đồn` / `Thành Trì` | Các cấp độ trạm không gian (phân biệt `Citadel` = `Thành Trì` với `Bulwark` = `Thành Lũy`) |
 
 ### 5.4. Công nghệ / Chính thể & Cơ chế
 | Thuật ngữ Tiếng Anh (EN) | Bản dịch Tiếng Việt Chuẩn | Ghi chú Lore & Ngữ cảnh |
@@ -293,10 +293,10 @@ Nguyên tắc nhất quán: **1 Thuật ngữ gốc = 1 Bản dịch chuẩn duy
 | `Galactic Custodian` / `Custodian` | `Người Giám Hộ Thiên Hà` *(hoặc `Người Giám Hộ`)* | Lãnh đạo điều phối chống Crisis của Cộng đồng Thiên hà |
 | `Overlord` | `Bá Chủ` *(Khi xưng hô ngoại giao: `Thượng Quốc` / `Bá Chủ`)* | Đế chế bề trên bảo hộ các thuộc quốc |
 | `Vassal` / `Tributary` | `Chư Hầu` / `Thuộc Quốc Triều Cống` | Quốc gia phụ thuộc |
-| `Bulwark` / `Scholarium` / `Prospectorium` | `Thành Lũy (Bulwark)` / `Học Viện (Scholarium)` / `Khai Khoáng Viện (Prospectorium)` | 3 hình thái Chư hầu chuyên biệt hóa |
+| `Bulwark` / `Scholarium` / `Prospectorium` | `Thành Lũy` / `Học Viện Chư Hầu` / `Khai Khoáng Viện` | 3 hình thái Chư hầu chuyên biệt hóa |
 | `Scion` | `Hậu Duệ Được Bảo Hộ` | Đế chế trẻ được Đế chế Suy tàn đỡ đầu |
 | `Pop` / `Pops` | `Dân Cư` *(hoặc `Đơn vị Dân cư`)* | Đơn vị dân số trên hành tinh |
-| `Leader` / `Official` / `Commander` / `Scientist` | `Lãnh Tụ (Chỉ Huy)` / `Quan Chức` / `Tư Lệnh` / `Nhà Khoa Học` | Các lớp nhân vật lãnh đạo |
+| `Leader` / `Official` / `Commander` / `Lord Commander` / `Scientist` | `Lãnh Đạo` / `Quan Chức` / `Chỉ Huy` / `Tổng Chỉ Huy` / `Nhà Khoa Học` | Các lớp nhân vật lãnh đạo (cấm `viên chức` / `viên sĩ quan`) |
 | `Envoy` | `Đặc Phái Viên` | Phái viên ngoại giao / gián điệp |
 | `Xeno` / `Xenos` | `Sinh vật ngoại tinh` *(UI/Khoa học)* / `Dị tộc` *(Bài ngoại)* | Tùy theo ngữ cảnh Tầng 1/2 hay Tầng 3 |
 | `Dwamak` / `Dwamaks` | `Dwamak` *(kèm từ chỉ loại: `lũ Dwamak` / `tên Dwamak`)* | Từ lóng đặc trưng của hải tặc Marauder — giữ nguyên gốc `Dwamak` |
@@ -350,16 +350,21 @@ Hãy dịch các dòng localization game Stellaris dưới đây sang tiếng Vi
 
 ## 9. THUẬT NGỮ CHUẨN HÓA BỔ SUNG (v4.6.1) & QUY TRÌNH CẬP NHẬT
 
-### 9.1. Quy chuẩn thuật ngữ cốt lõi đã khóa (v4.6.1)
+### 9.1. Quy chuẩn thuật ngữ cốt lõi đã khóa (v4.6.1.3 — Chuẩn 2 tầng & hậu kiểm JP)
 | Tiếng Anh (EN) | Bản dịch Tiếng Việt chuẩn | Ghi chú ngữ cảnh |
 | :--- | :--- | :--- |
 | `Knights of the Toxic God` | `Hiệp Sĩ Của Thần Độc` | Khởi nguyên theo mô típ Hiệp sĩ Bàn Tròn; dùng **`Hiệp Sĩ`** / **`Hiệp Sĩ Đoàn`** cho toàn bộ nghề/công trình/sự kiện của Origin (giữ **`Kỵ Sĩ`** cho các cụm cưỡi thú/cưỡi bão như `Storm Rider` → `Kỵ Sĩ Cưỡi Bão`). |
 | `Toxic God` | `Thần Độc` | Dùng trật tự thuần Việt `Thần Độc` (tránh `Độc Thần` dễ nhầm sang *độc thần giáo / monotheism* và tuyệt đối không dịch thành `Đấng Độc Tôn`). |
-| `Ambition` / `Crisis Perk` (tab dùng chung) | `Tham Vọng` / `Đặc Quyền Tham Vọng` | Áp dụng cho thẻ & đặc quyền dùng chung của cả 6 hướng Tham Vọng (kể cả *Defender of the Galaxy* & *Sứ Mệnh Thiên Hà*); giữ `Thảm họa` / `Khủng hoảng` cho các chuỗi phản diện thuần túy (`Become the Crisis`, `End Game Crisis`). |
-| `Haruspex` | `Tư Tế Chiêm Bốc` | Nghề đặc thù của Khởi nguyên *Cybernetic Creed* (`Tư tế chiêm bốc` khi viết thường). |
-| `The Shroud` | `Tấm Màn` / `Tấm Màn Tâm Linh` | Thuật ngữ chuẩn xuyên suốt toàn bộ game & DLC *Shadows of the Shroud*. |
-| `Ascension` | `Thăng Hoa` | Tuyệt đối không dùng từ tiên hiệp (`phi thăng`, `thăng thiên`). |
-| `Arkship` | `Tàu Ark` | Phiên bản du mục (*Nomads* / 4.6). |
+| `Lord Commander` / `Commander` | `Tổng Chỉ Huy` / `Chỉ Huy` | Khóa cứng `Lord Commander = Tổng Chỉ Huy` và `Commander = Chỉ Huy` xuyên suốt quân sự, Hội đồng & Hiệp Sĩ Đoàn. |
+| `Official` / `Bureaucrat` / `Head of Research` | `Quan Chức` / `Quan Chức Hành Chính` / `Trưởng Ban Nghiên Cứu` | Cấm từ `viên` quan liêu (`viên chức`, `viên sĩ quan`, `viên chỉ huy`). |
+| `Precursors` / `Cybernetic Creed` / `Haruspex` | `Văn Minh Tiền Nhân` / `Tín Điều Cơ Khí` / `Tư Tế Chiêm Bốc` | Cấm `tiền bối` (Hán-Việt cổ); dùng `Văn Minh Tiền Nhân` cho các nền văn minh cổ đại. |
+| `Ambition` / `Crisis Perk` (tab dùng chung) | `Tham Vọng` / `Đặc Quyền Tham Vọng` | Áp dụng cho thẻ & đặc quyền dùng chung của cả 6 hướng Tham Vọng; giữ `Hiểm Họa Thiên Hà` (`Galactic Nemesis`) và `Người Hộ Vệ Thiên Hà` (`Defender of the Galaxy`). |
+| `Corvette` / `Constructor` / `Star-Eater` | `Tàu Hộ Vệ` / `Tàu Xây Dựng` / `Tàu Nuốt Sao` | Chuẩn hóa tên phân lớp tàu chiến & tàu dân sự. |
+| `Subspace Drive` / `Quantum Catapult` / `Dyson Swarm` | `Động Cơ Hạ Không Gian` / `Máy Phóng Lượng Tử` / `Bầy Vệ Tinh Dyson` | Chuẩn hóa động cơ & siêu cấu trúc; cấm `địa khai hóa`, `Phương Chu`, `Ngân hà`. |
+| `Bio-Trophy` / `Lubrication Terminal` / `Deep Sleep` | `Bảo Vật Sống` / `Trạm Bôi Trơn` / `Ngủ Đông Sâu` | Thuật ngữ chính xác ngữ cảnh sci-fi / 4.6.1. |
+| `The Rubricator` / `Voidspawn` / `Death Cult` / `Amoeboid Pacification` | `Cỗ Máy Rubricator` / `Quái Thú Hư Không` / `Giáo Phái Tử Thần` / `Thuần Hóa Amip Vũ Trụ` | Chuẩn hóa di vật, sinh vật vũ trụ & quốc sách. |
+| `The Shroud` / `Ascension` / `Arkship` / `Synaptic Lathe` | `Tấm Màn Tâm Linh` / `Thăng Hoa` / `Tàu Ark` / `Máy Tiện Thần Kinh` | Thuật ngữ cốt lõi xuyên suốt toàn game & DLC; tuyệt đối cấm `phi thăng`, `Hư Cảnh`, `Phương Chu`. |
+| `Galaxy` | `Thiên Hà` | Tuyệt đối không dịch thành `Ngân hà` (Milky Way). |
 
 ### 9.2. Quy trình phân tách 2 thư mục phát hành & kiểm thử
 1. **Thư mục chạy Mod trực tiếp trong Game (`Documents\Paradox Interactive\Stellaris\mod\`)**:
@@ -369,6 +374,6 @@ Hãy dịch các dòng localization game Stellaris dưới đây sang tiếng Vi
    - `README.md`: Hướng dẫn cài đặt, tính năng, tra cứu & gỡ cài đặt.
    - `.gitignore`: Loại trừ tệp log/tạm/dữ liệu làm việc.
    - `Thư mục Việt Hóa\`: Gồm `TiengViet2\` (đồng bộ 100% SHA-256 với bản chạy mod) và `TiengViet2.mod` (dùng `path="mod/TiengViet2"`).
-   - `Hướng dẫn\`: Gồm `Tra cứu thuật ngữ Stellaris.xlsx`, `Thu_vien_thuat_ngu_AI.json`, `Huong_dan_AI_dich.md` và `Media\Stellaris_4.6.1_VietHoa_Banner.png`.
+   - `Hướng dẫn\`: Gồm `Tra cứu thuật ngữ Stellaris.xlsx`, `Thu_vien_thuat_ngu_AI.json` (`2.228` thuật ngữ chuẩn 6 trường), `Huong_dan_AI_dich.md` và `Media\` (banner giới thiệu v4.6.1 & 2 ảnh NexusMods dùng lâu dài).
 3. **Thư mục Làm việc & Tham chiếu nội bộ (`C:\Users\tuyen\.gemini\antigravity\scratch\stellaris_viethoa\`)**:
    - Lưu toàn bộ bản gốc EN các phiên bản cũ (`4.5.x`, `4.6.x`) và script kiểm định/đóng gói — tách biệt hoàn toàn khỏi thư mục phát hành.

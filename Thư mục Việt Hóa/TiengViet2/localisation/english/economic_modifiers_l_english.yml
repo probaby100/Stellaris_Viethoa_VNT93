@@ -1,7 +1,7 @@
 ﻿l_english:
 
  produced_per_pop_group_unit: "Sản lượng mỗi $pop_group_unit$"
- upkeep_per_pop_group_unit: "Chi phí duy trì mỗi $pop_group_unit$"
+ upkeep_per_pop_group_unit: "Phí duy trì trên mỗi $pop_group_unit$"
 
 # Resource Shortcuts
 # Basic Resources
@@ -80,7 +80,7 @@
  defense_armies_produced_per_pop_group_unit: "£defense_army£ $produced_per_pop_group_unit$"
 
  produced_from: "Sản lượng từ"
- upkeep_for: "Chi phí duy trì cho"
+ upkeep_for: "Phí duy trì cho"
 
 # Resource Shortcuts
 # Basic Resources
@@ -360,8 +360,8 @@
 
 # Mult Modifiers
 # Everything
- mod_pop_category_civilians_produces_mult: "Tài nguyên sản xuất từ $CIVILIANS$"
- mod_pop_category_civilians_upkeep_mult: "Chi phí duy trì tài nguyên của dân số $CIVILIANS$"
+ mod_pop_category_civilians_produces_mult: "Sản lượng tài nguyên từ $CIVILIANS$"
+ mod_pop_category_civilians_upkeep_mult: "Chi phí tài nguyên duy trì Đơn Vị Dân Cư $CIVILIANS$"
 
 # Basic Resources
  mod_pop_category_civilians_energy_produces_mult: "$energy_produced_from$ $CIVILIANS$"
@@ -499,7 +499,7 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_bio_trophies_produces_mult: "Tài nguyên sản xuất từ $job_bio_trophy_plural_with_icon$"
+ mod_planet_bio_trophies_produces_mult: "Sản lượng tài nguyên từ $job_bio_trophy_plural_with_icon$"
  mod_planet_bio_trophies_upkeep_mult: "Chi phí duy trì cho $job_bio_trophy_plural_with_icon$"
 
 # Basic Resources
@@ -639,7 +639,7 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_politicians_produces_mult: "Tài nguyên sản xuất từ $job_politician_plural_with_icon$"
+ mod_planet_politicians_produces_mult: "Sản lượng tài nguyên từ $job_politician_plural_with_icon$"
  mod_planet_politicians_upkeep_mult: "Chi phí duy trì cho $job_politician_plural_with_icon$"
 
 # Basic Resources
@@ -777,7 +777,7 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_knights_produces_mult: "Tài nguyên sản xuất từ $job_knight_plural_and_commander_with_icon$"
+ mod_planet_knights_produces_mult: "Sản lượng tài nguyên từ $job_knight_plural_and_commander_with_icon$"
  mod_planet_knights_upkeep_mult: "Chi phí duy trì cho $job_knight_plural_and_commander_with_icon$"
 
 # Basic Resources
@@ -918,7 +918,7 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_researchers_produces_mult: "Tài nguyên sản xuất từ $researcher_type_plural_with_icon$"
+ mod_planet_researchers_produces_mult: "Sản lượng tài nguyên từ $researcher_type_plural_with_icon$"
  mod_planet_researchers_upkeep_mult: "Chi phí duy trì cho $researcher_type_plural_with_icon$"
 
 # Basic Resources
@@ -1061,7 +1061,7 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_physicists_produces_mult: "Tài nguyên sản xuất từ $physicist_type_plural_with_icon$"
+ mod_planet_physicists_produces_mult: "Sản lượng tài nguyên từ $physicist_type_plural_with_icon$"
  mod_planet_physicists_upkeep_mult: "Chi phí duy trì cho $physicist_type_plural_with_icon$"
 
 # Basic Resources
@@ -1204,7 +1204,7 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_biologists_produces_mult: "Tài nguyên sản xuất từ $biologist_type_plural_with_icon$"
+ mod_planet_biologists_produces_mult: "Sản lượng tài nguyên từ $biologist_type_plural_with_icon$"
  mod_planet_biologists_upkeep_mult: "Chi phí duy trì cho $biologist_type_plural_with_icon$"
 
 # Basic Resources
@@ -1347,7 +1347,7 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_engineers_produces_mult: "Tài nguyên sản xuất từ $engineer_type_plural_with_icon$"
+ mod_planet_engineers_produces_mult: "Sản lượng tài nguyên từ $engineer_type_plural_with_icon$"
  mod_planet_engineers_upkeep_mult: "Chi phí duy trì cho $engineer_type_plural_with_icon$"
 
 # Basic Resources
@@ -1490,7 +1490,7 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_bureaucrats_produces_mult: "Tài nguyên sản xuất từ $bureaucrat_type_plural_with_icon$"
+ mod_planet_bureaucrats_produces_mult: "Sản lượng tài nguyên từ $bureaucrat_type_plural_with_icon$"
  mod_planet_bureaucrats_upkeep_mult: "Chi phí duy trì cho $bureaucrat_type_plural_with_icon$"
 
 # Basic Resources
@@ -1631,7 +1631,7 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_enforcers_produces_mult: "Tài nguyên sản xuất từ $enforcer_type_plural_with_icon$"
+ mod_planet_enforcers_produces_mult: "Sản lượng tài nguyên từ $enforcer_type_plural_with_icon$"
  mod_planet_enforcers_upkeep_mult: "Chi phí duy trì cho $enforcer_type_plural_with_icon$"
 
 # Basic Resources
@@ -1772,7 +1772,7 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_entertainers_produces_mult: "Tài nguyên sản xuất từ $entertainer_type_plural_with_icon$"
+ mod_planet_entertainers_produces_mult: "Sản lượng tài nguyên từ $entertainer_type_plural_with_icon$"
  mod_planet_entertainers_upkeep_mult: "Chi phí duy trì cho $entertainer_type_plural_with_icon$"
 
 # Basic Resources
@@ -1915,7 +1915,7 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_chemists_produces_mult: "Tài nguyên sản xuất từ $chemist_type_plural_with_icon$"
+ mod_planet_chemists_produces_mult: "Sản lượng tài nguyên từ $chemist_type_plural_with_icon$"
  mod_planet_chemists_upkeep_mult: "Chi phí duy trì cho $chemist_type_plural_with_icon$"
 
 # Basic Resources
@@ -2058,7 +2058,7 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_translucers_produces_mult: "Tài nguyên sản xuất từ $translucer_type_plural_with_icon$"
+ mod_planet_translucers_produces_mult: "Sản lượng tài nguyên từ $translucer_type_plural_with_icon$"
  mod_planet_translucers_upkeep_mult: "Chi phí duy trì cho $translucer_type_plural_with_icon$"
 
 # Basic Resources
@@ -2201,7 +2201,7 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_refiners_produces_mult: "Tài nguyên sản xuất từ $refiner_type_plural_with_icon$"
+ mod_planet_refiners_produces_mult: "Sản lượng tài nguyên từ $refiner_type_plural_with_icon$"
  mod_planet_refiners_upkeep_mult: "Chi phí duy trì cho $refiner_type_plural_with_icon$"
 
 # Basic Resources
@@ -2342,7 +2342,7 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_pop_assemblers_produces_mult: "Tài nguyên sản xuất từ $pop_assembler_type_plural_with_icon$"
+ mod_planet_pop_assemblers_produces_mult: "Sản lượng tài nguyên từ $pop_assembler_type_plural_with_icon$"
  mod_planet_pop_assemblers_upkeep_mult: "Chi phí duy trì cho $pop_assembler_type_plural_with_icon$"
 
 # Basic Resources
@@ -2483,7 +2483,7 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_doctors_produces_mult: "Tài nguyên sản xuất từ $healthcare_type_plural_with_icon$"
+ mod_planet_doctors_produces_mult: "Sản lượng tài nguyên từ $healthcare_type_plural_with_icon$"
  mod_planet_doctors_upkeep_mult: "Chi phí duy trì cho $healthcare_type_plural_with_icon$"
 
 # Basic Resources
@@ -2624,7 +2624,7 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_traders_produces_mult: "Tài nguyên sản xuất từ $trader_type_plural_with_icon$"
+ mod_planet_traders_produces_mult: "Sản lượng tài nguyên từ $trader_type_plural_with_icon$"
  mod_planet_traders_upkeep_mult: "Chi phí duy trì cho $trader_type_plural_with_icon$"
 
 # Basic Resources
@@ -2764,7 +2764,7 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_necro_apprentices_produces_mult: "Tài nguyên sản xuất từ $job_necro_apprentice_plural_with_icon$"
+ mod_planet_necro_apprentices_produces_mult: "Sản lượng tài nguyên từ $job_necro_apprentice_plural_with_icon$"
  mod_planet_necro_apprentices_upkeep_mult: "Chi phí duy trì cho $job_necro_apprentice_plural_with_icon$"
 
 # Basic Resources
@@ -2907,7 +2907,7 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_metallurgists_produces_mult: "Tài nguyên sản xuất từ $foundry_type_plural_with_icon$"
+ mod_planet_metallurgists_produces_mult: "Sản lượng tài nguyên từ $foundry_type_plural_with_icon$"
  mod_planet_metallurgists_upkeep_mult: "Chi phí duy trì cho $foundry_type_plural_with_icon$"
 
 # Basic Resources
@@ -3051,7 +3051,7 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_artisans_produces_mult: "Tài nguyên sản xuất từ $factory_type_plural_with_icon$"
+ mod_planet_artisans_produces_mult: "Sản lượng tài nguyên từ $factory_type_plural_with_icon$"
  mod_planet_artisans_upkeep_mult: "Chi phí duy trì cho $factory_type_plural_with_icon$"
 
 # Basic Resources
@@ -3333,7 +3333,7 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_technician_produces_mult: "Tài nguyên sản xuất từ $technician_type_plural_with_icon$"
+ mod_planet_technician_produces_mult: "Sản lượng tài nguyên từ $technician_type_plural_with_icon$"
  mod_planet_technician_upkeep_mult: "Chi phí duy trì cho $technician_type_plural_with_icon$"
 
 # Basic Resources
@@ -3476,7 +3476,7 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_miners_produces_mult: "Tài nguyên sản xuất từ $miner_type_plural_with_icon$"
+ mod_planet_miners_produces_mult: "Sản lượng tài nguyên từ $miner_type_plural_with_icon$"
  mod_planet_miners_upkeep_mult: "Chi phí duy trì cho $miner_type_plural_with_icon$"
 
 # Basic Resources
@@ -3619,7 +3619,7 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_farmers_produces_mult: "Tài nguyên sản xuất từ $farmer_type_plural_with_icon$"
+ mod_planet_farmers_produces_mult: "Sản lượng tài nguyên từ $farmer_type_plural_with_icon$"
  mod_planet_farmers_upkeep_mult: "Chi phí duy trì cho $farmer_type_plural_with_icon$"
 
 # Basic Resources
@@ -3762,8 +3762,8 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_soldiers_produces_mult: "Tài nguyên sản xuất từ $soldier_type_plural_with_icon$"
- mod_planet_soldiers_upkeep_mult: "Chi phí duy trì cho $soldier_type_plural_with_icon$"
+ mod_planet_soldiers_produces_mult: "Sản lượng tài nguyên từ $soldier_type_plural_with_icon$"
+ mod_planet_soldiers_upkeep_mult: "Chi phí duy trì $soldier_type_plural_with_icon$"
 
 # Basic Resources
  mod_planet_soldiers_energy_produces_mult: "$energy_produced_from$ $soldier_type_plural_with_icon$"
@@ -3902,8 +3902,8 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_squires_produces_mult: "Tài nguyên sản xuất từ $squire_plural_with_icon$"
- mod_planet_squires_upkeep_mult: "Chi phí duy trì cho $squire_plural_with_icon$"
+ mod_planet_squires_produces_mult: "Tài nguyên tạo ra từ $squire_plural_with_icon$"
+ mod_planet_squires_upkeep_mult: "Chi phí duy trì $squire_plural_with_icon$"
 
 # Basic Resources
  mod_planet_squires_energy_produces_mult: "$energy_produced_from$ $squire_plural_with_icon$"
@@ -4046,8 +4046,8 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_telepaths_produces_mult: "Tài nguyên sản xuất từ $telepath_type_plural_with_icon$"
- mod_planet_telepaths_upkeep_mult: "Chi phí duy trì cho $telepath_type_plural_with_icon$"
+ mod_planet_telepaths_produces_mult: "Tài nguyên tạo ra từ $telepath_type_plural_with_icon$"
+ mod_planet_telepaths_upkeep_mult: "Chi phí duy trì $telepath_type_plural_with_icon$"
 
 # Basic Resources
  mod_planet_telepaths_energy_produces_mult: "$energy_produced_from$ $telepath_type_plural_with_icon$"
@@ -4190,8 +4190,8 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_test_subjects_produces_mult: "Tài nguyên sản xuất từ $test_subject_type_plural_with_icon$"
- mod_planet_test_subjects_upkeep_mult: "Chi phí duy trì cho $test_subject_type_plural_with_icon$"
+ mod_planet_test_subjects_produces_mult: "Tài nguyên tạo ra từ $test_subject_type_plural_with_icon$"
+ mod_planet_test_subjects_upkeep_mult: "Chi phí duy trì $test_subject_type_plural_with_icon$"
 
 # Basic Resources
  mod_planet_test_subjects_energy_produces_mult: "$energy_produced_from$ $test_subject_type_plural_with_icon$"
@@ -4334,8 +4334,8 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_experiment_engineer_produces_mult: "Tài nguyên sản xuất từ $experiment_engineer_type_plural_with_icon$"
- mod_planet_experiment_engineer_upkeep_mult: "Chi phí duy trì cho $experiment_engineer_type_plural_with_icon$"
+ mod_planet_experiment_engineer_produces_mult: "Tài nguyên tạo ra từ $experiment_engineer_type_plural_with_icon$"
+ mod_planet_experiment_engineer_upkeep_mult: "Chi phí duy trì $experiment_engineer_type_plural_with_icon$"
 
 # Basic Resources
  mod_planet_experiment_engineer_energy_produces_mult: "$energy_produced_from$ $experiment_engineer_type_plural_with_icon$"
@@ -4474,8 +4474,8 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_augmentors_produces_mult: "Tài nguyên sản xuất từ $job_augmentor_plural_with_icon$"
- mod_planet_augmentors_upkeep_mult: "Chi phí duy trì cho $job_augmentor_plural_with_icon$"
+ mod_planet_augmentors_produces_mult: "Tài nguyên tạo ra từ $job_augmentor_plural_with_icon$"
+ mod_planet_augmentors_upkeep_mult: "Chi phí duy trì $job_augmentor_plural_with_icon$"
 
 # Basic Resources
  mod_planet_augmentors_energy_produces_mult: "$energy_produced_from$ $job_augmentor_plural_with_icon$"
@@ -4615,8 +4615,8 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_production_overseers_produces_mult: "Tài nguyên sản xuất từ $job_production_overseer_plural_with_icon$"
- mod_planet_production_overseers_upkeep_mult: "Chi phí duy trì cho $job_production_overseer_plural_with_icon$"
+ mod_planet_production_overseers_produces_mult: "Tài nguyên tạo ra từ $job_production_overseer_plural_with_icon$"
+ mod_planet_production_overseers_upkeep_mult: "Chi phí duy trì $job_production_overseer_plural_with_icon$"
 
 # Basic Resources
  mod_planet_production_overseers_energy_produces_mult: "$energy_produced_from$ $job_production_overseer_plural_with_icon$"
@@ -4755,8 +4755,8 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_criminals_produces_mult: "Tài nguyên sản xuất từ $criminal_plural_with_icon$"
- mod_planet_criminals_upkeep_mult: "Chi phí duy trì cho $criminal_plural_with_icon$"
+ mod_planet_criminals_produces_mult: "Tài nguyên tạo ra từ $criminal_plural_with_icon$"
+ mod_planet_criminals_upkeep_mult: "Chi phí duy trì $criminal_plural_with_icon$"
 
 # Basic Resources
  mod_planet_criminals_energy_produces_mult: "$energy_produced_from$ $criminal_plural_with_icon$"
@@ -4895,8 +4895,8 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_sacred_path_elites_produces_mult: "Tài nguyên sản xuất từ $job_sacred_path_elite_plural_with_icon$"
- mod_planet_sacred_path_elites_upkeep_mult: "Chi phí duy trì cho $job_sacred_path_elite_plural_with_icon$"
+ mod_planet_sacred_path_elites_produces_mult: "Tài nguyên tạo ra từ $job_sacred_path_elite_plural_with_icon$"
+ mod_planet_sacred_path_elites_upkeep_mult: "Chi phí duy trì $job_sacred_path_elite_plural_with_icon$"
 
 # Basic Resources
  mod_planet_sacred_path_elites_energy_produces_mult: "$energy_produced_from$ $job_sacred_path_elite_plural_with_icon$"
@@ -5033,8 +5033,8 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_sacred_path_specialists_produces_mult: "Tài nguyên sản xuất từ $job_sacred_path_specialist_plural_with_icon$"
- mod_planet_sacred_path_specialists_upkeep_mult: "Chi phí duy trì cho $job_sacred_path_specialist_plural_with_icon$"
+ mod_planet_sacred_path_specialists_produces_mult: "Tài nguyên tạo ra từ $job_sacred_path_specialist_plural_with_icon$"
+ mod_planet_sacred_path_specialists_upkeep_mult: "Chi phí duy trì $job_sacred_path_specialist_plural_with_icon$"
 
 # Basic Resources
  mod_planet_sacred_path_specialists_energy_produces_mult: "$energy_produced_from$ $job_sacred_path_specialist_plural_with_icon$"
@@ -5171,8 +5171,8 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_sacred_path_civilians_produces_mult: "Tài nguyên sản xuất từ $job_sacred_path_civilian_plural_with_icon$"
- mod_planet_sacred_path_civilians_upkeep_mult: "Chi phí duy trì cho $job_sacred_path_civilian_plural_with_icon$"
+ mod_planet_sacred_path_civilians_produces_mult: "Tài nguyên tạo ra từ $job_sacred_path_civilian_plural_with_icon$"
+ mod_planet_sacred_path_civilians_upkeep_mult: "Chi phí duy trì $job_sacred_path_civilian_plural_with_icon$"
 
 # Basic Resources
  mod_planet_sacred_path_civilians_energy_produces_mult: "$energy_produced_from$ $job_sacred_path_civilian_plural_with_icon$"
@@ -5311,8 +5311,8 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_xeno_zoo_animals_produces_mult: "Tài nguyên sản xuất từ $job_xeno_zoo_animal_plural_with_icon$"
- mod_planet_xeno_zoo_animals_upkeep_mult: "Chi phí duy trì cho $job_xeno_zoo_animal_plural_with_icon$"
+ mod_planet_xeno_zoo_animals_produces_mult: "Tài nguyên tạo ra từ $job_xeno_zoo_animal_plural_with_icon$"
+ mod_planet_xeno_zoo_animals_upkeep_mult: "Chi phí duy trì $job_xeno_zoo_animal_plural_with_icon$"
 
 # Basic Resources
  mod_planet_xeno_zoo_animals_energy_produces_mult: "$energy_produced_from$ $job_xeno_zoo_animal_plural_with_icon$"
@@ -5450,8 +5450,8 @@
 
 # Mult Modifiers
 # Everything
- mod_station_gatherers_produces_mult: "Tài nguyên sản xuất từ $station_gatherers$"
- mod_station_gatherers_upkeep_mult: "Chi phí duy trì cho $station_gatherers$"
+ mod_station_gatherers_produces_mult: "Tài nguyên tạo ra từ $station_gatherers$"
+ mod_station_gatherers_upkeep_mult: "Chi phí duy trì $station_gatherers$"
 
 # Basic Resources
  mod_station_gatherers_energy_produces_mult: "$energy_produced_from$ $station_gatherers$"
@@ -5590,8 +5590,8 @@
 
 # Mult Modifiers
 # Everything
- mod_station_researchers_produces_mult: "Tài nguyên sản xuất từ $station_researchers$"
- mod_station_researchers_upkeep_mult: "Chi phí duy trì cho $station_researchers$"
+ mod_station_researchers_produces_mult: "Tài nguyên tạo ra từ $station_researchers$"
+ mod_station_researchers_upkeep_mult: "Chi phí duy trì $station_researchers$"
 
 # Basic Resources
  mod_station_researchers_energy_produces_mult: "$energy_produced_from$ $station_researchers$"
@@ -5729,8 +5729,8 @@
 
 # Mult Modifiers
 # Everything
- mod_planet_automated_jobs_produces_mult: "Tài nguyên sản xuất từ $planet_automated_jobs$"
- mod_planet_automated_jobs_upkeep_mult: "Chi phí duy trì cho $planet_automated_jobs$"
+ mod_planet_automated_jobs_produces_mult: "Tài nguyên tạo ra từ $planet_automated_jobs$"
+ mod_planet_automated_jobs_upkeep_mult: "Chi phí duy trì $planet_automated_jobs$"
 
 # Basic Resources
  mod_planet_automated_jobs_energy_produces_mult: "$energy_produced_from$ $planet_automated_jobs$"
@@ -5799,7 +5799,7 @@
  mod_planet_automated_jobs_stability_upkeep_mult: "$stability_upkeep_for$ $planet_automated_jobs$"
 
 # Tiyanki
- cloned_tiyanki: "$tiyanki$ Nhân Bản"
+ cloned_tiyanki: "$tiyanki$ nhân bản"
 
 # Add Modifiers
 # Basic Resources
@@ -5870,8 +5870,8 @@
 
 # Mult Modifiers
 # Everything
- mod_ship_tiyanki_produces_mult: "Tài nguyên sản xuất từ $cloned_tiyanki$"
- mod_ship_tiyanki_upkeep_mult: "Chi phí duy trì cho $cloned_tiyanki$"
+ mod_ship_tiyanki_produces_mult: "Tài nguyên tạo ra từ $cloned_tiyanki$"
+ mod_ship_tiyanki_upkeep_mult: "Chi phí duy trì $cloned_tiyanki$"
 
 # Basic Resources
  mod_ship_tiyanki_energy_produces_mult: "$energy_produced_from$ $cloned_tiyanki$"
@@ -5940,7 +5940,7 @@
  mod_ship_tiyanki_stability_upkeep_mult: "$stability_upkeep_for$ $cloned_tiyanki$"
 
 # Amoebas
- cloned_amoeba: "$space_amoeba_plural$ Nhân Bản"
+ cloned_amoeba: "$space_amoeba_plural$ nhân bản"
 
 # Add Modifiers
 # Basic Resources
@@ -6011,8 +6011,8 @@
 
 # Mult Modifiers
 # Everything
- mod_ship_amoeba_produces_mult: "Tài nguyên sản xuất từ $cloned_amoeba$"
- mod_ship_amoeba_upkeep_mult: "Chi phí duy trì cho $cloned_amoeba$"
+ mod_ship_amoeba_produces_mult: "Tài nguyên tạo ra từ $cloned_amoeba$"
+ mod_ship_amoeba_upkeep_mult: "Chi phí duy trì $cloned_amoeba$"
 
 # Basic Resources
  mod_ship_amoeba_energy_produces_mult: "$energy_produced_from$ $cloned_amoeba$"
@@ -6081,7 +6081,7 @@
  mod_ship_amoeba_stability_upkeep_mult: "$stability_upkeep_for$ $cloned_amoeba$"
 
 # Crystalline Entitie
- cloned_crystalline_entity: "$crystalline_entity_plural$ Nhân Bản"
+ cloned_crystalline_entity: "$crystalline_entity_plural$ nhân bản"
 
 # Add Modifiers
 # Basic Resources
@@ -6152,8 +6152,8 @@
 
 # Mult Modifiers
 # Everything
- mod_ship_crystalline_entity_produces_mult: "Tài nguyên sản xuất từ $cloned_crystalline_entity$"
- mod_ship_crystalline_entity_upkeep_mult: "Chi phí duy trì cho $cloned_crystalline_entity$"
+ mod_ship_crystalline_entity_produces_mult: "Tài nguyên tạo ra từ $cloned_crystalline_entity$"
+ mod_ship_crystalline_entity_upkeep_mult: "Chi phí duy trì $cloned_crystalline_entity$"
 
 # Basic Resources
  mod_ship_crystalline_entity_energy_produces_mult: "$energy_produced_from$ $cloned_crystalline_entity$"
@@ -6222,7 +6222,7 @@
  mod_ship_crystalline_entity_stability_upkeep_mult: "$stability_upkeep_for$ $cloned_crystalline_entity$"
 
 # Voidworms
- cloned_voidworm: "$voidworms_plural$ Nhân Bản"
+ cloned_voidworm: "$voidworms_plural$ nhân bản"
 
 # Add Modifiers
 # Basic Resources
@@ -6293,8 +6293,8 @@
 
 # Mult Modifiers
 # Everything
- mod_ship_voidworm_produces_mult: "Tài nguyên sản xuất từ $cloned_voidworm$"
- mod_ship_voidworm_upkeep_mult: "Chi phí duy trì cho $cloned_voidworm$"
+ mod_ship_voidworm_produces_mult: "Tài nguyên tạo ra từ $cloned_voidworm$"
+ mod_ship_voidworm_upkeep_mult: "Chi phí duy trì $cloned_voidworm$"
 
 # Basic Resources
  mod_ship_voidworm_energy_produces_mult: "$energy_produced_from$ $cloned_voidworm$"
@@ -6363,7 +6363,7 @@
  mod_ship_voidworm_stability_upkeep_mult: "$stability_upkeep_for$ $cloned_voidworm$"
 
 # Cutholoids
- cloned_cutholoid: "$cutholoids_plural$ Nhân Bản"
+ cloned_cutholoid: "$cutholoids_plural$ nhân bản"
 
 # Add Modifiers
 # Basic Resources
@@ -6434,8 +6434,8 @@
 
 # Mult Modifiers
 # Everything
- mod_ship_cutholoid_produces_mult: "Tài nguyên sản xuất từ $cloned_cutholoid$"
- mod_ship_cutholoid_upkeep_mult: "Chi phí duy trì cho $cloned_cutholoid$"
+ mod_ship_cutholoid_produces_mult: "Tài nguyên tạo ra từ $cloned_cutholoid$"
+ mod_ship_cutholoid_upkeep_mult: "Chi phí duy trì $cloned_cutholoid$"
 
 # Basic Resources
  mod_ship_cutholoid_energy_produces_mult: "$energy_produced_from$ $cloned_cutholoid$"
@@ -6552,8 +6552,8 @@
  mod_planet_purge_jobs_amenities_upkeep_add: "$amenities_upkeep_per_pop_group_unit$ $job_purge_plural_with_icon$"
  mod_planet_purge_jobs_stability_produces_add: "$stability_produced_per_pop_group_unit$ $job_purge_plural_with_icon$"
  mod_planet_purge_jobs_stability_upkeep_add: "$stability_upkeep_per_pop_group_unit$ $job_purge_plural_with_icon$"
- mod_planet_purge_jobs_produces_mult: "Tài nguyên sản xuất từ $job_purge_plural_with_icon$"
- mod_planet_purge_jobs_upkeep_mult: "Chi phí duy trì cho $job_purge_plural_with_icon$"
+ mod_planet_purge_jobs_produces_mult: "Tài nguyên tạo ra từ $job_purge_plural_with_icon$"
+ mod_planet_purge_jobs_upkeep_mult: "Chi phí duy trì $job_purge_plural_with_icon$"
  mod_planet_purge_jobs_energy_produces_mult: "$energy_produced_from$ $job_purge_plural_with_icon$"
  mod_planet_purge_jobs_energy_upkeep_mult: "$energy_upkeep_for$ $job_purge_plural_with_icon$"
  mod_planet_purge_jobs_minerals_produces_mult: "$minerals_produced_from$ $job_purge_plural_with_icon$"
@@ -6654,8 +6654,8 @@
  mod_ship_cultural_envoy_amenities_upkeep_add: "$amenities_upkeep_from$ $cultural_envoy_ship_plural$"
  mod_ship_cultural_envoy_stability_produces_add: "$stability_produced_from$ $cultural_envoy_ship_plural$"
  mod_ship_cultural_envoy_stability_upkeep_add: "$stability_upkeep_from$ $cultural_envoy_ship_plural$"
- mod_ship_cultural_envoy_produces_mult: "Tài nguyên sản xuất từ $cultural_envoy_ship_plural$"
- mod_ship_cultural_envoy_upkeep_mult: "Chi phí duy trì cho $cultural_envoy_ship_plural$"
+ mod_ship_cultural_envoy_produces_mult: "Tài nguyên tạo ra từ $cultural_envoy_ship_plural$"
+ mod_ship_cultural_envoy_upkeep_mult: "Chi phí duy trì $cultural_envoy_ship_plural$"
  mod_ship_cultural_envoy_energy_produces_mult: "$energy_produced_from$ $cultural_envoy_ship_plural$"
  mod_ship_cultural_envoy_energy_upkeep_mult: "$energy_upkeep_for$ $cultural_envoy_ship_plural$"
  mod_ship_cultural_envoy_minerals_produces_mult: "$minerals_produced_from$ $cultural_envoy_ship_plural$"

@@ -13,15 +13,15 @@
  # Juggernaut
  ####################################
 
- CORE_JUGGERNAUT_SECTION:0 "Juggernaut"
+ CORE_JUGGERNAUT_SECTION:0 "Soái Hạm Công Xưởng"
 
  ####################################
  # Titan
  ####################################
 
- TITAN_BOW:0 "Mũi Tàu Titan"
- TITAN_MID:0 "Lõi Tàu Titan"
- TITAN_STERN:1 "Đuôi Tàu Titan"
+ TITAN_BOW:0 "Mũi Siêu Thiết Giáp Hạm"
+ TITAN_MID:0 "Thân Siêu Thiết Giáp Hạm"
+ TITAN_STERN:1 "Đuôi Siêu Thiết Giáp Hạm"
  BIO_TITAN_BOW: "$TITAN_BOW$"
  BIO_TITAN_MID: "$TITAN_MID$"
  BIO_TITAN_STERN: "$TITAN_STERN$"
@@ -29,22 +29,22 @@
  ####################################
  # Battleship
  ####################################
- BATTLESHIP_BOW_L1M1S2:1 "Mũi Tàu Bắn Loạt"
- BATTLESHIP_BOW_L1S4:1 "Mũi Tàu Diệt Thần"
- BATTLESHIP_BOW_L2:1 "Mũi Tàu Pháo Lớn"
- BATTLESHIP_BOW_M1S2SHB:1 "Mũi Tàu Khoang Chứa"
- BATTLESHIP_BOW_M2S4:1 "Mũi Tàu Pháo Trục Chính"
- BATTLESHIP_BOW_M3S2:1 "Mũi Tàu Đoạt Hồn"
- BATTLESHIP_MID_L2S4:1 "Lõi Nova"
- BATTLESHIP_MID_L1M4:1 "Lõi Gọi Bão"
- BATTLESHIP_MID_L2M2:1 "Lõi Bắn Loạt"
- BATTLESHIP_MID_L3:1 "Lõi Pháo Lớn"
- BATTLESHIP_MID_M4SHB:1 "Lõi Khoang Chứa"
- BATTLESHIP_MID_S4LHB:1 "Lõi Tàu Sân Bay"
- BATTLESHIP_STERN_M1S2:1 "Đuôi Tàu Vĩnh Hằng"
- BATTLESHIP_STERN_L1:1 "Đuôi Tàu Pháo Lớn"
- BATTLESHIP_STERN_M2:1 "Đuôi Tàu Bắn Loạt"
- BATTLESHIP_STERN_S4:1 "Đuôi Tàu Thiên Đỉnh"
+ BATTLESHIP_BOW_L1M1S2:1 "Mũi Pháo Mạn"
+ BATTLESHIP_BOW_L1S4:1 "Phá Tan Siêu Thiết Giáp Hạm"
+ BATTLESHIP_BOW_L2:1 "Mũi Trọng Pháo"
+ BATTLESHIP_BOW_M1S2SHB:1 "Mũi Khoang Phi Cơ"
+ BATTLESHIP_BOW_M2S4:1 "Mũi Pháo Dọc Trục"
+ BATTLESHIP_BOW_M3S2:1 "Phá Tan Linh Hồn"
+ BATTLESHIP_MID_L2S4:1 "Thân Tân Tinh"
+ BATTLESHIP_MID_L1M4:1 "Thân Gọi Bão"
+ BATTLESHIP_MID_L2M2:1 "Thân Pháo Mạn"
+ BATTLESHIP_MID_L3:1 "Thân Trọng Pháo"
+ BATTLESHIP_MID_M4SHB:1 "Thân Khoang Phi Cơ"
+ BATTLESHIP_MID_S4LHB:1 "Thân Mẫu Hạm"
+ BATTLESHIP_STERN_M1S2:1 "Thành Lũy Vĩnh Hằng"
+ BATTLESHIP_STERN_L1:1 "Đuôi Trọng Pháo"
+ BATTLESHIP_STERN_M2:1 "Đuôi Pháo Mạn"
+ BATTLESHIP_STERN_S4:1 "Thành Lũy Thiên Đỉnh"
 
  ####################################
  # Colonizer
@@ -57,77 +57,77 @@
  # Constructor
  ####################################
  CONSTRUCTOR_MID_M1S1:1 "Tàu Công Trình"
- CONSTRUCTOR_MID_S3:0 "Lõi Khai Phá"
- CONSTRUCTOR_MID_MU1:0 "Lõi Luyện Kim"
+ CONSTRUCTOR_MID_S3:0 "Lõi Kiến Thiết"
+ CONSTRUCTOR_MID_MU1:0 "Lõi Dung Hợp"
 
  ####################################
  # Corvette
  ####################################
- CORVETTE_MID_M1S1:3 "Lõi Ngư Lôi"
- CORVETTE_MID_S3:1 "Lõi Đánh Chặn"
- CORVETTE_MID_S1:1 "Lõi Chớp Nhoáng"
- CORVETTE_MID_S2PD1:0 "Lõi Lính Gác"
+ CORVETTE_MID_M1S1:3 "Tàu Phóng Lôi"
+ CORVETTE_MID_S3:1 "Tàu Đánh Chặn"
+ CORVETTE_MID_S1:1 "Lõi Chuyển Dịch"
+ CORVETTE_MID_S2PD1:0 "Tàu Cảnh Giới"
 
  ####################################
  # Cruiser
  ####################################
- CRUISER_BOW_L1:1 "Mũi Tàu Pháo Lớn"
- CRUISER_BOW_M1S2:3 "Mũi Tàu Ngư Lôi"
- CRUISER_BOW_M2:1 "Mũi Tàu Bắn Loạt"
- CRUISER_MID_S2HB:1 "Lõi Khoang Chứa"
- CRUISER_MID_L1M1:1 "Lõi Pháo Lớn"
- CRUISER_MID_M3:1 "Lõi Bắn Loạt"
+ CRUISER_BOW_L1:1 "Mũi Pháo Kích"
+ CRUISER_BOW_M1S2:3 "Mũi Ngư Lôi"
+ CRUISER_BOW_M2:1 "Mũi Pháo Mạn"
+ CRUISER_MID_S2HB:1 "Lõi Chứa Phi Cơ"
+ CRUISER_MID_L1M1:1 "Lõi Pháo Kích"
+ CRUISER_MID_M3:1 "Lõi Pháo Mạn"
  CRUISER_MID_M2S2:3 "Lõi Ngư Lôi"
- CRUISER_STERN_M1:1 "Đuôi Tàu Bắn Loạt"
- CRUISER_STERN_S2:1 "Đuôi Tàu Pháo Hạm"
+ CRUISER_STERN_M1:1 "Đuôi Pháo Mạn"
+ CRUISER_STERN_S2:1 "Đuôi Tàu Pháo"
 
  ####################################
  # Destroyer
  ####################################
- DESTROYER_BOW_M1S2:1 "Mũi Tàu Pháo Hạm"
- DESTROYER_BOW_S3:1 "Mũi Tàu Lính Gác"
- DESTROYER_BOW_L1:1 "Mũi Tàu Pháo Lớn"
- DESTROYER_STERN_PD2:0 "Đuôi Tàu Lính Gác"
+ DESTROYER_BOW_M1S2:1 "Mũi Tàu Pháo"
+ DESTROYER_BOW_S3:1 "Mũi Tàu Cảnh Giới"
+ DESTROYER_BOW_L1:1 "Mũi Pháo Kích"
+ DESTROYER_STERN_PD2:0 "Đuôi Tàu Cảnh Giới"
  DESTROYER_STERN_S2:0 "Đuôi Tàu Đánh Chặn"
- DESTROYER_STERN_M1:1 "Đuôi Tàu Pháo Hạm"
+ DESTROYER_STERN_M1:1 "Đuôi Tàu Pháo"
 
  ####################################
  # Science
  ####################################
  SCIENCE_MID_M1S1:1 "Tàu Khoa Học"
  SCIENCE_MID_S3:0 "Lõi Tiên Phong"
- SCIENCE_MID_MU1:0 "Lõi Viễn Kiến"
+ SCIENCE_MID_MU1:0 "Lõi Thấu Thị"
 
  ####################################
  # Science
  ####################################
- LIGHT_MILITARY_STATION_SECTION:0 "Phân Khu Trạm Không Gian Hạng Nhẹ"
- PD_MILITARY_STATION_SECTION:0 "Phân Khu Trạm Đánh Chặn Tầm Gần"
- MEDIUM_MILITARY_STATION_SECTION:0 "Phân Khu Trạm Không Gian Cỡ Trung"
- MISSILE_MILITARY_STATION_SECTION:0 "Phân Khu Trạm Không Gian Tên Lửa"
- HEAVY_MILITARY_STATION_SECTION:0 "Phân Khu Trạm Không Gian Hạng Nặng"
- HANGAR_MILITARY_STATION_SECTION:0 "Phân Khu Trạm Khoang Chứa"
- LIGHT_LARGE_MILITARY_STATION_SECTION:0 "Phân Khu Trạm Không Gian Hạng Nhẹ"
- MEDIUM_LARGE_MILITARY_STATION_SECTION:0 "Phân Khu Trạm Không Gian Cỡ Trung"
- HEAVY_LARGE_MILITARY_STATION_SECTION:0 "Phân Khu Trạm Không Gian Hạng Nặng"
- HANGAR_LARGE_MILITARY_STATION_SECTION:0 "Phân Khu Trạm Khoang Chứa"
+ LIGHT_MILITARY_STATION_SECTION:0 "Khoang Trạm Hạng Nhẹ"
+ PD_MILITARY_STATION_SECTION:0 "Khoang Trạm Phòng Thủ Điểm"
+ MEDIUM_MILITARY_STATION_SECTION:0 "Khoang Trạm Hạng Trung"
+ MISSILE_MILITARY_STATION_SECTION:0 "Khoang Trạm Tên Lửa"
+ HEAVY_MILITARY_STATION_SECTION:0 "Khoang Trạm Hạng Nặng"
+ HANGAR_MILITARY_STATION_SECTION:0 "Khoang Trạm Chứa Phi Cơ"
+ LIGHT_LARGE_MILITARY_STATION_SECTION:0 "Khoang Trạm Hạng Nhẹ"
+ MEDIUM_LARGE_MILITARY_STATION_SECTION:0 "Khoang Trạm Hạng Trung"
+ HEAVY_LARGE_MILITARY_STATION_SECTION:0 "Khoang Trạm Hạng Nặng"
+ HANGAR_LARGE_MILITARY_STATION_SECTION:0 "Khoang Trạm Chứa Phi Cơ"
  OUTPOST_STATION_SECTION:0 "Lõi Tiền Đồn Biên Giới"
 
  ####################################
  # Other
  ####################################
- MISSILE_DEFAULT:1 "Phân Khu Ngư Lôi"
+ MISSILE_DEFAULT:1 "Khoang Ngư Lôi"
  DEFAULT_CONSTRUCTION_SECTION:1 "Tàu Công Trình"
  DEFAULT_COLONIZATION_SECTION:1 "Tàu Thuộc Địa"
  DEFAULT_SCIENCESHIP_SECTION:1 "Tàu Khoa Học"
  DEFAULT_ORBITAL_STATION_SECTION:0 "Khung Trạm Quỹ Đạo"
- DEFAULT_MINING_STATION_SECTION:0 "Khung Trạm Khai Khoáng"
+ DEFAULT_MINING_STATION_SECTION:0 "Khung Trạm Khai Mỏ"
  DEFAULT_RESEARCH_STATION_SECTION:0 "Khung Trạm Nghiên Cứu"
- DEFAULT_WORMHOLE_STATION_SECTION:0 "Khung Trạm Lỗ Sâu"
- DEFAULT_MILITARY_STATION_SECTION:0 "Nền Tảng Quân Sự Cơ Bản"
+ DEFAULT_WORMHOLE_STATION_SECTION:0 "Khung Trạm Lỗ Sâu Không Gian"
+ DEFAULT_MILITARY_STATION_SECTION:0 "Bệ Quân Sự Cơ Bản"
  DEFAULT_TRANSPORT_SECTION:1 "Tàu Vận Tải"
- SHIP_COLOSSUS_SECTION:0 "Phân Khu Colossus"
- GHOST_SHIP_SECTION:0 "Thân Tàu Ma"
+ SHIP_COLOSSUS_SECTION:0 "Pháo Đài Hủy Diệt Hành Tinh"
+ GHOST_SHIP_SECTION:0 "Khung Tàu Ma"
  lost_swarm_adult:0 "Châu Chấu"
  lost_swarm_adult_cap: "$lost_swarm_adult$"
  lost_swarm_adult_plural:0 "Châu Chấu"
