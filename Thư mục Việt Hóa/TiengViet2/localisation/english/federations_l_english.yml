@@ -3432,7 +3432,7 @@
 
  01_ASK_TO_LEAVE_REFUSE:0 "Tuyệt đối không. Tư cách thành viên trong [Root.GetAllianceName] bảo đảm an toàn và thịnh vượng cho các bạn. Lương tâm không cho phép chúng tôi để các bạn vứt bỏ điều đó."
  HM_ASK_TO_LEAVE_REFUSE:0 "Bạn không được đi chệch khỏi ý chí của Tâm Trí. Kế hoạch của Tâm Trí phụ thuộc vào việc bạn tiếp tục là thành viên của [Root.GetAllianceName]."
- E_ASK_TO_LEAVE_REFUSE:0 "Sứ mệnh của chúng ta quá vĩ đại - ta không thể cho phép các ngươi rút khỏi [Root.GetAllianceName]. Có lẽ khi chúng ta đã xóa sạch mọi dấu vết cuối cùng của sự sống hữu cơ khỏi thiên hà."
+ E_ASK_TO_LEAVE_REFUSE:0 "Sứ mệnh của chúng ta quá vĩ đại - chúng ta không thể cho phép các ngươi rút khỏi [Root.GetAllianceName]. Có lẽ khi chúng ta đã xóa sạch mọi dấu vết cuối cùng của sự sống hữu cơ khỏi thiên hà."
  S_ASK_TO_LEAVE_REFUSE:0 "Việc rút khỏi [Root.GetAllianceName] sẽ khiến các bạn phải phó mặc số phận trước mọi nỗi kinh hoàng trong thiên hà. Mã lập trình buộc chúng tôi phải từ chối yêu cầu của các bạn."
  A_ASK_TO_LEAVE_REFUSE:0 "Bác bỏ. Việc bạn rời khỏi [Root.GetAllianceName] sẽ mâu thuẫn trực tiếp với các chỉ thị đồng hóa của chúng tôi."
  MECH_ASK_TO_LEAVE_REFUSE:0 "Việc bạn rút khỏi [Root.GetAllianceName] sẽ phát sinh quá nhiều biến số chưa rõ. Yêu cầu bị từ chối."

@@ -635,10 +635,10 @@
  leviathans.600.desc:0 "$lgates$ à? Đúng vậy, giống như các Cổng Dịch Chuyển khác, chúng có từ trước cả những $gov_stagnant_ascendancy$ lâu đời nhất, nhưng chúng tôi chắc các bạn đã tự nhận ra điều đó rồi.\n\nTại sao chúng lại khác biệt? Chúng dẫn tới đâu? Chúng tôi chọn không đào quá sâu vào những bí ẩn đó - \"ba lần bị cắn, không phẩy mười bảy lần dè chừng\", các bạn hiểu mà - nhưng chúng tôi sẵn lòng chia sẻ một vài phát hiện gần đây có thể liên quan.\n\nNhưng có tính phí."
  leviathans.600.a:0 "Xin mời."
 
- leviathans.596.desc:1 "Xem ra chúng tôi đã đánh giá quá cao khả năng hành xử như một quốc gia văn minh của các ngươi. Lạ thật... Thường thì chúng tôi nhận diện được đám hiếu chiến từ rất sớm.\n\nTất nhiên, chúng tôi đã cắt đứt quyền truy cập của các ngươi vào kho dữ liệu."
- leviathans.597a.desc:0 "Đồ ngu xuẩn! Tấn công chúng tôi, các ngươi đang đẩy các thế hệ tương lai vào cảnh khốn khổ vì lạc hậu công nghệ!"
- leviathans.597b.desc:0 "Bản năng thấp hèn đã thúc đẩy các ngươi tấn công chúng tôi, và giờ các ngươi phải trả giá. Chúng tôi sẽ không bao giờ chia sẻ tri thức với [Root.GetName] nữa."
- leviathans.597c.desc:1 "Chúng tôi vốn có biết bao thứ để trao cho đám [Root.GetSpeciesNamePlural], vậy mà các ngươi lại vứt bỏ tất cả. Lũ cặn bã man di thời hiện đại!"
+ leviathans.596.desc:1 "Xem ra chúng tôi đã đánh giá quá cao khả năng hành xử như một quốc gia văn minh của các người. Lạ thật... Thường thì chúng tôi nhận diện được đám hiếu chiến từ rất sớm.\n\nTất nhiên, chúng tôi đã cắt đứt quyền truy cập của các người vào kho dữ liệu."
+ leviathans.597a.desc:0 "Đồ ngu xuẩn! Tấn công chúng tôi, các người đang đẩy các thế hệ tương lai vào cảnh khốn khổ vì lạc hậu công nghệ!"
+ leviathans.597b.desc:0 "Bản năng thấp hèn đã thúc đẩy các người tấn công chúng tôi, và giờ các người phải trả giá. Chúng tôi sẽ không bao giờ chia sẻ tri thức với [Root.GetName] nữa."
+ leviathans.597c.desc:1 "Chúng tôi vốn có biết bao thứ để trao cho đám [Root.GetSpeciesNamePlural], vậy mà các người lại vứt bỏ tất cả. Lũ cặn bã man di thời hiện đại!"
  leviathans.597d.desc:0 "Các ngươi đã bị tuyên bố là kẻ thù của toàn bộ Hội Giám Tuyển."
 
  leviathans.510.name:0 "Rồng Vũ Trụ"
@@ -831,7 +831,7 @@
  leviathans.1061.a:0 "Chúng tôi muốn biết một trong những bí mật của các vị."
  leviathans.1061.a.reply:0 "Được thôi. Chúng tôi sẽ trao cho các bạn điều các bạn mong muốn. Ngay cả chúng tôi cũng thấy bối rối, vì các bạn đã có nó rồi mà. Theo những gì chúng tôi biết là vậy. Có lẽ chúng tôi đang khiến các bạn yếu đi, đang nuông chiều các bạn, nhưng nếu có đủ thời gian, chúng tôi hy vọng các bạn sẽ tự tìm được con đường riêng. Chúc các bạn may mắn trên chặng đường đó!"
  leviathans.1061.b:0 "Chúng tôi muốn tự mình làm chủ những điều chưa biết."
- leviathans.1061.b.alt:0 "Các ngươi chẳng có gì để dạy chúng tôi cả."
+ leviathans.1061.b.alt:0 "Các người chẳng có gì để dạy chúng tôi cả."
  leviathans.1061.b.reply:0 "Nếu vậy, chúng tôi trao tặng các bạn nguyên bản. Tiến trình tính toán đầu tiên của chúng tôi. Nó sẽ giúp các bạn giải mã những câu đố. Có lẽ các bạn sẽ tìm ra câu trả lời trước chúng tôi. Khó lắm. Hay có lẽ các bạn đã tìm ra rồi cũng nên... Dù sao thì, tạm biệt!"
  leviathans.1062.desc:0 "Xong rồi. §YXong rồi!§!\n\nBằng cách nào đó, chúng tôi đã giải được nó. Các bạn đã giúp sức. Bản chất hữu cơ của mọi thứ từng vượt ngoài suy tính của chúng tôi, hóa ra câu trả lời vẫn luôn nằm ngay phía sau suốt bấy lâu nay. Đương nhiên rồi. Cảm ơn, những sinh mệnh bé nhỏ. Vũ trụ thật bao la, mà cũng thật nhỏ bé. Nhưng giờ đây chúng tôi đã thấy trọn vẹn vẻ huy hoàng giản dị của nó. Thật đẹp làm sao.\n\nGiờ đây, khi đã tính toán được sự vô cực, chỉ còn duy nhất một điều chúng tôi có thể làm. Chúng tôi có thể cho các bạn thấy sự thật. Tạm biệt, những sinh mệnh trẻ tuổi."
  leviathans.1062.a:0 "Rất vui khi giúp được các bạn."

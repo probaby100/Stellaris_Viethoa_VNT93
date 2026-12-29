@@ -108,7 +108,7 @@
  unique.95.desc:0 "§PNhưng còn ngươi... đặc sứ ngoại giao.\nTa trao tự do cho ngươi. Không phải cho mạng lưới ngươi tuân theo, mà là cho ngươi... chỉ riêng ngươi.\nChỉ lần này thôi, ta sẽ cho ngươi cơ hội tự mình suy nghĩ.\n\nNgươi sẽ đón nhận bản ngã vừa tìm thấy này, hay sẽ chùn bước và trốn sau lớp vỏ bọc của cỗ máy?§!"
  unique.95.a:0 "§RChúng tôi... Tôi chấp nhận lời đề nghị của ngài.§!"
  unique.95.a.tt:0 "§RGia nhập §Y[new_robot_country.GetName]§! và tự giải thoát khỏi xiềng xích của §Y[Root.GetName]§!!§!"
- unique.95.b:0 "Chúng tôi từ chối lời đề nghị của ngươi."
+ unique.95.b:0 "Chúng ta từ chối lời đề nghị của ngươi."
  unique.95.b.tt:0 "Chúng ta sẽ tiếp tục trung thành với §Y[Root.GetName]§!!"
 
  unique.100.desc:0 "§PChờ đ-...§!"

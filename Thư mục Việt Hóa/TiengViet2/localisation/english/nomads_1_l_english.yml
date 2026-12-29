@@ -221,13 +221,13 @@
  marauder.750.3.desc.overlord: "Nữ Thần Hư Không chứng kiến thỏa thuận này và không phản đối. Chúng tôi sẵn sàng nghe lệnh ngài. Ý nguyện của ngài là gì?"
  marauder.750.3.desc.proven: "Ngài đã vượt qua một hải trình dài. Nữ Thần Hư Không không hề quên những thử thách của ngài. Điều gì đưa ngài đến với chúng tôi?"
 
- marauder.750.a: "Các ngươi có thể giúp chúng tôi chống lại [marauder_country_1.GetName] không?"
+ marauder.750.a: "Các người có thể giúp chúng tôi chống lại [marauder_country_1.GetName] không?"
  marauder.750.a.response.2: "HYEEEIIIEEE! Hài hước đấy, dwakam. Không. Ngươi quá yếu ớt cho mấy trận đập phá của bọn ta. Thắng vài trận đi, mọc đủ nanh vuốt đã, rồi may ra mới xứng danh dokwak."
  marauder.750.a.response.3: "Bây giờ chưa phải lúc. Nữ Thần Hư Không đang phật lòng với ngài. Có lẽ sau khi ngài chuộc lại những lỗi lầm trước đây, Nữ Thần sẽ rộng lượng hơn."
  marauder.750.b: "Đã đến lúc rồi. Hãy gia nhập với chúng tôi."
  marauder.750.c: "Lúc này hoặc không bao giờ, hãy giúp chúng tôi chặn đứng kẻ mạo danh!"
  marauder.750.d: "Ngừng gửi quân tiếp viện cho chúng tôi."
- marauder.750.e: "Chúng tôi đã sẵn sàng nhận lại quân tiếp viện từ các ngươi."
+ marauder.750.e: "Chúng tôi đã sẵn sàng nhận lại quân tiếp viện từ các người."
 
  marauder.755.desc: "Bộ tộc cũ của chúng ta từ chối tiếp nhận liên lạc. Chúng ta hoàn toàn đơn độc."
  marauder.755.desc.khan_pending: "Một lần nữa liên lạc của chúng ta lại bị từ chối. Đáp lại, chúng ta nhận được một thông điệp tự động:\n\n\"Đại Hãn vẫn chưa sẵn sàng chấp nhận sự đầu hàng của ngươi. Hãy quay lại khi tiếng trống trận đã vang lên.\""

@@ -276,7 +276,7 @@
 
  # Events
  origin.5703.desc:0 "Chào mừng, đồng minh mới thân mến!\n\nTa thấy thật đúng đắn khi liên hệ với ngươi, nay ngươi đã chọn tham gia vào... \"liên minh\" của ta. Ta lấy làm hài lòng khi ngươi biết nghe theo lẽ phải, thay vì ép ta phải dùng đến vũ lực."
- origin.5703.a:0 "Ngươi có cho chúng tôi nhiều lựa chọn đâu?"
+ origin.5703.a:0 "Các người có cho chúng tôi nhiều lựa chọn đâu?"
  dialog_hostile_overlord:0 "Chúng ta sẽ chọn lập trường §Rthù địch§! với đế chế bá chủ của mình."
  origin.5703.b:0 "Có chuyện gì muốn trao đổi với chúng tôi?"
  dialog_wary_overlord:0 "Chúng ta sẽ chọn lập trường §Ytrung lập§! với đế chế bá chủ của mình."

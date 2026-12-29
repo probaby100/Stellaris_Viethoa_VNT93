@@ -246,7 +246,7 @@
  envoy_events.8.B:0 "Không đời nào! [event_envoy.GetSheHeCap] đang được chúng tôi bảo hộ."
  envoy_events.9.desc:0 "Tất nhiên rồi! Chúng tôi sẽ trao trả [event_envoy.GetName] cho các ngài ngay lập tức."
  envoy_events.9.A:0 "Chúng tôi xin cảm ơn."
- envoy_events.10.desc:0 "Quyền tị nạn chính trị là điều thiêng liêng với chúng tôi. Chúng tôi không thể chấp nhận giao nộp những ai chẳng làm gì sai cho hạng như các ngươi!"
+ envoy_events.10.desc:0 "Quyền tị nạn chính trị là điều thiêng liêng với chúng tôi. Chúng tôi không thể chấp nhận giao nộp những ai chẳng làm gì sai cho hạng như các người!"
  envoy_events.10.A:0 "Chúng tôi rất lấy làm tiếc khi nghe vậy."
  envoy_events.10.B:0 "(Nói dối) Tất nhiên, chúng tôi hiểu."
  envoy_events.10.B.tooltip1:0 "Cử một đội đặc nhiệm đi bắt giữ cặp đôi đó về.\n[third_party.GetName] sẽ không hài lòng."

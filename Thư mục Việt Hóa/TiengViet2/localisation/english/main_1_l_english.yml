@@ -729,7 +729,7 @@
  NO_PATH_NO_FTL:0 "Con tàu đã chọn không có động cơ siêu ánh sáng nên không thể đến hệ sao này."
  FLEET_NO_PATH_MUST_EXPLORE:1 "Chúng ta cần một Tàu Khoa Học có Nhà Khoa Học hoặc một Hạm Đội Quân Sự do Chỉ Huy dẫn đầu để khám phá hệ sao chưa có tình báo."
  DONE:0 "Hoàn Tất"
- FRIENDLY_FLEETS:0 "Hạm Đội Của Ta"
+ FRIENDLY_FLEETS:0 "Hạm Đội Của Bạn"
  NEUTRAL_FLEETS:0 "Hạm Đội Trung Lập"
  HOSTILE_FLEETS:0 "Hạm Đội Thù Địch"
  ALLIANCE_FLEETS:0 "Hạm Đội Thân Thiện"

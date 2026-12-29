@@ -1123,7 +1123,7 @@
  colony.9821.a.response.hive:0 "§BCá thể này, [cloned_physicist.GetName]-Beta, cùng toàn bộ các thành viên khác của Tâm Trí hiện diện tại đây đều đến từ một vũ trụ song song với vũ trụ của các ngài. Chúng tôi không rõ từ bao giờ, nhưng tin rằng hai thực tại của chúng ta đã tách nhánh từ lâu, và vũ trụ của chúng tôi đã không ngừng tan rã kể từ đó. Các cá thể quan sát phát hiện lần đầu khi những hệ sao xa xôi bắt đầu biến mất, và Tâm Trí này đã dốc toàn lực tìm cách tránh cảnh diệt vong tất yếu từ đó đến nay. Suốt vài thập kỷ qua, toàn bộ cá thể, tài nguyên và công sức nghiên cứu đều được dồn vào việc mở cổng không gian xuyên chiều này. Chỉ nhờ công nghệ thử nghiệm táo bạo nhất cùng nền vật lý tiên tiến, chúng tôi mới kết nối được với các ngài, chỉ vài năm trước khi thực tại này ngừng tồn tại.§!"
  colony.9821.b:0 "Vì sao phía các bạn có vẻ thiếu khả năng du hành vượt ánh sáng?"
  colony.9821.b.robot:0 "Giải thích lý do thiếu hệ thống du hành vượt ánh sáng!"
- colony.9821.b.response:0 "[cloned_physicist.GetName]-Beta dường như nghẹn lời, §B\"Các bạn đã giải mã được du hành vượt tốc độ ánh sáng sao? Ôi, tin tức tuyệt vời biết bao! Thế thì lũ ngu ngốc kia vốn chẳng có lý do gì để tấn công — cả thiên hà đang rộng mở với chúng ta! Ừm... tất nhiên là nếu các bạn sẵn lòng giúp chúng tôi.\"§!"
+ colony.9821.b.response:0 "[cloned_physicist.GetName]-Beta dường như nghẹn lời, §B\"Các bạn đã giải mã được du hành vượt tốc độ ánh sáng sao? Ôi, tin tức tuyệt vời biết bao! Thế thì lũ ngu ngốc kia vốn chẳng có lý do gì để tấn công — cả thiên hà đang rộng mở với chúng tôi! Ừm... tất nhiên là nếu các bạn sẵn lòng giúp chúng tôi.\"§!"
  colony.9821.b.response.robot:0 "§BCác hệ thống du hành vượt tốc độ ánh sáng có thể tiếp cận tuyến siêu không gian từng được tính toán là khả thi, nhưng dự án bị xếp loại không thiết yếu và tài nguyên được dồn vào Tập Thể Nghiên Cứu Cổng Không Gian. Nhiều hướng nghiên cứu bị đặt mức ưu tiên về 0. Yêu cầu cung cấp kết quả của [Root.GetName]-Alpha sau khi liên lạc kết thúc?§!"
  colony.9821.b.response.hive:0 "Tâm trí bên kia dường như cần một lát trước khi trả lời: §B\"Tâm Trí này đã không muốn đầu tư tài nguyên phát triển hệ thống du hành vượt tốc độ ánh sáng khi vũ trụ đang dần tan biến. Xin hãy cho phép chúng tôi cùng chia sẻ tri thức này?\"§!"
  colony.9821.c:0 "Nói thế đủ rồi. Các bạn muốn gì?"
@@ -2042,26 +2042,26 @@ colony.10010.a: "Đã đến lúc tìm ra thủ phạm."
 colony.10010.b: "Bạo lực là một phần của cuộc sống."
 
 colony.10015.name: "Triều Đình Muôn Hoa"
-colony.10015.desc: "Ta chào đón các vị, những lữ khách, nhân danh Triều Đình Muôn Hoa. Ta là Vua Tamperion, hay như đồng bào ta vẫn gọi, 'Trái Tim Vàng' — vị quân vương trị vì không bằng vũ lực, mà bằng di sản và nghi lễ. Ta mang trọng trách bảo hộ thế giới này và dẫn dắt dân tộc Anathari của ta. Các vị thấy bất an khi nghe chính ngôn ngữ của mình sao? Đừng lo ngại. Chúng tôi đã tìm hiểu về các vị kể từ khi các vị gọi [Root.GetName] là nhà. Các vị hẳn là một dân tộc rất hùng mạnh mới có thể xuyên qua lớp màn ngụy trang của chúng tôi. Chúng tôi rất vinh dự được gặp các vị."
+colony.10015.desc: "Ta chào đón các vị, những lữ khách, nhân danh Triều Đình Muôn Hoa. Ta là Vua Tamperion, hay như đồng bào ta vẫn gọi, 'Trái Tim Vàng' — vị quân vương trị vì không bằng vũ lực, mà bằng di sản và nghi lễ. Ta mang trọng trách bảo hộ thế giới này và dẫn dắt dân tộc Anathari của ta. Các vị thấy bất an khi nghe chính ngôn ngữ của mình sao? Đừng lo ngại. Triều đình ta đã tìm hiểu về các vị kể từ khi các vị gọi [Root.GetName] là nhà. Các vị hẳn là một dân tộc rất hùng mạnh mới có thể xuyên qua lớp màn ngụy trang của ta. Ta và triều đình rất vinh dự được gặp các vị."
 
 colony.10015.a.question: "Triều Đình Muôn Hoa là gì?"
-colony.10015.a.answer: "Chúng tôi là triều đình của mùa hoa bất tận và sự thịnh vượng. Nền văn hóa của chúng tôi tự hào vì không lấy vũ khí hay sự thống trị làm bản sắc, mà chọn sự hòa hợp — được vun đắp qua sự thấu hiểu lẫn nhau và tấm lòng nhân hậu trong từng thành viên. Tại Triều Đình Muôn Hoa, truyền thống không phải tàn dư, mà chính là luật lệ của chúng tôi. Cùng chúng tôi sẻ chia những câu chuyện, khúc ca và mùa màng là dịp để các vị thoáng thấy lối sống nơi đây trong sự giao lưu và thấu hiểu đôi bên."
+colony.10015.a.answer: "Triều đình ta là triều đình của mùa hoa bất tận và sự thịnh vượng. Nền văn hóa của đồng bào ta tự hào vì không lấy vũ khí hay sự thống trị làm bản sắc, mà chọn sự hòa hợp — được vun đắp qua sự thấu hiểu lẫn nhau và tấm lòng nhân hậu trong từng thành viên. Tại Triều Đình Muôn Hoa, truyền thống không phải tàn dư, mà chính là luật lệ của triều đình ta. Cùng đồng bào ta sẻ chia những câu chuyện, khúc ca và mùa màng là dịp để các vị thoáng thấy lối sống nơi đây trong sự giao lưu và thấu hiểu đôi bên."
 
 colony.10015.b.question: "Các vị có thể cho chúng tôi biết gì về con quái vật đó?"
-colony.10015.b.answer: "Sinh vật mà các vị chạm trán, hộ vệ vĩ đại ấy, từng bảo vệ chúng tôi. Nhưng theo thời gian, một dịch bệnh mục ruỗng từ bên trong đã gặm nhấm nó, bắt nguồn từ chủng nấm ký sinh thần kinh Cordyceps làm tổ trong não, rút cạn tâm trí và bóp méo sứ mệnh của nó. Chúng tôi chấm dứt nỗi đau của nó không phải vì phẫn nộ, mà trong niềm đau xót. Nó không phải dã thú xa lạ, mà là một phần của chúng tôi."
+colony.10015.b.answer: "Sinh vật mà các vị chạm trán, hộ vệ vĩ đại ấy, từng bảo vệ triều đình ta. Nhưng theo thời gian, một dịch bệnh mục ruỗng từ bên trong đã gặm nhấm nó, bắt nguồn từ chủng nấm ký sinh thần kinh Cordyceps làm tổ trong não, rút cạn tâm trí và bóp méo sứ mệnh của nó. Ta cùng đồng bào chấm dứt nỗi đau của nó không phải vì phẫn nộ, mà trong niềm đau xót. Nó không phải dã thú xa lạ, mà là một phần của đồng bào ta."
 
 colony.10015.c.question: "Các vị muốn gì ở chúng tôi?"
-colony.10015.c.answer: "Các vị có thể thấy lối sống của chúng tôi kỳ lạ: nghi thức, nghi lễ, lời tụng niệm và sự cộng sinh với hệ thực vật biết suy tư, mơ mộng. Nhưng hãy hiểu rõ: sự chung sống cùng chúng tôi không được trao vô điều kiện. Ai từ chối học hỏi sẽ phải chịu hậu quả. Đây là đề nghị của chúng tôi — không khuất phục, không kiểm soát, chỉ có thấu hiểu và chấp nhận lẫn nhau. Một lễ tôn vinh, nếu các vị muốn gọi vậy. Đó là tinh túy thuần khiết nhất của sự hòa hợp trong dân tộc chúng tôi. Nếu đồng hành trên con đường ấy, các vị sẽ không đơn độc."
+colony.10015.c.answer: "Các vị có thể thấy lối sống của đồng bào ta kỳ lạ: nghi thức, nghi lễ, lời tụng niệm và sự cộng sinh với hệ thực vật biết suy tư, mơ mộng. Nhưng hãy hiểu rõ: sự chung sống cùng triều đình ta không được trao vô điều kiện. Ai từ chối học hỏi sẽ phải chịu hậu quả. Đây là đề nghị của triều đình ta — không khuất phục, không kiểm soát, chỉ có thấu hiểu và chấp nhận lẫn nhau. Một lễ tôn vinh, nếu các vị muốn gọi vậy. Đó là tinh túy thuần khiết nhất của sự hòa hợp trong dân tộc ta. Nếu đồng hành trên con đường ấy, các vị sẽ không đơn độc."
 
 colony.10015.a: "Chúng tôi đến đây để học hỏi."
 colony.10015.b: "Chúng tôi đến đây để lập thuộc địa."
 
 colony.10016.name: "$colony.10015.name$"
-colony.10016.desc: "Thay mặt toàn thể Triều Đình Muôn Hoa, ta xin gửi lời cảm ơn chân thành vì sự hợp tác của các vị. Hãy yên tâm, người mà các vị gửi đến sẽ được chúng tôi đón tiếp như chính đồng bào của mình, và sẽ không phải thiếu thốn bất cứ điều gì."
+colony.10016.desc: "Thay mặt toàn thể Triều Đình Muôn Hoa, ta xin gửi lời cảm ơn chân thành vì sự hợp tác của các vị. Hãy yên tâm, người mà các vị gửi đến sẽ được triều đình ta đón tiếp như chính đồng bào của mình, và sẽ không phải thiếu thốn bất cứ điều gì."
 colony.10016.a: "Rất tốt."
 
 colony.10017.name: "$colony.10015.name$"
-colony.10017.desc: "Vậy thì cứ thế. Các vị đã quyết định, và chúng tôi cũng vậy. Ta đã trao lời khuyên, còn giờ đây các vị phải tự nếm lấy trái đắng từ lựa chọn của mình."
+colony.10017.desc: "Vậy thì cứ thế. Các vị đã quyết định, và triều đình ta cũng vậy. Ta đã trao lời khuyên, còn giờ đây các vị phải tự nếm lấy trái đắng từ lựa chọn của mình."
 colony.10017.a: "Chúng tôi sẽ chuẩn bị sẵn sàng cho mọi điều sắp tới."
 
 colony.10020.name: "Cuộc tấn công chớp nhoáng"
@@ -2109,9 +2109,9 @@ THE_CRYPTIC_ESSENCE_PROJECT_DESC: "$A_CRYPTIC_ESSENCE_PROJECT_DESC$"
 colony.10035.name: "Kẻ Bất Tử Hắc Ám"
 colony.10035.desc: "Các nhà khoa học đã giải mã thành công tinh chất ấy và định vị Kẻ Bất Tử Hắc Ám trên một đỉnh núi hoang vu. Không lâu sau, một đội thám hiểm đặt chân tới vùng bình nguyên trên núi và phát hiện nơi này đã có kẻ chiếm giữ.\n\nTại tâm điểm, kẻ kiến tạo các thử thách sừng sững hiện ra: Kẻ Bất Tử Hắc Ám. Một thực thể có nguồn gốc không thể lý giải, mang hình hài là sự kết hợp bất ổn giữa plasma, khói, xương cốt và vật chất hoạt tính tâm linh. Giọng nói của nó bỏ qua âm thanh, hiện lên trực tiếp trong cấu trúc thần kinh của từng thành viên có mặt.\n\n'Các ngươi đến để khuất phục sao, lũ [Owner.GetSpeciesNamePluralInsult] nhỏ bé?' nó chậm rãi cất lời, giọng nói trong tâm trí pha lẫn vẻ giễu cợt. 'Tộc Anathari là vật sở hữu quý giá nhất của ta. Nhưng ta cho các ngươi một cơ hội. Hãy bước vào các thử thách và chứng tỏ bản thân xứng đáng được ta coi trọng.'"
 
-colony.10035.a: "Chúng tôi chấp nhận lời thách thức của ngươi."
+colony.10035.a: "Chúng ta chấp nhận lời thách thức của ngươi."
 colony.10035.a.tt: "Bắt đầu Thử Thách Lòng Dũng Cảm."
-colony.10035.b: "Chúng tôi từ chối lời thách thức. Tấn công ngay lập tức."
+colony.10035.b: "Chúng ta từ chối lời thách thức. Tấn công ngay lập tức."
 
 colony.10040.name: "Thử Thách Lòng Dũng Cảm"
 colony.10040.desc: "Một cư dân thuộc địa duy nhất được đưa vào hang động sâu trong lòng núi dưới sự dẫn lối của Kẻ Bất Tử Hắc Ám. Một con quái thú gớm ghiếc đang chực chờ trong góc tối nhất. Thực thể này trông như một sinh vật giáp xác khổng lồ đến phi lý, lớp vỏ lấp lánh khoáng chất kỳ lạ và hợp kim cổ đại. Nó hành xử như đang canh giữ lãnh địa của mình, di chuyển với từng cử động ăn khớp đến rợn người, hé lộ một trí thông minh đáng kinh ngạc."

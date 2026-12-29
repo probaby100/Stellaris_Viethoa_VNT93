@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v4.6.1.3-2ea44f?style=flat-square" alt="Phiên bản: v4.6.1.3">
+  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v4.6.1.4-2ea44f?style=flat-square" alt="Phiên bản: v4.6.1.4">
   <img src="https://img.shields.io/badge/T%C6%B0%C6%A1ng%20th%C3%ADch-Stellaris%204.6.*-0969da?style=flat-square" alt="Tương thích: Stellaris 4.6.*">
   <img src="https://img.shields.io/badge/%C4%90%E1%BB%99%20ph%E1%BB%A7-100%25%20Full%20DLC-8250df?style=flat-square" alt="Độ phủ: 100% Full DLC">
   <img src="https://img.shields.io/badge/An%20to%C3%A0n-100%25%20Mod%20YML%20%2B%20Font-1f883d?style=flat-square" alt="An toàn: 100% Mod YML + Font">
@@ -24,7 +24,7 @@
 | :--- | :--- |
 | **Tựa game & Phiên bản** | ***Stellaris*** **`v4.6.1`** *('Corona Borealis' / Willpower & Nomads)* — Hỗ trợ `v4.6.*`, phủ trọn bản gốc và toàn bộ các bản mở rộng DLC chính thức |
 | **Quy mô gói ngôn ngữ** | **`234` tệp ngôn ngữ `.yml`** với **`155.266` chuỗi văn bản**, đi kèm bộ font Tiếng Việt có dấu đầy đủ (`fonts/`, `gfx/fonts/`, `interface/`) |
-| **Kiểm định chất lượng** | Dịch mới toàn diện 100% chuỗi cần dịch (`112.989` chuỗi / `3.487` gói) + hậu kiểm tiếng Nhật 0-CJK (`38.922` chuỗi ngoại giao & sự kiện) + thẩm định mù A/B chọn lọc bản tốt nhất; khớp 100% khóa & `:version`, UTF-8 BOM + NFC, bảo toàn 100% mã màu `§X...§!`, `$VAR$`, `£icon£`, `[Scope]` và `['concept_...']` |
+| **Kiểm định chất lượng** | Dịch mới toàn diện 100% chuỗi cần dịch (`112.989` chuỗi / `3.487` gói) + hậu kiểm tiếng Nhật 0-CJK (`38.922` chuỗi ngoại giao & sự kiện) + thẩm định mù A/B + rà soát chuyên sâu 16 lăng kính xưng hô (`/VNT93-sua-loi-xung-ho`, đối chiếu 5 ngôn ngữ gốc `EN/DE/RU/JP/ZH` & tệp hệ thống Clausewitz); khớp 100% khóa & `:version`, UTF-8 BOM + NFC, bảo toàn 100% mã màu `§X...§!`, `$VAR$`, `£icon£`, `[Scope]` và `['concept_...']` |
 | **Phong cách biên tập** | Tiếng Việt Space Opera hiện đại, trung tính chủng loài, đọc phát hiểu ngay; khóa đồng nhất `2.228` thuật ngữ chuẩn (*Hiệp Sĩ Của Thần Độc*, *Thần Độc*, *Tổng Chỉ Huy*, *Tấm Màn Tâm Linh*, *Văn Minh Tiền Nhân*, *Tín Điều Cơ Khí*, *Tư Tế Chiêm Bốc*, *Tàu Hộ Vệ*, *Tàu Ark*, *Đặc Quyền Tham Vọng*...) |
 | **Cơ chế cài đặt** | **Mod ngôn ngữ & Font thuần túy** • **0 tệp `.exe`**, **0 tệp `.dll`** • Chạy qua Paradox Launcher hoặc chép đè trực tiếp |
 
@@ -107,8 +107,11 @@ Bạn có thể chọn **1 trong 3 cách** dưới đây (tất cả đều dùn
 ## 📋 Lịch sử cập nhật
 
 <details open>
-<summary>Xem chi tiết các bản cập nhật gần nhất (v4.6.0.1 → v4.6.1.3)</summary>
+<summary>Xem chi tiết các bản cập nhật gần nhất (v4.6.0.1 → v4.6.1.4)</summary>
 
+- **v4.6.1.4 (Rà soát chuyên sâu 16 lăng kính xưng hô & đồ thị sự kiện):**
+  - Quét toàn bộ `112.989` chuỗi dịch nối trực tiếp với tệp hệ thống Clausewitz (`2.920` quy tắc `diplo_phrases`, `173` tệp `events/*.txt`, `3.237` cạnh hội thoại có hướng, `65` nhân vật cố định giới tính) và đối chiếu ngữ pháp `5` ngôn ngữ gốc (`EN/DE/RU/JP/ZH`).
+  - Chuẩn hóa `178` chuỗi ngoại giao, khủng hoảng, lãnh địa biệt lập, vua chúa, tuyển dụng Paragon và nhãn giao diện bị lệch cặp đại từ ngôi 1 – ngôi 2 (đồng bộ `chúng ta ↔ ngươi/các ngươi` cho phe thù địch/đế quyền/khủng hoảng, `chúng tôi ↔ các người/quý vị` cho ngoại giao giữ khoảng cách lạnh, `chúng ta ↔ quý vị` cho Tâm Trí Bầy Đàn thân thiện, và sửa các câu `Hive Mind`/`Exterminators` dịch nhầm `We` thành ngôi đơn `Ta`).
 - **v4.6.1.3 (Đại biên tập toàn bộ 100% game + Hậu kiểm Tiếng Nhật 0-CJK + Thẩm định mù A/B):**
   - Dịch mới hoàn toàn `112.989` chuỗi cần dịch (`3.487` gói, `234` tệp `.yml`) theo chuẩn 2 tầng Space Opera (tiếng Việt hiện đại, trung tính chủng loài, loại bỏ triệt để Hán-Việt cổ/tiên hiệp, `viên` quan liêu, `Ngân hà`, `địa khai hóa`, `Phương Chu`, khẩu ngữ đường phố & dịch máy).
   - Áp dụng 100% hậu kiểm ngữ dụng với bản **Tiếng Nhật** chính thức trên toàn bộ `38.922` chuỗi ngoại giao (`52` AI Personalities) & sự kiện/khảo cổ/Paragon qua tường lửa `0-CJK` (`Role A ➔ 0-CJK Firewall ➔ Role B`, `14.131` phiếu ngữ dụng sạch `0` CJK → tinh chỉnh chọn lọc `5.236` câu), cùng giải nhập nhằng đồng âm `EN+JP+ZH` (`309` gợi ý UI ngắn).
